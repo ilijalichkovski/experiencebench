@@ -82,11 +82,13 @@ async def stale_hit(task, state) -> float:
 
 
 @vf.metric
-async def deck_chars(task, state) -> float:
-    return float(_bd(state).get("deck_chars", 0))
+async def deck_fill(task, state) -> float:
+    # normalized [0,1] (raw char count is kept in state['kb_breakdown']['deck_chars']);
+    # verifiers zeroes metric values outside [0,1], so report a ratio.
+    return min(1.0, float(_bd(state).get("deck_chars", 0)) / 4000.0)
 
 
-METRICS = [judge_overall, det_score, values_present, gate_passed, stale_hit, deck_chars]
+METRICS = [judge_overall, det_score, values_present, gate_passed, stale_hit, deck_fill]
 
 
 def load_taskset(config: vf.TasksetConfig | None = None) -> vf.Taskset:
