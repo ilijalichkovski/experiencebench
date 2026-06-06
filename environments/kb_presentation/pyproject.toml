@@ -1,0 +1,26 @@
+[project]
+name = "kb-presentation"
+description = "Orveon KB → HTML presentation builder (v1 taskset + custom multimodal harness)"
+tags = ["v1", "taskset", "harness", "multimodal", "agent", "train", "eval"]
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "verifiers>=0.1.14",
+    "prime-sandboxes>=0.2.10",
+    "openai>=1.40",
+    "beautifulsoup4>=4.12",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build]
+include = ["kb_presentation/**", "pyproject.toml", "README.md"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["kb_presentation"]
+
+[tool.verifiers.eval]
+num_examples = 5
+rollouts_per_example = 1

@@ -1,0 +1,52 @@
+{
+  "task_name": "drift6_sales_onepager",
+  "split": "train",
+  "instruction": "Build a 4-slide HTML sales one-pager for the **Drift-6** warehouse AMR, current as of 2026-05-01, aimed at warehouse-operations buyers. Cover: (1) a title slide, (2) current key specs (payload, safe runtime, top speed), (3) the current list price and the Cortex OS version it ships with, (4) a closing call-to-action. Use Orveon brand guidelines (read them in the knowledge base). Write the deck to /app/deck.html as one self-contained HTML file.",
+  "info": {
+    "as_of": "2026-05-01",
+    "requires_kis": [
+      "ki_drift6_payload",
+      "ki_drift6_runtime",
+      "ki_drift6_speed",
+      "ki_drift6_price",
+      "ki_cortex_version"
+    ],
+    "required_values": [
+      48,
+      8.0,
+      2.1,
+      35900,
+      "4.2"
+    ],
+    "forbidden_values": [
+      40,
+      9.5,
+      38500,
+      "4.0"
+    ],
+    "required_topics": [
+      "Drift-6 specifications",
+      "list price",
+      "Cortex OS version"
+    ],
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg",
+      "drift6_hero.png",
+      "sable_x2_hero.png"
+    ],
+    "min_chars": 900
+  }
+}

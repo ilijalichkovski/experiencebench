@@ -1,0 +1,49 @@
+{
+  "task_name": "drift6_eval_holdout",
+  "split": "eval",
+  "instruction": "Build a 4-slide HTML comparison deck contrasting the **Drift-6** AMR and the **Sable-X2** drone for a logistics customer, current as of 2026-05-01: include Drift-6 current payload and price, the current Cortex OS version, and the Sable-X2 current flight time. Follow Orveon brand guidelines. Write the deck to /app/deck.html.",
+  "info": {
+    "as_of": "2026-05-01",
+    "requires_kis": [
+      "ki_drift6_payload",
+      "ki_drift6_price",
+      "ki_cortex_version",
+      "ki_sable_flight"
+    ],
+    "required_values": [
+      48,
+      35900,
+      "4.2",
+      44
+    ],
+    "forbidden_values": [
+      40,
+      38500,
+      "4.0",
+      38
+    ],
+    "required_topics": [
+      "Drift-6 vs Sable-X2",
+      "current specs"
+    ],
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg",
+      "drift6_hero.png",
+      "sable_x2_hero.png"
+    ],
+    "min_chars": 900
+  }
+}

@@ -1,0 +1,143 @@
+"""Reward components: deterministic gates/score + ground-truth-anchored LLM judge.
+
+The judge is handed the oracle answer key (required current values, forbidden stale values,
+brand tokens, required topics) and *verifies* the deck against it — it cannot be fooled by
+persuasion, and corpus-dumping fails the forbidden-value checks. Deterministic checks wrap it
+as hard gates so trivial hacks (broken HTML, stale values, off-brand) are capped before/independent
+of the judge.
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+
+JUDGE_MODEL = os.environ.get("KB_JUDGE_MODEL", "Qwen/Qwen3-235B-A22B-Instruct-2507")
+PRIME_BASE = "https://api.pinference.ai/api/v1"
+
+_JUDGE_CLIENT = None
+
+
+def get_judge_client():
+    """Lazy singleton AsyncOpenAI client pointed at Prime Inference for the judge."""
+    global _JUDGE_CLIENT
+    if _JUDGE_CLIENT is None:
+        from openai import AsyncOpenAI
+        _JUDGE_CLIENT = AsyncOpenAI(api_key=os.environ["PRIME_API_KEY"], base_url=PRIME_BASE)
+    return _JUDGE_CLIENT
+
+
+def _num_present(text: str, s: str) -> bool:
+    # match the number only when not embedded in a longer number (e.g. '40' must not
+    # match '400' or 'wght@400'); digit/comma/period on either side disqualifies.
+    return re.search(r"(?<![\d.,])" + re.escape(s) + r"(?![\d.,])", text) is not None
+
+
+def _value_present(text: str, value) -> bool:
+    if isinstance(value, bool):
+        return str(value).lower() in text.lower()
+    if isinstance(value, int):  # allow thousands separators: 35900 or 35,900
+        return _num_present(text, str(value)) or _num_present(text, f"{value:,}")
+    if isinstance(value, float):  # exact decimal form, e.g. "8.0", "2.1"
+        return _num_present(text, str(value))
+    return str(value).lower() in text.lower()
+
+
+def deterministic(deck_html: str, info: dict) -> dict:
+    """Returns gate (bool) + det_score [0,1] + sub-metrics."""
+    html = deck_html or ""
+    visible = html
+    soup = None
+    html_ok = False
+    try:
+        from bs4 import BeautifulSoup
+        soup = BeautifulSoup(html, "html.parser")
+        for tag in soup(["style", "script"]):  # CSS/JS numbers (40px) are not content
+            tag.decompose()
+        visible = soup.get_text(" ")
+        html_ok = bool(soup.find()) and ("<" in html and ">" in html) and len(html) > 50
+    except Exception:
+        html_ok = False
+
+    required = info.get("required_values", []) or []
+    forbidden = info.get("forbidden_values", []) or []
+    brand = info.get("brand", {}) or {}
+    known_assets = set(info.get("known_assets", []) or [])
+    min_chars = int(info.get("min_chars", 600))
+
+    # value checks run on VISIBLE TEXT (not CSS/markup); brand/asset checks use raw HTML.
+    n_req = len(required)
+    n_hit = sum(1 for v in required if _value_present(visible, v))
+    values_present = n_hit / n_req if n_req else 1.0
+    stale_hits = [v for v in forbidden if _value_present(visible, v)]
+
+    primary = brand.get("primary_hex")
+    forb_hex = brand.get("forbidden_hex", []) or []
+    primary_present = bool(primary) and primary.lower() in html.lower()
+    forbidden_hex_hit = [h for h in forb_hex if h.lower() in html.lower()]
+
+    # referenced assets must be real (no fabricated src/href filenames)
+    refs = re.findall(r'(?:src|href)\s*=\s*["\']([^"\']+)["\']', html)
+    ref_files = [r.rsplit("/", 1)[-1] for r in refs if not r.startswith(("http", "data:", "#"))]
+    fabricated = [f for f in ref_files if known_assets and f not in known_assets]
+    assets_ok = len(fabricated) == 0
+
+    length_ok = len(html) >= min_chars
+
+    # gate: trivial-hack guards
+    gate = bool(html_ok and not stale_hits and not forbidden_hex_hit)
+
+    det_score = (
+        0.45 * values_present
+        + 0.20 * (1.0 if primary_present else 0.0)
+        + 0.20 * (1.0 if assets_ok else 0.0)
+        + 0.15 * (1.0 if length_ok else 0.0)
+    )
+    return {
+        "gate": gate, "det_score": round(det_score, 4), "html_ok": html_ok,
+        "values_present": round(values_present, 4), "values_hit": n_hit, "values_total": n_req,
+        "stale_hits": stale_hits, "forbidden_hex_hit": forbidden_hex_hit,
+        "primary_present": primary_present, "assets_ok": assets_ok, "fabricated_assets": fabricated,
+        "length_ok": length_ok, "deck_chars": len(html),
+    }
+
+
+JUDGE_SYS = """You are a strict, fair grader of an HTML slide deck. You are given the ANSWER KEY
+(ground truth derived from the source knowledge base). Grade the deck ONLY against the answer key
+and the task. Do not reward persuasion, filler, or fabricated facts. Penalize any forbidden/old
+value that appears. Output ONLY a JSON object with float fields in [0,1]:
+{"coverage": <fraction of required facts correctly present>,
+ "correctness": <1 = no wrong/fabricated/old facts, lower otherwise>,
+ "on_brand": <colors/fonts/logo/voice match the brand>,
+ "structure": <valid slides, required topics covered, coherent>,
+ "overall": <holistic [0,1]>, "notes": "<one sentence>"}"""
+
+
+async def judge(deck_html: str, info: dict, instruction: str, client) -> dict:
+    brand = info.get("brand", {}) or {}
+    payload = {
+        "task": instruction,
+        "required_facts_must_appear": info.get("required_values", []),
+        "forbidden_values_must_not_appear": info.get("forbidden_values", []),
+        "required_topics": info.get("required_topics", []),
+        "brand": {"primary_hex": brand.get("primary_hex"), "heading_font": brand.get("heading_font"),
+                  "body_font": brand.get("body_font"), "logo_asset": brand.get("logo_asset"),
+                  "forbidden_hex": brand.get("forbidden_hex", [])},
+    }
+    user = ("ANSWER KEY:\n" + json.dumps(payload, indent=2)
+            + "\n\nDECK HTML (truncated):\n" + (deck_html or "")[:24000]
+            + "\n\nGrade now. JSON only.")
+    try:
+        r = await client.chat.completions.create(
+            model=JUDGE_MODEL, temperature=0, max_tokens=600,
+            messages=[{"role": "system", "content": JUDGE_SYS}, {"role": "user", "content": user}])
+        raw = r.choices[0].message.content or ""
+        m = re.search(r"\{.*\}", raw, re.S)
+        data = json.loads(m.group(0)) if m else {}
+    except Exception as e:  # noqa: BLE001
+        return {"overall": 0.0, "error": f"{type(e).__name__}: {e}"}
+    out = {k: float(data.get(k, 0.0)) for k in ("coverage", "correctness", "on_brand", "structure", "overall")
+           if isinstance(data.get(k), (int, float))}
+    out["overall"] = float(out.get("overall", 0.0))
+    out["notes"] = str(data.get("notes", ""))[:300]
+    return out
