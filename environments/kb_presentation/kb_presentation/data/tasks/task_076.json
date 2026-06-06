@@ -1,30 +1,19 @@
 {
   "task_name": "task_076",
-  "instruction": "Build a 4-slide HTML sales one-pager for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how reopened tickets changed from 2024 to 2025; (2) Orveon Robotics q2 revenue leading segment. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 4-slide HTML all-hands summary for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon Robotics q2 revenue leading segment. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_004_period_delta_support_crm_table",
       "ki_revenue_mix"
     ],
     "required_values": [
-      368,
-      324,
-      12,
-      "fewer",
-      "2024",
-      "2025",
-      "reopened tickets",
       "Sable drones"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "how reopened tickets changed from 2024 to 2025",
       "Orveon Robotics q2 revenue leading segment"
     ],
-    "required_insights": [
-      "There were 12% fewer reopened tickets in 2025 than 2024 (368 -> 324)."
-    ],
+    "required_insights": [],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",

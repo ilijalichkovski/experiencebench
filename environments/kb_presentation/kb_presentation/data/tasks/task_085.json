@@ -1,22 +1,30 @@
 {
   "task_name": "task_085",
-  "instruction": "Build a 4-slide HTML all-hands summary for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Q1 dock-collision regression dock collision worst site; (2) Tessera V3 frame rate. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML internal review deck for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon Robotics support median resolution; (2) how failed recoveries changed from Q2 to Q3. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_q1_worstsite",
-      "ki_tessera_fps"
+      "ki_support_medres",
+      "ki_gist_010_period_delta_fleet_reliability_chart"
     ],
     "required_values": [
-      "NB-WEST",
-      60
+      20.9,
+      357,
+      268,
+      25,
+      "fewer",
+      "Q2",
+      "Q3",
+      "failed recoveries"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Q1 dock-collision regression dock collision worst site",
-      "Tessera V3 frame rate"
+      "Orveon Robotics support median resolution",
+      "how failed recoveries changed from Q2 to Q3"
     ],
-    "required_insights": [],
+    "required_insights": [
+      "There were 25% fewer failed recoveries in Q3 than Q2 (357 -> 268)."
+    ],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",

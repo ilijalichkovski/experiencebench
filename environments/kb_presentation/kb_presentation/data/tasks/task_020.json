@@ -1,23 +1,19 @@
 {
   "task_name": "task_020",
-  "instruction": "Build a 6-slide HTML internal review deck for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how many frame drops occurred in Q3 2026. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 4-slide HTML QBR deck for the exec staff, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Cortex OS latest version. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_008_aggregate_sensors_table"
+      "ki_ngen_cortex43_version"
     ],
     "required_values": [
-      132,
-      "frame drops",
-      "Q3 2026"
+      "4.3"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "how many frame drops occurred in Q3 2026"
+      "Cortex OS latest version"
     ],
-    "required_insights": [
-      "There were 132 frame drops in Q3 2026."
-    ],
+    "required_insights": [],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",
@@ -38,5 +34,5 @@
     ],
     "min_chars": 800
   },
-  "split": "eval"
+  "split": "train"
 }

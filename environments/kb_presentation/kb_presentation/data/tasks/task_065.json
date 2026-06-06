@@ -1,17 +1,17 @@
 {
   "task_name": "task_065",
-  "instruction": "Build a 6-slide HTML QBR deck for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Sable-X2 list price. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML QBR deck for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Tessera V3 frame rate. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_sable_price"
+      "ki_tessera_fps"
     ],
     "required_values": [
-      12900
+      60
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Sable-X2 list price"
+      "Tessera V3 frame rate"
     ],
     "required_insights": [],
     "brand": {
@@ -34,5 +34,5 @@
     ],
     "min_chars": 800
   },
-  "split": "eval"
+  "split": "train"
 }

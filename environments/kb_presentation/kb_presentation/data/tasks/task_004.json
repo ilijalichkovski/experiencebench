@@ -1,23 +1,22 @@
 {
   "task_name": "task_004",
-  "instruction": "Build a 3-slide HTML technical brief for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) the patch compliance trend for operator. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML all-hands summary for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) the relationship between ticket volume and churn %. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_024_trend_security_log"
+      "ki_gist_001_correlation_support_crm_chart"
     ],
     "required_values": [
-      "up",
-      69.85,
-      76.06,
-      "operator"
+      "positive",
+      "ticket volume",
+      "churn %"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "the patch compliance trend for operator"
+      "the relationship between ticket volume and churn %"
     ],
     "required_insights": [
-      "operator patch compliance (%) rose from 69.85 to 76.06 over Jan-Jun (trending up)."
+      "Higher ticket volume is associated with higher churn % across the fleet (a positive correlation)."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

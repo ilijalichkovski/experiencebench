@@ -1,22 +1,26 @@
 {
   "task_name": "task_063",
-  "instruction": "Build a 4-slide HTML all-hands summary for the exec staff, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which region had the most cancellations, and what action it needs. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 6-slide HTML sales one-pager for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how stock-outs changed from H1 to H2. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_007_ranking_sales_finance_log"
+      "ki_gist_015_period_delta_supply_chain_table"
     ],
     "required_values": [
-      "Cascadia",
-      157,
-      "cancellations"
+      390,
+      437,
+      12,
+      "more",
+      "H1",
+      "H2",
+      "stock-outs"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "which region had the most cancellations, and what action it needs"
+      "how stock-outs changed from H1 to H2"
     ],
     "required_insights": [
-      "Cascadia had the most cancellations in Q1 (157) and should be prioritized for maintenance."
+      "There were 12% more stock-outs in H2 than H1 (390 -> 437)."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

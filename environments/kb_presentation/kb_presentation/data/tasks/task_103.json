@@ -1,30 +1,22 @@
 {
   "task_name": "task_103",
-  "instruction": "Build a 3-slide HTML internal review deck for the board, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how mission aborts changed from 2024 to 2025; (2) Orveon extended warranty coverage period. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML customer briefing for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Tessera V3 frame rate; (2) Lumen L3 LiDAR point rate. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_013_period_delta_drones_sable_log",
-      "ki_ngen_warranty_extended"
+      "ki_tessera_fps",
+      "ki_ngen_lumen_l3_rate"
     ],
     "required_values": [
-      334,
-      401,
-      20,
-      "more",
-      "2024",
-      "2025",
-      "mission aborts",
-      60
+      60,
+      320000
     ],
     "forbidden_values": [],
     "required_topics": [
-      "how mission aborts changed from 2024 to 2025",
-      "Orveon extended warranty coverage period"
+      "Tessera V3 frame rate",
+      "Lumen L3 LiDAR point rate"
     ],
-    "required_insights": [
-      "There were 20% more mission aborts in 2025 than 2024 (334 -> 401)."
-    ],
+    "required_insights": [],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",

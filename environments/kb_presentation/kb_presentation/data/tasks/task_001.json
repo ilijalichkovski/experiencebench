@@ -1,24 +1,21 @@
 {
   "task_name": "task_001",
-  "instruction": "Build a 4-slide HTML customer briefing for the exec staff, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which component is the outlier in quality holds (and by how much vs the median). Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML customer briefing for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-6 payload. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_023_anomaly_supply_chain_log"
+      "ki_drift6_payload"
     ],
     "required_values": [
-      "camera",
-      88,
-      13,
-      7
+      48
     ],
-    "forbidden_values": [],
+    "forbidden_values": [
+      40
+    ],
     "required_topics": [
-      "which component is the outlier in quality holds (and by how much vs the median)"
+      "Drift-6 payload"
     ],
-    "required_insights": [
-      "camera is an outlier with 88 quality holds, about 7x the fleet median (13)."
-    ],
+    "required_insights": [],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",

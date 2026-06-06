@@ -1,23 +1,21 @@
 {
   "task_name": "task_028",
-  "instruction": "Build a 6-slide HTML operations review for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) the relationship between discount % and gross margin %. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 3-slide HTML sales one-pager for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-8 AMR list price. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_009_correlation_sales_finance_chart"
+      "ki_ngen_drift8_price"
     ],
     "required_values": [
-      "positive",
-      "discount %",
-      "gross margin %"
+      47900
     ],
-    "forbidden_values": [],
+    "forbidden_values": [
+      49900
+    ],
     "required_topics": [
-      "the relationship between discount % and gross margin %"
+      "Drift-8 AMR list price"
     ],
-    "required_insights": [
-      "Higher discount % is associated with higher gross margin % across the fleet (a positive correlation)."
-    ],
+    "required_insights": [],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",

@@ -1,18 +1,17 @@
 {
   "task_name": "task_023",
-  "instruction": "Build a 4-slide HTML internal review deck for the board, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon Robotics q2 uptime leader. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 3-slide HTML operations review for the board, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon fleet data retention policy retention period. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_q2_uptime"
+      "ki_ngen_data_retention"
     ],
     "required_values": [
-      "Drift-4",
-      64.8
+      540
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Orveon Robotics q2 uptime leader"
+      "Orveon fleet data retention policy retention period"
     ],
     "required_insights": [],
     "brand": {

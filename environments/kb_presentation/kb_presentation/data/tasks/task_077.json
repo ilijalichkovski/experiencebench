@@ -1,35 +1,22 @@
 {
   "task_name": "task_077",
-  "instruction": "Build a 5-slide HTML all-hands summary for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how sensor dropouts changed from H1 to H2; (2) Orveon extended warranty coverage period; (3) which account_type had the most policy violations, and what action it needs. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 3-slide HTML investor update for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which account_type had the most policy violations, and what action it needs. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_030_period_delta_sensors_log",
-      "ki_ngen_warranty_extended",
-      "ki_gist_032_ranking_security_table"
+      "ki_gist_003_ranking_security_chart"
     ],
     "required_values": [
-      339,
-      407,
-      20,
-      "more",
-      "H1",
-      "H2",
-      "sensor dropouts",
-      60,
       "operator",
-      173,
+      135,
       "policy violations"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "how sensor dropouts changed from H1 to H2",
-      "Orveon extended warranty coverage period",
       "which account_type had the most policy violations, and what action it needs"
     ],
     "required_insights": [
-      "There were 20% more sensor dropouts in H2 than H1 (339 -> 407).",
-      "operator had the most policy violations in Q3 (173) and needs intervention."
+      "operator had the most policy violations in Q2 (135) and requires a remediation plan."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

@@ -1,22 +1,22 @@
 {
   "task_name": "task_027",
-  "instruction": "Build a 5-slide HTML internal review deck for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which region had the most cancellations, and what action it needs. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 4-slide HTML technical brief for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which service had the most API errors, and what action it needs. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_000_ranking_sales_finance_table"
+      "ki_gist_005_ranking_software_firmware_log"
     ],
     "required_values": [
-      "Cascadia",
-      142,
-      "cancellations"
+      "ingest",
+      118,
+      "API errors"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "which region had the most cancellations, and what action it needs"
+      "which service had the most API errors, and what action it needs"
     ],
     "required_insights": [
-      "Cascadia had the most cancellations in Q1 (142) and requires a remediation plan."
+      "ingest had the most API errors in Q2 (118) and requires a remediation plan."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

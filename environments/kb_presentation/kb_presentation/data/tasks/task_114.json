@@ -1,29 +1,38 @@
 {
   "task_name": "task_114",
-  "instruction": "Build a 3-slide HTML sales one-pager for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how many SLA breaches occurred in FY2025; (2) Orveon Gold SLA uptime commitment; (3) Q1 dock-collision regression dock collision events q1. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML operations review for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) the relationship between discount % and gross margin %; (2) how thermal cutoffs changed from Q2 to Q3; (3) which account_type had the most policy violations, and what action it needs. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_012_aggregate_deployments_table",
-      "ki_ngen_sla_gold",
-      "ki_q1_incident"
+      "ki_gist_033_correlation_sales_finance_chart",
+      "ki_gist_025_period_delta_battery_energy_log",
+      "ki_gist_003_ranking_security_chart"
     ],
     "required_values": [
-      185,
-      "SLA breaches",
-      "FY2025",
-      99.5,
-      739,
-      "marker_occlusion"
+      "positive",
+      "discount %",
+      "gross margin %",
+      381,
+      286,
+      25,
+      "fewer",
+      "Q2",
+      "Q3",
+      "thermal cutoffs",
+      "operator",
+      135,
+      "policy violations"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "how many SLA breaches occurred in FY2025",
-      "Orveon Gold SLA uptime commitment",
-      "Q1 dock-collision regression dock collision events q1"
+      "the relationship between discount % and gross margin %",
+      "how thermal cutoffs changed from Q2 to Q3",
+      "which account_type had the most policy violations, and what action it needs"
     ],
     "required_insights": [
-      "There were 185 SLA breaches in FY2025."
+      "Higher discount % is associated with higher gross margin % across the fleet (a positive correlation).",
+      "There were 25% fewer thermal cutoffs in Q3 than Q2 (381 -> 286).",
+      "operator had the most policy violations in Q2 (135) and requires a remediation plan."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

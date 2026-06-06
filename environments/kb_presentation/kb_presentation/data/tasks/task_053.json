@@ -1,17 +1,17 @@
 {
   "task_name": "task_053",
-  "instruction": "Build a 6-slide HTML customer briefing for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-6 top speed. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 4-slide HTML QBR deck for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon Robotics support tickets h1 total. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_drift6_speed"
+      "ki_support_volume"
     ],
     "required_values": [
-      2.1
+      6200
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Drift-6 top speed"
+      "Orveon Robotics support tickets h1 total"
     ],
     "required_insights": [],
     "brand": {
@@ -34,5 +34,5 @@
     ],
     "min_chars": 800
   },
-  "split": "train"
+  "split": "eval"
 }

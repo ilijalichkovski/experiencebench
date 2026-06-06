@@ -1,22 +1,30 @@
 {
   "task_name": "task_102",
-  "instruction": "Build a 3-slide HTML investor update for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon Gold SLA uptime commitment; (2) Sable-X3 drone list price. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML technical brief for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how sensor dropouts changed from H1 to H2; (2) Drift-6 h1 uptime trend. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_ngen_sla_gold",
-      "ki_ngen_sable_x3_price"
+      "ki_gist_030_period_delta_sensors_log",
+      "ki_uptime_trend"
     ],
     "required_values": [
-      99.5,
-      15400
+      339,
+      407,
+      20,
+      "more",
+      "H1",
+      "H2",
+      "sensor dropouts",
+      "increasing"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Orveon Gold SLA uptime commitment",
-      "Sable-X3 drone list price"
+      "how sensor dropouts changed from H1 to H2",
+      "Drift-6 h1 uptime trend"
     ],
-    "required_insights": [],
+    "required_insights": [
+      "There were 20% more sensor dropouts in H2 than H1 (339 -> 407)."
+    ],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",

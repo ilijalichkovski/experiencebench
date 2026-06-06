@@ -1,28 +1,29 @@
 {
   "task_name": "task_092",
-  "instruction": "Build a 4-slide HTML all-hands summary for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which category is the outlier in tickets (and by how much vs the median); (2) Drift-6 runtime. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 4-slide HTML customer briefing for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how stock-outs changed from H1 to H2; (2) Sable-X3 drone max flight time. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_002_anomaly_support_crm_chart",
-      "ki_drift6_runtime"
+      "ki_gist_015_period_delta_supply_chain_table",
+      "ki_ngen_sable_x3_flight"
     ],
     "required_values": [
-      "battery",
-      105,
-      15,
-      7,
-      8.0
+      390,
+      437,
+      12,
+      "more",
+      "H1",
+      "H2",
+      "stock-outs",
+      52
     ],
-    "forbidden_values": [
-      9.5
-    ],
+    "forbidden_values": [],
     "required_topics": [
-      "which category is the outlier in tickets (and by how much vs the median)",
-      "Drift-6 runtime"
+      "how stock-outs changed from H1 to H2",
+      "Sable-X3 drone max flight time"
     ],
     "required_insights": [
-      "battery is an outlier with 105 tickets, about 7x the fleet median (15)."
+      "There were 12% more stock-outs in H2 than H1 (390 -> 437)."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

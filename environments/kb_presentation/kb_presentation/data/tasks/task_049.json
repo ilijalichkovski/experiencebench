@@ -1,19 +1,23 @@
 {
   "task_name": "task_049",
-  "instruction": "Build a 5-slide HTML internal review deck for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon Robotics support tickets h1 total. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 6-slide HTML customer briefing for the exec staff, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which drone had the most mission aborts, and what action it needs. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_support_volume"
+      "ki_gist_019_ranking_drones_sable_chart"
     ],
     "required_values": [
-      6200
+      "SX2-000",
+      177,
+      "mission aborts"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Orveon Robotics support tickets h1 total"
+      "which drone had the most mission aborts, and what action it needs"
     ],
-    "required_insights": [],
+    "required_insights": [
+      "SX2-000 had the most mission aborts in Q3 (177) and requires a remediation plan."
+    ],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",

@@ -1,25 +1,29 @@
 {
   "task_name": "task_084",
-  "instruction": "Build a 6-slide HTML operations review for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon Robotics support median resolution; (2) which region had the most cancellations, and what action it needs. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 6-slide HTML customer briefing for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how often camera lead time exceeded its limit; (2) which region had the most orders, and what action it needs. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_support_medres",
-      "ki_gist_000_ranking_sales_finance_table"
+      "ki_gist_020_threshold_supply_chain_chart",
+      "ki_gist_027_ranking_sales_finance_log"
     ],
     "required_values": [
-      20.9,
+      21,
+      17,
+      30,
+      "lead time (days)",
       "Cascadia",
-      142,
-      "cancellations"
+      110,
+      "orders"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Orveon Robotics support median resolution",
-      "which region had the most cancellations, and what action it needs"
+      "how often camera lead time exceeded its limit",
+      "which region had the most orders, and what action it needs"
     ],
     "required_insights": [
-      "Cascadia had the most cancellations in Q1 (142) and requires a remediation plan."
+      "camera lead time (days) exceeded the 21 limit on 17 of 30 days.",
+      "Cascadia had the most orders in Q3 (110) and should be prioritized for maintenance."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

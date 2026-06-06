@@ -1,24 +1,21 @@
 {
   "task_name": "task_025",
-  "instruction": "Build a 4-slide HTML customer briefing for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which service is the outlier in failed deploys (and by how much vs the median). Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 6-slide HTML sales one-pager for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-6 runtime. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_011_anomaly_software_firmware_table"
+      "ki_drift6_runtime"
     ],
     "required_values": [
-      "auth",
-      66,
-      12,
-      6
+      8.0
     ],
-    "forbidden_values": [],
+    "forbidden_values": [
+      9.5
+    ],
     "required_topics": [
-      "which service is the outlier in failed deploys (and by how much vs the median)"
+      "Drift-6 runtime"
     ],
-    "required_insights": [
-      "auth is an outlier with 66 failed deploys, about 6x the fleet median (12)."
-    ],
+    "required_insights": [],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",

@@ -1,23 +1,22 @@
 {
   "task_name": "task_051",
-  "instruction": "Build a 3-slide HTML operations review for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which robot is the outlier in sensor dropouts (and by how much vs the median). Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML QBR deck for the board, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how many failed deploys occurred in Q1 2026. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_017_anomaly_sensors_table"
+      "ki_gist_018_aggregate_software_firmware_table"
     ],
     "required_values": [
-      "DR6-000",
-      42,
-      7,
-      6
+      244,
+      "failed deploys",
+      "Q1 2026"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "which robot is the outlier in sensor dropouts (and by how much vs the median)"
+      "how many failed deploys occurred in Q1 2026"
     ],
     "required_insights": [
-      "DR6-000 is an outlier with 42 sensor dropouts, about 6x the fleet median (7)."
+      "There were 244 failed deploys in Q1 2026."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",
@@ -39,5 +38,5 @@
     ],
     "min_chars": 800
   },
-  "split": "eval"
+  "split": "train"
 }

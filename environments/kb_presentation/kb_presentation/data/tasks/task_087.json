@@ -1,26 +1,32 @@
 {
   "task_name": "task_087",
-  "instruction": "Build a 5-slide HTML internal review deck for the board, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how often camera lead time exceeded its limit; (2) Orveon Robotics support top category. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 4-slide HTML sales one-pager for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which drone had the most mission aborts, and what action it needs; (2) how thermal cutoffs changed from Q2 to Q3. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_020_threshold_supply_chain_chart",
-      "ki_support_topcat"
+      "ki_gist_019_ranking_drones_sable_chart",
+      "ki_gist_025_period_delta_battery_energy_log"
     ],
     "required_values": [
-      21,
-      8,
-      14,
-      "lead time (days)",
-      "battery"
+      "SX2-000",
+      177,
+      "mission aborts",
+      381,
+      286,
+      25,
+      "fewer",
+      "Q2",
+      "Q3",
+      "thermal cutoffs"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "how often camera lead time exceeded its limit",
-      "Orveon Robotics support top category"
+      "which drone had the most mission aborts, and what action it needs",
+      "how thermal cutoffs changed from Q2 to Q3"
     ],
     "required_insights": [
-      "camera lead time (days) exceeded the 21 limit on 8 of 14 days."
+      "SX2-000 had the most mission aborts in Q3 (177) and requires a remediation plan.",
+      "There were 25% fewer thermal cutoffs in Q3 than Q2 (381 -> 286)."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

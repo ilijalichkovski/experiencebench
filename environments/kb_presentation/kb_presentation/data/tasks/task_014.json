@@ -1,26 +1,23 @@
 {
   "task_name": "task_014",
-  "instruction": "Build a 4-slide HTML QBR deck for the exec staff, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how mission aborts changed from 2024 to 2025. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 4-slide HTML technical brief for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) the patch compliance trend for operator. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_013_period_delta_drones_sable_log"
+      "ki_gist_024_trend_security_log"
     ],
     "required_values": [
-      334,
-      401,
-      20,
-      "more",
-      "2024",
-      "2025",
-      "mission aborts"
+      "up",
+      69.94,
+      81.7,
+      "operator"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "how mission aborts changed from 2024 to 2025"
+      "the patch compliance trend for operator"
     ],
     "required_insights": [
-      "There were 20% more mission aborts in 2025 than 2024 (334 -> 401)."
+      "operator patch compliance (%) rose from 69.94 to 81.7 over Jan-Dec (trending up)."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",
@@ -42,5 +39,5 @@
     ],
     "min_chars": 800
   },
-  "split": "train"
+  "split": "eval"
 }

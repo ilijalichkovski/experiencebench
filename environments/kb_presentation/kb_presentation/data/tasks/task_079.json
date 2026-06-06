@@ -1,20 +1,22 @@
 {
   "task_name": "task_079",
-  "instruction": "Build a 5-slide HTML internal review deck for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon fleet data retention policy retention period; (2) Lumen L3 LiDAR point rate. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 4-slide HTML QBR deck for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-6 list price; (2) Q1 dock-collision regression dock collision worst site. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_ngen_data_retention",
-      "ki_ngen_lumen_l3_rate"
+      "ki_drift6_price",
+      "ki_q1_worstsite"
     ],
     "required_values": [
-      540,
-      320000
+      35900,
+      "NB-WEST"
     ],
-    "forbidden_values": [],
+    "forbidden_values": [
+      38500
+    ],
     "required_topics": [
-      "Orveon fleet data retention policy retention period",
-      "Lumen L3 LiDAR point rate"
+      "Drift-6 list price",
+      "Q1 dock-collision regression dock collision worst site"
     ],
     "required_insights": [],
     "brand": {
@@ -37,5 +39,5 @@
     ],
     "min_chars": 800
   },
-  "split": "train"
+  "split": "eval"
 }

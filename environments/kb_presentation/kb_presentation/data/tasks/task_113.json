@@ -1,30 +1,26 @@
 {
   "task_name": "task_113",
-  "instruction": "Build a 6-slide HTML investor update for the board, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon Silver SLA uptime commitment; (2) Sable-X2 flight time; (3) how many frame drops occurred in Q3 2026. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML QBR deck for the exec staff, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how often Bellweather lead time exceeded its limit; (2) Q1 dock-collision regression dock collision worst site. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_ngen_sla_silver",
-      "ki_sable_flight",
-      "ki_gist_008_aggregate_sensors_table"
+      "ki_gist_034_threshold_supply_chain_log",
+      "ki_q1_worstsite"
     ],
     "required_values": [
-      98.0,
-      44,
-      132,
-      "frame drops",
-      "Q3 2026"
+      21,
+      11,
+      30,
+      "lead time (days)",
+      "NB-WEST"
     ],
-    "forbidden_values": [
-      38
-    ],
+    "forbidden_values": [],
     "required_topics": [
-      "Orveon Silver SLA uptime commitment",
-      "Sable-X2 flight time",
-      "how many frame drops occurred in Q3 2026"
+      "how often Bellweather lead time exceeded its limit",
+      "Q1 dock-collision regression dock collision worst site"
     ],
     "required_insights": [
-      "There were 132 frame drops in Q3 2026."
+      "Bellweather lead time (days) exceeded the 21 limit on 11 of 30 days."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

@@ -1,28 +1,25 @@
 {
   "task_name": "task_080",
-  "instruction": "Build a 3-slide HTML sales one-pager for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) the relationship between ticket volume and churn %; (2) Orveon Robotics support median resolution; (3) Lumen L3 LiDAR max range. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 4-slide HTML sales one-pager for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon Robotics support tickets h1 total; (2) the relationship between firmware age (months) and failure rate. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_001_correlation_support_crm_chart",
-      "ki_support_medres",
-      "ki_ngen_lumen_l3_range"
+      "ki_support_volume",
+      "ki_gist_022_correlation_software_firmware_table"
     ],
     "required_values": [
+      6200,
       "positive",
-      "ticket volume",
-      "churn %",
-      20.9,
-      140
+      "firmware age (months)",
+      "failure rate"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "the relationship between ticket volume and churn %",
-      "Orveon Robotics support median resolution",
-      "Lumen L3 LiDAR max range"
+      "Orveon Robotics support tickets h1 total",
+      "the relationship between firmware age (months) and failure rate"
     ],
     "required_insights": [
-      "Higher ticket volume is associated with higher churn % across the fleet (a positive correlation)."
+      "Higher firmware age (months) is associated with higher failure rate across the fleet (a positive correlation)."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

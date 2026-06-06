@@ -1,23 +1,19 @@
 {
   "task_name": "task_055",
-  "instruction": "Build a 5-slide HTML customer briefing for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how often Tessera-V3 false-positive rate exceeded its limit. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML internal review deck for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Harborline Freight partnership fleet commitment. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_016_threshold_sensors_log"
+      "ki_ngen_partner_harborline"
     ],
     "required_values": [
-      5,
-      14,
-      "false-positive rate (%)"
+      240
     ],
     "forbidden_values": [],
     "required_topics": [
-      "how often Tessera-V3 false-positive rate exceeded its limit"
+      "Harborline Freight partnership fleet commitment"
     ],
-    "required_insights": [
-      "Tessera-V3 false-positive rate (%) exceeded the 5 limit on 5 of 14 days."
-    ],
+    "required_insights": [],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",

@@ -1,22 +1,23 @@
 {
   "task_name": "task_047",
-  "instruction": "Build a 4-slide HTML QBR deck for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which component had the most late shipments, and what action it needs. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 6-slide HTML operations review for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which line is the outlier in defects (and by how much vs the median). Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_029_ranking_supply_chain_table"
+      "ki_gist_037_anomaly_manufacturing_qa_chart"
     ],
     "required_values": [
-      "LIDAR-mod",
-      160,
-      "late shipments"
+      "LINE-2",
+      130,
+      14,
+      9
     ],
     "forbidden_values": [],
     "required_topics": [
-      "which component had the most late shipments, and what action it needs"
+      "which line is the outlier in defects (and by how much vs the median)"
     ],
     "required_insights": [
-      "LIDAR-mod had the most late shipments in Q2 (160) and should be prioritized for maintenance."
+      "LINE-2 is an outlier with 130 defects, about 9x the fleet median (14)."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

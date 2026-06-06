@@ -1,26 +1,26 @@
 {
   "task_name": "task_088",
-  "instruction": "Build a 4-slide HTML sales one-pager for the exec staff, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which gateway is the outlier in intrusion alerts (and by how much vs the median); (2) Sable-X3 drone max flight time. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 6-slide HTML operations review for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon Silver SLA uptime commitment; (2) which service is the outlier in failed deploys (and by how much vs the median). Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_031_anomaly_security_log",
-      "ki_ngen_sable_x3_flight"
+      "ki_ngen_sla_silver",
+      "ki_gist_011_anomaly_software_firmware_table"
     ],
     "required_values": [
-      "GW-D",
-      64,
-      10,
-      6,
-      52
+      98.0,
+      "auth",
+      66,
+      12,
+      6
     ],
     "forbidden_values": [],
     "required_topics": [
-      "which gateway is the outlier in intrusion alerts (and by how much vs the median)",
-      "Sable-X3 drone max flight time"
+      "Orveon Silver SLA uptime commitment",
+      "which service is the outlier in failed deploys (and by how much vs the median)"
     ],
     "required_insights": [
-      "GW-D is an outlier with 64 intrusion alerts, about 6x the fleet median (10)."
+      "auth is an outlier with 66 failed deploys, about 6x the fleet median (12)."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

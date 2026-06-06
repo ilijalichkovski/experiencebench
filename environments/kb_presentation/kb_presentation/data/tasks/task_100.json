@@ -1,31 +1,29 @@
 {
   "task_name": "task_100",
-  "instruction": "Build a 5-slide HTML investor update for the board, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how stock-outs changed from H1 to H2; (2) Sable-X2 flight time. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML internal review deck for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how often Tessera-V3 false-positive rate exceeded its limit; (2) which region had the most cancellations, and what action it needs. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_015_period_delta_supply_chain_table",
-      "ki_sable_flight"
+      "ki_gist_016_threshold_sensors_log",
+      "ki_gist_000_ranking_sales_finance_table"
     ],
     "required_values": [
-      390,
-      437,
-      12,
-      "more",
-      "H1",
-      "H2",
-      "stock-outs",
-      44
+      5,
+      10,
+      30,
+      "false-positive rate (%)",
+      "Cascadia",
+      142,
+      "cancellations"
     ],
-    "forbidden_values": [
-      38
-    ],
+    "forbidden_values": [],
     "required_topics": [
-      "how stock-outs changed from H1 to H2",
-      "Sable-X2 flight time"
+      "how often Tessera-V3 false-positive rate exceeded its limit",
+      "which region had the most cancellations, and what action it needs"
     ],
     "required_insights": [
-      "There were 12% more stock-outs in H2 than H1 (390 -> 437)."
+      "Tessera-V3 false-positive rate (%) exceeded the 5 limit on 10 of 30 days.",
+      "Cascadia had the most cancellations in Q1 (142) and requires a remediation plan."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",
@@ -47,5 +45,5 @@
     ],
     "min_chars": 800
   },
-  "split": "eval"
+  "split": "train"
 }

@@ -1,23 +1,26 @@
 {
   "task_name": "task_116",
-  "instruction": "Build a 3-slide HTML sales one-pager for the board, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Q1 dock-collision regression dock collision events q1; (2) Drift-8 AMR max payload. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 3-slide HTML internal review deck for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how many orders occurred in Q2 2026; (2) Orveon Silver SLA uptime commitment. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_q1_incident",
-      "ki_ngen_drift8_payload"
+      "ki_gist_028_aggregate_sales_finance_table",
+      "ki_ngen_sla_silver"
     ],
     "required_values": [
-      739,
-      "marker_occlusion",
-      62
+      195,
+      "orders",
+      "Q2 2026",
+      98.0
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Q1 dock-collision regression dock collision events q1",
-      "Drift-8 AMR max payload"
+      "how many orders occurred in Q2 2026",
+      "Orveon Silver SLA uptime commitment"
     ],
-    "required_insights": [],
+    "required_insights": [
+      "There were 195 orders in Q2 2026."
+    ],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",
@@ -38,5 +41,5 @@
     ],
     "min_chars": 800
   },
-  "split": "train"
+  "split": "eval"
 }

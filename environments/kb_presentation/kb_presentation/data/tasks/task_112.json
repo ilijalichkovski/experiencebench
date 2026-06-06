@@ -1,29 +1,25 @@
 {
   "task_name": "task_112",
-  "instruction": "Build a 5-slide HTML sales one-pager for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how stock-outs changed from H1 to H2; (2) Orveon extended warranty coverage period. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 4-slide HTML investor update for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon extended warranty coverage period; (2) which account_type had the most policy violations, and what action it needs. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_015_period_delta_supply_chain_table",
-      "ki_ngen_warranty_extended"
+      "ki_ngen_warranty_extended",
+      "ki_gist_032_ranking_security_table"
     ],
     "required_values": [
-      390,
-      437,
-      12,
-      "more",
-      "H1",
-      "H2",
-      "stock-outs",
-      60
+      60,
+      "operator",
+      173,
+      "policy violations"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "how stock-outs changed from H1 to H2",
-      "Orveon extended warranty coverage period"
+      "Orveon extended warranty coverage period",
+      "which account_type had the most policy violations, and what action it needs"
     ],
     "required_insights": [
-      "There were 12% more stock-outs in H2 than H1 (390 -> 437)."
+      "operator had the most policy violations in Q3 (173) and needs intervention."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

@@ -1,19 +1,17 @@
 {
   "task_name": "task_019",
-  "instruction": "Build a 6-slide HTML sales one-pager for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-6 runtime. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 3-slide HTML investor update for the exec staff, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Q1 dock-collision regression dock collision worst site. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_drift6_runtime"
+      "ki_q1_worstsite"
     ],
     "required_values": [
-      8.0
+      "NB-WEST"
     ],
-    "forbidden_values": [
-      9.5
-    ],
+    "forbidden_values": [],
     "required_topics": [
-      "Drift-6 runtime"
+      "Q1 dock-collision regression dock collision worst site"
     ],
     "required_insights": [],
     "brand": {

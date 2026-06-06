@@ -1,27 +1,30 @@
 {
   "task_name": "task_096",
-  "instruction": "Build a 5-slide HTML technical brief for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-4 list price; (2) which component had the most late shipments, and what action it needs. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 3-slide HTML QBR deck for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how often Bellweather lead time exceeded its limit; (2) Orveon Robotics q2 uptime leader; (3) Q1 dock-collision regression dock collision worst site. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_drift4_price",
-      "ki_gist_029_ranking_supply_chain_table"
+      "ki_gist_034_threshold_supply_chain_log",
+      "ki_q2_uptime",
+      "ki_q1_worstsite"
     ],
     "required_values": [
-      27500,
-      "LIDAR-mod",
-      160,
-      "late shipments"
+      21,
+      11,
+      30,
+      "lead time (days)",
+      "Drift-4",
+      64.8,
+      "NB-WEST"
     ],
-    "forbidden_values": [
-      29900
-    ],
+    "forbidden_values": [],
     "required_topics": [
-      "Drift-4 list price",
-      "which component had the most late shipments, and what action it needs"
+      "how often Bellweather lead time exceeded its limit",
+      "Orveon Robotics q2 uptime leader",
+      "Q1 dock-collision regression dock collision worst site"
     ],
     "required_insights": [
-      "LIDAR-mod had the most late shipments in Q2 (160) and should be prioritized for maintenance."
+      "Bellweather lead time (days) exceeded the 21 limit on 11 of 30 days."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

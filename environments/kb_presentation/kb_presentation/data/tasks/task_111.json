@@ -1,22 +1,30 @@
 {
   "task_name": "task_111",
-  "instruction": "Build a 3-slide HTML customer briefing for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Lumen L3 LiDAR max range; (2) Drift-8 AMR top speed. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 4-slide HTML all-hands summary for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Q1 dock-collision regression dock collision worst site; (2) which sensor is the outlier in frame drops (and by how much vs the median); (3) Orveon hardware return policy return window. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_ngen_lumen_l3_range",
-      "ki_ngen_drift8_speed"
+      "ki_q1_worstsite",
+      "ki_gist_026_anomaly_sensors_chart",
+      "ki_ngen_return_window"
     ],
     "required_values": [
-      140,
-      2.4
+      "NB-WEST",
+      "Tessera-V3",
+      120,
+      13,
+      9,
+      45
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Lumen L3 LiDAR max range",
-      "Drift-8 AMR top speed"
+      "Q1 dock-collision regression dock collision worst site",
+      "which sensor is the outlier in frame drops (and by how much vs the median)",
+      "Orveon hardware return policy return window"
     ],
-    "required_insights": [],
+    "required_insights": [
+      "Tessera-V3 is an outlier with 120 frame drops, about 9x the fleet median (13)."
+    ],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",

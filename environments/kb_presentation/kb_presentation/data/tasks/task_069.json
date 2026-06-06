@@ -1,17 +1,17 @@
 {
   "task_name": "task_069",
-  "instruction": "Build a 3-slide HTML sales one-pager for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Sable-X2 range. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 4-slide HTML all-hands summary for the exec staff, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Sable-X2 list price. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_sable_range"
+      "ki_sable_price"
     ],
     "required_values": [
-      7.5
+      12900
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Sable-X2 range"
+      "Sable-X2 list price"
     ],
     "required_insights": [],
     "brand": {

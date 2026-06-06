@@ -1,24 +1,19 @@
 {
   "task_name": "task_021",
-  "instruction": "Build a 4-slide HTML technical brief for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how often camera lead time exceeded its limit. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 6-slide HTML operations review for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-8 AMR rated runtime. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_020_threshold_supply_chain_chart"
+      "ki_ngen_drift8_runtime"
     ],
     "required_values": [
-      21,
-      8,
-      14,
-      "lead time (days)"
+      11.0
     ],
     "forbidden_values": [],
     "required_topics": [
-      "how often camera lead time exceeded its limit"
+      "Drift-8 AMR rated runtime"
     ],
-    "required_insights": [
-      "camera lead time (days) exceeded the 21 limit on 8 of 14 days."
-    ],
+    "required_insights": [],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",
@@ -39,5 +34,5 @@
     ],
     "min_chars": 800
   },
-  "split": "eval"
+  "split": "train"
 }

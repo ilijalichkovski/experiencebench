@@ -1,22 +1,26 @@
 {
   "task_name": "task_072",
-  "instruction": "Build a 5-slide HTML operations review for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) the relationship between firmware age (months) and failure rate. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML technical brief for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how sensor dropouts changed from H1 to H2. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_022_correlation_software_firmware_table"
+      "ki_gist_030_period_delta_sensors_log"
     ],
     "required_values": [
-      "positive",
-      "firmware age (months)",
-      "failure rate"
+      339,
+      407,
+      20,
+      "more",
+      "H1",
+      "H2",
+      "sensor dropouts"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "the relationship between firmware age (months) and failure rate"
+      "how sensor dropouts changed from H1 to H2"
     ],
     "required_insights": [
-      "Higher firmware age (months) is associated with higher failure rate across the fleet (a positive correlation)."
+      "There were 20% more sensor dropouts in H2 than H1 (339 -> 407)."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

@@ -1,24 +1,32 @@
 {
   "task_name": "task_119",
-  "instruction": "Build a 4-slide HTML all-hands summary for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-4 list price; (2) Sable-X2 range. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 6-slide HTML investor update for the board, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-6 list price; (2) which site is the outlier in dock-collisions (and by how much vs the median); (3) Orveon Robotics support top category. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_drift4_price",
-      "ki_sable_range"
+      "ki_drift6_price",
+      "ki_gist_036_anomaly_fleet_reliability_table",
+      "ki_support_topcat"
     ],
     "required_values": [
-      27500,
-      7.5
+      35900,
+      "NB-WEST",
+      35,
+      4,
+      9,
+      "battery"
     ],
     "forbidden_values": [
-      29900
+      38500
     ],
     "required_topics": [
-      "Drift-4 list price",
-      "Sable-X2 range"
+      "Drift-6 list price",
+      "which site is the outlier in dock-collisions (and by how much vs the median)",
+      "Orveon Robotics support top category"
     ],
-    "required_insights": [],
+    "required_insights": [
+      "NB-WEST is an outlier with 35 dock-collisions, about 9x the fleet median (4)."
+    ],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",
@@ -39,5 +47,5 @@
     ],
     "min_chars": 800
   },
-  "split": "eval"
+  "split": "train"
 }

@@ -1,19 +1,24 @@
 {
   "task_name": "task_035",
-  "instruction": "Build a 3-slide HTML investor update for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Sable-X3 drone max flight time. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 4-slide HTML internal review deck for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how often Lumen-L3 false-positive rate exceeded its limit. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_ngen_sable_x3_flight"
+      "ki_gist_038_threshold_sensors_log"
     ],
     "required_values": [
-      52
+      5,
+      8,
+      30,
+      "false-positive rate (%)"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Sable-X3 drone max flight time"
+      "how often Lumen-L3 false-positive rate exceeded its limit"
     ],
-    "required_insights": [],
+    "required_insights": [
+      "Lumen-L3 false-positive rate (%) exceeded the 5 limit on 8 of 30 days."
+    ],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",
@@ -34,5 +39,5 @@
     ],
     "min_chars": 800
   },
-  "split": "eval"
+  "split": "train"
 }

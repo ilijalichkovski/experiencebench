@@ -1,245 +1,591 @@
-event
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
-failed deploys
+ts,id,src,sev,evt,dur_ms
+2026-01-01T00:00:00Z,EVT-1000000,node-00,ERROR,failed_deploys,4083
+2026-01-01T00:00:37Z,EVT-1000001,node-01,ERROR,failed_deploys,2286
+2026-01-01T00:01:14Z,EVT-1000002,node-02,ERROR,idle_tick,1931
+2026-01-01T00:01:51Z,EVT-1000003,node-03,INFO,status_report,3980
+2026-01-01T00:02:28Z,EVT-1000004,node-04,ERROR,failed_deploys,4159
+2026-01-01T00:03:05Z,EVT-1000005,node-05,INFO,config_reload,3541
+2026-01-01T00:03:42Z,EVT-1000006,node-06,INFO,health_check,468
+2026-01-01T00:04:19Z,EVT-1000007,node-07,INFO,status_report,3325
+2026-01-01T00:04:56Z,EVT-1000008,node-08,INFO,config_reload,4803
+2026-01-01T00:05:33Z,EVT-1000009,node-09,ERROR,config_reload,1721
+2026-01-01T00:06:10Z,EVT-1000010,node-10,WARN,cache_flush,2244
+2026-01-01T00:06:47Z,EVT-1000011,node-11,INFO,heartbeat,4807
+2026-01-01T00:07:24Z,EVT-1000012,node-12,INFO,config_reload,1551
+2026-01-01T00:08:01Z,EVT-1000013,node-13,INFO,heartbeat,15
+2026-01-01T00:08:38Z,EVT-1000014,node-14,ERROR,route_sync,4011
+2026-01-01T00:09:15Z,EVT-1000015,node-15,INFO,idle_tick,2365
+2026-01-01T00:09:52Z,EVT-1000016,node-16,ERROR,idle_tick,4905
+2026-01-01T00:10:29Z,EVT-1000017,node-00,WARN,heartbeat,2041
+2026-01-01T00:11:06Z,EVT-1000018,node-01,ERROR,failed_deploys,960
+2026-01-01T00:11:43Z,EVT-1000019,node-02,ERROR,failed_deploys,4088
+2026-01-01T00:12:20Z,EVT-1000020,node-03,ERROR,failed_deploys,3952
+2026-01-01T00:12:57Z,EVT-1000021,node-04,ERROR,failed_deploys,1065
+2026-01-01T00:13:34Z,EVT-1000022,node-05,ERROR,failed_deploys,1721
+2026-01-01T00:14:11Z,EVT-1000023,node-06,ERROR,failed_deploys,2907
+2026-01-01T00:14:48Z,EVT-1000024,node-07,ERROR,failed_deploys,4712
+2026-01-01T00:15:25Z,EVT-1000025,node-08,ERROR,failed_deploys,364
+2026-01-01T00:16:02Z,EVT-1000026,node-09,ERROR,failed_deploys,1148
+2026-01-01T00:16:39Z,EVT-1000027,node-10,ERROR,cache_flush,2672
+2026-01-01T00:17:16Z,EVT-1000028,node-11,INFO,health_check,4877
+2026-01-01T00:17:53Z,EVT-1000029,node-12,INFO,status_report,3972
+2026-01-01T00:18:30Z,EVT-1000030,node-13,INFO,health_check,1007
+2026-01-01T00:19:07Z,EVT-1000031,node-14,ERROR,status_report,1762
+2026-01-01T00:19:44Z,EVT-1000032,node-15,INFO,status_report,3100
+2026-01-01T00:20:21Z,EVT-1000033,node-16,WARN,health_check,2357
+2026-01-01T00:20:58Z,EVT-1000034,node-00,ERROR,failed_deploys,314
+2026-01-01T00:21:35Z,EVT-1000035,node-01,INFO,health_check,4815
+2026-01-01T00:22:12Z,EVT-1000036,node-02,ERROR,status_report,4763
+2026-01-01T00:22:49Z,EVT-1000037,node-03,ERROR,failed_deploys,2213
+2026-01-01T00:23:26Z,EVT-1000038,node-04,ERROR,failed_deploys,4780
+2026-01-01T00:24:03Z,EVT-1000039,node-05,WARN,config_reload,3413
+2026-01-01T00:24:40Z,EVT-1000040,node-06,ERROR,telemetry_ping,3871
+2026-01-01T00:25:17Z,EVT-1000041,node-07,WARN,idle_tick,4722
+2026-01-01T00:25:54Z,EVT-1000042,node-08,ERROR,route_sync,1458
+2026-01-01T00:26:31Z,EVT-1000043,node-09,ERROR,cache_flush,4868
+2026-01-01T00:27:08Z,EVT-1000044,node-10,WARN,idle_tick,1453
+2026-01-01T00:27:45Z,EVT-1000045,node-11,ERROR,status_report,17
+2026-01-01T00:28:22Z,EVT-1000046,node-12,WARN,config_reload,4352
+2026-01-01T00:28:59Z,EVT-1000047,node-13,ERROR,failed_deploys,1505
+2026-01-01T00:29:36Z,EVT-1000048,node-14,ERROR,failed_deploys,4074
+2026-01-01T00:30:13Z,EVT-1000049,node-15,WARN,config_reload,1739
+2026-01-01T00:30:50Z,EVT-1000050,node-16,INFO,config_reload,3842
+2026-01-01T00:31:27Z,EVT-1000051,node-00,INFO,config_reload,2129
+2026-01-01T00:32:04Z,EVT-1000052,node-01,INFO,telemetry_ping,67
+2026-01-01T00:32:41Z,EVT-1000053,node-02,INFO,health_check,4063
+2026-01-01T00:33:18Z,EVT-1000054,node-03,INFO,health_check,4865
+2026-01-01T00:33:55Z,EVT-1000055,node-04,INFO,route_sync,4417
+2026-01-01T00:34:32Z,EVT-1000056,node-05,ERROR,status_report,3517
+2026-01-01T00:35:09Z,EVT-1000057,node-06,INFO,telemetry_ping,4676
+2026-01-01T00:35:46Z,EVT-1000058,node-07,WARN,heartbeat,2965
+2026-01-01T00:36:23Z,EVT-1000059,node-08,WARN,heartbeat,999
+2026-01-01T00:37:00Z,EVT-1000060,node-09,INFO,health_check,1424
+2026-01-01T00:37:37Z,EVT-1000061,node-10,WARN,telemetry_ping,1855
+2026-01-01T00:38:14Z,EVT-1000062,node-11,INFO,route_sync,19
+2026-01-01T00:38:51Z,EVT-1000063,node-12,ERROR,status_report,3416
+2026-01-01T00:39:28Z,EVT-1000064,node-13,INFO,telemetry_ping,2213
+2026-01-01T00:40:05Z,EVT-1000065,node-14,ERROR,telemetry_ping,4422
+2026-01-01T00:40:42Z,EVT-1000066,node-15,ERROR,failed_deploys,3618
+2026-01-01T00:41:19Z,EVT-1000067,node-16,WARN,route_sync,1452
+2026-01-01T00:41:56Z,EVT-1000068,node-00,WARN,idle_tick,1943
+2026-01-01T00:42:33Z,EVT-1000069,node-01,INFO,heartbeat,1982
+2026-01-01T00:43:10Z,EVT-1000070,node-02,INFO,route_sync,2838
+2026-01-01T00:43:47Z,EVT-1000071,node-03,ERROR,failed_deploys,2492
+2026-01-01T00:44:24Z,EVT-1000072,node-04,INFO,status_report,4773
+2026-01-01T00:45:01Z,EVT-1000073,node-05,INFO,cache_flush,3465
+2026-01-01T00:45:38Z,EVT-1000074,node-06,INFO,heartbeat,1236
+2026-01-01T00:46:15Z,EVT-1000075,node-07,ERROR,failed_deploys,3843
+2026-01-01T00:46:52Z,EVT-1000076,node-08,INFO,heartbeat,2079
+2026-01-01T00:47:29Z,EVT-1000077,node-09,ERROR,failed_deploys,2909
+2026-01-01T00:48:06Z,EVT-1000078,node-10,INFO,idle_tick,4451
+2026-01-01T00:48:43Z,EVT-1000079,node-11,ERROR,failed_deploys,3201
+2026-01-01T00:49:20Z,EVT-1000080,node-12,ERROR,failed_deploys,959
+2026-01-01T00:49:57Z,EVT-1000081,node-13,WARN,status_report,1542
+2026-01-01T00:50:34Z,EVT-1000082,node-14,INFO,cache_flush,1023
+2026-01-01T00:51:11Z,EVT-1000083,node-15,INFO,health_check,3628
+2026-01-01T00:51:48Z,EVT-1000084,node-16,ERROR,failed_deploys,725
+2026-01-01T00:52:25Z,EVT-1000085,node-00,ERROR,failed_deploys,410
+2026-01-01T00:53:02Z,EVT-1000086,node-01,ERROR,failed_deploys,4923
+2026-01-01T00:53:39Z,EVT-1000087,node-02,INFO,health_check,4431
+2026-01-01T00:54:16Z,EVT-1000088,node-03,INFO,config_reload,1060
+2026-01-01T00:54:53Z,EVT-1000089,node-04,ERROR,heartbeat,1301
+2026-01-01T00:55:30Z,EVT-1000090,node-05,ERROR,failed_deploys,4622
+2026-01-01T00:56:07Z,EVT-1000091,node-06,INFO,status_report,4827
+2026-01-01T00:56:44Z,EVT-1000092,node-07,INFO,route_sync,2434
+2026-01-01T00:57:21Z,EVT-1000093,node-08,INFO,heartbeat,1170
+2026-01-01T00:57:58Z,EVT-1000094,node-09,INFO,config_reload,3131
+2026-01-01T00:58:35Z,EVT-1000095,node-10,ERROR,failed_deploys,1238
+2026-01-01T00:59:12Z,EVT-1000096,node-11,ERROR,failed_deploys,486
+2026-01-01T00:59:49Z,EVT-1000097,node-12,ERROR,idle_tick,1994
+2026-01-01T01:00:26Z,EVT-1000098,node-13,INFO,heartbeat,257
+2026-01-01T01:01:03Z,EVT-1000099,node-14,ERROR,failed_deploys,2137
+2026-01-01T01:01:40Z,EVT-1000100,node-15,ERROR,failed_deploys,2604
+2026-01-01T01:02:17Z,EVT-1000101,node-16,INFO,route_sync,2352
+2026-01-01T01:02:54Z,EVT-1000102,node-00,ERROR,idle_tick,442
+2026-01-01T01:03:31Z,EVT-1000103,node-01,ERROR,failed_deploys,2292
+2026-01-01T01:04:08Z,EVT-1000104,node-02,WARN,health_check,2942
+2026-01-01T01:04:45Z,EVT-1000105,node-03,ERROR,failed_deploys,2240
+2026-01-01T01:05:22Z,EVT-1000106,node-04,INFO,health_check,1408
+2026-01-01T01:05:59Z,EVT-1000107,node-05,ERROR,failed_deploys,1792
+2026-01-01T01:06:36Z,EVT-1000108,node-06,INFO,idle_tick,2049
+2026-01-01T01:07:13Z,EVT-1000109,node-07,ERROR,failed_deploys,1550
+2026-01-01T01:07:50Z,EVT-1000110,node-08,INFO,status_report,3125
+2026-01-01T01:08:27Z,EVT-1000111,node-09,INFO,status_report,3764
+2026-01-01T01:09:04Z,EVT-1000112,node-10,ERROR,telemetry_ping,2614
+2026-01-01T01:09:41Z,EVT-1000113,node-11,ERROR,failed_deploys,1451
+2026-01-01T01:10:18Z,EVT-1000114,node-12,ERROR,failed_deploys,3111
+2026-01-01T01:10:55Z,EVT-1000115,node-13,ERROR,failed_deploys,570
+2026-01-01T01:11:32Z,EVT-1000116,node-14,ERROR,failed_deploys,2789
+2026-01-01T01:12:09Z,EVT-1000117,node-15,INFO,heartbeat,1355
+2026-01-01T01:12:46Z,EVT-1000118,node-16,WARN,config_reload,3498
+2026-01-01T01:13:23Z,EVT-1000119,node-00,INFO,heartbeat,98
+2026-01-01T01:14:00Z,EVT-1000120,node-01,INFO,idle_tick,139
+2026-01-01T01:14:37Z,EVT-1000121,node-02,ERROR,status_report,1445
+2026-01-01T01:15:14Z,EVT-1000122,node-03,ERROR,failed_deploys,4424
+2026-01-01T01:15:51Z,EVT-1000123,node-04,ERROR,failed_deploys,4667
+2026-01-01T01:16:28Z,EVT-1000124,node-05,ERROR,failed_deploys,2523
+2026-01-01T01:17:05Z,EVT-1000125,node-06,INFO,telemetry_ping,829
+2026-01-01T01:17:42Z,EVT-1000126,node-07,ERROR,failed_deploys,3968
+2026-01-01T01:18:19Z,EVT-1000127,node-08,ERROR,idle_tick,3445
+2026-01-01T01:18:56Z,EVT-1000128,node-09,ERROR,failed_deploys,4304
+2026-01-01T01:19:33Z,EVT-1000129,node-10,ERROR,status_report,3745
+2026-01-01T01:20:10Z,EVT-1000130,node-11,ERROR,idle_tick,2431
+2026-01-01T01:20:47Z,EVT-1000131,node-12,INFO,route_sync,3618
+2026-01-01T01:21:24Z,EVT-1000132,node-13,ERROR,failed_deploys,2325
+2026-01-01T01:22:01Z,EVT-1000133,node-14,INFO,heartbeat,2422
+2026-01-01T01:22:38Z,EVT-1000134,node-15,ERROR,status_report,1289
+2026-01-01T01:23:15Z,EVT-1000135,node-16,INFO,heartbeat,907
+2026-01-01T01:23:52Z,EVT-1000136,node-00,ERROR,failed_deploys,712
+2026-01-01T01:24:29Z,EVT-1000137,node-01,ERROR,health_check,1708
+2026-01-01T01:25:06Z,EVT-1000138,node-02,ERROR,failed_deploys,571
+2026-01-01T01:25:43Z,EVT-1000139,node-03,INFO,cache_flush,934
+2026-01-01T01:26:20Z,EVT-1000140,node-04,WARN,idle_tick,3439
+2026-01-01T01:26:57Z,EVT-1000141,node-05,INFO,status_report,3571
+2026-01-01T01:27:34Z,EVT-1000142,node-06,INFO,health_check,2779
+2026-01-01T01:28:11Z,EVT-1000143,node-07,ERROR,failed_deploys,4034
+2026-01-01T01:28:48Z,EVT-1000144,node-08,ERROR,failed_deploys,3686
+2026-01-01T01:29:25Z,EVT-1000145,node-09,INFO,route_sync,435
+2026-01-01T01:30:02Z,EVT-1000146,node-10,INFO,heartbeat,2682
+2026-01-01T01:30:39Z,EVT-1000147,node-11,ERROR,failed_deploys,2869
+2026-01-01T01:31:16Z,EVT-1000148,node-12,ERROR,failed_deploys,4596
+2026-01-01T01:31:53Z,EVT-1000149,node-13,ERROR,failed_deploys,410
+2026-01-01T01:32:30Z,EVT-1000150,node-14,ERROR,heartbeat,3584
+2026-01-01T01:33:07Z,EVT-1000151,node-15,INFO,health_check,2859
+2026-01-01T01:33:44Z,EVT-1000152,node-16,ERROR,failed_deploys,675
+2026-01-01T01:34:21Z,EVT-1000153,node-00,INFO,cache_flush,1695
+2026-01-01T01:34:58Z,EVT-1000154,node-01,ERROR,failed_deploys,1845
+2026-01-01T01:35:35Z,EVT-1000155,node-02,ERROR,failed_deploys,3218
+2026-01-01T01:36:12Z,EVT-1000156,node-03,ERROR,failed_deploys,4531
+2026-01-01T01:36:49Z,EVT-1000157,node-04,ERROR,failed_deploys,2529
+2026-01-01T01:37:26Z,EVT-1000158,node-05,WARN,config_reload,625
+2026-01-01T01:38:03Z,EVT-1000159,node-06,INFO,route_sync,3984
+2026-01-01T01:38:40Z,EVT-1000160,node-07,INFO,idle_tick,2699
+2026-01-01T01:39:17Z,EVT-1000161,node-08,ERROR,failed_deploys,1726
+2026-01-01T01:39:54Z,EVT-1000162,node-09,ERROR,failed_deploys,2219
+2026-01-01T01:40:31Z,EVT-1000163,node-10,INFO,config_reload,4271
+2026-01-01T01:41:08Z,EVT-1000164,node-11,ERROR,failed_deploys,1789
+2026-01-01T01:41:45Z,EVT-1000165,node-12,INFO,status_report,4792
+2026-01-01T01:42:22Z,EVT-1000166,node-13,ERROR,failed_deploys,1080
+2026-01-01T01:42:59Z,EVT-1000167,node-14,ERROR,failed_deploys,2200
+2026-01-01T01:43:36Z,EVT-1000168,node-15,ERROR,failed_deploys,157
+2026-01-01T01:44:13Z,EVT-1000169,node-16,ERROR,failed_deploys,983
+2026-01-01T01:44:50Z,EVT-1000170,node-00,WARN,route_sync,2173
+2026-01-01T01:45:27Z,EVT-1000171,node-01,ERROR,failed_deploys,3059
+2026-01-01T01:46:04Z,EVT-1000172,node-02,INFO,config_reload,1438
+2026-01-01T01:46:41Z,EVT-1000173,node-03,INFO,cache_flush,613
+2026-01-01T01:47:18Z,EVT-1000174,node-04,ERROR,failed_deploys,1941
+2026-01-01T01:47:55Z,EVT-1000175,node-05,ERROR,failed_deploys,1442
+2026-01-01T01:48:32Z,EVT-1000176,node-06,ERROR,config_reload,3548
+2026-01-01T01:49:09Z,EVT-1000177,node-07,INFO,heartbeat,1374
+2026-01-01T01:49:46Z,EVT-1000178,node-08,ERROR,failed_deploys,3004
+2026-01-01T01:50:23Z,EVT-1000179,node-09,INFO,heartbeat,1940
+2026-01-01T01:51:00Z,EVT-1000180,node-10,WARN,cache_flush,4945
+2026-01-01T01:51:37Z,EVT-1000181,node-11,ERROR,failed_deploys,1827
+2026-01-01T01:52:14Z,EVT-1000182,node-12,INFO,heartbeat,851
+2026-01-01T01:52:51Z,EVT-1000183,node-13,INFO,heartbeat,284
+2026-01-01T01:53:28Z,EVT-1000184,node-14,WARN,status_report,3349
+2026-01-01T01:54:05Z,EVT-1000185,node-15,ERROR,failed_deploys,839
+2026-01-01T01:54:42Z,EVT-1000186,node-16,INFO,telemetry_ping,1
+2026-01-01T01:55:19Z,EVT-1000187,node-00,ERROR,failed_deploys,2978
+2026-01-01T01:55:56Z,EVT-1000188,node-01,ERROR,failed_deploys,4425
+2026-01-01T01:56:33Z,EVT-1000189,node-02,ERROR,failed_deploys,607
+2026-01-01T01:57:10Z,EVT-1000190,node-03,INFO,cache_flush,3937
+2026-01-01T01:57:47Z,EVT-1000191,node-04,INFO,route_sync,1859
+2026-01-01T01:58:24Z,EVT-1000192,node-05,INFO,heartbeat,3527
+2026-01-01T01:59:01Z,EVT-1000193,node-06,ERROR,failed_deploys,3702
+2026-01-01T01:59:38Z,EVT-1000194,node-07,ERROR,failed_deploys,3792
+2026-01-01T02:00:15Z,EVT-1000195,node-08,INFO,cache_flush,1128
+2026-01-01T02:00:52Z,EVT-1000196,node-09,ERROR,failed_deploys,1049
+2026-01-01T02:01:29Z,EVT-1000197,node-10,INFO,status_report,155
+2026-01-01T02:02:06Z,EVT-1000198,node-11,ERROR,cache_flush,4178
+2026-01-01T02:02:43Z,EVT-1000199,node-12,ERROR,failed_deploys,2226
+2026-01-01T02:03:20Z,EVT-1000200,node-13,ERROR,telemetry_ping,647
+2026-01-01T02:03:57Z,EVT-1000201,node-14,ERROR,failed_deploys,2366
+2026-01-01T02:04:34Z,EVT-1000202,node-15,ERROR,failed_deploys,3797
+2026-01-01T02:05:11Z,EVT-1000203,node-16,ERROR,failed_deploys,926
+2026-01-01T02:05:48Z,EVT-1000204,node-00,WARN,cache_flush,2103
+2026-01-01T02:06:25Z,EVT-1000205,node-01,INFO,heartbeat,2613
+2026-01-01T02:07:02Z,EVT-1000206,node-02,INFO,health_check,1509
+2026-01-01T02:07:39Z,EVT-1000207,node-03,ERROR,failed_deploys,1563
+2026-01-01T02:08:16Z,EVT-1000208,node-04,INFO,telemetry_ping,3301
+2026-01-01T02:08:53Z,EVT-1000209,node-05,ERROR,failed_deploys,4915
+2026-01-01T02:09:30Z,EVT-1000210,node-06,ERROR,failed_deploys,4525
+2026-01-01T02:10:07Z,EVT-1000211,node-07,ERROR,failed_deploys,822
+2026-01-01T02:10:44Z,EVT-1000212,node-08,ERROR,failed_deploys,4935
+2026-01-01T02:11:21Z,EVT-1000213,node-09,INFO,status_report,663
+2026-01-01T02:11:58Z,EVT-1000214,node-10,ERROR,failed_deploys,840
+2026-01-01T02:12:35Z,EVT-1000215,node-11,ERROR,health_check,1741
+2026-01-01T02:13:12Z,EVT-1000216,node-12,ERROR,failed_deploys,423
+2026-01-01T02:13:49Z,EVT-1000217,node-13,INFO,idle_tick,3516
+2026-01-01T02:14:26Z,EVT-1000218,node-14,ERROR,failed_deploys,1935
+2026-01-01T02:15:03Z,EVT-1000219,node-15,ERROR,cache_flush,4633
+2026-01-01T02:15:40Z,EVT-1000220,node-16,INFO,telemetry_ping,3779
+2026-01-01T02:16:17Z,EVT-1000221,node-00,INFO,config_reload,301
+2026-01-01T02:16:54Z,EVT-1000222,node-01,WARN,idle_tick,2616
+2026-01-01T02:17:31Z,EVT-1000223,node-02,ERROR,failed_deploys,2896
+2026-01-01T02:18:08Z,EVT-1000224,node-03,INFO,cache_flush,2929
+2026-01-01T02:18:45Z,EVT-1000225,node-04,ERROR,telemetry_ping,409
+2026-01-01T02:19:22Z,EVT-1000226,node-05,ERROR,failed_deploys,1646
+2026-01-01T02:19:59Z,EVT-1000227,node-06,INFO,route_sync,2018
+2026-01-01T02:20:36Z,EVT-1000228,node-07,ERROR,failed_deploys,905
+2026-01-01T02:21:13Z,EVT-1000229,node-08,WARN,route_sync,4627
+2026-01-01T02:21:50Z,EVT-1000230,node-09,ERROR,failed_deploys,2804
+2026-01-01T02:22:27Z,EVT-1000231,node-10,ERROR,failed_deploys,4547
+2026-01-01T02:23:04Z,EVT-1000232,node-11,ERROR,cache_flush,633
+2026-01-01T02:23:41Z,EVT-1000233,node-12,WARN,health_check,1638
+2026-01-01T02:24:18Z,EVT-1000234,node-13,ERROR,failed_deploys,3135
+2026-01-01T02:24:55Z,EVT-1000235,node-14,INFO,status_report,4032
+2026-01-01T02:25:32Z,EVT-1000236,node-15,INFO,cache_flush,1903
+2026-01-01T02:26:09Z,EVT-1000237,node-16,WARN,route_sync,103
+2026-01-01T02:26:46Z,EVT-1000238,node-00,INFO,heartbeat,4345
+2026-01-01T02:27:23Z,EVT-1000239,node-01,INFO,telemetry_ping,4471
+2026-01-01T02:28:00Z,EVT-1000240,node-02,WARN,telemetry_ping,1076
+2026-01-01T02:28:37Z,EVT-1000241,node-03,ERROR,config_reload,4788
+2026-01-01T02:29:14Z,EVT-1000242,node-04,WARN,heartbeat,3412
+2026-01-01T02:29:51Z,EVT-1000243,node-05,ERROR,status_report,1842
+2026-01-01T02:30:28Z,EVT-1000244,node-06,ERROR,health_check,4150
+2026-01-01T02:31:05Z,EVT-1000245,node-07,INFO,heartbeat,4710
+2026-01-01T02:31:42Z,EVT-1000246,node-08,INFO,config_reload,4283
+2026-01-01T02:32:19Z,EVT-1000247,node-09,ERROR,failed_deploys,1118
+2026-01-01T02:32:56Z,EVT-1000248,node-10,ERROR,status_report,4834
+2026-01-01T02:33:33Z,EVT-1000249,node-11,ERROR,failed_deploys,4088
+2026-01-01T02:34:10Z,EVT-1000250,node-12,WARN,config_reload,2390
+2026-01-01T02:34:47Z,EVT-1000251,node-13,ERROR,failed_deploys,1333
+2026-01-01T02:35:24Z,EVT-1000252,node-14,ERROR,failed_deploys,96
+2026-01-01T02:36:01Z,EVT-1000253,node-15,WARN,telemetry_ping,444
+2026-01-01T02:36:38Z,EVT-1000254,node-16,ERROR,failed_deploys,310
+2026-01-01T02:37:15Z,EVT-1000255,node-00,ERROR,failed_deploys,2278
+2026-01-01T02:37:52Z,EVT-1000256,node-01,ERROR,failed_deploys,3443
+2026-01-01T02:38:29Z,EVT-1000257,node-02,ERROR,failed_deploys,1469
+2026-01-01T02:39:06Z,EVT-1000258,node-03,ERROR,failed_deploys,1623
+2026-01-01T02:39:43Z,EVT-1000259,node-04,ERROR,failed_deploys,1537
+2026-01-01T02:40:20Z,EVT-1000260,node-05,ERROR,failed_deploys,4089
+2026-01-01T02:40:57Z,EVT-1000261,node-06,ERROR,failed_deploys,2020
+2026-01-01T02:41:34Z,EVT-1000262,node-07,ERROR,failed_deploys,3475
+2026-01-01T02:42:11Z,EVT-1000263,node-08,ERROR,failed_deploys,1701
+2026-01-01T02:42:48Z,EVT-1000264,node-09,ERROR,failed_deploys,4188
+2026-01-01T02:43:25Z,EVT-1000265,node-10,INFO,idle_tick,3204
+2026-01-01T02:44:02Z,EVT-1000266,node-11,INFO,health_check,1372
+2026-01-01T02:44:39Z,EVT-1000267,node-12,INFO,status_report,2838
+2026-01-01T02:45:16Z,EVT-1000268,node-13,ERROR,failed_deploys,4442
+2026-01-01T02:45:53Z,EVT-1000269,node-14,ERROR,route_sync,1766
+2026-01-01T02:46:30Z,EVT-1000270,node-15,ERROR,failed_deploys,3354
+2026-01-01T02:47:07Z,EVT-1000271,node-16,ERROR,cache_flush,2973
+2026-01-01T02:47:44Z,EVT-1000272,node-00,ERROR,failed_deploys,4762
+2026-01-01T02:48:21Z,EVT-1000273,node-01,ERROR,failed_deploys,2153
+2026-01-01T02:48:58Z,EVT-1000274,node-02,ERROR,failed_deploys,1991
+2026-01-01T02:49:35Z,EVT-1000275,node-03,ERROR,idle_tick,2834
+2026-01-01T02:50:12Z,EVT-1000276,node-04,INFO,cache_flush,2300
+2026-01-01T02:50:49Z,EVT-1000277,node-05,ERROR,failed_deploys,4823
+2026-01-01T02:51:26Z,EVT-1000278,node-06,ERROR,failed_deploys,4098
+2026-01-01T02:52:03Z,EVT-1000279,node-07,ERROR,failed_deploys,2799
+2026-01-01T02:52:40Z,EVT-1000280,node-08,ERROR,failed_deploys,3249
+2026-01-01T02:53:17Z,EVT-1000281,node-09,ERROR,failed_deploys,1293
+2026-01-01T02:53:54Z,EVT-1000282,node-10,ERROR,failed_deploys,209
+2026-01-01T02:54:31Z,EVT-1000283,node-11,INFO,heartbeat,446
+2026-01-01T02:55:08Z,EVT-1000284,node-12,WARN,config_reload,1492
+2026-01-01T02:55:45Z,EVT-1000285,node-13,INFO,cache_flush,1790
+2026-01-01T02:56:22Z,EVT-1000286,node-14,INFO,idle_tick,4201
+2026-01-01T02:56:59Z,EVT-1000287,node-15,INFO,idle_tick,3141
+2026-01-01T02:57:36Z,EVT-1000288,node-16,ERROR,status_report,2701
+2026-01-01T02:58:13Z,EVT-1000289,node-00,INFO,status_report,2453
+2026-01-01T02:58:50Z,EVT-1000290,node-01,WARN,config_reload,758
+2026-01-01T02:59:27Z,EVT-1000291,node-02,ERROR,telemetry_ping,2377
+2026-01-01T03:00:04Z,EVT-1000292,node-03,WARN,cache_flush,261
+2026-01-01T03:00:41Z,EVT-1000293,node-04,INFO,status_report,2879
+2026-01-01T03:01:18Z,EVT-1000294,node-05,INFO,health_check,4631
+2026-01-01T03:01:55Z,EVT-1000295,node-06,ERROR,failed_deploys,3720
+2026-01-01T03:02:32Z,EVT-1000296,node-07,WARN,telemetry_ping,4140
+2026-01-01T03:03:09Z,EVT-1000297,node-08,ERROR,heartbeat,681
+2026-01-01T03:03:46Z,EVT-1000298,node-09,ERROR,failed_deploys,4289
+2026-01-01T03:04:23Z,EVT-1000299,node-10,INFO,route_sync,2076
+2026-01-01T03:05:00Z,EVT-1000300,node-11,ERROR,failed_deploys,701
+2026-01-01T03:05:37Z,EVT-1000301,node-12,WARN,telemetry_ping,2647
+2026-01-01T03:06:14Z,EVT-1000302,node-13,INFO,idle_tick,2545
+2026-01-01T03:06:51Z,EVT-1000303,node-14,WARN,route_sync,682
+2026-01-01T03:07:28Z,EVT-1000304,node-15,INFO,config_reload,4563
+2026-01-01T03:08:05Z,EVT-1000305,node-16,ERROR,failed_deploys,4646
+2026-01-01T03:08:42Z,EVT-1000306,node-00,ERROR,cache_flush,3770
+2026-01-01T03:09:19Z,EVT-1000307,node-01,ERROR,failed_deploys,4236
+2026-01-01T03:09:56Z,EVT-1000308,node-02,WARN,heartbeat,4265
+2026-01-01T03:10:33Z,EVT-1000309,node-03,INFO,cache_flush,2642
+2026-01-01T03:11:10Z,EVT-1000310,node-04,WARN,telemetry_ping,4539
+2026-01-01T03:11:47Z,EVT-1000311,node-05,ERROR,failed_deploys,4859
+2026-01-01T03:12:24Z,EVT-1000312,node-06,ERROR,failed_deploys,1312
+2026-01-01T03:13:01Z,EVT-1000313,node-07,INFO,health_check,1061
+2026-01-01T03:13:38Z,EVT-1000314,node-08,ERROR,failed_deploys,2852
+2026-01-01T03:14:15Z,EVT-1000315,node-09,INFO,idle_tick,3432
+2026-01-01T03:14:52Z,EVT-1000316,node-10,ERROR,failed_deploys,3970
+2026-01-01T03:15:29Z,EVT-1000317,node-11,ERROR,failed_deploys,3398
+2026-01-01T03:16:06Z,EVT-1000318,node-12,INFO,idle_tick,3196
+2026-01-01T03:16:43Z,EVT-1000319,node-13,INFO,status_report,2162
+2026-01-01T03:17:20Z,EVT-1000320,node-14,INFO,heartbeat,80
+2026-01-01T03:17:57Z,EVT-1000321,node-15,INFO,status_report,607
+2026-01-01T03:18:34Z,EVT-1000322,node-16,ERROR,failed_deploys,3297
+2026-01-01T03:19:11Z,EVT-1000323,node-00,ERROR,idle_tick,2109
+2026-01-01T03:19:48Z,EVT-1000324,node-01,ERROR,heartbeat,945
+2026-01-01T03:20:25Z,EVT-1000325,node-02,INFO,route_sync,4899
+2026-01-01T03:21:02Z,EVT-1000326,node-03,INFO,cache_flush,2974
+2026-01-01T03:21:39Z,EVT-1000327,node-04,ERROR,cache_flush,3782
+2026-01-01T03:22:16Z,EVT-1000328,node-05,ERROR,route_sync,1909
+2026-01-01T03:22:53Z,EVT-1000329,node-06,ERROR,failed_deploys,718
+2026-01-01T03:23:30Z,EVT-1000330,node-07,WARN,config_reload,2910
+2026-01-01T03:24:07Z,EVT-1000331,node-08,INFO,telemetry_ping,4301
+2026-01-01T03:24:44Z,EVT-1000332,node-09,WARN,health_check,202
+2026-01-01T03:25:21Z,EVT-1000333,node-10,ERROR,failed_deploys,4140
+2026-01-01T03:25:58Z,EVT-1000334,node-11,INFO,health_check,4225
+2026-01-01T03:26:35Z,EVT-1000335,node-12,ERROR,failed_deploys,3646
+2026-01-01T03:27:12Z,EVT-1000336,node-13,INFO,idle_tick,411
+2026-01-01T03:27:49Z,EVT-1000337,node-14,ERROR,failed_deploys,704
+2026-01-01T03:28:26Z,EVT-1000338,node-15,ERROR,failed_deploys,4525
+2026-01-01T03:29:03Z,EVT-1000339,node-16,WARN,heartbeat,4813
+2026-01-01T03:29:40Z,EVT-1000340,node-00,INFO,status_report,2815
+2026-01-01T03:30:17Z,EVT-1000341,node-01,WARN,cache_flush,532
+2026-01-01T03:30:54Z,EVT-1000342,node-02,ERROR,telemetry_ping,2351
+2026-01-01T03:31:31Z,EVT-1000343,node-03,INFO,health_check,4085
+2026-01-01T03:32:08Z,EVT-1000344,node-04,ERROR,heartbeat,1475
+2026-01-01T03:32:45Z,EVT-1000345,node-05,ERROR,failed_deploys,1949
+2026-01-01T03:33:22Z,EVT-1000346,node-06,ERROR,failed_deploys,1424
+2026-01-01T03:33:59Z,EVT-1000347,node-07,INFO,telemetry_ping,1944
+2026-01-01T03:34:36Z,EVT-1000348,node-08,INFO,route_sync,2169
+2026-01-01T03:35:13Z,EVT-1000349,node-09,INFO,status_report,2691
+2026-01-01T03:35:50Z,EVT-1000350,node-10,ERROR,failed_deploys,2753
+2026-01-01T03:36:27Z,EVT-1000351,node-11,INFO,status_report,1225
+2026-01-01T03:37:04Z,EVT-1000352,node-12,ERROR,failed_deploys,1209
+2026-01-01T03:37:41Z,EVT-1000353,node-13,ERROR,status_report,3483
+2026-01-01T03:38:18Z,EVT-1000354,node-14,INFO,idle_tick,1108
+2026-01-01T03:38:55Z,EVT-1000355,node-15,INFO,route_sync,483
+2026-01-01T03:39:32Z,EVT-1000356,node-16,INFO,heartbeat,1869
+2026-01-01T03:40:09Z,EVT-1000357,node-00,INFO,config_reload,3451
+2026-01-01T03:40:46Z,EVT-1000358,node-01,WARN,heartbeat,1409
+2026-01-01T03:41:23Z,EVT-1000359,node-02,ERROR,failed_deploys,1461
+2026-01-01T03:42:00Z,EVT-1000360,node-03,INFO,telemetry_ping,3688
+2026-01-01T03:42:37Z,EVT-1000361,node-04,ERROR,telemetry_ping,2757
+2026-01-01T03:43:14Z,EVT-1000362,node-05,INFO,route_sync,3455
+2026-01-01T03:43:51Z,EVT-1000363,node-06,ERROR,failed_deploys,4521
+2026-01-01T03:44:28Z,EVT-1000364,node-07,ERROR,failed_deploys,3128
+2026-01-01T03:45:05Z,EVT-1000365,node-08,ERROR,health_check,3142
+2026-01-01T03:45:42Z,EVT-1000366,node-09,ERROR,failed_deploys,1421
+2026-01-01T03:46:19Z,EVT-1000367,node-10,INFO,telemetry_ping,3168
+2026-01-01T03:46:56Z,EVT-1000368,node-11,ERROR,config_reload,424
+2026-01-01T03:47:33Z,EVT-1000369,node-12,ERROR,failed_deploys,4010
+2026-01-01T03:48:10Z,EVT-1000370,node-13,INFO,idle_tick,3477
+2026-01-01T03:48:47Z,EVT-1000371,node-14,INFO,status_report,4718
+2026-01-01T03:49:24Z,EVT-1000372,node-15,ERROR,status_report,3242
+2026-01-01T03:50:01Z,EVT-1000373,node-16,INFO,telemetry_ping,2500
+2026-01-01T03:50:38Z,EVT-1000374,node-00,INFO,health_check,4966
+2026-01-01T03:51:15Z,EVT-1000375,node-01,ERROR,failed_deploys,3943
+2026-01-01T03:51:52Z,EVT-1000376,node-02,ERROR,status_report,4790
+2026-01-01T03:52:29Z,EVT-1000377,node-03,ERROR,failed_deploys,3661
+2026-01-01T03:53:06Z,EVT-1000378,node-04,ERROR,route_sync,1441
+2026-01-01T03:53:43Z,EVT-1000379,node-05,ERROR,idle_tick,1888
+2026-01-01T03:54:20Z,EVT-1000380,node-06,ERROR,telemetry_ping,3740
+2026-01-01T03:54:57Z,EVT-1000381,node-07,WARN,cache_flush,2066
+2026-01-01T03:55:34Z,EVT-1000382,node-08,ERROR,failed_deploys,4299
+2026-01-01T03:56:11Z,EVT-1000383,node-09,ERROR,failed_deploys,4307
+2026-01-01T03:56:48Z,EVT-1000384,node-10,INFO,config_reload,1576
+2026-01-01T03:57:25Z,EVT-1000385,node-11,WARN,route_sync,822
+2026-01-01T03:58:02Z,EVT-1000386,node-12,ERROR,failed_deploys,2122
+2026-01-01T03:58:39Z,EVT-1000387,node-13,INFO,idle_tick,3588
+2026-01-01T03:59:16Z,EVT-1000388,node-14,ERROR,failed_deploys,4232
+2026-01-01T03:59:53Z,EVT-1000389,node-15,ERROR,health_check,2165
+2026-01-01T04:00:30Z,EVT-1000390,node-16,ERROR,failed_deploys,2649
+2026-01-01T04:01:07Z,EVT-1000391,node-00,ERROR,cache_flush,4306
+2026-01-01T04:01:44Z,EVT-1000392,node-01,INFO,status_report,65
+2026-01-01T04:02:21Z,EVT-1000393,node-02,ERROR,failed_deploys,3354
+2026-01-01T04:02:58Z,EVT-1000394,node-03,ERROR,failed_deploys,4130
+2026-01-01T04:03:35Z,EVT-1000395,node-04,ERROR,failed_deploys,2485
+2026-01-01T04:04:12Z,EVT-1000396,node-05,INFO,heartbeat,3346
+2026-01-01T04:04:49Z,EVT-1000397,node-06,INFO,route_sync,3686
+2026-01-01T04:05:26Z,EVT-1000398,node-07,INFO,config_reload,1658
+2026-01-01T04:06:03Z,EVT-1000399,node-08,INFO,telemetry_ping,2082
+2026-01-01T04:06:40Z,EVT-1000400,node-09,ERROR,failed_deploys,1435
+2026-01-01T04:07:17Z,EVT-1000401,node-10,ERROR,failed_deploys,4994
+2026-01-01T04:07:54Z,EVT-1000402,node-11,ERROR,failed_deploys,4784
+2026-01-01T04:08:31Z,EVT-1000403,node-12,ERROR,idle_tick,4885
+2026-01-01T04:09:08Z,EVT-1000404,node-13,INFO,status_report,1607
+2026-01-01T04:09:45Z,EVT-1000405,node-14,WARN,route_sync,3228
+2026-01-01T04:10:22Z,EVT-1000406,node-15,ERROR,failed_deploys,793
+2026-01-01T04:10:59Z,EVT-1000407,node-16,WARN,telemetry_ping,1730
+2026-01-01T04:11:36Z,EVT-1000408,node-00,INFO,cache_flush,1271
+2026-01-01T04:12:13Z,EVT-1000409,node-01,ERROR,failed_deploys,4200
+2026-01-01T04:12:50Z,EVT-1000410,node-02,ERROR,failed_deploys,3177
+2026-01-01T04:13:27Z,EVT-1000411,node-03,ERROR,failed_deploys,1051
+2026-01-01T04:14:04Z,EVT-1000412,node-04,ERROR,failed_deploys,2385
+2026-01-01T04:14:41Z,EVT-1000413,node-05,ERROR,failed_deploys,132
+2026-01-01T04:15:18Z,EVT-1000414,node-06,ERROR,failed_deploys,4205
+2026-01-01T04:15:55Z,EVT-1000415,node-07,INFO,idle_tick,4603
+2026-01-01T04:16:32Z,EVT-1000416,node-08,ERROR,failed_deploys,1140
+2026-01-01T04:17:09Z,EVT-1000417,node-09,ERROR,telemetry_ping,2250
+2026-01-01T04:17:46Z,EVT-1000418,node-10,ERROR,failed_deploys,1008
+2026-01-01T04:18:23Z,EVT-1000419,node-11,ERROR,failed_deploys,4437
+2026-01-01T04:19:00Z,EVT-1000420,node-12,ERROR,failed_deploys,2866
+2026-01-01T04:19:37Z,EVT-1000421,node-13,INFO,config_reload,4534
+2026-01-01T04:20:14Z,EVT-1000422,node-14,ERROR,failed_deploys,3239
+2026-01-01T04:20:51Z,EVT-1000423,node-15,ERROR,failed_deploys,2136
+2026-01-01T04:21:28Z,EVT-1000424,node-16,ERROR,failed_deploys,709
+2026-01-01T04:22:05Z,EVT-1000425,node-00,INFO,route_sync,185
+2026-01-01T04:22:42Z,EVT-1000426,node-01,WARN,health_check,2436
+2026-01-01T04:23:19Z,EVT-1000427,node-02,ERROR,failed_deploys,3585
+2026-01-01T04:23:56Z,EVT-1000428,node-03,INFO,telemetry_ping,3925
+2026-01-01T04:24:33Z,EVT-1000429,node-04,ERROR,failed_deploys,4605
+2026-01-01T04:25:10Z,EVT-1000430,node-05,ERROR,failed_deploys,4234
+2026-01-01T04:25:47Z,EVT-1000431,node-06,ERROR,status_report,2988
+2026-01-01T04:26:24Z,EVT-1000432,node-07,ERROR,idle_tick,212
+2026-01-01T04:27:01Z,EVT-1000433,node-08,ERROR,failed_deploys,2785
+2026-01-01T04:27:38Z,EVT-1000434,node-09,ERROR,failed_deploys,871
+2026-01-01T04:28:15Z,EVT-1000435,node-10,INFO,config_reload,3577
+2026-01-01T04:28:52Z,EVT-1000436,node-11,INFO,telemetry_ping,3115
+2026-01-01T04:29:29Z,EVT-1000437,node-12,INFO,cache_flush,4248
+2026-01-01T04:30:06Z,EVT-1000438,node-13,ERROR,failed_deploys,1513
+2026-01-01T04:30:43Z,EVT-1000439,node-14,ERROR,failed_deploys,1594
+2026-01-01T04:31:20Z,EVT-1000440,node-15,INFO,route_sync,4217
+2026-01-01T04:31:57Z,EVT-1000441,node-16,ERROR,failed_deploys,2182
+2026-01-01T04:32:34Z,EVT-1000442,node-00,INFO,status_report,3722
+2026-01-01T04:33:11Z,EVT-1000443,node-01,INFO,health_check,4126
+2026-01-01T04:33:48Z,EVT-1000444,node-02,ERROR,failed_deploys,3957
+2026-01-01T04:34:25Z,EVT-1000445,node-03,ERROR,failed_deploys,1841
+2026-01-01T04:35:02Z,EVT-1000446,node-04,ERROR,failed_deploys,1377
+2026-01-01T04:35:39Z,EVT-1000447,node-05,INFO,status_report,3305
+2026-01-01T04:36:16Z,EVT-1000448,node-06,ERROR,failed_deploys,2970
+2026-01-01T04:36:53Z,EVT-1000449,node-07,ERROR,failed_deploys,3113
+2026-01-01T04:37:30Z,EVT-1000450,node-08,WARN,route_sync,4582
+2026-01-01T04:38:07Z,EVT-1000451,node-09,ERROR,failed_deploys,1343
+2026-01-01T04:38:44Z,EVT-1000452,node-10,ERROR,failed_deploys,2919
+2026-01-01T04:39:21Z,EVT-1000453,node-11,WARN,telemetry_ping,4139
+2026-01-01T04:39:58Z,EVT-1000454,node-12,ERROR,failed_deploys,1711
+2026-01-01T04:40:35Z,EVT-1000455,node-13,WARN,route_sync,4106
+2026-01-01T04:41:12Z,EVT-1000456,node-14,ERROR,failed_deploys,3297
+2026-01-01T04:41:49Z,EVT-1000457,node-15,WARN,cache_flush,507
+2026-01-01T04:42:26Z,EVT-1000458,node-16,INFO,status_report,216
+2026-01-01T04:43:03Z,EVT-1000459,node-00,ERROR,failed_deploys,1318
+2026-01-01T04:43:40Z,EVT-1000460,node-01,WARN,telemetry_ping,1231
+2026-01-01T04:44:17Z,EVT-1000461,node-02,INFO,health_check,3025
+2026-01-01T04:44:54Z,EVT-1000462,node-03,INFO,cache_flush,4921
+2026-01-01T04:45:31Z,EVT-1000463,node-04,ERROR,telemetry_ping,367
+2026-01-01T04:46:08Z,EVT-1000464,node-05,INFO,status_report,4203
+2026-01-01T04:46:45Z,EVT-1000465,node-06,INFO,heartbeat,2539
+2026-01-01T04:47:22Z,EVT-1000466,node-07,WARN,cache_flush,2290
+2026-01-01T04:47:59Z,EVT-1000467,node-08,INFO,status_report,1294
+2026-01-01T04:48:36Z,EVT-1000468,node-09,ERROR,failed_deploys,4292
+2026-01-01T04:49:13Z,EVT-1000469,node-10,ERROR,failed_deploys,438
+2026-01-01T04:49:50Z,EVT-1000470,node-11,INFO,cache_flush,697
+2026-01-01T04:50:27Z,EVT-1000471,node-12,ERROR,failed_deploys,1057
+2026-01-01T04:51:04Z,EVT-1000472,node-13,ERROR,failed_deploys,3545
+2026-01-01T04:51:41Z,EVT-1000473,node-14,WARN,idle_tick,4980
+2026-01-01T04:52:18Z,EVT-1000474,node-15,WARN,config_reload,2338
+2026-01-01T04:52:55Z,EVT-1000475,node-16,INFO,telemetry_ping,2550
+2026-01-01T04:53:32Z,EVT-1000476,node-00,INFO,cache_flush,3005
+2026-01-01T04:54:09Z,EVT-1000477,node-01,ERROR,failed_deploys,4938
+2026-01-01T04:54:46Z,EVT-1000478,node-02,INFO,cache_flush,2108
+2026-01-01T04:55:23Z,EVT-1000479,node-03,ERROR,failed_deploys,565
+2026-01-01T04:56:00Z,EVT-1000480,node-04,ERROR,failed_deploys,2010
+2026-01-01T04:56:37Z,EVT-1000481,node-05,INFO,heartbeat,4986
+2026-01-01T04:57:14Z,EVT-1000482,node-06,ERROR,failed_deploys,770
+2026-01-01T04:57:51Z,EVT-1000483,node-07,ERROR,route_sync,4688
+2026-01-01T04:58:28Z,EVT-1000484,node-08,ERROR,failed_deploys,5000
+2026-01-01T04:59:05Z,EVT-1000485,node-09,ERROR,failed_deploys,3970
+2026-01-01T04:59:42Z,EVT-1000486,node-10,INFO,telemetry_ping,2711
+2026-01-01T05:00:19Z,EVT-1000487,node-11,ERROR,failed_deploys,3575
+2026-01-01T05:00:56Z,EVT-1000488,node-12,INFO,idle_tick,338
+2026-01-01T05:01:33Z,EVT-1000489,node-13,ERROR,failed_deploys,3455
+2026-01-01T05:02:10Z,EVT-1000490,node-14,INFO,config_reload,1746
+2026-01-01T05:02:47Z,EVT-1000491,node-15,WARN,route_sync,43
+2026-01-01T05:03:24Z,EVT-1000492,node-16,INFO,telemetry_ping,1599
+2026-01-01T05:04:01Z,EVT-1000493,node-00,INFO,status_report,3493
+2026-01-01T05:04:38Z,EVT-1000494,node-01,ERROR,failed_deploys,2526
+2026-01-01T05:05:15Z,EVT-1000495,node-02,ERROR,failed_deploys,4432
+2026-01-01T05:05:52Z,EVT-1000496,node-03,ERROR,failed_deploys,4688
+2026-01-01T05:06:29Z,EVT-1000497,node-04,INFO,config_reload,277
+2026-01-01T05:07:06Z,EVT-1000498,node-05,ERROR,failed_deploys,3026
+2026-01-01T05:07:43Z,EVT-1000499,node-06,ERROR,failed_deploys,1032
+2026-01-01T05:08:20Z,EVT-1000500,node-07,ERROR,failed_deploys,4107
+2026-01-01T05:08:57Z,EVT-1000501,node-08,INFO,telemetry_ping,1227
+2026-01-01T05:09:34Z,EVT-1000502,node-09,ERROR,health_check,2689
+2026-01-01T05:10:11Z,EVT-1000503,node-10,WARN,idle_tick,3713
+2026-01-01T05:10:48Z,EVT-1000504,node-11,INFO,health_check,3039
+2026-01-01T05:11:25Z,EVT-1000505,node-12,ERROR,config_reload,1699
+2026-01-01T05:12:02Z,EVT-1000506,node-13,ERROR,failed_deploys,1594
+2026-01-01T05:12:39Z,EVT-1000507,node-14,WARN,cache_flush,4311
+2026-01-01T05:13:16Z,EVT-1000508,node-15,ERROR,idle_tick,1072
+2026-01-01T05:13:53Z,EVT-1000509,node-16,ERROR,failed_deploys,129
+2026-01-01T05:14:30Z,EVT-1000510,node-00,INFO,config_reload,4027
+2026-01-01T05:15:07Z,EVT-1000511,node-01,ERROR,failed_deploys,2033
+2026-01-01T05:15:44Z,EVT-1000512,node-02,ERROR,failed_deploys,2162
+2026-01-01T05:16:21Z,EVT-1000513,node-03,INFO,telemetry_ping,2370
+2026-01-01T05:16:58Z,EVT-1000514,node-04,ERROR,failed_deploys,4520
+2026-01-01T05:17:35Z,EVT-1000515,node-05,ERROR,status_report,4051
+2026-01-01T05:18:12Z,EVT-1000516,node-06,ERROR,failed_deploys,3969
+2026-01-01T05:18:49Z,EVT-1000517,node-07,INFO,heartbeat,1687
+2026-01-01T05:19:26Z,EVT-1000518,node-08,ERROR,telemetry_ping,3338
+2026-01-01T05:20:03Z,EVT-1000519,node-09,WARN,route_sync,1438
+2026-01-01T05:20:40Z,EVT-1000520,node-10,ERROR,failed_deploys,4424
+2026-01-01T05:21:17Z,EVT-1000521,node-11,INFO,telemetry_ping,707
+2026-01-01T05:21:54Z,EVT-1000522,node-12,WARN,heartbeat,3433
+2026-01-01T05:22:31Z,EVT-1000523,node-13,INFO,status_report,3650
+2026-01-01T05:23:08Z,EVT-1000524,node-14,INFO,cache_flush,2550
+2026-01-01T05:23:45Z,EVT-1000525,node-15,INFO,heartbeat,3449
+2026-01-01T05:24:22Z,EVT-1000526,node-16,ERROR,route_sync,2009
+2026-01-01T05:24:59Z,EVT-1000527,node-00,ERROR,failed_deploys,2638
+2026-01-01T05:25:36Z,EVT-1000528,node-01,ERROR,failed_deploys,2605
+2026-01-01T05:26:13Z,EVT-1000529,node-02,ERROR,failed_deploys,3614
+2026-01-01T05:26:50Z,EVT-1000530,node-03,WARN,status_report,3586
+2026-01-01T05:27:27Z,EVT-1000531,node-04,ERROR,failed_deploys,4795
+2026-01-01T05:28:04Z,EVT-1000532,node-05,INFO,route_sync,2487
+2026-01-01T05:28:41Z,EVT-1000533,node-06,INFO,health_check,622
+2026-01-01T05:29:18Z,EVT-1000534,node-07,INFO,idle_tick,4378
+2026-01-01T05:29:55Z,EVT-1000535,node-08,ERROR,failed_deploys,3770
+2026-01-01T05:30:32Z,EVT-1000536,node-09,ERROR,failed_deploys,1098
+2026-01-01T05:31:09Z,EVT-1000537,node-10,ERROR,failed_deploys,3183
+2026-01-01T05:31:46Z,EVT-1000538,node-11,ERROR,failed_deploys,1127
+2026-01-01T05:32:23Z,EVT-1000539,node-12,INFO,telemetry_ping,1255
+2026-01-01T05:33:00Z,EVT-1000540,node-13,ERROR,failed_deploys,357
+2026-01-01T05:33:37Z,EVT-1000541,node-14,INFO,config_reload,4172
+2026-01-01T05:34:14Z,EVT-1000542,node-15,ERROR,failed_deploys,2950
+2026-01-01T05:34:51Z,EVT-1000543,node-16,INFO,telemetry_ping,4994
+2026-01-01T05:35:28Z,EVT-1000544,node-00,ERROR,failed_deploys,1237
+2026-01-01T05:36:05Z,EVT-1000545,node-01,ERROR,failed_deploys,4995
+2026-01-01T05:36:42Z,EVT-1000546,node-02,WARN,status_report,1757
+2026-01-01T05:37:19Z,EVT-1000547,node-03,WARN,health_check,450
+2026-01-01T05:37:56Z,EVT-1000548,node-04,INFO,config_reload,2350
+2026-01-01T05:38:33Z,EVT-1000549,node-05,ERROR,failed_deploys,2121
+2026-01-01T05:39:10Z,EVT-1000550,node-06,WARN,status_report,313
+2026-01-01T05:39:47Z,EVT-1000551,node-07,WARN,config_reload,2568
+2026-01-01T05:40:24Z,EVT-1000552,node-08,WARN,config_reload,4399
+2026-01-01T05:41:01Z,EVT-1000553,node-09,ERROR,config_reload,4862
+2026-01-01T05:41:38Z,EVT-1000554,node-10,ERROR,failed_deploys,1767
+2026-01-01T05:42:15Z,EVT-1000555,node-11,INFO,telemetry_ping,4290
+2026-01-01T05:42:52Z,EVT-1000556,node-12,INFO,telemetry_ping,2
+2026-01-01T05:43:29Z,EVT-1000557,node-13,ERROR,failed_deploys,700
+2026-01-01T05:44:06Z,EVT-1000558,node-14,INFO,idle_tick,356
+2026-01-01T05:44:43Z,EVT-1000559,node-15,ERROR,failed_deploys,1148
+2026-01-01T05:45:20Z,EVT-1000560,node-16,ERROR,failed_deploys,1004
+2026-01-01T05:45:57Z,EVT-1000561,node-00,WARN,telemetry_ping,4651
+2026-01-01T05:46:34Z,EVT-1000562,node-01,INFO,config_reload,4217
+2026-01-01T05:47:11Z,EVT-1000563,node-02,ERROR,failed_deploys,483
+2026-01-01T05:47:48Z,EVT-1000564,node-03,ERROR,failed_deploys,3797
+2026-01-01T05:48:25Z,EVT-1000565,node-04,INFO,config_reload,851
+2026-01-01T05:49:02Z,EVT-1000566,node-05,ERROR,failed_deploys,770
+2026-01-01T05:49:39Z,EVT-1000567,node-06,ERROR,failed_deploys,4501
+2026-01-01T05:50:16Z,EVT-1000568,node-07,INFO,heartbeat,4830
+2026-01-01T05:50:53Z,EVT-1000569,node-08,ERROR,failed_deploys,4746
+2026-01-01T05:51:30Z,EVT-1000570,node-09,INFO,telemetry_ping,2111
+2026-01-01T05:52:07Z,EVT-1000571,node-10,ERROR,failed_deploys,4574
+2026-01-01T05:52:44Z,EVT-1000572,node-11,ERROR,failed_deploys,303
+2026-01-01T05:53:21Z,EVT-1000573,node-12,INFO,idle_tick,2814
+2026-01-01T05:53:58Z,EVT-1000574,node-13,ERROR,heartbeat,3059
+2026-01-01T05:54:35Z,EVT-1000575,node-14,ERROR,failed_deploys,3159
+2026-01-01T05:55:12Z,EVT-1000576,node-15,ERROR,failed_deploys,303
+2026-01-01T05:55:49Z,EVT-1000577,node-16,ERROR,cache_flush,4765
+2026-01-01T05:56:26Z,EVT-1000578,node-00,WARN,idle_tick,564
+2026-01-01T05:57:03Z,EVT-1000579,node-01,INFO,cache_flush,2690
+2026-01-01T05:57:40Z,EVT-1000580,node-02,INFO,route_sync,3127
+2026-01-01T05:58:17Z,EVT-1000581,node-03,WARN,route_sync,1126
+2026-01-01T05:58:54Z,EVT-1000582,node-04,WARN,telemetry_ping,3798
+2026-01-01T05:59:31Z,EVT-1000583,node-05,ERROR,failed_deploys,3466
+2026-01-01T06:00:08Z,EVT-1000584,node-06,INFO,heartbeat,3150
+2026-01-01T06:00:45Z,EVT-1000585,node-07,WARN,cache_flush,3200
+2026-01-01T06:01:22Z,EVT-1000586,node-08,ERROR,telemetry_ping,3487
+2026-01-01T06:01:59Z,EVT-1000587,node-09,ERROR,failed_deploys,4752
+2026-01-01T06:02:36Z,EVT-1000588,node-10,WARN,health_check,333
+2026-01-01T06:03:13Z,EVT-1000589,node-11,ERROR,failed_deploys,3232

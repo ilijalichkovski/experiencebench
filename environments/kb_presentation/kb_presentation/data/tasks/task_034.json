@@ -1,19 +1,23 @@
 {
   "task_name": "task_034",
-  "instruction": "Build a 6-slide HTML sales one-pager for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon fleet data retention policy retention period. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 6-slide HTML operations review for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which region had the most orders, and what action it needs. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_ngen_data_retention"
+      "ki_gist_027_ranking_sales_finance_log"
     ],
     "required_values": [
-      540
+      "Cascadia",
+      110,
+      "orders"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Orveon fleet data retention policy retention period"
+      "which region had the most orders, and what action it needs"
     ],
-    "required_insights": [],
+    "required_insights": [
+      "Cascadia had the most orders in Q3 (110) and should be prioritized for maintenance."
+    ],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",

@@ -1,17 +1,17 @@
 {
   "task_name": "task_016",
-  "instruction": "Build a 6-slide HTML technical brief for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Q1 dock-collision regression dock collision worst site. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 4-slide HTML customer briefing for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-8 AMR max payload. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_q1_worstsite"
+      "ki_ngen_drift8_payload"
     ],
     "required_values": [
-      "NB-WEST"
+      62
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Q1 dock-collision regression dock collision worst site"
+      "Drift-8 AMR max payload"
     ],
     "required_insights": [],
     "brand": {

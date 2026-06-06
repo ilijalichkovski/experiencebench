@@ -1,22 +1,23 @@
 {
   "task_name": "task_048",
-  "instruction": "Build a 3-slide HTML all-hands summary for the exec staff, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) the relationship between calibration age (days) and false-positive rate. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML customer briefing for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how often Bellweather lead time exceeded its limit. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_021_correlation_sensors_chart"
+      "ki_gist_034_threshold_supply_chain_log"
     ],
     "required_values": [
-      "positive",
-      "calibration age (days)",
-      "false-positive rate"
+      21,
+      11,
+      30,
+      "lead time (days)"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "the relationship between calibration age (days) and false-positive rate"
+      "how often Bellweather lead time exceeded its limit"
     ],
     "required_insights": [
-      "Higher calibration age (days) is associated with higher false-positive rate across the fleet (a positive correlation)."
+      "Bellweather lead time (days) exceeded the 21 limit on 11 of 30 days."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

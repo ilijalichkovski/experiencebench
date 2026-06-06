@@ -1,28 +1,33 @@
 {
   "task_name": "task_095",
-  "instruction": "Build a 5-slide HTML operations review for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how many escalations occurred in Q2 2026; (2) which drone had the most mission aborts, and what action it needs. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML sales one-pager for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how often Lumen-L3 false-positive rate exceeded its limit; (2) Orveon Robotics support tickets h1 total; (3) which service is the outlier in failed deploys (and by how much vs the median). Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_035_aggregate_support_crm_log",
-      "ki_gist_019_ranking_drones_sable_chart"
+      "ki_gist_038_threshold_sensors_log",
+      "ki_support_volume",
+      "ki_gist_011_anomaly_software_firmware_table"
     ],
     "required_values": [
-      223,
-      "escalations",
-      "Q2 2026",
-      "SX2-000",
-      177,
-      "mission aborts"
+      5,
+      8,
+      30,
+      "false-positive rate (%)",
+      6200,
+      "auth",
+      66,
+      12,
+      6
     ],
     "forbidden_values": [],
     "required_topics": [
-      "how many escalations occurred in Q2 2026",
-      "which drone had the most mission aborts, and what action it needs"
+      "how often Lumen-L3 false-positive rate exceeded its limit",
+      "Orveon Robotics support tickets h1 total",
+      "which service is the outlier in failed deploys (and by how much vs the median)"
     ],
     "required_insights": [
-      "There were 223 escalations in Q2 2026.",
-      "SX2-000 had the most mission aborts in Q3 (177) and requires a remediation plan."
+      "Lumen-L3 false-positive rate (%) exceeded the 5 limit on 8 of 30 days.",
+      "auth is an outlier with 66 failed deploys, about 6x the fleet median (12)."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

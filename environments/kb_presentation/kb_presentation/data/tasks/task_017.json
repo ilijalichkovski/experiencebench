@@ -1,21 +1,23 @@
 {
   "task_name": "task_017",
-  "instruction": "Build a 3-slide HTML operations review for the board, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-8 AMR list price. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 3-slide HTML operations review for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which customer had the most onboarding incidents, and what action it needs. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_ngen_drift8_price"
+      "ki_gist_006_ranking_deployments_table"
     ],
     "required_values": [
-      47900
+      "Northbloc Logistics",
+      189,
+      "onboarding incidents"
     ],
-    "forbidden_values": [
-      49900
-    ],
+    "forbidden_values": [],
     "required_topics": [
-      "Drift-8 AMR list price"
+      "which customer had the most onboarding incidents, and what action it needs"
     ],
-    "required_insights": [],
+    "required_insights": [
+      "Northbloc Logistics had the most onboarding incidents in Q3 (189) and should be prioritized for maintenance."
+    ],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",

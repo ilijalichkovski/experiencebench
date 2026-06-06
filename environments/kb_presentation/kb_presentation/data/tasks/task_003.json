@@ -1,17 +1,17 @@
 {
   "task_name": "task_003",
-  "instruction": "Build a 6-slide HTML customer briefing for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon hardware return policy return window. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 3-slide HTML all-hands summary for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon extended warranty coverage period. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_ngen_return_window"
+      "ki_ngen_warranty_extended"
     ],
     "required_values": [
-      45
+      60
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Orveon hardware return policy return window"
+      "Orveon extended warranty coverage period"
     ],
     "required_insights": [],
     "brand": {

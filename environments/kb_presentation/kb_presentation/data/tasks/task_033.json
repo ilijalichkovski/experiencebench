@@ -1,19 +1,24 @@
 {
   "task_name": "task_033",
-  "instruction": "Build a 3-slide HTML operations review for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon Silver SLA uptime commitment. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML internal review deck for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which site is the outlier in dock-collisions (and by how much vs the median). Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_ngen_sla_silver"
+      "ki_gist_036_anomaly_fleet_reliability_table"
     ],
     "required_values": [
-      98.0
+      "NB-WEST",
+      35,
+      4,
+      9
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Orveon Silver SLA uptime commitment"
+      "which site is the outlier in dock-collisions (and by how much vs the median)"
     ],
-    "required_insights": [],
+    "required_insights": [
+      "NB-WEST is an outlier with 35 dock-collisions, about 9x the fleet median (4)."
+    ],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",

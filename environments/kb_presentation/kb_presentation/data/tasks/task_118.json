@@ -1,28 +1,24 @@
 {
   "task_name": "task_118",
-  "instruction": "Build a 3-slide HTML operations review for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how often camera lead time exceeded its limit; (2) how often Bellweather lead time exceeded its limit. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML sales one-pager for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Lumen L2 range; (2) Orveon standard warranty coverage period. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_020_threshold_supply_chain_chart",
-      "ki_gist_034_threshold_supply_chain_log"
+      "ki_lumen_range",
+      "ki_ngen_warranty_standard"
     ],
     "required_values": [
-      21,
-      8,
-      14,
-      "lead time (days)",
-      6
+      95,
+      24
     ],
-    "forbidden_values": [],
+    "forbidden_values": [
+      18
+    ],
     "required_topics": [
-      "how often camera lead time exceeded its limit",
-      "how often Bellweather lead time exceeded its limit"
+      "Lumen L2 range",
+      "Orveon standard warranty coverage period"
     ],
-    "required_insights": [
-      "camera lead time (days) exceeded the 21 limit on 8 of 14 days.",
-      "Bellweather lead time (days) exceeded the 21 limit on 6 of 14 days."
-    ],
+    "required_insights": [],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",
@@ -43,5 +39,5 @@
     ],
     "min_chars": 800
   },
-  "split": "train"
+  "split": "eval"
 }

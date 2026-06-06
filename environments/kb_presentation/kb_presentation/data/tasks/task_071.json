@@ -1,17 +1,18 @@
 {
   "task_name": "task_071",
-  "instruction": "Build a 3-slide HTML investor update for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon Robotics q2 revenue leading segment. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 6-slide HTML QBR deck for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Q1 dock-collision regression dock collision events q1. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_revenue_mix"
+      "ki_q1_incident"
     ],
     "required_values": [
-      "Sable drones"
+      739,
+      "marker_occlusion"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Orveon Robotics q2 revenue leading segment"
+      "Q1 dock-collision regression dock collision events q1"
     ],
     "required_insights": [],
     "brand": {

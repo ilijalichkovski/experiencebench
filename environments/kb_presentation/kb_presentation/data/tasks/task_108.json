@@ -1,31 +1,25 @@
 {
   "task_name": "task_108",
-  "instruction": "Build a 5-slide HTML operations review for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Harborline Freight partnership fleet commitment; (2) which account_type had the most policy violations, and what action it needs; (3) how many failed deploys occurred in Q1 2026. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 3-slide HTML investor update for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which firmware had the most failed deploys, and what action it needs; (2) Cortex OS latest version. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_ngen_partner_harborline",
-      "ki_gist_032_ranking_security_table",
-      "ki_gist_018_aggregate_software_firmware_table"
+      "ki_gist_014_ranking_software_firmware_log",
+      "ki_ngen_cortex43_version"
     ],
     "required_values": [
-      240,
-      "operator",
-      173,
-      "policy violations",
-      244,
+      "Cortex 3.8",
+      126,
       "failed deploys",
-      "Q1 2026"
+      "4.3"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Harborline Freight partnership fleet commitment",
-      "which account_type had the most policy violations, and what action it needs",
-      "how many failed deploys occurred in Q1 2026"
+      "which firmware had the most failed deploys, and what action it needs",
+      "Cortex OS latest version"
     ],
     "required_insights": [
-      "operator had the most policy violations in Q3 (173) and needs intervention.",
-      "There were 244 failed deploys in Q1 2026."
+      "Cortex 3.8 had the most failed deploys in Q2 (126) and should be prioritized for maintenance."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

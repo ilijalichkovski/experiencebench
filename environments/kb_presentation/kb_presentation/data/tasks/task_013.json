@@ -1,27 +1,21 @@
 {
   "task_name": "task_013",
-  "instruction": "Build a 3-slide HTML investor update for the exec staff, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how stock-outs changed from H1 to H2. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML technical brief for the board, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon standard warranty coverage period. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_015_period_delta_supply_chain_table"
+      "ki_ngen_warranty_standard"
     ],
     "required_values": [
-      390,
-      437,
-      12,
-      "more",
-      "H1",
-      "H2",
-      "stock-outs"
+      24
     ],
-    "forbidden_values": [],
+    "forbidden_values": [
+      18
+    ],
     "required_topics": [
-      "how stock-outs changed from H1 to H2"
+      "Orveon standard warranty coverage period"
     ],
-    "required_insights": [
-      "There were 12% more stock-outs in H2 than H1 (390 -> 437)."
-    ],
+    "required_insights": [],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",

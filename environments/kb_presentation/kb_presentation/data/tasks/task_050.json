@@ -1,19 +1,17 @@
 {
   "task_name": "task_050",
-  "instruction": "Build a 4-slide HTML internal review deck for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon standard warranty coverage period. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 3-slide HTML internal review deck for the board, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon SOC 2 Type II audit window. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_ngen_warranty_standard"
+      "ki_ngen_cert_soc2"
     ],
     "required_values": [
-      24
+      12
     ],
-    "forbidden_values": [
-      18
-    ],
+    "forbidden_values": [],
     "required_topics": [
-      "Orveon standard warranty coverage period"
+      "Orveon SOC 2 Type II audit window"
     ],
     "required_insights": [],
     "brand": {

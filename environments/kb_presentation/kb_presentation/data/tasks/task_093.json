@@ -1,33 +1,25 @@
 {
   "task_name": "task_093",
-  "instruction": "Build a 6-slide HTML all-hands summary for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how thermal cutoffs changed from Q2 to Q3; (2) which component is the outlier in quality holds (and by how much vs the median). Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML internal review deck for the board, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-6 top speed; (2) how many failed deploys occurred in Q1 2026. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_025_period_delta_battery_energy_log",
-      "ki_gist_023_anomaly_supply_chain_log"
+      "ki_drift6_speed",
+      "ki_gist_018_aggregate_software_firmware_table"
     ],
     "required_values": [
-      381,
-      286,
-      25,
-      "fewer",
-      "Q2",
-      "Q3",
-      "thermal cutoffs",
-      "camera",
-      88,
-      13,
-      7
+      2.1,
+      244,
+      "failed deploys",
+      "Q1 2026"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "how thermal cutoffs changed from Q2 to Q3",
-      "which component is the outlier in quality holds (and by how much vs the median)"
+      "Drift-6 top speed",
+      "how many failed deploys occurred in Q1 2026"
     ],
     "required_insights": [
-      "There were 25% fewer thermal cutoffs in Q3 than Q2 (381 -> 286).",
-      "camera is an outlier with 88 quality holds, about 7x the fleet median (13)."
+      "There were 244 failed deploys in Q1 2026."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

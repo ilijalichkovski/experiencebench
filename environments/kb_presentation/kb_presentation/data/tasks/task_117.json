@@ -1,29 +1,22 @@
 {
   "task_name": "task_117",
-  "instruction": "Build a 3-slide HTML investor update for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-8 AMR rated runtime; (2) Orveon Silver SLA uptime commitment; (3) which region had the most orders, and what action it needs. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 3-slide HTML customer briefing for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon Robotics support top category; (2) Sable-X3 drone list price. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_ngen_drift8_runtime",
-      "ki_ngen_sla_silver",
-      "ki_gist_027_ranking_sales_finance_log"
+      "ki_support_topcat",
+      "ki_ngen_sable_x3_price"
     ],
     "required_values": [
-      11.0,
-      98.0,
-      "Cascadia",
-      110,
-      "orders"
+      "battery",
+      15400
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Drift-8 AMR rated runtime",
-      "Orveon Silver SLA uptime commitment",
-      "which region had the most orders, and what action it needs"
+      "Orveon Robotics support top category",
+      "Sable-X3 drone list price"
     ],
-    "required_insights": [
-      "Cascadia had the most orders in Q3 (110) and should be prioritized for maintenance."
-    ],
+    "required_insights": [],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",

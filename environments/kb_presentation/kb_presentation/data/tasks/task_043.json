@@ -1,17 +1,19 @@
 {
   "task_name": "task_043",
-  "instruction": "Build a 6-slide HTML customer briefing for the exec staff, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon extended warranty coverage period. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 3-slide HTML sales one-pager for the exec staff, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-6 list price. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_ngen_warranty_extended"
+      "ki_drift6_price"
     ],
     "required_values": [
-      60
+      35900
     ],
-    "forbidden_values": [],
+    "forbidden_values": [
+      38500
+    ],
     "required_topics": [
-      "Orveon extended warranty coverage period"
+      "Drift-6 list price"
     ],
     "required_insights": [],
     "brand": {
@@ -34,5 +36,5 @@
     ],
     "min_chars": 800
   },
-  "split": "train"
+  "split": "eval"
 }

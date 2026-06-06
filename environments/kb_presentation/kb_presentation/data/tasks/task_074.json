@@ -1,30 +1,19 @@
 {
   "task_name": "task_074",
-  "instruction": "Build a 4-slide HTML sales one-pager for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-6 top speed; (2) how often camera lead time exceeded its limit; (3) Orveon extended warranty coverage period. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML QBR deck for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Sable-X2 range. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_drift6_speed",
-      "ki_gist_020_threshold_supply_chain_chart",
-      "ki_ngen_warranty_extended"
+      "ki_sable_range"
     ],
     "required_values": [
-      2.1,
-      21,
-      8,
-      14,
-      "lead time (days)",
-      60
+      7.5
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Drift-6 top speed",
-      "how often camera lead time exceeded its limit",
-      "Orveon extended warranty coverage period"
+      "Sable-X2 range"
     ],
-    "required_insights": [
-      "camera lead time (days) exceeded the 21 limit on 8 of 14 days."
-    ],
+    "required_insights": [],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",

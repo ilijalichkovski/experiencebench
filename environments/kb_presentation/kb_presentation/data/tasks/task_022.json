@@ -1,23 +1,23 @@
 {
   "task_name": "task_022",
-  "instruction": "Build a 3-slide HTML sales one-pager for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which category is the outlier in tickets (and by how much vs the median). Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 6-slide HTML technical brief for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which component is the outlier in quality holds (and by how much vs the median). Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_002_anomaly_support_crm_chart"
+      "ki_gist_023_anomaly_supply_chain_log"
     ],
     "required_values": [
-      "battery",
-      105,
-      15,
+      "camera",
+      88,
+      13,
       7
     ],
     "forbidden_values": [],
     "required_topics": [
-      "which category is the outlier in tickets (and by how much vs the median)"
+      "which component is the outlier in quality holds (and by how much vs the median)"
     ],
     "required_insights": [
-      "battery is an outlier with 105 tickets, about 7x the fleet median (15)."
+      "camera is an outlier with 88 quality holds, about 7x the fleet median (13)."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",
