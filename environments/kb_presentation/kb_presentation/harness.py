@@ -111,7 +111,6 @@ async def run_agent(task: vf.Task, state: vf.State, cfg: "KbAgentHarnessConfig")
         messages: list[dict] = [{"role": "system", "content": SYSTEM_PROMPT}, *list(task["prompt"])]
         n_prefix = len(messages)
 
-        no_tool_streak = 0
         for _ in range(cfg.agent_max_turns):
             resp = await client.chat.completions.create(
                 model=model, messages=messages, tools=TOOL_SCHEMAS, tool_choice="auto",
@@ -119,15 +118,7 @@ async def run_agent(task: vf.Task, state: vf.State, cfg: "KbAgentHarnessConfig")
             msg = resp.choices[0].message
             messages.append(_assistant_msg(msg))
             if not getattr(msg, "tool_calls", None):
-                # empty/truncated turn or a text-only reply: nudge and continue, don't give up
-                no_tool_streak += 1
-                if no_tool_streak >= 3:
-                    break
-                messages.append({"role": "user", "content":
-                                 "Continue. Use tools to read /kb and write your final deck to "
-                                 "/app/deck.html, then call submit() when done."})
-                continue
-            no_tool_streak = 0
+                break  # no tool call -> the agent has ended its turn; rollout ends
             images: list[str] = []
             done = False
             for tc in msg.tool_calls:
