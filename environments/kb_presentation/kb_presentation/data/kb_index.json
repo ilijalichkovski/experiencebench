@@ -1,0 +1,128 @@
+[
+  {
+    "doc_id": "doc_drift4_datasheet",
+    "type": "datasheet",
+    "title": "Drift-4 datasheet",
+    "date": "2024-05-10",
+    "path": "kb/2024-05-10_drift4_datasheet.md"
+  },
+  {
+    "doc_id": "doc_old_pricing_2024",
+    "type": "announcement",
+    "title": "2024 price list (ARCHIVED)",
+    "date": "2024-06-01",
+    "path": "kb/2024-06-01_pricing_archived.md"
+  },
+  {
+    "doc_id": "doc_lumen_spec",
+    "type": "spec",
+    "title": "Lumen L2 LiDAR datasheet",
+    "date": "2025-03-01",
+    "path": "kb/2025-03-01_lumen_l2_datasheet.md"
+  },
+  {
+    "doc_id": "doc_tessera_spec",
+    "type": "spec",
+    "title": "Tessera V3 camera datasheet",
+    "date": "2025-04-01",
+    "path": "kb/2025-04-01_tessera_v3_datasheet.md"
+  },
+  {
+    "doc_id": "doc_brand_guide",
+    "type": "brand_guide",
+    "title": "Orveon brand guidelines",
+    "date": "2025-06-01",
+    "path": "kb/2025-06-01_brand_guidelines.md"
+  },
+  {
+    "doc_id": "doc_drift6_launch",
+    "type": "announcement",
+    "title": "Introducing Drift-6",
+    "date": "2025-09-01",
+    "path": "kb/2025-09-01_drift6_launch.md"
+  },
+  {
+    "doc_id": "doc_sable_launch",
+    "type": "announcement",
+    "title": "Sable-X2 takes flight",
+    "date": "2025-11-20",
+    "path": "kb/2025-11-20_sable_x2_launch.md"
+  },
+  {
+    "doc_id": "doc_cortex42_release",
+    "type": "release_notes",
+    "title": "Cortex OS 4.2 release notes",
+    "date": "2026-02-15",
+    "path": "kb/2026-02-15_cortex_4_2_release.md"
+  },
+  {
+    "doc_id": "doc_q1_recall",
+    "type": "recall",
+    "title": "Service bulletin: Drift-6 runtime advisory",
+    "date": "2026-03-10",
+    "path": "kb/2026-03-10_drift6_runtime_advisory.md"
+  },
+  {
+    "doc_id": "doc_cust_email_northbloc",
+    "type": "email",
+    "title": "RE: Drift-6 payload for Northbloc expansion",
+    "date": "2026-03-20",
+    "path": "kb/2026-03-20_email_northbloc_payload.md"
+  },
+  {
+    "doc_id": "doc_2026_pricing",
+    "type": "announcement",
+    "title": "2026 price list update",
+    "date": "2026-04-01",
+    "path": "kb/2026-04-01_pricing_update.md"
+  },
+  {
+    "doc_id": "doc_fleet_telemetry_q1",
+    "type": "telemetry_log",
+    "title": "Fleet telemetry dump Q1 2026",
+    "date": "2026-04-02",
+    "path": "kb/2026-04-02_fleet_telemetry_q1.log"
+  },
+  {
+    "doc_id": "doc_investor_update",
+    "type": "memo",
+    "title": "Q2 2026 investor update",
+    "date": "2026-06-30",
+    "path": "kb/2026-06-30_investor_update.md"
+  },
+  {
+    "doc_id": "doc_q2_uptime_chart",
+    "type": "chart",
+    "title": "Fleet mean uptime by model (Q2)",
+    "date": "2026-06-30",
+    "path": "kb/2026-06-30_q2_uptime.png"
+  },
+  {
+    "doc_id": "doc_uptime_trend_chart",
+    "type": "chart",
+    "title": "Drift-6 monthly uptime trend (H1)",
+    "date": "2026-06-30",
+    "path": "kb/2026-06-30_uptime_trend.png"
+  },
+  {
+    "doc_id": "doc_revenue_share_chart",
+    "type": "chart",
+    "title": "Revenue share by segment (Q2)",
+    "date": "2026-06-30",
+    "path": "kb/2026-06-30_revenue_share.png"
+  },
+  {
+    "doc_id": "doc_support_tickets_h1",
+    "type": "table",
+    "title": "Support ticket export H1 2026",
+    "date": "2026-07-01",
+    "path": "kb/2026-07-01_support_tickets_h1.csv"
+  },
+  {
+    "doc_id": "doc_support_review",
+    "type": "meeting_notes",
+    "title": "H1 support review notes",
+    "date": "2026-07-05",
+    "path": "kb/2026-07-05_support_review.md"
+  }
+]
