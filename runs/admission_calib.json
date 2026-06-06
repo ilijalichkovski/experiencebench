@@ -1,0 +1,15 @@
+[
+  {
+    "task": "task_039",
+    "closed122": 0.03,
+    "open122": 1.0,
+    "p9b": [
+      0.03
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": true,
+    "trainable": false,
+    "admit": false
+  }
+]

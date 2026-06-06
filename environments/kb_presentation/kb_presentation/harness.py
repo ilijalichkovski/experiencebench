@@ -66,6 +66,7 @@ class KbAgentHarnessConfig(vf.HarnessConfig):
     agent_max_turns: int = 24
     agent_max_tokens: int = 12000   # thinking model needs headroom per turn
     agent_temperature: float = 0.6
+    closed_book: bool = False       # admission: skip KB upload (sandbox /kb stays empty)
 
 
 def _build_kb_tar() -> bytes:
@@ -111,16 +112,17 @@ async def run_agent(task: vf.Task, state: vf.State, cfg: "KbAgentHarnessConfig")
         sid = sb_obj.id
         await sb.wait_for_creation(sid)
         await sb.execute_command(sandbox_id=sid, command=f"mkdir -p /kb {WORKDIR}")
-        import os as _os
-        import tempfile as _tmp
-        with _tmp.NamedTemporaryFile(suffix=".tar.gz", delete=False) as _tf:
-            _tf.write(_build_kb_tar())
-            _tar_local = _tf.name
-        try:
-            await sb.upload_file(sid, "/tmp/kb.tar.gz", _tar_local)
-        finally:
-            _os.unlink(_tar_local)
-        await sb.execute_command(sandbox_id=sid, command="tar xzf /tmp/kb.tar.gz -C /kb")
+        if not cfg.closed_book:            # closed-book admission leaves /kb empty
+            import os as _os
+            import tempfile as _tmp
+            with _tmp.NamedTemporaryFile(suffix=".tar.gz", delete=False) as _tf:
+                _tf.write(_build_kb_tar())
+                _tar_local = _tf.name
+            try:
+                await sb.upload_file(sid, "/tmp/kb.tar.gz", _tar_local)
+            finally:
+                _os.unlink(_tar_local)
+            await sb.execute_command(sandbox_id=sid, command="tar xzf /tmp/kb.tar.gz -C /kb")
 
         ctx = ToolCtx(sb=sb, sid=sid, workdir=WORKDIR, deck_path=DECK_PATH)
         messages: list[dict] = [{"role": "system", "content": SYSTEM_PROMPT}, *list(task["prompt"])]
