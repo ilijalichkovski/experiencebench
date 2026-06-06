@@ -57,39 +57,32 @@ def _render_log(gist: GistDataset, out: Path, slug: str) -> dict:
 
 
 def _render_chart(gist: GistDataset, out: Path, slug: str) -> dict:
+    """Plot the chart directly from the pre-registered gist params. No oracle data file:
+    the chart embodies the gist by construction; verification compares the agent's inferred
+    gist against the pre-registered one (not against re-derived chart text)."""
     png = out / "kb" / f"{slug}.png"
-    (out / "_oracle").mkdir(parents=True, exist_ok=True)
-    ocsv = out / "_oracle" / f"{slug}.csv"
     fig, ax = plt.subplots(figsize=(6, 3.6))
-    agg_rows: list = []
     if gist.shape == "events":
         cat = gist.columns.get("category")
         if cat:
             counts = Counter(rec[cat] for rec in gist.records)
             labels, vals = list(counts.keys()), list(counts.values())
-            agg_rows = [[k, v] for k, v in counts.items()]; header = [cat, "count"]
             if gist.chart_type == "pie":
                 ax.pie(vals, labels=labels, autopct="%1.0f%%")
             else:
                 ax.bar(labels, vals, color=TEAL); ax.set_ylabel("count")
             plt.setp(ax.get_xticklabels(), rotation=30, ha="right")
         else:
-            agg_rows = [["total", len(gist.records)]]; header = ["label", "count"]
             ax.bar(["total"], [len(gist.records)], color=TEAL)
     elif gist.shape == "timeseries":
         tcol, vcol = gist.columns["time"], gist.columns["value"]
-        xs = [rec[tcol] for rec in gist.records]; ys = [float(rec[vcol]) for rec in gist.records]
-        ax.plot(xs, ys, marker="o", color=TEAL)
-        agg_rows = [[x, y] for x, y in zip(xs, ys)]; header = [tcol, vcol]
+        ax.plot([r[tcol] for r in gist.records], [float(r[vcol]) for r in gist.records],
+                marker="o", color=TEAL)
     else:  # paired
-        xs = [float(r["x"]) for r in gist.records]; ys = [float(r["y"]) for r in gist.records]
-        ax.scatter(xs, ys, color=TEAL)
-        agg_rows = [[r["entity"], r["x"], r["y"]] for r in gist.records]; header = ["entity", "x", "y"]
+        ax.scatter([float(r["x"]) for r in gist.records], [float(r["y"]) for r in gist.records],
+                   color=TEAL)
     ax.set_title(gist.title); fig.tight_layout(); fig.savefig(png, dpi=120); plt.close(fig)
-    with ocsv.open("w", newline="") as f:
-        w = csv.writer(f); w.writerow(header); w.writerows(agg_rows)
-    return {"raw_paths": [f"kb/{slug}.png"], "oracle_paths": [f"_oracle/{slug}.csv"],
-            "rows": len(gist.records)}
+    return {"raw_paths": [f"kb/{slug}.png"], "oracle_paths": [], "rows": len(gist.records)}
 
 
 # --------------------------------------------------------------------------- #
@@ -105,19 +98,7 @@ def _num(s):
             return s
 
 
-def parse(modality: str, out_dir: str, paths: list[str], oracle_paths: list[str],
-          gist: GistDataset) -> dict:
-    out = Path(out_dir)
-    if modality == "chart":
-        rows = list(csv.reader((out / oracle_paths[0]).open()))
-        header, data = rows[0], rows[1:]
-        if gist.shape == "events":
-            return {"by_cat": {r[0]: int(r[1]) for r in data}}
-        if gist.shape == "timeseries":
-            return {"series": [(r[0], float(r[1])) for r in data]}
-        return {"points": [(float(r[1]), float(r[2])) for r in data]}
-    # table or log -> raw rows
-    recs = _read_raw(modality, out / paths[0])
+def _aggregate_records(gist: GistDataset, recs: list[dict]) -> dict:
     if gist.shape == "events":
         cat = gist.columns.get("category")
         if cat:
@@ -127,6 +108,16 @@ def parse(modality: str, out_dir: str, paths: list[str], oracle_paths: list[str]
         tcol, vcol = gist.columns["time"], gist.columns["value"]
         return {"series": [(rec[tcol], float(rec[vcol])) for rec in recs]}
     return {"points": [(float(rec["x"]), float(rec["y"])) for rec in recs]}
+
+
+def parse(modality: str, out_dir: str, paths: list[str], oracle_paths: list[str],
+          gist: GistDataset) -> dict:
+    """Charts are verified by construction (recompute from the pre-registered records, no file
+    read). Logs/tables emit raw rows, so we re-parse the file to confirm aggregation holds."""
+    if modality == "chart":
+        return _aggregate_records(gist, gist.records)
+    recs = _read_raw(modality, Path(out_dir) / paths[0])
+    return _aggregate_records(gist, recs)
 
 
 def _read_raw(modality: str, path: Path) -> list[dict]:
