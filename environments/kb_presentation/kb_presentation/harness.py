@@ -129,11 +129,16 @@ async def run_agent(task: vf.Task, state: vf.State, cfg: "KbAgentHarnessConfig")
         for _ in range(cfg.agent_max_turns):
             resp = await client.chat.completions.create(
                 model=model, messages=messages, tools=TOOL_SCHEMAS, tool_choice="auto",
-                max_tokens=cfg.agent_max_tokens, temperature=cfg.agent_temperature)
+                max_tokens=cfg.agent_max_tokens, temperature=cfg.agent_temperature,
+                # Qwen3.5 thinking-mode emits tool calls as XML inside the reasoning block,
+                # which the server leaves unparsed (tool_calls=null) -> dead turns. Disabling
+                # thinking makes tool calls emit in the standard structured channel.
+                # (llama.cpp#20837). This is a model-invocation fix, not behavior shaping.
+                extra_body={"chat_template_kwargs": {"enable_thinking": False}})
             msg = resp.choices[0].message
             messages.append(_assistant_msg(msg))
             if not getattr(msg, "tool_calls", None):
-                break  # no tool call -> the agent has ended its turn; rollout ends
+                break  # standard tool-loop: no tool call ends the rollout (honest signal)
             images: list[str] = []
             done = False
             for tc in msg.tool_calls:
