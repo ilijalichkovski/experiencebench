@@ -35,11 +35,8 @@ TAU_LOW, TAU_HIGH, TAU_SUCCESS = 0.30, 0.70, 0.60
 
 
 async def score(deck: str, info: dict) -> float:
-    det = R.deterministic(deck, info)
-    if not det["gate"]:
-        return 0.15 * det["det_score"]
-    j = await R.judge(deck, info, info.get("instruction", ""), R.get_judge_client())
-    return 0.4 * det["det_score"] + 0.6 * float(j.get("overall", 0.0))
+    total, _ = await R.compose(deck, info, R.get_judge_client())
+    return total
 
 
 async def rollout(spec: dict, model: str, closed: bool, sem: asyncio.Semaphore) -> float:

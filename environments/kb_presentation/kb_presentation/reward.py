@@ -15,6 +15,37 @@ import re
 JUDGE_MODEL = os.environ.get("KB_JUDGE_MODEL", "Qwen/Qwen3-235B-A22B-Instruct-2507")
 PRIME_BASE = "https://api.pinference.ai/api/v1"
 
+# graded partial credit (single source of truth; used by taskset, admission, diagnosis)
+W_VALUES, W_JUDGE, W_BRAND, W_LEN = 0.45, 0.30, 0.15, 0.10
+PEN_STALE, PEN_HEX, PEN_HTML, PEN_ASSET = 0.4, 0.6, 0.5, 0.85
+DECK_MIN_CHARS = 200
+
+
+async def compose(deck_html: str, info: dict, judge_client=None) -> tuple[float, dict]:
+    """Graded reward in [0,1] + breakdown. Weighted components with SOFT multiplicative
+    penalties (no hard-zero), so partial decks earn partial credit (RL gradient) while
+    stale/off-brand/broken decks are discounted (anti-hack)."""
+    det = deterministic(deck_html, info)
+    deck_present = det["deck_chars"] >= DECK_MIN_CHARS
+    if deck_present and judge_client is not None:
+        j = await judge(deck_html, info, info.get("instruction", ""), judge_client)
+    else:
+        j = {"overall": 0.0, "skipped": "no_deck" if not deck_present else "no_judge"}
+    base = (W_VALUES * det["values_present"] + W_JUDGE * float(j.get("overall", 0.0))
+            + W_BRAND * (1.0 if det["primary_present"] else 0.0)
+            + W_LEN * (1.0 if det["length_ok"] else 0.0))
+    mult = 1.0
+    if det["stale_hits"]:
+        mult *= PEN_STALE
+    if det["forbidden_hex_hit"]:
+        mult *= PEN_HEX
+    if not det["html_ok"] and deck_present:
+        mult *= PEN_HTML
+    if not det["assets_ok"]:
+        mult *= PEN_ASSET
+    total = float(max(0.0, min(1.0, base * mult)))
+    return total, {**det, "judge": j, "total": round(total, 4)}
+
 _JUDGE_CLIENT = None
 
 

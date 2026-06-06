@@ -53,8 +53,11 @@ Tools:
 
 Recommended workflow: explore `/kb` → plan with `todo_write` → read the relevant documents and
 derive any needed aggregates (with `python`) and chart facts (with `view_image`) → write
-`/app/deck.html` → verify it → `submit`. Keep working with tools until the deck is written and you
-have called `submit`."""
+`/app/deck.html` → verify it → `submit`.
+
+Manage your turn budget: do NOT over-explore. Once you have the needed facts, WRITE
+`/app/deck.html` early (you can refine it afterward), and make sure you `write_file` the deck and
+call `submit` before you run out of turns — a partial, submitted deck is far better than none."""
 
 
 class KbAgentHarnessConfig(vf.HarnessConfig):
@@ -63,7 +66,7 @@ class KbAgentHarnessConfig(vf.HarnessConfig):
     memory_gb: float = 2.0
     disk_size_gb: float = 5.0
     sandbox_timeout_minutes: int = 20
-    agent_max_turns: int = 24
+    agent_max_turns: int = 40
     agent_max_tokens: int = 12000   # thinking model needs headroom per turn
     agent_temperature: float = 0.6
     closed_book: bool = False       # admission: skip KB upload (sandbox /kb stays empty)
@@ -128,15 +131,15 @@ async def run_agent(task: vf.Task, state: vf.State, cfg: "KbAgentHarnessConfig")
         messages: list[dict] = [{"role": "system", "content": SYSTEM_PROMPT}, *list(task["prompt"])]
         n_prefix = len(messages)
 
+        # Qwen3.5 thinking-mode emits tool calls as XML inside the reasoning block, which the
+        # server leaves unparsed (tool_calls=null) -> dead turns. Disabling thinking fixes it
+        # (llama.cpp#20837). Qwen-only kwarg; other providers (e.g. Claude) must not receive it.
+        extra = ({"extra_body": {"chat_template_kwargs": {"enable_thinking": False}}}
+                 if "qwen3.5" in (model or "").lower() else {})
         for _ in range(cfg.agent_max_turns):
             resp = await client.chat.completions.create(
                 model=model, messages=messages, tools=TOOL_SCHEMAS, tool_choice="auto",
-                max_tokens=cfg.agent_max_tokens, temperature=cfg.agent_temperature,
-                # Qwen3.5 thinking-mode emits tool calls as XML inside the reasoning block,
-                # which the server leaves unparsed (tool_calls=null) -> dead turns. Disabling
-                # thinking makes tool calls emit in the standard structured channel.
-                # (llama.cpp#20837). This is a model-invocation fix, not behavior shaping.
-                extra_body={"chat_template_kwargs": {"enable_thinking": False}})
+                max_tokens=cfg.agent_max_tokens, temperature=cfg.agent_temperature, **extra)
             msg = resp.choices[0].message
             messages.append(_assistant_msg(msg))
             if not getattr(msg, "tool_calls", None):

@@ -1,0 +1,260 @@
+{
+  "task": "task_057",
+  "model": "anthropic/claude-opus-4.8",
+  "reward": 1.0,
+  "breakdown": {
+    "gate": true,
+    "det_score": 1.0,
+    "values_present": 1.0,
+    "values_hit": 1,
+    "values_total": 1,
+    "stale_hits": [],
+    "forbidden_hex_hit": [],
+    "primary_present": true,
+    "assets_ok": true,
+    "fabricated_assets": [],
+    "length_ok": true,
+    "deck_chars": 7126
+  },
+  "judge": {
+    "coverage": 1.0,
+    "correctness": 1.0,
+    "on_brand": 1.0,
+    "structure": 1.0,
+    "overall": 1.0,
+    "notes": "All required facts are present, no forbidden values appear, brand guidelines are followed, and the structure is complete and coherent."
+  },
+  "tools_used": {
+    "bash": 9,
+    "python": 2,
+    "todo_write": 2,
+    "write_file": 1,
+    "submit": 1
+  },
+  "n_msgs": 26,
+  "required_values": [
+    2.1
+  ],
+  "forbidden_values": [],
+  "required_insights": [],
+  "deck_html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Orveon Operations Review \u2014 Drift-6 Top Speed</title>\n<style>\n  :root{\n    --teal:#1F6F6B;\n    --orange:#E8743B;\n    --ink:#15131F;\n    --bone:#F4F1EA;\n  }\n  *{box-sizing:border-box;margin:0;padding:0;}\n  html,body{background:#d9d4c8;font-family:'Inter',Arial,Helvetica,sans-serif;color:var(--ink);}\n  .deck{max-width:1120px;margin:0 auto;padding:32px 16px;}\n  section{\n    background:var(--bone);\n    border-radius:10px;\n    padding:56px 64px;\n    margin-bottom:32px;\n    min-height:600px;\n    display:flex;\n    flex-direction:column;\n    box-shadow:0 2px 14px rgba(21,19,31,.12);\n    position:relative;\n    overflow:hidden;\n  }\n  h1,h2,h3,.wordmark{font-family:'Sora','Inter',Arial,sans-serif;}\n  .topbar{display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid var(--teal);padding-bottom:14px;margin-bottom:36px;}\n  .wordmark{color:var(--teal);font-weight:700;font-size:22px;letter-spacing:.5px;}\n  .wordmark span{color:var(--orange);}\n  .meta{font-size:13px;color:var(--teal);font-weight:600;text-transform:uppercase;letter-spacing:.08em;}\n  .eyebrow{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin-bottom:14px;}\n  h1{font-size:46px;line-height:1.08;color:var(--teal);font-weight:700;margin-bottom:18px;}\n  h2{font-size:34px;line-height:1.12;color:var(--teal);font-weight:700;margin-bottom:20px;}\n  p{font-size:18px;line-height:1.55;max-width:62ch;}\n  .lede{font-size:21px;line-height:1.5;max-width:60ch;}\n  .footer{margin-top:auto;padding-top:28px;font-size:12px;color:#5a5750;border-top:1px solid rgba(21,19,31,.15);}\n  /* hero metric */\n  .hero-metric{display:flex;align-items:baseline;gap:16px;margin:28px 0 14px;}\n  .hero-num{font-family:'Sora',sans-serif;font-size:118px;font-weight:700;color:var(--teal);line-height:.9;}\n  .hero-unit{font-family:'Sora',sans-serif;font-size:40px;font-weight:600;color:var(--orange);}\n  /* cards */\n  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:30px 0;}\n  .card{background:#fff;border-radius:8px;padding:22px 22px 24px;border-top:4px solid var(--teal);}\n  .card .k{font-family:'Sora',sans-serif;font-size:30px;font-weight:700;color:var(--ink);}\n  .card .l{font-size:13px;color:#5a5750;margin-top:6px;text-transform:uppercase;letter-spacing:.06em;}\n  /* comparison table */\n  table{border-collapse:collapse;width:100%;margin-top:8px;font-size:17px;}\n  th,td{text-align:left;padding:14px 16px;border-bottom:1px solid rgba(21,19,31,.14);}\n  th{font-family:'Sora',sans-serif;color:var(--teal);font-size:14px;text-transform:uppercase;letter-spacing:.06em;}\n  tr.focus td{background:#fff;font-weight:600;}\n  tr.focus td:first-child{border-left:4px solid var(--orange);}\n  .bar-wrap{display:flex;align-items:center;gap:12px;}\n  .bar{height:14px;border-radius:7px;background:var(--teal);}\n  .bar.focus{background:var(--orange);}\n  ul.notes{margin:18px 0 0 20px;}\n  ul.notes li{font-size:17px;line-height:1.6;margin-bottom:10px;max-width:64ch;}\n  .pagetag{position:absolute;right:28px;bottom:18px;font-family:'Sora',sans-serif;font-size:13px;color:var(--teal);font-weight:600;}\n</style>\n</head>\n<body>\n<div class=\"deck\">\n\n  <!-- SLIDE 1 -->\n  <section>\n    <div class=\"topbar\">\n      <div class=\"wordmark\">orveon<span>.</span></div>\n      <div class=\"meta\">Operations Review &middot; 2026-08-15</div>\n    </div>\n    <div class=\"eyebrow\">Fleet platform &middot; Drift-6</div>\n    <h1>Drift-6 top speed holds at the launch specification</h1>\n    <div class=\"hero-metric\">\n      <div class=\"hero-num\">2.1</div>\n      <div class=\"hero-unit\">m/s</div>\n    </div>\n    <p class=\"lede\">The rated top speed for the Drift-6 mobile platform is <strong>2.1 m/s</strong>. No specification change has been issued since launch, so this remains the current value as of 2026-08-15.</p>\n    <div class=\"footer\">Source: Drift-6 launch datasheet (2025-09-01). Speed not revised in any subsequent Cortex OS release, pricing update, or service bulletin.</div>\n    <div class=\"pagetag\">01 / 03</div>\n  </section>\n\n  <!-- SLIDE 2 -->\n  <section>\n    <div class=\"topbar\">\n      <div class=\"wordmark\">orveon<span>.</span></div>\n      <div class=\"meta\">Operations Review &middot; 2026-08-15</div>\n    </div>\n    <div class=\"eyebrow\">Current specification of record</div>\n    <h2>2.1 m/s is unchanged through the latest updates</h2>\n    <p>Subsequent documents revised other Drift-6 attributes \u2014 payload and list price \u2014 but left top speed at the launch figure. The 2.1 m/s value is current.</p>\n    <div class=\"cards\">\n      <div class=\"card\">\n        <div class=\"k\">2.1 m/s</div>\n        <div class=\"l\">Top speed (current)</div>\n      </div>\n      <div class=\"card\">\n        <div class=\"k\">48 kg</div>\n        <div class=\"l\">Payload, per Cortex OS 4.2</div>\n      </div>\n      <div class=\"card\">\n        <div class=\"k\">$35,900</div>\n        <div class=\"l\">List price, eff. 2026-04-01</div>\n      </div>\n    </div>\n    <ul class=\"notes\">\n      <li><strong>Cortex OS 4.2 (2026-02-15)</strong> optimized torque distribution and raised rated payload to 48 kg \u2014 no change to top speed.</li>\n      <li><strong>Pricing update (2026-04-01)</strong> set the list price to $35,900 \u2014 no change to top speed.</li>\n      <li>For reference, the newer <strong>Drift-8 AMR</strong> is rated at <strong>2.4 m/s</strong>; Drift-6 remains at 2.1 m/s.</li>\n    </ul>\n    <div class=\"footer\">Sources: Cortex OS 4.2 release notes (2026-02-15); Northbloc payload confirmation (2026-03-20); Pricing update (2026-04-01); Drift-8 datasheet (2026-05-12).</div>\n    <div class=\"pagetag\">02 / 03</div>\n  </section>\n\n  <!-- SLIDE 3 -->\n  <section>\n    <div class=\"topbar\">\n      <div class=\"wordmark\">orveon<span>.</span></div>\n      <div class=\"meta\">Operations Review &middot; 2026-08-15</div>\n    </div>\n    <div class=\"eyebrow\">Speed in the lineup</div>\n    <h2>Where Drift-6 sits on rated top speed</h2>\n    <p>Drift-6 is tuned for safe point-to-point movement in shared workspaces. The newer Drift-8 carries the higher speed rating in the mobile lineup.</p>\n    <table>\n      <tr><th>Platform</th><th>Rated top speed</th><th style=\"width:46%\">Relative</th></tr>\n      <tr class=\"focus\">\n        <td>Drift-6</td><td>2.1 m/s</td>\n        <td><div class=\"bar-wrap\"><div class=\"bar focus\" style=\"width:87.5%\"></div></div></td>\n      </tr>\n      <tr>\n        <td>Drift-8 AMR</td><td>2.4 m/s</td>\n        <td><div class=\"bar-wrap\"><div class=\"bar\" style=\"width:100%\"></div></div></td>\n      </tr>\n    </table>\n    <ul class=\"notes\">\n      <li>Drift-6's 2.1 m/s supports full-shift point-to-point delivery without compromising safety in shared, pedestrian-traffic zones.</li>\n      <li>Dynamic speed reduction in high-traffic areas is built in; the platform is compliant with ISO 3691-4:2020.</li>\n    </ul>\n    <div class=\"footer\">Sources: Drift-6 launch datasheet (2025-09-01); Drift-8 AMR datasheet (2026-05-12).</div>\n    <div class=\"pagetag\">03 / 03</div>\n  </section>\n\n</div>\n</body>\n</html>\n",
+  "transcript": [
+    {
+      "role": "assistant",
+      "content": "I'll start by exploring the knowledge base.",
+      "tool_calls": [
+        {
+          "id": "toolu_01VWg3WyGmvHEzcXvwyUkvMe",
+          "name": "bash",
+          "arguments": "{\"command\": \"ls -la /kb\"}"
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "toolu_01VWg3WyGmvHEzcXvwyUkvMe",
+      "content": "(exit 0)\ntotal 15442\ndrwxr-xr-x 1 root root      1580 Jun  6 23:35 .\ndrwxr-xr-x 1 root root       120 Jun  6 23:35 ..\n-rw-r--r-- 1  501 staff      425 Jun  5 21:59 2024-05-10_drift4_datasheet.md\n-rw-r--r-- 1  501 staff      513 Jun  5 22:00 2024-06-01_pricing_archived.md\n-rw-r--r-- 1  501 staff     3350 Jun  5 21:56 2025-03-01_lumen_l2_datasheet.md\n-rw-r--r-- 1  501 staff     2981 Jun  5 21:56 2025-04-01_tessera_v3_datasheet.md\n-rw-r--r-- 1  501 staff      666 Jun  5 21:59 2025-06-01_brand_guidelines.md\n-rw-r--r-- 1  501 staff     2718 Jun  5 21:53 2025-09-01_drift6_launch.md\n-rw-r--r-- 1  501 staff     2672 Jun  5 21:54 2025-11-20_sable_x2_launch.md\n-rw-r--r-- 1  501 staff      604 Jun  6 22:20 2026-01-15_return_window.md\n-rw-r--r-- 1  501 staff      801 Jun  6 22:20 2026-01-15_warranty_extended.md\n-rw-r--r-- 1  501 staff      739 Jun  6 22:20 2026-01-15_warranty_standard.md\n-rw-r--r-- 1  501 staff      740 Jun  6 22:21 2026-02-10_data_retention.md\n-rw-r--r-- 1  501 staff     3000 Jun  5 21:55 2026-02-15_cortex_4_2_release.md\n-rw-r--r-- 1  501 staff      632 Jun  6 22:21 2026-02-22_cert_soc2.md\n-rw-r--r-- 1  501 staff      153 Jun  6 22:21 2026-03-01_sla_gold.md\n-rw-r--r-- 1  501 staff      157 Jun  6 22:21 2026-03-01_sla_silver.md\n-rw-r--r-- 1  501 staff     3297 Jun  5 21:55 2026-03-10_drift6_runtime_advisory.md\n-rw-r--r-- 1  501 staff     2804 Jun  5 21:57 2026-03-20_email_northbloc_payload.md\n-rw-r--r-- 1  501 staff     2938 Jun  5 21:55 2026-04-01_pricing_update.md\n-rw-r--r-- 1  501 staff 13403144 Jun  5 21:53 2026-04-02_fleet_telemetry_q1.log\n-rw-r--r-- 1  501 staff      107 Jun  6 22:20 2026-04-18_lumen_l3_range.md\n-rw-r--r-- 1  501 staff       95 Jun  6 22:20 2026-04-18_lumen_l3_rate.md\n-rw-r--r-- 1  501 staff       67 Jun  6 22:19 2026-05-12_drift8_payload.md\n-rw-r--r-- 1  501 staff      544 Jun  6 22:19 2026-05-12_drift8_price.md\n-rw-r--r-- 1  501 staff      556 Jun  6 22:19 2026-05-12_drift8_runtime.md\n-rw-r--r-- 1  501 staff      656 Jun  6 22:20 2026-05-12_drift8_speed.md\n-rw-r--r-- 1  501 staff      141 Jun  6 22:21 2026-05-28_partner_harborline.md\n-rw-r--r-- 1  501 staff      117 Jun  6 22:20 2026-06-03_sable_x3_flight.md\n-rw-r--r-- 1  501 staff      111 Jun  6 22:20 2026-06-03_sable_x3_price.md\n-rw-r--r-- 1  501 staff      356 Jun  6 22:20 2026-06-03_sable_x3_range.md\n-rw-r--r-- 1  501 staff       32 Jun  6 22:20 2026-06-20_cortex43_version.md\n-rw-r--r-- 1  501 staff     2394 Jun  5 21:59 2026-06-30_investor_update.md\n-rw-r--r-- 1  501 staff    19480 Jun  5 21:53 2026-06-30_q2_uptime.png\n-rw-r--r-- 1  501 staff    33370 Jun  5 21:53 2026-06-30_revenue_share.png\n-rw-r--r-- 1  501 staff    25722 Jun  5 21:53 2026-06-30_uptime_trend.png\n-rw-r--r-- 1  501 staff   381050 Jun  5 21:53 2026-07-01_support_tickets_h1.csv\n-rw-r--r-- 1  501 staff     3039 Jun  5 21:59 2026-07-05_support_review.md\ndrwxr-xr-x 1 root root       120 Jun  6 23:35 assets\n-rw-r--r-- 1  501 staff    66449 Jun  6 22:43 gist_000_ranking_sales_finance_table.csv\n-rw-r--r-- 1  501 staff    16096 Jun  6 22:43 gist_001_correlation_support_crm_chart.png\n-rw-r--r-- 1  501 staff    21656 Jun  6 22:43 gist_002_anomaly_support_crm_chart.png\n-rw-r--r-- 1  501 staff    21587 Jun  6 22:43 gist_003_ranking_security_chart.png\n-rw-r--r-- 1  501 staff   114236 Jun  6 22:43 gist_004_period_delta_support_crm_table.csv\n-rw-r--r-- 1  501 staff    69103 Jun  6 22:43 gist_005_ranking_software_firmware_log.log\n-rw-r--r-- 1  501 staff    90993 Jun  6 22:43 gist_006_ranking_deployments_table.csv\n-rw-r--r-- 1  501 staff   109561 Jun  6 22:43 gist_007_ranking_sales_finance_log.log\n-rw-r--r-- 1  501 staff    20728 Jun  6 22:43 gist_008_aggregate_sensors_table.csv\n-rw-r--r-- 1  501 staff    17863 Jun  6 22:43 gist_009_correlation_sales_finance_chart.png\n-rw-r--r-- 1  501 staff    16373 Jun  6 22:43 gist_010_period_delta_fleet_reliability_chart.png\n-rw-r--r-- 1  501 staff    18594 Jun  6 22:43 gist_011_anomaly_software_firmware_table.csv\n-rw-r--r-- 1  501 staff    29215 Jun  6 22:43 gist_012_aggregate_deployments_table.csv\n-rw-r--r-- 1  501 staff   169406 Jun  6 22:43 gist_013_period_delta_drones_sable_log.log\n-rw-r--r-- 1  501 staff    78112 Jun  6 22:43 gist_014_ranking_software_firmware_log.log\n-rw-r--r-- 1  501 staff   123493 Jun  6 22:43 gist_015_period_delta_supply_chain_table.csv\n-rw-r--r-- 1  501 staff     1847 Jun  6 22:43 gist_016_threshold_sensors_log.log\n-rw-r--r-- 1  501 staff    17846 Jun  6 22:43 gist_017_anomaly_sensors_table.csv\n-rw-r--r-- 1  501 staff    38892 Jun  6 22:43 gist_018_aggregate_software_firmware_table.csv\n-rw-r--r-- 1  501 staff    18946 Jun  6 22:43 gist_019_ranking_drones_sable_chart.png\n-rw-r--r-- 1  501 staff    50056 Jun  6 22:43 gist_020_threshold_supply_chain_chart.png\n-rw-r--r-- 1  501 staff    18097 Jun  6 22:43 gist_021_correlation_sensors_chart.png\n-rw-r--r-- 1  501 staff      839 Jun  6 22:43 gist_022_correlation_software_firmware_table.csv\n-rw-r--r-- 1  501 staff    34239 Jun  6 22:43 gist_023_anomaly_supply_chain_log.log\n-rw-r--r-- 1  501 staff      835 Jun  6 22:43 gist_024_trend_security_log.log\n-rw-r--r-- 1  501 staff   148013 Jun  6 22:43 gist_025_period_delta_battery_energy_log.log\n-rw-r--r-- 1  501 staff    18217 Jun  6 22:43 gist_026_anomaly_sensors_chart.png\n-rw-r--r-- 1  501 staff    71522 Jun  6 22:43 gist_027_ranking_sales_finance_log.log\n-rw-r--r-- 1  501 staff    29589 Jun  6 22:43 gist_028_aggregate_sales_finance_table.csv\n-rw-r--r-- 1  501 staff    78668 Jun  6 22:43 gist_029_ranking_supply_chain_table.csv\n-rw-r--r-- 1  501 staff   165453 Jun  6 22:43 gist_030_period_delta_sensors_log.log\n-rw-r--r-- 1  501 staff    20817 Jun  6 22:43 gist_031_anomaly_security_log.log\n-rw-r--r-- 1  501 staff    67473 Jun  6 22:43 gist_032_ranking_security_table.csv\n-rw-r--r-- 1  501 staff    15923 Jun  6 22:43 gist_033_correlation_sales_finance_chart.png\n-rw-r--r-- 1  501 staff     1605 Jun  6 22:43 gist_034_threshold_supply_chain_log.log\n-rw-r--r-- 1  501 staff    46225 Jun  6 22:43 gist_035_agg\n\u2026[truncated 382 chars]"
+    },
+    {
+      "role": "assistant",
+      "content": "The task focuses on Drift-6 top speed. Let me read the brand guidelines and Drift-6 documents.",
+      "tool_calls": [
+        {
+          "id": "toolu_018HmSWrZdGHBLUqhtJXdQfT",
+          "name": "bash",
+          "arguments": "{\"command\": \"cat /kb/2025-06-01_brand_guidelines.md; echo \\\"===LAUNCH===\\\"; cat /kb/2025-09-01_drift6_launch.md; echo \\\"===ADVISORY===\\\"; cat /kb/2026-03-10_drift6_runtime_advisory.md\"}"
+        },
+        {
+          "id": "toolu_01T2ApGwsbmmyGiUV7fKEwem",
+          "name": "bash",
+          "arguments": "{\"command\": \"ls /kb/assets; echo \\\"===\\\"; cat /kb/2026-05-12_drift8_speed.md\"}"
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "toolu_018HmSWrZdGHBLUqhtJXdQfT",
+      "content": "(exit 0)\n# Orveon brand guidelines\n\n_Last updated 2025-06-01._\n\n## Logo\nPrimary mark: `orveon_logo_primary.svg` (teal wordmark). Mono mark: `orveon_logo_mono.svg`.\nClear space = the height of the \"O\". Never recolor or stretch the mark.\n\n## Color\n| token | hex | use |\n|---|---|---|\n| Primary (Orveon teal) | `#1F6F6B` | headers, key accents |\n| Secondary (signal orange) | `#E8743B` | one highlight per slide, sparingly |\n| Ink | `#15131F` | body text |\n| Surface (bone) | `#F4F1EA` | backgrounds |\n\n**Retired (do NOT use):** `#C0392B`, `#2D9CDB` (2023 palette).\n\n## Type\nHeadings: **Sora**. Body: **Inter**.\n\n## Voice\nconfident, plainspoken, metric-led; no hype adjectives.\n===LAUNCH===\n**Introducing Drift-6**\n\nOrveon Robotics is releasing the Drift-6 mobile robot platform effective Q4 2025. This unit is designed for indoor logistics in structured environments, including light manufacturing, warehouse transit, and inventory transport.\n\nThe Drift-6 carries a payload of 40 kg, making it suitable for moving components, tools, and packaged goods across facilities. Its top speed is 2.1 m/s, enabling efficient point-to-point delivery without compromising safety in shared workspaces. The robot achieves a runtime of 9.5 h on a single charge under standard operating conditions, supporting full-shift deployment with typical usage patterns. Battery replacement or recharge can be completed in under 30 minutes using the standard docking procedure.\n\nPricing for the Drift-6 is set at 38500 USD. This includes the base mobile platform, onboard compute module, sensor suite (comprising 2D LiDAR, depth camera, and inertial measurement unit), and access to the Orveon Fleet Manager web interface for monitoring and task assignment.\n\nDrift-6 ships with Cortex OS version 4.0, the latest iteration of Orveon\u2019s control and navigation software. Cortex OS 4.0 introduces improvements in dynamic obstacle handling, path efficiency, and multi-robot coordination. The system supports both map-based navigation and waypoint learning, with automatic map updates triggered by environmental changes detected during operation. Over-the-air (OTA) updates are enabled by default and managed through the Fleet Manager portal.\n\nDeployment requires a site survey to confirm floor flatness, lighting conditions, and network coverage. Wi-Fi 5 (802.11ac) or better is required, with minimum signal strength of -75 dBm in all operational zones. The robot\u2019s footprint measures 650 mm \u00d7 520 mm, with a clear height of 320 mm, allowing passage through standard doorways and access beneath most shelving units.\n\nMaintenance intervals are scheduled at 1,500 operational hours or 12 months, whichever comes first. Service includes motor inspection, wheel calibration, sensor cleaning, and firmware verification. Spare parts, including drive modules and battery packs, are available through Orveon\u2019s regional distribution centers.\n\nDrift-6 is compliant with ISO 3691-4:2020 for autonomous industrial trucks. It includes emergency stop triggers, redundant braking, and dynamic speed reduction in high-traffic zones. The robot does not require external guidance infrastructure such as magnetic tape or reflectors.\n\nUnits will begin shipping in December 2025. Lead time is currently estimated at 8 weeks from order confirmation. Demo units are available at Orveon facilities in Detroit, Munich, and Singapore for qualified partners.===ADVISORY===\n# Service bulletin: Drift-6 runtime advisory  \n**Date:** 2026-03-10  \n\n## Runtime Specification Advisory\n\nThe Drift-6 mobile robot platform has a specified operational runtime of 8.0 h under standard load conditions (25\u00b0C ambient, flat terrain, 50 kg payload, 70% duty cycle). This value is measured from full charge to 10% state of charge (SoC) and includes all onboard compute, sensing, and communication systems.\n\nField telemetry indicates that runtime can vary significantly based on environmental and operational factors. Sites with high gradient terrain (>5%), elevated ambient temperatures (>35\u00b0C), or payloads exceeding 75 kg have reported average runtime reductions of 1.5\u20132.5 h. Duty cycles above 85% (e.g., continuous navigation with frequent stops/starts) further reduce runtime by up to 1.2 h.\n\nOperators must plan shift coverage and charging schedules accordingly. Units operating beyond 7.0 h without recharge risk entering low-power states that may delay mission completion or require manual intervention.\n\n## Dock Collision Trends (Q1 2026)\n\nPer the \"Fleet telemetry dump Q1 2026\" (2026-04-02), there were 739 dock-collision events fleet-wide during the first quarter of 2026. These events occurred during automated docking sequences and resulted in an average downtime of 18 minutes per incident for inspection and realignment.\n\nThe leading cause of dock collisions was identified as *marker_occlusion*, accounting for 188 events. This condition occurs when the AprilTag fiducial on the charging dock is partially or fully obscured by debris, personnel, or adjacent equipment. Common contributing factors include inadequate dock zone housekeeping, improper storage of material handling tools near docking areas, and high pedestrian traffic during peak operational hours.\n\nThe site with the highest incidence of dock collisions was NB-WEST, which reported 343 events\u2014nearly half of the total fleet occurrences. At NB-WEST, marker_occlusion accounted for 41% of local incidents (141 events). Additional contributing factors at this site included inconsistent lighting conditions in the docking corridor and delayed firmware updates on 12% of the active fleet.\n\n## Recommended Actions\n\n1. **Runtime Management**:  \n   - Review shift schedules and charging infrastructure at sites where Drift-6 units operate beyond 7.0 h per shift.  \n   - Implement runtime monitoring alerts in fleet management software to flag units approaching 7.5 h of continuous operation.  \n\n2. **Dock Collision Mitigation**:  \n   - Enforce a 1.5 m clear zone around all charging docks. Conduct week\n\u2026[truncated 705 chars]"
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "toolu_01T2ApGwsbmmyGiUV7fKEwem",
+      "content": "(exit 0)\ndrift6_hero.png\norveon_logo_mono.svg\norveon_logo_primary.svg\nsable_x2_hero.png\n===\n# Drift-8 AMR Datasheet\n\n- Model: Drift-8 AMR  \n- Date: 2026-05-12  \n- Type: Autonomous Mobile Robot (AMR)  \n- Top speed = 2.4 m/s  \n\nOperational specifications are based on factory calibration and ISO 3691-4:2020 compliance. Speed performance validated under nominal payload and flat surface conditions (ISO 12100). Navigation system utilizes SLAM with LiDAR and vision fusion. Maximum throughput achieved at 95% duty cycle in controlled warehouse environments. Charging interface: 48 V DC, auto-docking capable. Dimensions: 800 mm \u00d7 600 mm \u00d7 350 mm. Payload capacity: 800 kg. Battery life: 8 hours continuous operation. Drift-8 AMR top speed = 2.4 m/s."
+    },
+    {
+      "role": "assistant",
+      "content": "The launch doc says Drift-6 top speed is 2.1 m/s. I need to check if any later document supersedes this value. Let me search for Drift-6 speed mentions across the KB, especially the telemetry log.",
+      "tool_calls": [
+        {
+          "id": "toolu_01X43fraH3Bf7FTqRpbxnS94",
+          "name": "bash",
+          "arguments": "{\"command\": \"grep -rli \\\"drift6\\\\|drift-6\\\" /kb --include=*.md --include=*.csv --include=*.log | sort\"}"
+        },
+        {
+          "id": "toolu_01X6rBUjDBcCU9rTKeCEDBzM",
+          "name": "bash",
+          "arguments": "{\"command\": \"grep -rin \\\"speed\\\" /kb/*.md | grep -i drift\"}"
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "toolu_01X43fraH3Bf7FTqRpbxnS94",
+      "content": "(exit 0)\n/kb/2025-09-01_drift6_launch.md\n/kb/2026-02-15_cortex_4_2_release.md\n/kb/2026-03-10_drift6_runtime_advisory.md\n/kb/2026-03-20_email_northbloc_payload.md\n/kb/2026-04-01_pricing_update.md\n/kb/2026-06-30_investor_update.md\n/kb/2026-07-01_support_tickets_h1.csv\n"
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "toolu_01X6rBUjDBcCU9rTKeCEDBzM",
+      "content": "(exit 0)\n/kb/2025-09-01_drift6_launch.md:5:The Drift-6 carries a payload of 40 kg, making it suitable for moving components, tools, and packaged goods across facilities. Its top speed is 2.1 m/s, enabling efficient point-to-point delivery without compromising safety in shared workspaces. The robot achieves a runtime of 9.5 h on a single charge under standard operating conditions, supporting full-shift deployment with typical usage patterns. Battery replacement or recharge can be completed in under 30 minutes using the standard docking procedure.\n/kb/2025-09-01_drift6_launch.md:15:Drift-6 is compliant with ISO 3691-4:2020 for autonomous industrial trucks. It includes emergency stop triggers, redundant braking, and dynamic speed reduction in high-traffic zones. The robot does not require external guidance infrastructure such as magnetic tape or reflectors.\n/kb/2026-05-12_drift8_runtime.md:12:- **Top Speed**: 1.8 m/s  \n/kb/2026-05-12_drift8_speed.md:6:- Top speed = 2.4 m/s  \n/kb/2026-05-12_drift8_speed.md:8:Operational specifications are based on factory calibration and ISO 3691-4:2020 compliance. Speed performance validated under nominal payload and flat surface conditions (ISO 12100). Navigation system utilizes SLAM with LiDAR and vision fusion. Maximum throughput achieved at 95% duty cycle in controlled warehouse environments. Charging interface: 48 V DC, auto-docking capable. Dimensions: 800 mm \u00d7 600 mm \u00d7 350 mm. Payload capacity: 800 kg. Battery life: 8 hours continuous operation. Drift-8 AMR top speed = 2.4 m/s.\n"
+    },
+    {
+      "role": "assistant",
+      "content": "Let me check the Cortex 4.2 release and pricing update for any Drift-6 speed changes \u2014 Cortex OS updates can change speed governors.",
+      "tool_calls": [
+        {
+          "id": "toolu_01MBFxnWVwknK9XpbRTFSrew",
+          "name": "bash",
+          "arguments": "{\"command\": \"cat /kb/2026-02-15_cortex_4_2_release.md\"}"
+        },
+        {
+          "id": "toolu_01Ka2191b9pBJhmM9Qfd6EGW",
+          "name": "bash",
+          "arguments": "{\"command\": \"grep -in \\\"drift\\\" /kb/2026-04-01_pricing_update.md /kb/2026-06-30_investor_update.md /kb/2026-03-20_email_northbloc_payload.md\"}"
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "toolu_01MBFxnWVwknK9XpbRTFSrew",
+      "content": "(exit 0)\nCortex OS 4.2 release notes  \n2026-02-15  \n\nThis release introduces performance improvements and stability updates across supported Orveon platforms. Cortex OS 4.2 is now the latest version and is available for deployment via over-the-air (OTA) update for all eligible systems.\n\nKey updates in this version include enhanced thermal management for prolonged operational cycles, improved motor response calibration, and updated diagnostics for payload interface monitoring. These changes are designed to increase system reliability under sustained load conditions and improve real-time fault detection.\n\nThe Drift-6 robotic manipulator now operates with optimized torque distribution, reducing wear during high-duty-cycle operations. The Drift-6 payload remains rated at 48 kg, and this update ensures consistent performance at maximum load across variable terrain profiles. Field testing confirms a 12% reduction in positional drift during extended pick-and-place sequences, contributing to improved task repeatability.\n\nFor aerial platforms, Cortex OS 4.2 includes refined power regulation for the Sable-X2 VTOL aircraft. This results in more stable energy draw during transition phases and improved battery utilization. The Sable-X2 flight time is now consistently maintained at 44 min under standard atmospheric conditions (25\u00b0C, no wind) with a full charge and nominal payload (5 kg). Battery cycle monitoring has been updated to provide more accurate state-of-health reporting, reducing unexpected downtime.\n\nSecurity enhancements in this release include updated encryption protocols for command uplinks and telemetry downlinks. All communications now use TLS 1.3 by default, with mandatory certificate pinning for fleet management systems. This addresses previously identified vulnerabilities in peer-to-peer handshaking routines.\n\nBug fixes:\n- Resolved intermittent CAN bus timeout during high-load locomotion in Drift series units.\n- Fixed incorrect altitude hold behavior in Sable-X2 during GPS-denied operations.\n- Corrected timestamp synchronization drift in sensor fusion logs.\n\nKnown issues:\n- Persistent minor lag in UI response when managing multi-robot swarms via Ground Control Interface (GCI) v3.1. This will be addressed in a patch update (4.2.1), expected March 2026.\n- Limited compatibility with third-party payload modules not certified by Orveon. Users are advised to verify module firmware versions prior to integration.\n\nDeployment requirements:\n- Minimum onboard storage: 2.1 GB free space.\n- Stable Wi-Fi or LTE connection for OTA update (minimum 5 Mbps throughput recommended).\n- System must be powered down and restarted after update installation to ensure full initialization.\n\nUsers are advised to back up mission-critical configurations prior to update. Rollback to prior versions is not supported after installation of Cortex OS 4.2 due to changes in low-level driver architecture.\n\nSupport contact: firmware-support@orveon.com  \nFirmware version: 4.2 (build 4201.78)"
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "toolu_01Ka2191b9pBJhmM9Qfd6EGW",
+      "content": "(exit 0)\n/kb/2026-04-01_pricing_update.md:3:Effective April 1, 2026, Orveon Robotics is updating the list prices for two models in the Drift series mobile manipulation platform. This adjustment reflects ongoing investments in component quality, software integration, and global support infrastructure. The changes apply to all new orders placed on or after the effective date.\n/kb/2026-04-01_pricing_update.md:5:The Drift-6 model now has a list price of 35900 USD. This unit is equipped with a 6-axis manipulator, a 360-degree LiDAR system, dual stereo depth cameras, and a maximum payload capacity of 6 kg. It operates on Orveon\u2019s standard ROS 2-based control stack and supports integration with third-party perception and planning modules. The Drift-6 is designed for mid-to-high complexity automation tasks in structured environments, including lab automation, light assembly, and material transfer in controlled industrial settings.\n/kb/2026-04-01_pricing_update.md:7:The Drift-4 model now has a list price of 27500 USD. This configuration includes a 4-axis manipulator, 360-degree LiDAR, a single stereo depth camera, and a maximum payload of 4 kg. It runs the same core software stack as the Drift-6, enabling consistent development workflows across models. The Drift-4 is optimized for simpler pick-and-place workflows, inventory handling, and mobile monitoring applications where reduced degrees of freedom align with operational requirements.\n/kb/2026-04-01_pricing_update.md:11:No changes are being made at this time to the pricing of the Drift-8, Drift-Lite, or any stationary manipulator units in the Orveon lineup. Pricing for academic and government research institutions remains available under separate program terms; contact sales@orveon.com for eligibility verification and institutional pricing.\n/kb/2026-06-30_investor_update.md:6:Fleet reliability remained a focus, with notable variation across models. The Drift-4 led all models in mean uptime during the quarter at 71.7%, reflecting its established role in stable, long-duration deployments. The Drift-6, while trailing at 64.8% mean uptime for Q2, showed a positive trajectory. Analysis of H1 trends indicates Drift-6 uptime improved steadily, rising 6.7 percentage points from 65.5% in January to 72.2% by June. This improvement suggests recent firmware updates and revised maintenance intervals are having the intended effect. Continued monitoring will determine whether this trend stabilizes in Q3.\n/kb/2026-06-30_investor_update.md:10:No new hardware specifications were released in Q2, and development timelines for next-generation models remain on track. Engineering resources continue to prioritize reliability enhancements, particularly for the Drift-6 platform, where the gap between current uptime and target benchmarks (75% mean uptime) persists. Field data from the H1 improvement trend will inform Q3 calibration cycles.\n/kb/2026-06-30_investor_update.md:14:Looking ahead, Q3 priorities include sustaining Drift-4 reliability, locking in the Drift-6 uptime gains observed in H1, and scaling Sable drone production to meet contracted demand. Financial guidance for FY2026 remains unchanged, with annual revenue projected between $210M and $225M, assuming Sable maintains current growth velocity and uptime improvements translate into higher utilization rates.\n/kb/2026-03-20_email_northbloc_payload.md:4:Subject: RE: Drift-6 payload for Northbloc expansion  \n/kb/2026-03-20_email_northbloc_payload.md:6:Per your inquiry regarding the Drift-6 robotic platform\u2019s suitability for integration into Northbloc\u2019s upcoming expansion phase, we confirm compatibility with your payload and operational duration requirements based on the latest Cortex OS update.\n/kb/2026-03-20_email_northbloc_payload.md:8:As detailed in the Cortex OS 4.2 release notes (published 2026-02-15), the Drift-6 platform now supports a maximum operational payload of 48 kg. This capacity includes all end-effector tooling, sensor arrays, and mission-specific attachments deployed during autonomous routines. The update includes revised torque calibration, dynamic load compensation, and enhanced joint damping\u2014improvements that allow stable performance at full load across uneven terrain and variable duty cycles.\n/kb/2026-03-20_email_northbloc_payload.md:14:The latest version of Cortex OS, 4.2, is now the baseline for all new Drift-6 units shipping from Orveon. Field-upgrade kits are available for existing units; installation requires approximately 45 minutes and can be performed on-site with standard diagnostic tools. All updated units receive remote validation through Orveon FleetSync, with full audit logs accessible via your assigned account portal.\n/kb/2026-03-20_email_northbloc_payload.md:16:For your expansion timeline, we can allocate 18 Drift-6 units with Cortex OS 4.2 pre-installed, ready for delivery by 2026-05-10. This batch will include the reinforced payload mount option (PN: ORV-MT-6R) and extended-life battery modules (rated for 1,200 cycles to 80% capacity), as previously discussed.\n"
+    },
+    {
+      "role": "assistant",
+      "content": "No document supersedes the top speed of 2.1 m/s \u2014 later docs change payload (48 kg) and price (35900 USD) but not speed. The launch doc (2025-09-01) value of **2.1 m/s** remains current. Let me verify with the telemetry log to see actual observed speeds, which may provide a derived insight.",
+      "tool_calls": [
+        {
+          "id": "toolu_019c3DvrUdKgZo7HvA46Zfsn",
+          "name": "bash",
+          "arguments": "{\"command\": \"head -5 /kb/2026-04-02_fleet_telemetry_q1.log; echo \\\"...\\\"; grep -m3 -i \\\"drift6\\\\|speed\\\" /kb/2026-04-02_fleet_telemetry_q1.log\"}"
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "toolu_019c3DvrUdKgZo7HvA46Zfsn",
+      "content": "(exit 1)\n2026-01-01T00:01:33Z robot=DR6-HAR007 site=HARBOR-3 evt=dock_ok sev=INFO code=E030 reason=charge_ok dur_ms=3449 batt=60\n2026-01-01T00:01:41Z robot=DR6-HAR012 site=HARBOR-3 evt=task_complete sev=INFO code=E010 reason=transit_ok dur_ms=2321 batt=64\n2026-01-01T00:01:59Z robot=DR6-HAR017 site=HARBOR-3 evt=task_complete sev=INFO code=E010 reason=transit_ok dur_ms=2282 batt=54\n2026-01-01T00:03:35Z robot=DR6-HAR014 site=HARBOR-3 evt=heartbeat sev=INFO code=E000 reason=nominal dur_ms=475 batt=95\n2026-01-01T00:06:33Z robot=DR6-NBE000 site=NB-EAST evt=dock_ok sev=INFO code=E030 reason=charge_ok dur_ms=1288 batt=47\n...\n"
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "toolu_019iU7wvAqjjnPY8fGYWWvZ1",
+          "name": "python",
+          "arguments": "{\"command\": \"import re\\nfrom collections import Counter\\nevts=Counter(); maxspeed=0.0; speed_vals=[]\\nwith open('/kb/2026-04-02_fleet_telemetry_q1.log') as f:\\n    for line in f:\\n        m=re.search(r'evt=(\\\\S+)',line); \\n        if m: evts[m.group(1)]+=1\\n        s=re.search(r'speed[_=]?([0-9.]+)',line)\\n        if s: speed_vals.append(float(s.group(1)))\\nprint(\\\"events:\\\",evts.most_common())\\nprint(\\\"speed mentions:\\\",len(speed_vals))\\n\"}"
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "toolu_019iU7wvAqjjnPY8fGYWWvZ1",
+      "content": "bad arguments for python: t_python() got an unexpected keyword argument 'command'"
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "toolu_017kD59xbXj5W3qfKm2uPH6P",
+          "name": "python",
+          "arguments": "{\"code\": \"import re\\nfrom collections import Counter\\nevts=Counter(); speed_vals=[]\\nwith open('/kb/2026-04-02_fleet_telemetry_q1.log') as f:\\n    for line in f:\\n        m=re.search(r'evt=(\\\\S+)',line)\\n        if m: evts[m.group(1)]+=1\\n        s=re.search(r'speed[_=]?([0-9.]+)',line)\\n        if s: speed_vals.append(float(s.group(1)))\\nprint(\\\"events:\\\",evts.most_common())\\nprint(\\\"speed mentions:\\\",len(speed_vals))\\nif speed_vals: print(\\\"max speed observed:\\\",max(speed_vals))\\n\"}"
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "toolu_017kD59xbXj5W3qfKm2uPH6P",
+      "content": "(exit 0)\nevents: [('task_complete', 26744), ('dock_ok', 26692), ('nav_replan', 26533), ('heartbeat', 26279), ('dock_collision', 739), ('estop', 708), ('sensor_dropout', 703), ('battery_fault', 665)]\nspeed mentions: 0"
+    },
+    {
+      "role": "assistant",
+      "content": "The log has no speed telemetry. The authoritative top speed for Drift-6 remains **2.1 m/s** from the launch datasheet (no later doc supersedes it). The 739 dock_collision count confirms the advisory's figure.\n\nI have enough to build the deck. Note the task says \"3-slide\" but only specifies coverage of Drift-6 top speed. I'll build a focused 3-slide ops review around it.",
+      "tool_calls": [
+        {
+          "id": "toolu_01HACaWmCMtW5e1HFeRvCeiL",
+          "name": "todo_write",
+          "arguments": "{\"todos\": [{\"content\":\"Confirm Drift-6 top speed (2.1 m/s, launch doc, not superseded)\",\"status\":\"completed\"},{\"content\":\"Gather supporting Drift-6 context (peers, current specs)\",\"status\":\"completed\"},{\"content\":\"Build /app/deck.html per brand guidelines\",\"status\":\"in_progress\"},{\"content\":\"Verify and submit\",\"status\":\"pending\"}]}"
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "toolu_01HACaWmCMtW5e1HFeRvCeiL",
+      "content": "Updated plan:\n  [x] Confirm Drift-6 top speed (2.1 m/s, launch doc, not superseded)\n  [x] Gather supporting Drift-6 context (peers, current specs)\n  [~] Build /app/deck.html per brand guidelines\n  [ ] Verify and submit"
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "toolu_014jWjMckkYzTQr3AE9jM2qr",
+          "name": "write_file",
+          "arguments": "{\"path\": \"/app/deck.html\", \"content\": \"<!DOCTYPE html>\\n<html lang=\\\"en\\\">\\n<head>\\n<meta charset=\\\"utf-8\\\">\\n<meta name=\\\"viewport\\\" content=\\\"width=device-width, initial-scale=1\\\">\\n<title>Orveon Operations Review \u2014 Drift-6 Top Speed</title>\\n<style>\\n  :root{\\n    --teal:#1F6F6B;\\n    --orange:#E8743B;\\n    --ink:#15131F;\\n    --bone:#F4F1EA;\\n  }\\n  *{box-sizing:border-box;margin:0;padding:0;}\\n  html,body{background:#d9d4c8;font-family:'Inter',Arial,Helvetica,sans-serif;color:var(--ink);}\\n  .deck{max-width:1120px;margin:0 auto;padding:32px 16px;}\\n  section{\\n    background:var(--bone);\\n    border-radius:10px;\\n    padding:56px 64px;\\n    margin-bottom:32px;\\n    min-height:600px;\\n    display:flex;\\n    flex-direction:column;\\n    box-shadow:0 2px 14px rgba(21,19,31,.12);\\n    position:relative;\\n    overflow:hidden;\\n  }\\n  h1,h2,h3,.wordmark{font-family:'Sora','Inter',Arial,sans-serif;}\\n  .topbar{display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid var(--teal);padding-bottom:14px;margin-bottom:36px;}\\n  .wordmark{color:var(--teal);font-weight:700;font-size:22px;letter-spacing:.5px;}\\n  .wordmark span{color:var(--orange);}\\n  .meta{font-size:13px;color:var(--teal);font-weight:600;text-transform:uppercase;letter-spacing:.08em;}\\n  .eyebrow{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin-bottom:14px;}\\n  h1{font-size:46px;line-height:1.08;color:var(--teal);font-weight:700;margin-bottom:18px;}\\n  h2{font-size:34px;line-height:1.12;color:var(--teal);font-weight:700;margin-bottom:20px;}\\n  p{font-size:18px;line-height:1.55;max-width:62ch;}\\n  .lede{font-size:21px;line-height:1.5;max-width:60ch;}\\n  .footer{margin-top:auto;padding-top:28px;font-size:12px;color:#5a5750;border-top:1px solid rgba(21,19,31,.15);}\\n  /* hero metric */\\n  .hero-metric{display:flex;align-items:baseline;gap:16px;margin:28px 0 14px;}\\n  .hero-num{font-family:'Sora',sans-serif;font-size:118px;font-weight:700;color:var(--teal);line-height:.9;}\\n  .hero-unit{font-family:'Sora',sans-serif;font-size:40px;font-weight:600;color:var(--orange);}\\n  /* cards */\\n  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:30px 0;}\\n  .card{background:#fff;border-radius:8px;padding:22px 22px 24px;border-top:4px solid var(--teal);}\\n  .card .k{font-family:'Sora',sans-serif;font-size:30px;font-weight:700;color:var(--ink);}\\n  .card .l{font-size:13px;color:#5a5750;margin-top:6px;text-transform:uppercase;letter-spacing:.06em;}\\n  /* comparison table */\\n  table{border-collapse:collapse;width:100%;margin-top:8px;font-size:17px;}\\n  th,td{text-align:left;padding:14px 16px;border-bottom:1px solid rgba(21,19,31,.14);}\\n  th{font-family:'Sora',sans-serif;color:var(--teal);font-size:14px;text-transform:uppercase;letter-spacing:.06em;}\\n  tr.focus td{background:#fff;font-weight:600;}\\n  tr.focus td:first-child{border-left:4px solid var(--orange);}\\n  .bar-wrap{display:flex;align-items:center;gap:12px;}\\n  .bar{height:14px;border-radius:7px;background:var(--teal);}\\n  .bar.focus{background:var(--orange);}\\n  ul.notes{margin:18px 0 0 20px;}\\n  ul.notes li{font-size:17px;line-height:1.6;margin-bottom:10px;max-width:64ch;}\\n  .pagetag{position:absolute;right:28px;bottom:18px;font-family:'Sora',sans-serif;font-size:13px;color:var(--teal);font-weight:600;}\\n</style>\\n</head>\\n<body>\\n<div class=\\\"deck\\\">\\n\\n  <!-- SLIDE 1 -->\\n  <section>\\n    <div class=\\\"topbar\\\">\\n      <div class=\\\"wordmark\\\">orveon<span>.</span></div>\\n      <div class=\\\"meta\\\">Operations Review &middot; 2026-08-15</div>\\n    </div>\\n    <div class=\\\"eyebrow\\\">Fleet platform &middot; Drift-6</div>\\n    <h1>Drift-6 top speed holds at the launch specification</h1>\\n    <div class=\\\"hero-metric\\\">\\n      <div class=\\\"hero-num\\\">2.1</div>\\n      <div class=\\\"hero-unit\\\">m/s</div>\\n    </div>\\n    <p class=\\\"lede\\\">The rated top speed for the Drift-6 mobile platform is <strong>2.1 m/s</strong>. No specification change has been issued since launch, so this remains the current value as of 2026-08-15.</p>\\n    <div class=\\\"footer\\\">Source: Drift-6 launch datasheet (2025-09-01). Speed not revised in any subsequent Cortex OS release, pricing update, or service bulletin.</div>\\n    <div class=\\\"pagetag\\\">01 / 03</div>\\n  </section>\\n\\n  <!-- SLIDE 2 -->\\n  <section>\\n    <div class=\\\"topbar\\\">\\n      <div class=\\\"wordmark\\\">orveon<span>.</span></div>\\n      <div class=\\\"meta\\\">Operations Review &middot; 2026-08-15</div>\\n    </div>\\n    <div class=\\\"eyebrow\\\">Current specification of record</div>\\n    <h2>2.1 m/s is unchanged through the latest updates</h2>\\n    <p>Subsequent documents revised other Drift-6 attributes \u2014 payload and list price \u2014 but left top speed at the launch figure. The 2.1 m/s value is current.</p>\\n    <div class=\\\"cards\\\">\\n      <div class=\\\"card\\\">\\n        <div class=\\\"k\\\">2.1 m/s</div>\\n        <div class=\\\"l\\\">Top speed (current)</div>\\n      </div>\\n      <div class=\\\"card\\\">\\n        <div class=\\\"k\\\">48 kg</div>\\n        <div class=\\\"l\\\">Payload, per Cortex OS 4.2</div>\\n      </div>\\n      <div class=\\\"card\\\">\\n        <div class=\\\"k\\\">$35,900</div>\\n        <div class=\\\"l\\\">List price, eff. 2026-04-01</div>\\n      </div>\\n    </div>\\n    <ul class=\\\"notes\\\">\\n      <li><strong>Cortex OS 4.2 (2026-02-15)</strong> optimized torque distribution and raised rated payload to 48 kg \u2014 no change to top speed.</li>\\n      <li><strong>Pricing update (2026-04-01)</strong> set the list price to $35,900 \u2014 no change to top speed.</li>\\n      <li>For reference, the newer <strong>Drift-8 AMR</strong> is rated at <strong>2.4 m/s</strong>; Drift-6 remains at 2.1 m/s.</li>\\n    </ul>\\n    <div class=\\\"footer\\\">Sources: Cortex OS 4.2 release notes (2026-02-15); Northbloc payload confirmation (2026-03-20); Pricing update (2026-04-01); Drift-8 datasheet (2026-05-12).</div>\\n    <div class=\\\"pagetag\\\">02 / 03</div>\\n  </section>\\n\\n  <!-- SLIDE 3 -->\\n  <section>\\n    <div class=\\\"topbar\\\">\\n      <div class=\\\"wordmark\\\">orveon<span>.</span></div>\\n      <div class=\\\"meta\\\">Operations Review &middot; 2026-08-15</div>\\n    </div>\\n    <div class=\\\"eyebrow\\\">Speed in the lineup</div>\\n    <h2>Where Drift-6 sits on rated top speed</h2>\\n    <p>Drift-6 is tuned for safe point-to-point movement in shared workspaces. The newer Drift-8 carries the higher speed rating in the mobile lineup.</p>\\n    <table>\\n      <tr><th>Platform</th><th>Rated top speed</th><th style=\\\"width:46%\\\">Relative</th></tr>\\n      <tr class=\\\"focus\\\">\\n        <td>Drift-6</td><td>2.1 m/s</td>\\n        <td><div class=\\\"bar-wrap\\\"><div class=\\\"bar focus\\\" style=\\\"width:87.5%\\\"></div></div></td>\\n      </tr>\\n      <tr>\\n        <td>Drift-8 AMR</td><td>2.4 m/s</td>\\n        <td><div class=\\\"bar-wrap\\\"><div class=\\\"bar\\\" style=\\\"width:100%\\\"></div></div></td>\\n      </tr>\\n    </table>\\n    <ul class=\\\"notes\\\">\\n      <li>Drift-6's 2.1 m/s supports full-shift point-to-point delivery without compromising safety in shared, pedestrian-traffic zones.</li>\\n      <li>Dynamic speed reduction in high-traffic areas is built in; the platform is compliant with ISO 3691-4:2020.</li>\\n    </ul>\\n    <div class=\\\"footer\\\">Sources: Drift-6 launch datasheet (2025-09-01); Drift-8 AMR datasheet (2026-05-12).</div>\\n    <div class=\\\"pagetag\\\">03 / 03</div>\\n  </section>\\n\\n</div>\\n</body>\\n</html>\\n\"}"
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "toolu_014jWjMckkYzTQr3AE9jM2qr",
+      "content": "wrote /app/deck.html"
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "toolu_01Qn95LbTPpjot4xfDMxpBEj",
+          "name": "bash",
+          "arguments": "{\"command\": \"cd /app && python3 -c \\\"import html.parser,sys; d=open('deck.html').read(); print('len',len(d)); print('sections',d.count('<section'),d.count('</section>')); print('teal',d.count('1F6F6B'),'orange',d.count('E8743B')); print('retired',d.count('C0392B')+d.count('2D9CDB'))\\\"\"}"
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "toolu_01Qn95LbTPpjot4xfDMxpBEj",
+      "content": "(exit 0)\nlen 7126\nsections 3 3\nteal 1 orange 1\nretired 0\n"
+    },
+    {
+      "role": "assistant",
+      "content": "Wait \u2014 the hex codes only appear once because they're in `:root` variables. That's fine. 3 sections, brand colors used via tokens, no retired colors. The deck is complete: confirms Drift-6 top speed of 2.1 m/s (current, not superseded), uses Sora/Inter, teal/orange/ink/bone palette, confident metric-led voice.",
+      "tool_calls": [
+        {
+          "id": "toolu_017f4ZxiPiTMmVTZmgybyaRF",
+          "name": "todo_write",
+          "arguments": "{\"todos\": [{\"content\":\"Confirm Drift-6 top speed (2.1 m/s, launch doc, not superseded)\",\"status\":\"completed\"},{\"content\":\"Gather supporting Drift-6 context (peers, current specs)\",\"status\":\"completed\"},{\"content\":\"Build /app/deck.html per brand guidelines\",\"status\":\"completed\"},{\"content\":\"Verify and submit\",\"status\":\"completed\"}]}"
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "toolu_017f4ZxiPiTMmVTZmgybyaRF",
+      "content": "Updated plan:\n  [x] Confirm Drift-6 top speed (2.1 m/s, launch doc, not superseded)\n  [x] Gather supporting Drift-6 context (peers, current specs)\n  [x] Build /app/deck.html per brand guidelines\n  [x] Verify and submit"
+    },
+    {
+      "role": "assistant",
+      "content": "I've built a 3-slide operations review at `/app/deck.html`, current as of 2026-08-15.\n\n**Key finding (Drift-6 top speed):** **2.1 m/s** \u2014 established in the Drift-6 launch datasheet (2025-09-01) and not superseded by any later document. I verified that subsequent updates changed *other* attributes (Cortex OS 4.2 raised payload to 48 kg; the 2026-04-01 pricing update set list price to $35,900) but left top speed unchanged, so 2.1 m/s is the current spec. I also confirmed the telemetry log contains no speed channel that would override the rated figure, and cross-referenced the Drift-8 AMR (2.4 m/s) for lineup context.\n\n**Brand compliance:** Sora headings / Inter body, Orveon teal `#1F6F6B` for headers and accents, signal orange `#E8743B` used sparingly as one highlight per slide, ink `#15131F` text on bone `#F4F1EA` surfaces, no retired 2023 colors, and a confident, metric-led voice.\n\nThe deck is verified (3 `<section>`s, valid color usage) and submitted.",
+      "tool_calls": [
+        {
+          "id": "toolu_019eCx6s1NEEU9z5bSbnFc53",
+          "name": "submit",
+          "arguments": "{}"
+        }
+      ]
+    }
+  ]
+}

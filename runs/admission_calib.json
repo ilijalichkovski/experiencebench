@@ -4,11 +4,382 @@
     "closed122": 0.03,
     "open122": 1.0,
     "p9b": [
+      0.03,
+      0.03,
+      0.03,
       0.03
     ],
     "succ9b": 0,
     "novel": true,
     "learnable": true,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_083",
+    "closed122": 0.03,
+    "open122": 0.03,
+    "p9b": [
+      0.03,
+      0.03,
+      0.03,
+      0.03
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_071",
+    "closed122": 0.14,
+    "open122": 0.03,
+    "p9b": [
+      0.03,
+      0.03,
+      0.03,
+      0.03
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_093",
+    "closed122": 0.03,
+    "open122": 0.03,
+    "p9b": [
+      0.03,
+      0.03,
+      0.03,
+      0.03
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_090",
+    "closed122": 0.03,
+    "open122": 0.03,
+    "p9b": [
+      0.03,
+      0.03,
+      0.03,
+      0.03
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_051",
+    "closed122": 0.03,
+    "open122": 0.688,
+    "p9b": [
+      0.03,
+      0.03,
+      0.03,
+      0.03
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_052",
+    "closed122": 0.03,
+    "open122": 0.49,
+    "p9b": [
+      0.03,
+      0.03,
+      0.03,
+      0.03
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_116",
+    "closed122": 0.03,
+    "open122": 0.03,
+    "p9b": [
+      0.03,
+      0.03,
+      0.03,
+      0.03
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_023",
+    "closed122": 0.32,
+    "open122": 1.0,
+    "p9b": [
+      0.03,
+      1.0,
+      0.03,
+      0.03
+    ],
+    "succ9b": 1,
+    "novel": false,
+    "learnable": true,
+    "trainable": true,
+    "admit": false
+  },
+  {
+    "task": "task_035",
+    "closed122": 0.03,
+    "open122": 0.03,
+    "p9b": [
+      0.03,
+      0.03,
+      0.03,
+      0.03
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_079",
+    "closed122": 0.03,
+    "open122": 0.928,
+    "p9b": [
+      0.03,
+      0.03,
+      0.03,
+      0.03
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": true,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_028",
+    "closed122": 0.14,
+    "open122": 0.952,
+    "p9b": [
+      0.03,
+      0.03,
+      0.03,
+      0.03
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": true,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_059",
+    "closed122": 0.03,
+    "open122": 0.03,
+    "p9b": [
+      0.03,
+      0.03,
+      0.03,
+      0.03
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_084",
+    "closed122": 0.03,
+    "open122": 0.03,
+    "p9b": [
+      0.03,
+      0.03,
+      0.03,
+      0.03
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_015",
+    "closed122": 0.03,
+    "open122": 0.03,
+    "p9b": [
+      0.03,
+      0.03,
+      0.03,
+      0.03
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_086",
+    "closed122": 0.03,
+    "open122": 0.976,
+    "p9b": [
+      0.03,
+      0.03,
+      0.03,
+      0.03
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": true,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_045",
+    "closed122": 0.03,
+    "open122": 0.03,
+    "p9b": [
+      0.03,
+      0.03,
+      0.03,
+      0.03
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_098",
+    "closed122": 0.03,
+    "open122": 0.03,
+    "p9b": [
+      0.03,
+      0.03,
+      0.03,
+      0.03
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_101",
+    "closed122": 0.03,
+    "open122": 0.03,
+    "p9b": [
+      0.03,
+      0.03,
+      0.03,
+      0.03
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_109",
+    "closed122": 0.03,
+    "open122": 0.03,
+    "p9b": [
+      0.03,
+      0.03,
+      0.03,
+      0.03
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_092",
+    "closed122": 0.03,
+    "open122": 0.955,
+    "p9b": [
+      0.03,
+      0.03,
+      0.03,
+      0.03
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": true,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_057",
+    "closed122": 0.03,
+    "open122": 1.0,
+    "p9b": [
+      0.03,
+      0.03,
+      0.03,
+      0.03
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": true,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_078",
+    "closed122": 0.03,
+    "open122": 1.0,
+    "p9b": [
+      0.03,
+      0.03,
+      0.03,
+      0.03
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": true,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_009",
+    "closed122": 0.03,
+    "open122": 0.03,
+    "p9b": [
+      0.03,
+      0.03,
+      0.03,
+      0.03
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
     "trainable": false,
     "admit": false
   }

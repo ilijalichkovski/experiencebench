@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Run Trajectory Viewer</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --panel: #151b23;
+      --panel-2: #0f1620;
+      --border: #30363d;
+      --muted: #8b949e;
+      --text: #e6edf3;
+      --user: #1f6feb;
+      --assistant: #8957e5;
+      --tool: #2ea043;
+      --warn: #d29922;
+      --bad: #f85149;
+      --shadow: 0 16px 48px rgba(0, 0, 0, 0.28);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 20% 0%, rgba(31, 111, 235, 0.16), transparent 32rem),
+        radial-gradient(circle at 85% 12%, rgba(137, 87, 229, 0.15), transparent 34rem),
+        var(--bg);
+      color: var(--text);
+      font: 14px/1.5 ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    button,
+    input,
+    select {
+      font: inherit;
+    }
+
+    .app {
+      display: grid;
+      grid-template-columns: 360px minmax(0, 1fr);
+      min-height: 100vh;
+    }
+
+    aside {
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow: auto;
+      padding: 22px;
+      border-right: 1px solid var(--border);
+      background: rgba(13, 17, 23, 0.82);
+      backdrop-filter: blur(16px);
+    }
+
+    main {
+      min-width: 0;
+      padding: 24px 28px 80px;
+    }
+
+    h1,
+    h2,
+    h3 {
+      margin: 0;
+      line-height: 1.2;
+    }
+
+    h1 {
+      font-size: 22px;
+      letter-spacing: -0.02em;
+    }
+
+    h2 {
+      font-size: 18px;
+      margin: 26px 0 12px;
+    }
+
+    h3 {
+      font-size: 14px;
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    .controls {
+      display: grid;
+      gap: 12px;
+      margin: 18px 0 22px;
+    }
+
+    .control {
+      display: grid;
+      gap: 7px;
+    }
+
+    label {
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    select,
+    input[type="search"],
+    input[type="file"],
+    button {
+      width: 100%;
+      color: var(--text);
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+
+    button {
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    button:hover,
+    select:hover,
+    input:hover {
+      border-color: #6e7681;
+    }
+
+    .hint {
+      border: 1px solid rgba(210, 153, 34, 0.35);
+      background: rgba(210, 153, 34, 0.08);
+      color: #e3b341;
+      border-radius: 12px;
+      padding: 12px;
+      font-size: 13px;
+    }
+
+    .card {
+      background: rgba(21, 27, 35, 0.94);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .summary {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .metric {
+      padding: 16px;
+    }
+
+    .metric .value {
+      display: block;
+      margin-top: 6px;
+      font-size: 23px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+
+    .metric small {
+      color: var(--muted);
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 16px 0 20px;
+    }
+
+    .tab {
+      width: auto;
+      padding: 8px 12px;
+      border-radius: 999px;
+      color: var(--muted);
+    }
+
+    .tab.active {
+      color: var(--text);
+      border-color: #58a6ff;
+      background: rgba(31, 111, 235, 0.15);
+    }
+
+    .pane {
+      display: none;
+    }
+
+    .pane.active {
+      display: block;
+    }
+
+    .top-card {
+      display: grid;
+      gap: 14px;
+      padding: 18px;
+      margin-bottom: 16px;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 9px;
+      background: var(--panel-2);
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 14px;
+    }
+
+    .message {
+      overflow: hidden;
+    }
+
+    .message.hidden {
+      display: none;
+    }
+
+    .message-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(15, 22, 32, 0.78);
+    }
+
+    .role {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: 12px;
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 999px;
+      background: var(--muted);
+    }
+
+    .role-user .dot {
+      background: var(--user);
+    }
+
+    .role-assistant .dot {
+      background: var(--assistant);
+    }
+
+    .role-tool .dot {
+      background: var(--tool);
+    }
+
+    .message-body {
+      padding: 14px;
+    }
+
+    .content {
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+
+    .empty {
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    .tool-grid {
+      display: grid;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    details.tool-call,
+    details.raw-block {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--panel-2);
+      overflow: hidden;
+    }
+
+    details > summary {
+      cursor: pointer;
+      padding: 10px 12px;
+      color: var(--text);
+      font-weight: 800;
+    }
+
+    pre {
+      margin: 0;
+      padding: 12px;
+      overflow: auto;
+      color: #c9d1d9;
+      background: #090d12;
+      border-top: 1px solid var(--border);
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      font: 12px/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    .tool-response {
+      border-left: 3px solid var(--tool);
+    }
+
+    .image-card {
+      display: grid;
+      gap: 8px;
+      margin-top: 10px;
+      padding: 10px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--panel-2);
+    }
+
+    .image-card img {
+      max-width: min(720px, 100%);
+      max-height: 560px;
+      object-fit: contain;
+      background: #fff;
+      border-radius: 8px;
+    }
+
+    .kv {
+      display: grid;
+      grid-template-columns: 160px minmax(0, 1fr);
+      gap: 8px 12px;
+      align-items: start;
+    }
+
+    .kv dt {
+      color: var(--muted);
+      font-weight: 800;
+    }
+
+    .kv dd {
+      margin: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .score-good {
+      color: #3fb950;
+    }
+
+    .score-mid {
+      color: #d29922;
+    }
+
+    .score-bad {
+      color: #f85149;
+    }
+
+    iframe {
+      width: 100%;
+      min-height: 780px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: #fff;
+    }
+
+    .deck-actions {
+      display: flex;
+      gap: 10px;
+      margin: 0 0 12px;
+    }
+
+    .deck-actions button {
+      width: auto;
+    }
+
+    .error {
+      color: #ffb4ad;
+      border: 1px solid rgba(248, 81, 73, 0.38);
+      background: rgba(248, 81, 73, 0.1);
+      border-radius: 12px;
+      padding: 12px;
+      margin-top: 12px;
+    }
+
+    @media (max-width: 1000px) {
+      .app {
+        grid-template-columns: 1fr;
+      }
+
+      aside {
+        position: static;
+        height: auto;
+      }
+
+      .summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <aside>
+      <h1>Run Viewer</h1>
+      <p class="muted">Inspect eval JSONs as a clean trajectory: prompt, assistant messages, tool calls, tool responses, images, and final artifacts.</p>
+
+      <div class="controls">
+        <div class="control">
+          <label for="run-select">Run JSON</label>
+          <select id="run-select"></select>
+        </div>
+        <button id="load-selected" type="button">Load selected run</button>
+        <div class="control">
+          <label for="file-input">Or open a local JSON</label>
+          <input id="file-input" type="file" accept=".json,application/json">
+        </div>
+        <div class="control">
+          <label for="search">Filter trajectory</label>
+          <input id="search" type="search" placeholder="role, tool name, text, id...">
+        </div>
+      </div>
+
+      <div class="hint">
+        If browser loading is blocked from <code>file://</code>, use the file picker above, or run:
+        <pre>cd runs/diagnose
+python3 -m http.server 8765</pre>
+        then open <code>http://localhost:8765/run_viewer.html</code>.
+      </div>
+
+      <h2>Contents</h2>
+      <div class="chips" id="contents"></div>
+      <div id="side-error"></div>
+    </aside>
+
+    <main>
+      <section class="summary" id="summary"></section>
+
+      <section class="card top-card" id="overview"></section>
+
+      <nav class="tabs" id="tabs">
+        <button class="tab active" type="button" data-tab="trajectory">Trajectory</button>
+        <button class="tab" type="button" data-tab="deck">Deck Preview</button>
+        <button class="tab" type="button" data-tab="scores">Scores & Metadata</button>
+        <button class="tab" type="button" data-tab="raw">Raw JSON</button>
+      </nav>
+
+      <section class="pane active" id="pane-trajectory">
+        <div class="timeline" id="timeline"></div>
+      </section>
+
+      <section class="pane" id="pane-deck">
+        <div class="deck-actions">
+          <button id="open-deck" type="button">Open deck in new tab</button>
+          <button id="download-deck" type="button">Download deck HTML</button>
+        </div>
+        <iframe id="deck-frame" title="Deck preview"></iframe>
+      </section>
+
+      <section class="pane" id="pane-scores">
+        <div class="card top-card" id="scores"></div>
+      </section>
+
+      <section class="pane" id="pane-raw">
+        <details class="raw-block" open>
+          <summary>Full JSON</summary>
+          <pre id="raw-json"></pre>
+        </details>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const KNOWN_RUNS = [
+      "task_052__anthropic_claude-opus-4.8.json",
+      "task_052__Qwen_Qwen3.5-122B-A10B.json",
+      "task_057__anthropic_claude-opus-4.8.json",
+      "task_057__Qwen_Qwen3.5-122B-A10B.json",
+      "task_083__anthropic_claude-opus-4.8.json",
+      "task_083__Qwen_Qwen3.5-122B-A10B.json",
+      "task_093__anthropic_claude-opus-4.8.json",
+      "task_093__Qwen_Qwen3.5-122B-A10B.json"
+    ];
+
+    const state = {
+      data: null,
+      filename: KNOWN_RUNS[0],
+      deckUrl: null
+    };
+
+    const els = {
+      select: document.getElementById("run-select"),
+      load: document.getElementById("load-selected"),
+      file: document.getElementById("file-input"),
+      search: document.getElementById("search"),
+      summary: document.getElementById("summary"),
+      overview: document.getElementById("overview"),
+      contents: document.getElementById("contents"),
+      timeline: document.getElementById("timeline"),
+      scores: document.getElementById("scores"),
+      raw: document.getElementById("raw-json"),
+      sideError: document.getElementById("side-error"),
+      deckFrame: document.getElementById("deck-frame"),
+      openDeck: document.getElementById("open-deck"),
+      downloadDeck: document.getElementById("download-deck")
+    };
+
+    function escapeHtml(value) {
+      return String(value ?? "")
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;")
+        .replaceAll("'", "&#39;");
+    }
+
+    function pretty(value) {
+      if (typeof value === "string") {
+        try {
+          return JSON.stringify(JSON.parse(value), null, 2);
+        } catch {
+          return value;
+        }
+      }
+      return JSON.stringify(value, null, 2);
+    }
+
+    function short(value, limit = 80) {
+      const text = String(value ?? "");
+      return text.length > limit ? text.slice(0, limit - 1) + "..." : text;
+    }
+
+    function formatScore(value) {
+      if (value === undefined || value === null || Number.isNaN(Number(value))) {
+        return "n/a";
+      }
+      return Number(value).toFixed(3).replace(/\.?0+$/, "");
+    }
+
+    function scoreClass(value) {
+      const num = Number(value);
+      if (Number.isNaN(num)) return "";
+      if (num >= 0.75) return "score-good";
+      if (num >= 0.4) return "score-mid";
+      return "score-bad";
+    }
+
+    function contentToParts(content) {
+      if (Array.isArray(content)) {
+        return content.map((part) => {
+          if (part?.type === "text") {
+            return { type: "text", text: part.text ?? "" };
+          }
+          if (part?.type === "image_url") {
+            return { type: "image", url: part.image_url?.url ?? "", alt: "image_url payload" };
+          }
+          return { type: "text", text: pretty(part) };
+        });
+      }
+      return [{ type: "text", text: content ?? "" }];
+    }
+
+    function renderContent(content) {
+      const parts = contentToParts(content);
+      if (!parts.length || parts.every((part) => part.type === "text" && !String(part.text).trim())) {
+        return '<div class="empty">(empty content)</div>';
+      }
+
+      return parts.map((part) => {
+        if (part.type === "image") {
+          const isData = part.url.startsWith("data:");
+          const label = isData ? "embedded image" : part.url;
+          return `
+            <div class="image-card">
+              <strong>${escapeHtml(label)}</strong>
+              ${part.url ? `<img src="${escapeHtml(part.url)}" alt="${escapeHtml(part.alt)}">` : '<span class="empty">(missing image url)</span>'}
+            </div>
+          `;
+        }
+        return `<div class="content">${escapeHtml(part.text)}</div>`;
+      }).join("");
+    }
+
+    function renderToolCall(call, index) {
+      const name = call?.name || call?.function?.name || "tool";
+      const args = call?.arguments ?? call?.function?.arguments ?? {};
+      const id = call?.id || call?.tool_call_id || "";
+      return `
+        <details class="tool-call" open>
+          <summary>Tool call ${index + 1}: ${escapeHtml(name)} ${id ? `<span class="muted">(${escapeHtml(id)})</span>` : ""}</summary>
+          <pre>${escapeHtml(pretty(args))}</pre>
+        </details>
+      `;
+    }
+
+    function messageSearchText(msg, index) {
+      const calls = (msg.tool_calls || []).map((call) => `${call.name || ""} ${call.id || ""} ${pretty(call.arguments || "")}`).join("\n");
+      return [
+        index,
+        msg.role,
+        msg.tool_call_id,
+        typeof msg.content === "string" ? msg.content : pretty(msg.content),
+        calls
+      ].join("\n").toLowerCase();
+    }
+
+    function renderTimeline() {
+      const query = els.search.value.trim().toLowerCase();
+      const transcript = Array.isArray(state.data?.transcript) ? state.data.transcript : [];
+
+      els.timeline.innerHTML = transcript.map((msg, index) => {
+        const role = msg.role || "unknown";
+        const searchable = messageSearchText(msg, index);
+        const hidden = query && !searchable.includes(query);
+        const calls = Array.isArray(msg.tool_calls) ? msg.tool_calls : [];
+        const callHtml = calls.length
+          ? `<div class="tool-grid">${calls.map(renderToolCall).join("")}</div>`
+          : "";
+        const responseClass = role === "tool" ? " tool-response" : "";
+        const toolId = msg.tool_call_id ? `<span class="chip">tool_call_id ${escapeHtml(msg.tool_call_id)}</span>` : "";
+        return `
+          <article class="card message ${hidden ? "hidden" : ""}" data-index="${index}">
+            <div class="message-header">
+              <div class="role role-${escapeHtml(role)}"><span class="dot"></span>${escapeHtml(role)} <span class="muted">#${index + 1}</span></div>
+              <div class="chips">${toolId}${calls.length ? `<span class="chip">${calls.length} tool call${calls.length === 1 ? "" : "s"}</span>` : ""}</div>
+            </div>
+            <div class="message-body${responseClass}">
+              ${renderContent(msg.content)}
+              ${callHtml}
+            </div>
+          </article>
+        `;
+      }).join("") || '<div class="card top-card empty">No transcript found.</div>';
+    }
+
+    function renderSummary() {
+      const data = state.data || {};
+      const breakdown = data.breakdown || {};
+      const judge = data.judge || {};
+      const items = [
+        ["Reward", data.reward, formatScore(data.reward), scoreClass(data.reward)],
+        ["Det score", breakdown.det_score, formatScore(breakdown.det_score), scoreClass(breakdown.det_score)],
+        ["Judge overall", judge.overall, formatScore(judge.overall), scoreClass(judge.overall)],
+        ["Messages", data.n_msgs ?? (data.transcript || []).length, data.n_msgs ?? (data.transcript || []).length, ""]
+      ];
+
+      els.summary.innerHTML = items.map(([label, raw, value, cls]) => `
+        <div class="card metric">
+          <small>${escapeHtml(label)}</small>
+          <span class="value ${cls}">${escapeHtml(value)}</span>
+        </div>
+      `).join("");
+    }
+
+    function renderOverview() {
+      const data = state.data || {};
+      const transcript = data.transcript || [];
+      const firstUser = transcript.find((msg) => msg.role === "user");
+      const firstUserHasText = firstUser && contentToParts(firstUser.content).some((part) => part.type === "text" && String(part.text).trim());
+      const toolCounts = data.tools_used || countTools(transcript);
+      const requiredValues = data.required_values || [];
+      const insights = data.required_insights || [];
+
+      els.overview.innerHTML = `
+        <div>
+          <h2 style="margin:0 0 6px;">${escapeHtml(data.task || state.filename || "Run")}</h2>
+          <div class="muted">${escapeHtml(data.model || "unknown model")} · ${escapeHtml(state.filename || "")}</div>
+        </div>
+        <dl class="kv">
+          <dt>Request captured</dt>
+          <dd>
+            ${firstUserHasText
+              ? renderContent(firstUser.content)
+              : '<span class="empty">No initial text request field is present in this JSON; use required values/insights below as the task signal.</span>'}
+            ${firstUser && !firstUserHasText ? '<div class="muted" style="margin-top:8px;">A later user-role payload exists in the trajectory, usually from image display.</div>' : ""}
+          </dd>
+          <dt>Required values</dt>
+          <dd>${requiredValues.length ? requiredValues.map((v) => `<span class="chip">${escapeHtml(v)}</span>`).join(" ") : '<span class="empty">none</span>'}</dd>
+          <dt>Required insights</dt>
+          <dd>${insights.length ? insights.map((v) => `<div>${escapeHtml(v)}</div>`).join("") : '<span class="empty">none</span>'}</dd>
+          <dt>Tools used</dt>
+          <dd>${Object.keys(toolCounts).length ? Object.entries(toolCounts).map(([name, count]) => `<span class="chip">${escapeHtml(name)} ${escapeHtml(count)}</span>`).join(" ") : '<span class="empty">none</span>'}</dd>
+        </dl>
+      `;
+    }
+
+    function countTools(transcript) {
+      const counts = {};
+      transcript.forEach((msg) => {
+        (msg.tool_calls || []).forEach((call) => {
+          const name = call.name || call.function?.name || "tool";
+          counts[name] = (counts[name] || 0) + 1;
+        });
+      });
+      return counts;
+    }
+
+    function renderContents() {
+      const data = state.data || {};
+      const transcript = data.transcript || [];
+      const counts = transcript.reduce((acc, msg) => {
+        acc[msg.role || "unknown"] = (acc[msg.role || "unknown"] || 0) + 1;
+        return acc;
+      }, {});
+      const toolCalls = transcript.reduce((acc, msg) => acc + (msg.tool_calls?.length || 0), 0);
+      const images = transcript.reduce((acc, msg) => {
+        const parts = Array.isArray(msg.content) ? msg.content : [];
+        return acc + parts.filter((part) => part?.type === "image_url").length;
+      }, 0);
+      const items = [
+        ["messages", transcript.length],
+        ["tool calls", toolCalls],
+        ["images", images],
+        ...Object.entries(counts)
+      ];
+      els.contents.innerHTML = items.map(([label, count]) => `<span class="chip">${escapeHtml(label)} ${escapeHtml(count)}</span>`).join("");
+    }
+
+    function renderScores() {
+      const data = state.data || {};
+      const fields = [
+        ["Task", data.task],
+        ["Model", data.model],
+        ["Reward", data.reward],
+        ["n_msgs", data.n_msgs],
+        ["Breakdown", data.breakdown],
+        ["Judge", data.judge],
+        ["Tools used", data.tools_used],
+        ["Forbidden values", data.forbidden_values],
+        ["Required values", data.required_values],
+        ["Required insights", data.required_insights]
+      ];
+      els.scores.innerHTML = `
+        <dl class="kv">
+          ${fields.map(([key, value]) => `
+            <dt>${escapeHtml(key)}</dt>
+            <dd>${typeof value === "object" ? `<pre>${escapeHtml(pretty(value))}</pre>` : escapeHtml(value ?? "n/a")}</dd>
+          `).join("")}
+        </dl>
+      `;
+    }
+
+    function renderDeck() {
+      if (state.deckUrl) URL.revokeObjectURL(state.deckUrl);
+      const html = state.data?.deck_html || "";
+      if (!html) {
+        els.deckFrame.removeAttribute("src");
+        els.deckFrame.srcdoc = "<p style='font-family:sans-serif;padding:20px'>No deck_html field found.</p>";
+        return;
+      }
+      const blob = new Blob([html], { type: "text/html" });
+      state.deckUrl = URL.createObjectURL(blob);
+      els.deckFrame.src = state.deckUrl;
+    }
+
+    function renderRaw() {
+      els.raw.textContent = JSON.stringify(state.data, null, 2);
+    }
+
+    function renderAll() {
+      renderSummary();
+      renderOverview();
+      renderContents();
+      renderTimeline();
+      renderScores();
+      renderDeck();
+      renderRaw();
+    }
+
+    function showError(message) {
+      els.sideError.innerHTML = message ? `<div class="error">${escapeHtml(message)}</div>` : "";
+    }
+
+    async function loadRun(filename) {
+      showError("");
+      state.filename = filename;
+      try {
+        const response = await fetch(filename, { cache: "no-store" });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        state.data = await response.json();
+        renderAll();
+      } catch (error) {
+        showError(`Could not fetch ${filename}. Use the local file picker or serve this folder over localhost. ${error.message}`);
+      }
+    }
+
+    function loadFromFile(file) {
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          state.filename = file.name;
+          state.data = JSON.parse(String(reader.result));
+          showError("");
+          renderAll();
+        } catch (error) {
+          showError(`Could not parse ${file.name}: ${error.message}`);
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    function init() {
+      els.select.innerHTML = KNOWN_RUNS.map((name) => `<option value="${escapeHtml(name)}">${escapeHtml(name)}</option>`).join("");
+      els.select.value = state.filename;
+      els.load.addEventListener("click", () => loadRun(els.select.value));
+      els.file.addEventListener("change", () => loadFromFile(els.file.files[0]));
+      els.search.addEventListener("input", renderTimeline);
+      els.openDeck.addEventListener("click", () => {
+        if (state.deckUrl) window.open(state.deckUrl, "_blank", "noopener");
+      });
+      els.downloadDeck.addEventListener("click", () => {
+        if (!state.data?.deck_html) return;
+        const a = document.createElement("a");
+        const blob = new Blob([state.data.deck_html], { type: "text/html" });
+        a.href = URL.createObjectURL(blob);
+        a.download = `${state.data.task || "deck"}__${(state.data.model || "model").replaceAll("/", "_")}.html`;
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      });
+
+      document.querySelectorAll(".tab").forEach((tab) => {
+        tab.addEventListener("click", () => {
+          document.querySelectorAll(".tab").forEach((item) => item.classList.remove("active"));
+          document.querySelectorAll(".pane").forEach((pane) => pane.classList.remove("active"));
+          tab.classList.add("active");
+          document.getElementById(`pane-${tab.dataset.tab}`).classList.add("active");
+        });
+      });
+
+      loadRun(state.filename);
+    }
+
+    init();
+  </script>
+</body>
+</html>

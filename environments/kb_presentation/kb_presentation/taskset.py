@@ -13,7 +13,6 @@ import verifiers as vf
 from . import reward as R
 
 TASKS_DIR = Path(__file__).resolve().parent / "data" / "tasks"
-W_DET, W_JUDGE, GATE_FAIL_CREDIT = 0.4, 0.6, 0.15
 
 
 class KbDeckTasksetConfig(vf.TasksetConfig):
@@ -40,16 +39,9 @@ def _load_rows(tasks_dir: Path, split: str) -> list[dict]:
 @vf.reward(weight=1.0)
 async def deck_reward(task, state) -> float:
     deck = state.get("deck_html") or ""
-    info = dict(task["info"])
-    det = R.deterministic(deck, info)
-    if det["gate"]:
-        j = await R.judge(deck, info, info.get("instruction", ""), R.get_judge_client())
-        total = W_DET * det["det_score"] + W_JUDGE * float(j.get("overall", 0.0))
-    else:
-        j = {"overall": 0.0, "skipped": "gate_failed"}
-        total = GATE_FAIL_CREDIT * det["det_score"]
-    state["kb_breakdown"] = {**det, "judge": j, "total": round(total, 4)}
-    return float(max(0.0, min(1.0, total)))
+    total, bd = await R.compose(deck, dict(task["info"]), R.get_judge_client())
+    state["kb_breakdown"] = bd
+    return total
 
 
 def _bd(state) -> dict:
