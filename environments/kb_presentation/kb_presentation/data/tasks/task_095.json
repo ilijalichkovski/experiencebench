@@ -1,0 +1,48 @@
+{
+  "task_name": "task_095",
+  "instruction": "Build a 5-slide HTML operations review for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how many escalations occurred in Q2 2026; (2) which drone had the most mission aborts, and what action it needs. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "info": {
+    "as_of": "2026-08-15",
+    "requires_kis": [
+      "ki_gist_035_aggregate_support_crm_log",
+      "ki_gist_019_ranking_drones_sable_chart"
+    ],
+    "required_values": [
+      223,
+      "escalations",
+      "Q2 2026",
+      "SX2-000",
+      177,
+      "mission aborts"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "how many escalations occurred in Q2 2026",
+      "which drone had the most mission aborts, and what action it needs"
+    ],
+    "required_insights": [
+      "There were 223 escalations in Q2 2026.",
+      "SX2-000 had the most mission aborts in Q3 (177) and requires a remediation plan."
+    ],
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg",
+      "drift6_hero.png",
+      "sable_x2_hero.png"
+    ],
+    "min_chars": 800
+  },
+  "split": "train"
+}

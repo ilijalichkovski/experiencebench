@@ -1,0 +1,1 @@
+- Cortex OS latest version = 4.3

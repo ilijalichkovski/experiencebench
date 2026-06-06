@@ -118,6 +118,7 @@ async def judge(deck_html: str, info: dict, instruction: str, client) -> dict:
     payload = {
         "task": instruction,
         "required_facts_must_appear": info.get("required_values", []),
+        "required_insights_must_be_conveyed": info.get("required_insights", []),
         "forbidden_values_must_not_appear": info.get("forbidden_values", []),
         "required_topics": info.get("required_topics", []),
         "brand": {"primary_hex": brand.get("primary_hex"), "heading_font": brand.get("heading_font"),

@@ -1,0 +1,43 @@
+{
+  "task_name": "task_119",
+  "instruction": "Build a 4-slide HTML all-hands summary for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-4 list price; (2) Sable-X2 range. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "info": {
+    "as_of": "2026-08-15",
+    "requires_kis": [
+      "ki_drift4_price",
+      "ki_sable_range"
+    ],
+    "required_values": [
+      27500,
+      7.5
+    ],
+    "forbidden_values": [
+      29900
+    ],
+    "required_topics": [
+      "Drift-4 list price",
+      "Sable-X2 range"
+    ],
+    "required_insights": [],
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg",
+      "drift6_hero.png",
+      "sable_x2_hero.png"
+    ],
+    "min_chars": 800
+  },
+  "split": "eval"
+}

@@ -205,6 +205,24 @@ Supersedes parts of 7b (D13/D14). After inspecting the cloned verifiers repo
 - **Validation:** `prime env install` + `prime eval run` with a Qwen3.5-9B endpoint alias in
   `configs/endpoints.toml`.
 
+## 7d. Addendum (2026-06-07) — gists, themes, admission
+
+- **D21 — Gist-first verifiable generation.** Procedural KIs are generated gist-first: a template
+  builds a modality-agnostic `GistDataset` whose params ARE the answer; data is constructed to
+  embody the gist (verifiable by construction). 7 templates (aggregate, ranking, period_delta,
+  trend, correlation, anomaly, threshold) × 11 themes × 3 modalities (log/table/chart), shape ⊥
+  modality (`kb_world/gists.py`, `gist_render.py`). Charts verified by construction (no oracle
+  CSV); logs/tables re-parsed. Each gist KI = judge-checked `statement` + deterministic
+  `required_values`.
+- **D22 — KI composition ~50/50.** ~half the knowledge items are **narrative** (dense prose to
+  read/understand) and ~half are **gist** (logs/tables/charts with latent insight needing
+  aggregation/reasoning, not mere reading).
+- **D23 — Solver vs frontier.** RL target = `Qwen/Qwen3.5-9B`; admission frontier =
+  `Qwen/Qwen3.5-122B-A10B` ($0.3/$0.9).
+- **D24 — Admission (3 checks, single-task isolation).** Per task, each rollout sees only that
+  task + a fresh sandbox/KB. Admit iff: (1) **novel** — 122B closed-book low; (2) **learnable** —
+  122B open-book high; (3) **trainable** — 9B pass@k > pass@1.
+
 ## 7. Open questions for later checkpoints
 
 - Final reward weights `w_det / w_judge` and the structural-gate cap policy (CP3).

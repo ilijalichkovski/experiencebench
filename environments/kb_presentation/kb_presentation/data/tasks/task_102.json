@@ -1,0 +1,41 @@
+{
+  "task_name": "task_102",
+  "instruction": "Build a 3-slide HTML investor update for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon Gold SLA uptime commitment; (2) Sable-X3 drone list price. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "info": {
+    "as_of": "2026-08-15",
+    "requires_kis": [
+      "ki_ngen_sla_gold",
+      "ki_ngen_sable_x3_price"
+    ],
+    "required_values": [
+      99.5,
+      15400
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Orveon Gold SLA uptime commitment",
+      "Sable-X3 drone list price"
+    ],
+    "required_insights": [],
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg",
+      "drift6_hero.png",
+      "sable_x2_hero.png"
+    ],
+    "min_chars": 800
+  },
+  "split": "train"
+}

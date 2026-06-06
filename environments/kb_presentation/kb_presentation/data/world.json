@@ -729,6 +729,1222 @@
       "doc_ids": [
         "doc_revenue_share_chart"
       ]
+    },
+    "ki_gist_000_ranking_sales_finance_table": {
+      "label": "Cascadia had the most cancellations in Q1 (142) and requires a remediation plan.",
+      "kind": "gist",
+      "modality": "table",
+      "template": "ranking",
+      "theme": "sales_finance",
+      "doc_ids": [
+        "doc_gist_000_ranking_sales_finance_table"
+      ],
+      "statement": "Cascadia had the most cancellations in Q1 (142) and requires a remediation plan.",
+      "topic": "which region had the most cancellations, and what action it needs",
+      "required_values": [
+        "Cascadia",
+        142,
+        "cancellations"
+      ],
+      "assertions": [
+        {
+          "kind": "argmax",
+          "winner": "Cascadia",
+          "value": 142,
+          "measure": "cancellations"
+        }
+      ]
+    },
+    "ki_gist_001_correlation_support_crm_chart": {
+      "label": "Higher ticket volume is associated with higher churn % across the fleet (a positive correlation).",
+      "kind": "gist",
+      "modality": "chart",
+      "template": "correlation",
+      "theme": "support_crm",
+      "doc_ids": [
+        "doc_gist_001_correlation_support_crm_chart"
+      ],
+      "statement": "Higher ticket volume is associated with higher churn % across the fleet (a positive correlation).",
+      "topic": "the relationship between ticket volume and churn %",
+      "required_values": [
+        "positive",
+        "ticket volume",
+        "churn %"
+      ],
+      "assertions": [
+        {
+          "kind": "correlation",
+          "sign": "positive",
+          "x": "ticket volume",
+          "y": "churn %"
+        }
+      ]
+    },
+    "ki_gist_002_anomaly_support_crm_chart": {
+      "label": "battery is an outlier with 105 tickets, about 7x the fleet median (15).",
+      "kind": "gist",
+      "modality": "chart",
+      "template": "anomaly",
+      "theme": "support_crm",
+      "doc_ids": [
+        "doc_gist_002_anomaly_support_crm_chart"
+      ],
+      "statement": "battery is an outlier with 105 tickets, about 7x the fleet median (15).",
+      "topic": "which category is the outlier in tickets (and by how much vs the median)",
+      "required_values": [
+        "battery",
+        105,
+        15,
+        7
+      ],
+      "assertions": [
+        {
+          "kind": "outlier",
+          "entity": "battery",
+          "value": 105,
+          "median": 15,
+          "factor": 7
+        }
+      ]
+    },
+    "ki_gist_003_ranking_security_chart": {
+      "label": "operator had the most policy violations in Q2 (135) and requires a remediation plan.",
+      "kind": "gist",
+      "modality": "chart",
+      "template": "ranking",
+      "theme": "security",
+      "doc_ids": [
+        "doc_gist_003_ranking_security_chart"
+      ],
+      "statement": "operator had the most policy violations in Q2 (135) and requires a remediation plan.",
+      "topic": "which account_type had the most policy violations, and what action it needs",
+      "required_values": [
+        "operator",
+        135,
+        "policy violations"
+      ],
+      "assertions": [
+        {
+          "kind": "argmax",
+          "winner": "operator",
+          "value": 135,
+          "measure": "policy violations"
+        }
+      ]
+    },
+    "ki_gist_004_period_delta_support_crm_table": {
+      "label": "There were 12% fewer reopened tickets in 2025 than 2024 (368 -> 324).",
+      "kind": "gist",
+      "modality": "table",
+      "template": "period_delta",
+      "theme": "support_crm",
+      "doc_ids": [
+        "doc_gist_004_period_delta_support_crm_table"
+      ],
+      "statement": "There were 12% fewer reopened tickets in 2025 than 2024 (368 -> 324).",
+      "topic": "how reopened tickets changed from 2024 to 2025",
+      "required_values": [
+        368,
+        324,
+        12,
+        "fewer",
+        "2024",
+        "2025",
+        "reopened tickets"
+      ],
+      "assertions": [
+        {
+          "kind": "delta",
+          "count_a": 368,
+          "count_b": 324,
+          "pct": 12,
+          "direction": "fewer",
+          "a": "2024",
+          "b": "2025",
+          "event": "reopened tickets"
+        }
+      ]
+    },
+    "ki_gist_005_ranking_software_firmware_log": {
+      "label": "ingest had the most API errors in Q2 (118) and requires a remediation plan.",
+      "kind": "gist",
+      "modality": "log",
+      "template": "ranking",
+      "theme": "software_firmware",
+      "doc_ids": [
+        "doc_gist_005_ranking_software_firmware_log"
+      ],
+      "statement": "ingest had the most API errors in Q2 (118) and requires a remediation plan.",
+      "topic": "which service had the most API errors, and what action it needs",
+      "required_values": [
+        "ingest",
+        118,
+        "API errors"
+      ],
+      "assertions": [
+        {
+          "kind": "argmax",
+          "winner": "ingest",
+          "value": 118,
+          "measure": "API errors"
+        }
+      ]
+    },
+    "ki_gist_006_ranking_deployments_table": {
+      "label": "Northbloc Logistics had the most onboarding incidents in Q3 (189) and should be prioritized for maintenance.",
+      "kind": "gist",
+      "modality": "table",
+      "template": "ranking",
+      "theme": "deployments",
+      "doc_ids": [
+        "doc_gist_006_ranking_deployments_table"
+      ],
+      "statement": "Northbloc Logistics had the most onboarding incidents in Q3 (189) and should be prioritized for maintenance.",
+      "topic": "which customer had the most onboarding incidents, and what action it needs",
+      "required_values": [
+        "Northbloc Logistics",
+        189,
+        "onboarding incidents"
+      ],
+      "assertions": [
+        {
+          "kind": "argmax",
+          "winner": "Northbloc Logistics",
+          "value": 189,
+          "measure": "onboarding incidents"
+        }
+      ]
+    },
+    "ki_gist_007_ranking_sales_finance_log": {
+      "label": "Cascadia had the most cancellations in Q1 (157) and should be prioritized for maintenance.",
+      "kind": "gist",
+      "modality": "log",
+      "template": "ranking",
+      "theme": "sales_finance",
+      "doc_ids": [
+        "doc_gist_007_ranking_sales_finance_log"
+      ],
+      "statement": "Cascadia had the most cancellations in Q1 (157) and should be prioritized for maintenance.",
+      "topic": "which region had the most cancellations, and what action it needs",
+      "required_values": [
+        "Cascadia",
+        157,
+        "cancellations"
+      ],
+      "assertions": [
+        {
+          "kind": "argmax",
+          "winner": "Cascadia",
+          "value": 157,
+          "measure": "cancellations"
+        }
+      ]
+    },
+    "ki_gist_008_aggregate_sensors_table": {
+      "label": "There were 132 frame drops in Q3 2026.",
+      "kind": "gist",
+      "modality": "table",
+      "template": "aggregate",
+      "theme": "sensors",
+      "doc_ids": [
+        "doc_gist_008_aggregate_sensors_table"
+      ],
+      "statement": "There were 132 frame drops in Q3 2026.",
+      "topic": "how many frame drops occurred in Q3 2026",
+      "required_values": [
+        132,
+        "frame drops",
+        "Q3 2026"
+      ],
+      "assertions": [
+        {
+          "kind": "count",
+          "value": 132,
+          "measure": "frame drops",
+          "period": "Q3 2026"
+        }
+      ]
+    },
+    "ki_gist_009_correlation_sales_finance_chart": {
+      "label": "Higher discount % is associated with higher gross margin % across the fleet (a positive correlation).",
+      "kind": "gist",
+      "modality": "chart",
+      "template": "correlation",
+      "theme": "sales_finance",
+      "doc_ids": [
+        "doc_gist_009_correlation_sales_finance_chart"
+      ],
+      "statement": "Higher discount % is associated with higher gross margin % across the fleet (a positive correlation).",
+      "topic": "the relationship between discount % and gross margin %",
+      "required_values": [
+        "positive",
+        "discount %",
+        "gross margin %"
+      ],
+      "assertions": [
+        {
+          "kind": "correlation",
+          "sign": "positive",
+          "x": "discount %",
+          "y": "gross margin %"
+        }
+      ]
+    },
+    "ki_gist_010_period_delta_fleet_reliability_chart": {
+      "label": "There were 25% fewer failed recoveries in Q3 than Q2 (357 -> 268).",
+      "kind": "gist",
+      "modality": "chart",
+      "template": "period_delta",
+      "theme": "fleet_reliability",
+      "doc_ids": [
+        "doc_gist_010_period_delta_fleet_reliability_chart"
+      ],
+      "statement": "There were 25% fewer failed recoveries in Q3 than Q2 (357 -> 268).",
+      "topic": "how failed recoveries changed from Q2 to Q3",
+      "required_values": [
+        357,
+        268,
+        25,
+        "fewer",
+        "Q2",
+        "Q3",
+        "failed recoveries"
+      ],
+      "assertions": [
+        {
+          "kind": "delta",
+          "count_a": 357,
+          "count_b": 268,
+          "pct": 25,
+          "direction": "fewer",
+          "a": "Q2",
+          "b": "Q3",
+          "event": "failed recoveries"
+        }
+      ]
+    },
+    "ki_gist_011_anomaly_software_firmware_table": {
+      "label": "auth is an outlier with 66 failed deploys, about 6x the fleet median (12).",
+      "kind": "gist",
+      "modality": "table",
+      "template": "anomaly",
+      "theme": "software_firmware",
+      "doc_ids": [
+        "doc_gist_011_anomaly_software_firmware_table"
+      ],
+      "statement": "auth is an outlier with 66 failed deploys, about 6x the fleet median (12).",
+      "topic": "which service is the outlier in failed deploys (and by how much vs the median)",
+      "required_values": [
+        "auth",
+        66,
+        12,
+        6
+      ],
+      "assertions": [
+        {
+          "kind": "outlier",
+          "entity": "auth",
+          "value": 66,
+          "median": 12,
+          "factor": 6
+        }
+      ]
+    },
+    "ki_gist_012_aggregate_deployments_table": {
+      "label": "There were 185 SLA breaches in FY2025.",
+      "kind": "gist",
+      "modality": "table",
+      "template": "aggregate",
+      "theme": "deployments",
+      "doc_ids": [
+        "doc_gist_012_aggregate_deployments_table"
+      ],
+      "statement": "There were 185 SLA breaches in FY2025.",
+      "topic": "how many SLA breaches occurred in FY2025",
+      "required_values": [
+        185,
+        "SLA breaches",
+        "FY2025"
+      ],
+      "assertions": [
+        {
+          "kind": "count",
+          "value": 185,
+          "measure": "SLA breaches",
+          "period": "FY2025"
+        }
+      ]
+    },
+    "ki_gist_013_period_delta_drones_sable_log": {
+      "label": "There were 20% more mission aborts in 2025 than 2024 (334 -> 401).",
+      "kind": "gist",
+      "modality": "log",
+      "template": "period_delta",
+      "theme": "drones_sable",
+      "doc_ids": [
+        "doc_gist_013_period_delta_drones_sable_log"
+      ],
+      "statement": "There were 20% more mission aborts in 2025 than 2024 (334 -> 401).",
+      "topic": "how mission aborts changed from 2024 to 2025",
+      "required_values": [
+        334,
+        401,
+        20,
+        "more",
+        "2024",
+        "2025",
+        "mission aborts"
+      ],
+      "assertions": [
+        {
+          "kind": "delta",
+          "count_a": 334,
+          "count_b": 401,
+          "pct": 20,
+          "direction": "more",
+          "a": "2024",
+          "b": "2025",
+          "event": "mission aborts"
+        }
+      ]
+    },
+    "ki_gist_015_period_delta_supply_chain_table": {
+      "label": "There were 12% more stock-outs in H2 than H1 (390 -> 437).",
+      "kind": "gist",
+      "modality": "table",
+      "template": "period_delta",
+      "theme": "supply_chain",
+      "doc_ids": [
+        "doc_gist_015_period_delta_supply_chain_table"
+      ],
+      "statement": "There were 12% more stock-outs in H2 than H1 (390 -> 437).",
+      "topic": "how stock-outs changed from H1 to H2",
+      "required_values": [
+        390,
+        437,
+        12,
+        "more",
+        "H1",
+        "H2",
+        "stock-outs"
+      ],
+      "assertions": [
+        {
+          "kind": "delta",
+          "count_a": 390,
+          "count_b": 437,
+          "pct": 12,
+          "direction": "more",
+          "a": "H1",
+          "b": "H2",
+          "event": "stock-outs"
+        }
+      ]
+    },
+    "ki_gist_016_threshold_sensors_log": {
+      "label": "Tessera-V3 false-positive rate (%) exceeded the 5 limit on 5 of 14 days.",
+      "kind": "gist",
+      "modality": "log",
+      "template": "threshold",
+      "theme": "sensors",
+      "doc_ids": [
+        "doc_gist_016_threshold_sensors_log"
+      ],
+      "statement": "Tessera-V3 false-positive rate (%) exceeded the 5 limit on 5 of 14 days.",
+      "topic": "how often Tessera-V3 false-positive rate exceeded its limit",
+      "required_values": [
+        5,
+        14,
+        "false-positive rate (%)"
+      ],
+      "assertions": [
+        {
+          "kind": "threshold",
+          "limit": 5,
+          "count": 5,
+          "n": 14,
+          "metric": "false-positive rate (%)"
+        }
+      ]
+    },
+    "ki_gist_017_anomaly_sensors_table": {
+      "label": "DR6-000 is an outlier with 42 sensor dropouts, about 6x the fleet median (7).",
+      "kind": "gist",
+      "modality": "table",
+      "template": "anomaly",
+      "theme": "sensors",
+      "doc_ids": [
+        "doc_gist_017_anomaly_sensors_table"
+      ],
+      "statement": "DR6-000 is an outlier with 42 sensor dropouts, about 6x the fleet median (7).",
+      "topic": "which robot is the outlier in sensor dropouts (and by how much vs the median)",
+      "required_values": [
+        "DR6-000",
+        42,
+        7,
+        6
+      ],
+      "assertions": [
+        {
+          "kind": "outlier",
+          "entity": "DR6-000",
+          "value": 42,
+          "median": 7,
+          "factor": 6
+        }
+      ]
+    },
+    "ki_gist_018_aggregate_software_firmware_table": {
+      "label": "There were 244 failed deploys in Q1 2026.",
+      "kind": "gist",
+      "modality": "table",
+      "template": "aggregate",
+      "theme": "software_firmware",
+      "doc_ids": [
+        "doc_gist_018_aggregate_software_firmware_table"
+      ],
+      "statement": "There were 244 failed deploys in Q1 2026.",
+      "topic": "how many failed deploys occurred in Q1 2026",
+      "required_values": [
+        244,
+        "failed deploys",
+        "Q1 2026"
+      ],
+      "assertions": [
+        {
+          "kind": "count",
+          "value": 244,
+          "measure": "failed deploys",
+          "period": "Q1 2026"
+        }
+      ]
+    },
+    "ki_gist_019_ranking_drones_sable_chart": {
+      "label": "SX2-000 had the most mission aborts in Q3 (177) and requires a remediation plan.",
+      "kind": "gist",
+      "modality": "chart",
+      "template": "ranking",
+      "theme": "drones_sable",
+      "doc_ids": [
+        "doc_gist_019_ranking_drones_sable_chart"
+      ],
+      "statement": "SX2-000 had the most mission aborts in Q3 (177) and requires a remediation plan.",
+      "topic": "which drone had the most mission aborts, and what action it needs",
+      "required_values": [
+        "SX2-000",
+        177,
+        "mission aborts"
+      ],
+      "assertions": [
+        {
+          "kind": "argmax",
+          "winner": "SX2-000",
+          "value": 177,
+          "measure": "mission aborts"
+        }
+      ]
+    },
+    "ki_gist_020_threshold_supply_chain_chart": {
+      "label": "camera lead time (days) exceeded the 21 limit on 8 of 14 days.",
+      "kind": "gist",
+      "modality": "chart",
+      "template": "threshold",
+      "theme": "supply_chain",
+      "doc_ids": [
+        "doc_gist_020_threshold_supply_chain_chart"
+      ],
+      "statement": "camera lead time (days) exceeded the 21 limit on 8 of 14 days.",
+      "topic": "how often camera lead time exceeded its limit",
+      "required_values": [
+        21,
+        8,
+        14,
+        "lead time (days)"
+      ],
+      "assertions": [
+        {
+          "kind": "threshold",
+          "limit": 21,
+          "count": 8,
+          "n": 14,
+          "metric": "lead time (days)"
+        }
+      ]
+    },
+    "ki_gist_021_correlation_sensors_chart": {
+      "label": "Higher calibration age (days) is associated with higher false-positive rate across the fleet (a positive correlation).",
+      "kind": "gist",
+      "modality": "chart",
+      "template": "correlation",
+      "theme": "sensors",
+      "doc_ids": [
+        "doc_gist_021_correlation_sensors_chart"
+      ],
+      "statement": "Higher calibration age (days) is associated with higher false-positive rate across the fleet (a positive correlation).",
+      "topic": "the relationship between calibration age (days) and false-positive rate",
+      "required_values": [
+        "positive",
+        "calibration age (days)",
+        "false-positive rate"
+      ],
+      "assertions": [
+        {
+          "kind": "correlation",
+          "sign": "positive",
+          "x": "calibration age (days)",
+          "y": "false-positive rate"
+        }
+      ]
+    },
+    "ki_gist_022_correlation_software_firmware_table": {
+      "label": "Higher firmware age (months) is associated with higher failure rate across the fleet (a positive correlation).",
+      "kind": "gist",
+      "modality": "table",
+      "template": "correlation",
+      "theme": "software_firmware",
+      "doc_ids": [
+        "doc_gist_022_correlation_software_firmware_table"
+      ],
+      "statement": "Higher firmware age (months) is associated with higher failure rate across the fleet (a positive correlation).",
+      "topic": "the relationship between firmware age (months) and failure rate",
+      "required_values": [
+        "positive",
+        "firmware age (months)",
+        "failure rate"
+      ],
+      "assertions": [
+        {
+          "kind": "correlation",
+          "sign": "positive",
+          "x": "firmware age (months)",
+          "y": "failure rate"
+        }
+      ]
+    },
+    "ki_gist_023_anomaly_supply_chain_log": {
+      "label": "camera is an outlier with 88 quality holds, about 7x the fleet median (13).",
+      "kind": "gist",
+      "modality": "log",
+      "template": "anomaly",
+      "theme": "supply_chain",
+      "doc_ids": [
+        "doc_gist_023_anomaly_supply_chain_log"
+      ],
+      "statement": "camera is an outlier with 88 quality holds, about 7x the fleet median (13).",
+      "topic": "which component is the outlier in quality holds (and by how much vs the median)",
+      "required_values": [
+        "camera",
+        88,
+        13,
+        7
+      ],
+      "assertions": [
+        {
+          "kind": "outlier",
+          "entity": "camera",
+          "value": 88,
+          "median": 13,
+          "factor": 7
+        }
+      ]
+    },
+    "ki_gist_024_trend_security_log": {
+      "label": "operator patch compliance (%) rose from 69.85 to 76.06 over Jan-Jun (trending up).",
+      "kind": "gist",
+      "modality": "log",
+      "template": "trend",
+      "theme": "security",
+      "doc_ids": [
+        "doc_gist_024_trend_security_log"
+      ],
+      "statement": "operator patch compliance (%) rose from 69.85 to 76.06 over Jan-Jun (trending up).",
+      "topic": "the patch compliance trend for operator",
+      "required_values": [
+        "up",
+        69.85,
+        76.06,
+        "operator"
+      ],
+      "assertions": [
+        {
+          "kind": "trend",
+          "direction": "up",
+          "start": 69.85,
+          "end": 76.06,
+          "entity": "operator"
+        }
+      ]
+    },
+    "ki_gist_025_period_delta_battery_energy_log": {
+      "label": "There were 25% fewer thermal cutoffs in Q3 than Q2 (381 -> 286).",
+      "kind": "gist",
+      "modality": "log",
+      "template": "period_delta",
+      "theme": "battery_energy",
+      "doc_ids": [
+        "doc_gist_025_period_delta_battery_energy_log"
+      ],
+      "statement": "There were 25% fewer thermal cutoffs in Q3 than Q2 (381 -> 286).",
+      "topic": "how thermal cutoffs changed from Q2 to Q3",
+      "required_values": [
+        381,
+        286,
+        25,
+        "fewer",
+        "Q2",
+        "Q3",
+        "thermal cutoffs"
+      ],
+      "assertions": [
+        {
+          "kind": "delta",
+          "count_a": 381,
+          "count_b": 286,
+          "pct": 25,
+          "direction": "fewer",
+          "a": "Q2",
+          "b": "Q3",
+          "event": "thermal cutoffs"
+        }
+      ]
+    },
+    "ki_gist_026_anomaly_sensors_chart": {
+      "label": "Tessera-V3 is an outlier with 120 frame drops, about 9x the fleet median (13).",
+      "kind": "gist",
+      "modality": "chart",
+      "template": "anomaly",
+      "theme": "sensors",
+      "doc_ids": [
+        "doc_gist_026_anomaly_sensors_chart"
+      ],
+      "statement": "Tessera-V3 is an outlier with 120 frame drops, about 9x the fleet median (13).",
+      "topic": "which sensor is the outlier in frame drops (and by how much vs the median)",
+      "required_values": [
+        "Tessera-V3",
+        120,
+        13,
+        9
+      ],
+      "assertions": [
+        {
+          "kind": "outlier",
+          "entity": "Tessera-V3",
+          "value": 120,
+          "median": 13,
+          "factor": 9
+        }
+      ]
+    },
+    "ki_gist_027_ranking_sales_finance_log": {
+      "label": "Cascadia had the most orders in Q3 (110) and should be prioritized for maintenance.",
+      "kind": "gist",
+      "modality": "log",
+      "template": "ranking",
+      "theme": "sales_finance",
+      "doc_ids": [
+        "doc_gist_027_ranking_sales_finance_log"
+      ],
+      "statement": "Cascadia had the most orders in Q3 (110) and should be prioritized for maintenance.",
+      "topic": "which region had the most orders, and what action it needs",
+      "required_values": [
+        "Cascadia",
+        110,
+        "orders"
+      ],
+      "assertions": [
+        {
+          "kind": "argmax",
+          "winner": "Cascadia",
+          "value": 110,
+          "measure": "orders"
+        }
+      ]
+    },
+    "ki_gist_028_aggregate_sales_finance_table": {
+      "label": "There were 195 orders in Q2 2026.",
+      "kind": "gist",
+      "modality": "table",
+      "template": "aggregate",
+      "theme": "sales_finance",
+      "doc_ids": [
+        "doc_gist_028_aggregate_sales_finance_table"
+      ],
+      "statement": "There were 195 orders in Q2 2026.",
+      "topic": "how many orders occurred in Q2 2026",
+      "required_values": [
+        195,
+        "orders",
+        "Q2 2026"
+      ],
+      "assertions": [
+        {
+          "kind": "count",
+          "value": 195,
+          "measure": "orders",
+          "period": "Q2 2026"
+        }
+      ]
+    },
+    "ki_gist_029_ranking_supply_chain_table": {
+      "label": "LIDAR-mod had the most late shipments in Q2 (160) and should be prioritized for maintenance.",
+      "kind": "gist",
+      "modality": "table",
+      "template": "ranking",
+      "theme": "supply_chain",
+      "doc_ids": [
+        "doc_gist_029_ranking_supply_chain_table"
+      ],
+      "statement": "LIDAR-mod had the most late shipments in Q2 (160) and should be prioritized for maintenance.",
+      "topic": "which component had the most late shipments, and what action it needs",
+      "required_values": [
+        "LIDAR-mod",
+        160,
+        "late shipments"
+      ],
+      "assertions": [
+        {
+          "kind": "argmax",
+          "winner": "LIDAR-mod",
+          "value": 160,
+          "measure": "late shipments"
+        }
+      ]
+    },
+    "ki_gist_030_period_delta_sensors_log": {
+      "label": "There were 20% more sensor dropouts in H2 than H1 (339 -> 407).",
+      "kind": "gist",
+      "modality": "log",
+      "template": "period_delta",
+      "theme": "sensors",
+      "doc_ids": [
+        "doc_gist_030_period_delta_sensors_log"
+      ],
+      "statement": "There were 20% more sensor dropouts in H2 than H1 (339 -> 407).",
+      "topic": "how sensor dropouts changed from H1 to H2",
+      "required_values": [
+        339,
+        407,
+        20,
+        "more",
+        "H1",
+        "H2",
+        "sensor dropouts"
+      ],
+      "assertions": [
+        {
+          "kind": "delta",
+          "count_a": 339,
+          "count_b": 407,
+          "pct": 20,
+          "direction": "more",
+          "a": "H1",
+          "b": "H2",
+          "event": "sensor dropouts"
+        }
+      ]
+    },
+    "ki_gist_031_anomaly_security_log": {
+      "label": "GW-D is an outlier with 64 intrusion alerts, about 6x the fleet median (10).",
+      "kind": "gist",
+      "modality": "log",
+      "template": "anomaly",
+      "theme": "security",
+      "doc_ids": [
+        "doc_gist_031_anomaly_security_log"
+      ],
+      "statement": "GW-D is an outlier with 64 intrusion alerts, about 6x the fleet median (10).",
+      "topic": "which gateway is the outlier in intrusion alerts (and by how much vs the median)",
+      "required_values": [
+        "GW-D",
+        64,
+        10,
+        6
+      ],
+      "assertions": [
+        {
+          "kind": "outlier",
+          "entity": "GW-D",
+          "value": 64,
+          "median": 10,
+          "factor": 6
+        }
+      ]
+    },
+    "ki_gist_032_ranking_security_table": {
+      "label": "operator had the most policy violations in Q3 (173) and needs intervention.",
+      "kind": "gist",
+      "modality": "table",
+      "template": "ranking",
+      "theme": "security",
+      "doc_ids": [
+        "doc_gist_032_ranking_security_table"
+      ],
+      "statement": "operator had the most policy violations in Q3 (173) and needs intervention.",
+      "topic": "which account_type had the most policy violations, and what action it needs",
+      "required_values": [
+        "operator",
+        173,
+        "policy violations"
+      ],
+      "assertions": [
+        {
+          "kind": "argmax",
+          "winner": "operator",
+          "value": 173,
+          "measure": "policy violations"
+        }
+      ]
+    },
+    "ki_gist_033_correlation_sales_finance_chart": {
+      "label": "Higher discount % is associated with higher gross margin % across the fleet (a positive correlation).",
+      "kind": "gist",
+      "modality": "chart",
+      "template": "correlation",
+      "theme": "sales_finance",
+      "doc_ids": [
+        "doc_gist_033_correlation_sales_finance_chart"
+      ],
+      "statement": "Higher discount % is associated with higher gross margin % across the fleet (a positive correlation).",
+      "topic": "the relationship between discount % and gross margin %",
+      "required_values": [
+        "positive",
+        "discount %",
+        "gross margin %"
+      ],
+      "assertions": [
+        {
+          "kind": "correlation",
+          "sign": "positive",
+          "x": "discount %",
+          "y": "gross margin %"
+        }
+      ]
+    },
+    "ki_gist_034_threshold_supply_chain_log": {
+      "label": "Bellweather lead time (days) exceeded the 21 limit on 6 of 14 days.",
+      "kind": "gist",
+      "modality": "log",
+      "template": "threshold",
+      "theme": "supply_chain",
+      "doc_ids": [
+        "doc_gist_034_threshold_supply_chain_log"
+      ],
+      "statement": "Bellweather lead time (days) exceeded the 21 limit on 6 of 14 days.",
+      "topic": "how often Bellweather lead time exceeded its limit",
+      "required_values": [
+        21,
+        6,
+        14,
+        "lead time (days)"
+      ],
+      "assertions": [
+        {
+          "kind": "threshold",
+          "limit": 21,
+          "count": 6,
+          "n": 14,
+          "metric": "lead time (days)"
+        }
+      ]
+    },
+    "ki_gist_035_aggregate_support_crm_log": {
+      "label": "There were 223 escalations in Q2 2026.",
+      "kind": "gist",
+      "modality": "log",
+      "template": "aggregate",
+      "theme": "support_crm",
+      "doc_ids": [
+        "doc_gist_035_aggregate_support_crm_log"
+      ],
+      "statement": "There were 223 escalations in Q2 2026.",
+      "topic": "how many escalations occurred in Q2 2026",
+      "required_values": [
+        223,
+        "escalations",
+        "Q2 2026"
+      ],
+      "assertions": [
+        {
+          "kind": "count",
+          "value": 223,
+          "measure": "escalations",
+          "period": "Q2 2026"
+        }
+      ]
+    },
+    "ki_ngen_drift8_payload": {
+      "label": "Drift-8 AMR max payload is 62 kg.",
+      "kind": "narrative",
+      "modality": "text",
+      "doc_ids": [
+        "doc_ngen_drift8_payload"
+      ],
+      "statement": "Drift-8 AMR max payload is 62 kg.",
+      "topic": "Drift-8 AMR max payload",
+      "required_values": [
+        62
+      ],
+      "forbidden_values": [],
+      "as_of": "2026-05-12"
+    },
+    "ki_ngen_drift8_runtime": {
+      "label": "Drift-8 AMR rated runtime is 11.0 h.",
+      "kind": "narrative",
+      "modality": "text",
+      "doc_ids": [
+        "doc_ngen_drift8_runtime"
+      ],
+      "statement": "Drift-8 AMR rated runtime is 11.0 h.",
+      "topic": "Drift-8 AMR rated runtime",
+      "required_values": [
+        11.0
+      ],
+      "forbidden_values": [],
+      "as_of": "2026-05-12"
+    },
+    "ki_ngen_drift8_price": {
+      "label": "Drift-8 AMR list price is 47900 USD.",
+      "kind": "narrative",
+      "modality": "text",
+      "doc_ids": [
+        "doc_ngen_drift8_price"
+      ],
+      "statement": "Drift-8 AMR list price is 47900 USD.",
+      "topic": "Drift-8 AMR list price",
+      "required_values": [
+        47900
+      ],
+      "forbidden_values": [
+        49900
+      ],
+      "as_of": "2026-05-12"
+    },
+    "ki_ngen_drift8_speed": {
+      "label": "Drift-8 AMR top speed is 2.4 m/s.",
+      "kind": "narrative",
+      "modality": "text",
+      "doc_ids": [
+        "doc_ngen_drift8_speed"
+      ],
+      "statement": "Drift-8 AMR top speed is 2.4 m/s.",
+      "topic": "Drift-8 AMR top speed",
+      "required_values": [
+        2.4
+      ],
+      "forbidden_values": [],
+      "as_of": "2026-05-12"
+    },
+    "ki_ngen_sable_x3_flight": {
+      "label": "Sable-X3 drone max flight time is 52 min.",
+      "kind": "narrative",
+      "modality": "text",
+      "doc_ids": [
+        "doc_ngen_sable_x3_flight"
+      ],
+      "statement": "Sable-X3 drone max flight time is 52 min.",
+      "topic": "Sable-X3 drone max flight time",
+      "required_values": [
+        52
+      ],
+      "forbidden_values": [],
+      "as_of": "2026-06-03"
+    },
+    "ki_ngen_sable_x3_range": {
+      "label": "Sable-X3 drone control range is 9.2 km.",
+      "kind": "narrative",
+      "modality": "text",
+      "doc_ids": [
+        "doc_ngen_sable_x3_range"
+      ],
+      "statement": "Sable-X3 drone control range is 9.2 km.",
+      "topic": "Sable-X3 drone control range",
+      "required_values": [
+        9.2
+      ],
+      "forbidden_values": [],
+      "as_of": "2026-06-03"
+    },
+    "ki_ngen_sable_x3_price": {
+      "label": "Sable-X3 drone list price is 15400 USD.",
+      "kind": "narrative",
+      "modality": "text",
+      "doc_ids": [
+        "doc_ngen_sable_x3_price"
+      ],
+      "statement": "Sable-X3 drone list price is 15400 USD.",
+      "topic": "Sable-X3 drone list price",
+      "required_values": [
+        15400
+      ],
+      "forbidden_values": [],
+      "as_of": "2026-06-03"
+    },
+    "ki_ngen_lumen_l3_range": {
+      "label": "Lumen L3 LiDAR max range is 140 m.",
+      "kind": "narrative",
+      "modality": "text",
+      "doc_ids": [
+        "doc_ngen_lumen_l3_range"
+      ],
+      "statement": "Lumen L3 LiDAR max range is 140 m.",
+      "topic": "Lumen L3 LiDAR max range",
+      "required_values": [
+        140
+      ],
+      "forbidden_values": [],
+      "as_of": "2026-04-18"
+    },
+    "ki_ngen_lumen_l3_rate": {
+      "label": "Lumen L3 LiDAR point rate is 320000 points/s.",
+      "kind": "narrative",
+      "modality": "text",
+      "doc_ids": [
+        "doc_ngen_lumen_l3_rate"
+      ],
+      "statement": "Lumen L3 LiDAR point rate is 320000 points/s.",
+      "topic": "Lumen L3 LiDAR point rate",
+      "required_values": [
+        320000
+      ],
+      "forbidden_values": [],
+      "as_of": "2026-04-18"
+    },
+    "ki_ngen_cortex43_version": {
+      "label": "Cortex OS latest version is 4.3.",
+      "kind": "narrative",
+      "modality": "text",
+      "doc_ids": [
+        "doc_ngen_cortex43_version"
+      ],
+      "statement": "Cortex OS latest version is 4.3.",
+      "topic": "Cortex OS latest version",
+      "required_values": [
+        "4.3"
+      ],
+      "forbidden_values": [],
+      "as_of": "2026-06-20"
+    },
+    "ki_ngen_warranty_standard": {
+      "label": "Orveon standard warranty coverage period is 24 months.",
+      "kind": "narrative",
+      "modality": "text",
+      "doc_ids": [
+        "doc_ngen_warranty_standard"
+      ],
+      "statement": "Orveon standard warranty coverage period is 24 months.",
+      "topic": "Orveon standard warranty coverage period",
+      "required_values": [
+        24
+      ],
+      "forbidden_values": [
+        18
+      ],
+      "as_of": "2026-01-15"
+    },
+    "ki_ngen_warranty_extended": {
+      "label": "Orveon extended warranty coverage period is 60 months.",
+      "kind": "narrative",
+      "modality": "text",
+      "doc_ids": [
+        "doc_ngen_warranty_extended"
+      ],
+      "statement": "Orveon extended warranty coverage period is 60 months.",
+      "topic": "Orveon extended warranty coverage period",
+      "required_values": [
+        60
+      ],
+      "forbidden_values": [],
+      "as_of": "2026-01-15"
+    },
+    "ki_ngen_return_window": {
+      "label": "Orveon hardware return policy return window is 45 days.",
+      "kind": "narrative",
+      "modality": "text",
+      "doc_ids": [
+        "doc_ngen_return_window"
+      ],
+      "statement": "Orveon hardware return policy return window is 45 days.",
+      "topic": "Orveon hardware return policy return window",
+      "required_values": [
+        45
+      ],
+      "forbidden_values": [],
+      "as_of": "2026-01-15"
+    },
+    "ki_ngen_data_retention": {
+      "label": "Orveon fleet data retention policy retention period is 540 days.",
+      "kind": "narrative",
+      "modality": "text",
+      "doc_ids": [
+        "doc_ngen_data_retention"
+      ],
+      "statement": "Orveon fleet data retention policy retention period is 540 days.",
+      "topic": "Orveon fleet data retention policy retention period",
+      "required_values": [
+        540
+      ],
+      "forbidden_values": [],
+      "as_of": "2026-02-10"
+    },
+    "ki_ngen_sla_gold": {
+      "label": "Orveon Gold SLA uptime commitment is 99.5 %.",
+      "kind": "narrative",
+      "modality": "text",
+      "doc_ids": [
+        "doc_ngen_sla_gold"
+      ],
+      "statement": "Orveon Gold SLA uptime commitment is 99.5 %.",
+      "topic": "Orveon Gold SLA uptime commitment",
+      "required_values": [
+        99.5
+      ],
+      "forbidden_values": [],
+      "as_of": "2026-03-01"
+    },
+    "ki_ngen_sla_silver": {
+      "label": "Orveon Silver SLA uptime commitment is 98.0 %.",
+      "kind": "narrative",
+      "modality": "text",
+      "doc_ids": [
+        "doc_ngen_sla_silver"
+      ],
+      "statement": "Orveon Silver SLA uptime commitment is 98.0 %.",
+      "topic": "Orveon Silver SLA uptime commitment",
+      "required_values": [
+        98.0
+      ],
+      "forbidden_values": [],
+      "as_of": "2026-03-01"
+    },
+    "ki_ngen_partner_harborline": {
+      "label": "Harborline Freight partnership fleet commitment is 240 units.",
+      "kind": "narrative",
+      "modality": "text",
+      "doc_ids": [
+        "doc_ngen_partner_harborline"
+      ],
+      "statement": "Harborline Freight partnership fleet commitment is 240 units.",
+      "topic": "Harborline Freight partnership fleet commitment",
+      "required_values": [
+        240
+      ],
+      "forbidden_values": [],
+      "as_of": "2026-05-28"
+    },
+    "ki_ngen_cert_soc2": {
+      "label": "Orveon SOC 2 Type II audit window is 12 months.",
+      "kind": "narrative",
+      "modality": "text",
+      "doc_ids": [
+        "doc_ngen_cert_soc2"
+      ],
+      "statement": "Orveon SOC 2 Type II audit window is 12 months.",
+      "topic": "Orveon SOC 2 Type II audit window",
+      "required_values": [
+        12
+      ],
+      "forbidden_values": [],
+      "as_of": "2026-02-22"
     }
   },
   "documents": [
@@ -958,6 +2174,958 @@
         "_oracle/charts/revenue_share.py",
         "_oracle/charts/revenue_share.csv"
       ]
+    },
+    {
+      "doc_id": "doc_gist_000_ranking_sales_finance_table",
+      "type": "ranking_table",
+      "title": "cancellations by region (Q1)",
+      "date": "2025-09-01",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_000_ranking_sales_finance_table"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_000_ranking_sales_finance_table.csv",
+      "modality": "table",
+      "gen": {
+        "template": "ranking",
+        "theme": "sales_finance",
+        "modality": "table",
+        "seed": 5000
+      }
+    },
+    {
+      "doc_id": "doc_gist_001_correlation_support_crm_chart",
+      "type": "correlation_chart",
+      "title": "churn % vs ticket volume",
+      "date": "2025-09-08",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_001_correlation_support_crm_chart"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_001_correlation_support_crm_chart.png",
+      "modality": "chart",
+      "gen": {
+        "template": "correlation",
+        "theme": "support_crm",
+        "modality": "chart",
+        "seed": 5001
+      }
+    },
+    {
+      "doc_id": "doc_gist_002_anomaly_support_crm_chart",
+      "type": "anomaly_chart",
+      "title": "tickets by category",
+      "date": "2025-09-16",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_002_anomaly_support_crm_chart"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_002_anomaly_support_crm_chart.png",
+      "modality": "chart",
+      "gen": {
+        "template": "anomaly",
+        "theme": "support_crm",
+        "modality": "chart",
+        "seed": 5002
+      }
+    },
+    {
+      "doc_id": "doc_gist_003_ranking_security_chart",
+      "type": "ranking_chart",
+      "title": "policy violations by account_type (Q2)",
+      "date": "2025-09-24",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_003_ranking_security_chart"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_003_ranking_security_chart.png",
+      "modality": "chart",
+      "gen": {
+        "template": "ranking",
+        "theme": "security",
+        "modality": "chart",
+        "seed": 5003
+      }
+    },
+    {
+      "doc_id": "doc_gist_004_period_delta_support_crm_table",
+      "type": "period_delta_table",
+      "title": "reopened tickets: 2024 vs 2025",
+      "date": "2025-10-02",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_004_period_delta_support_crm_table"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_004_period_delta_support_crm_table.csv",
+      "modality": "table",
+      "gen": {
+        "template": "period_delta",
+        "theme": "support_crm",
+        "modality": "table",
+        "seed": 5004
+      }
+    },
+    {
+      "doc_id": "doc_gist_005_ranking_software_firmware_log",
+      "type": "ranking_log",
+      "title": "API errors by service (Q2)",
+      "date": "2025-10-10",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_005_ranking_software_firmware_log"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_005_ranking_software_firmware_log.log",
+      "modality": "log",
+      "gen": {
+        "template": "ranking",
+        "theme": "software_firmware",
+        "modality": "log",
+        "seed": 5005
+      }
+    },
+    {
+      "doc_id": "doc_gist_006_ranking_deployments_table",
+      "type": "ranking_table",
+      "title": "onboarding incidents by customer (Q3)",
+      "date": "2025-10-18",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_006_ranking_deployments_table"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_006_ranking_deployments_table.csv",
+      "modality": "table",
+      "gen": {
+        "template": "ranking",
+        "theme": "deployments",
+        "modality": "table",
+        "seed": 5006
+      }
+    },
+    {
+      "doc_id": "doc_gist_007_ranking_sales_finance_log",
+      "type": "ranking_log",
+      "title": "cancellations by region (Q1)",
+      "date": "2025-10-26",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_007_ranking_sales_finance_log"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_007_ranking_sales_finance_log.log",
+      "modality": "log",
+      "gen": {
+        "template": "ranking",
+        "theme": "sales_finance",
+        "modality": "log",
+        "seed": 5007
+      }
+    },
+    {
+      "doc_id": "doc_gist_008_aggregate_sensors_table",
+      "type": "aggregate_table",
+      "title": "frame drops \u2014 Q3 2026",
+      "date": "2025-11-03",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_008_aggregate_sensors_table"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_008_aggregate_sensors_table.csv",
+      "modality": "table",
+      "gen": {
+        "template": "aggregate",
+        "theme": "sensors",
+        "modality": "table",
+        "seed": 5008
+      }
+    },
+    {
+      "doc_id": "doc_gist_009_correlation_sales_finance_chart",
+      "type": "correlation_chart",
+      "title": "gross margin % vs discount %",
+      "date": "2025-11-11",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_009_correlation_sales_finance_chart"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_009_correlation_sales_finance_chart.png",
+      "modality": "chart",
+      "gen": {
+        "template": "correlation",
+        "theme": "sales_finance",
+        "modality": "chart",
+        "seed": 5009
+      }
+    },
+    {
+      "doc_id": "doc_gist_010_period_delta_fleet_reliability_chart",
+      "type": "period_delta_chart",
+      "title": "failed recoveries: Q2 vs Q3",
+      "date": "2025-11-19",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_010_period_delta_fleet_reliability_chart"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_010_period_delta_fleet_reliability_chart.png",
+      "modality": "chart",
+      "gen": {
+        "template": "period_delta",
+        "theme": "fleet_reliability",
+        "modality": "chart",
+        "seed": 5010
+      }
+    },
+    {
+      "doc_id": "doc_gist_011_anomaly_software_firmware_table",
+      "type": "anomaly_table",
+      "title": "failed deploys by service",
+      "date": "2025-11-27",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_011_anomaly_software_firmware_table"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_011_anomaly_software_firmware_table.csv",
+      "modality": "table",
+      "gen": {
+        "template": "anomaly",
+        "theme": "software_firmware",
+        "modality": "table",
+        "seed": 5011
+      }
+    },
+    {
+      "doc_id": "doc_gist_012_aggregate_deployments_table",
+      "type": "aggregate_table",
+      "title": "SLA breaches \u2014 FY2025",
+      "date": "2025-12-05",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_012_aggregate_deployments_table"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_012_aggregate_deployments_table.csv",
+      "modality": "table",
+      "gen": {
+        "template": "aggregate",
+        "theme": "deployments",
+        "modality": "table",
+        "seed": 5012
+      }
+    },
+    {
+      "doc_id": "doc_gist_013_period_delta_drones_sable_log",
+      "type": "period_delta_log",
+      "title": "mission aborts: 2024 vs 2025",
+      "date": "2025-12-12",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_013_period_delta_drones_sable_log"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_013_period_delta_drones_sable_log.log",
+      "modality": "log",
+      "gen": {
+        "template": "period_delta",
+        "theme": "drones_sable",
+        "modality": "log",
+        "seed": 5013
+      }
+    },
+    {
+      "doc_id": "doc_gist_015_period_delta_supply_chain_table",
+      "type": "period_delta_table",
+      "title": "stock-outs: H1 vs H2",
+      "date": "2025-12-28",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_015_period_delta_supply_chain_table"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_015_period_delta_supply_chain_table.csv",
+      "modality": "table",
+      "gen": {
+        "template": "period_delta",
+        "theme": "supply_chain",
+        "modality": "table",
+        "seed": 5015
+      }
+    },
+    {
+      "doc_id": "doc_gist_016_threshold_sensors_log",
+      "type": "threshold_log",
+      "title": "Tessera-V3 false-positive rate (%)",
+      "date": "2026-01-05",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_016_threshold_sensors_log"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_016_threshold_sensors_log.log",
+      "modality": "log",
+      "gen": {
+        "template": "threshold",
+        "theme": "sensors",
+        "modality": "log",
+        "seed": 5016
+      }
+    },
+    {
+      "doc_id": "doc_gist_017_anomaly_sensors_table",
+      "type": "anomaly_table",
+      "title": "sensor dropouts by robot",
+      "date": "2026-01-13",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_017_anomaly_sensors_table"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_017_anomaly_sensors_table.csv",
+      "modality": "table",
+      "gen": {
+        "template": "anomaly",
+        "theme": "sensors",
+        "modality": "table",
+        "seed": 5017
+      }
+    },
+    {
+      "doc_id": "doc_gist_018_aggregate_software_firmware_table",
+      "type": "aggregate_table",
+      "title": "failed deploys \u2014 Q1 2026",
+      "date": "2026-01-21",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_018_aggregate_software_firmware_table"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_018_aggregate_software_firmware_table.csv",
+      "modality": "table",
+      "gen": {
+        "template": "aggregate",
+        "theme": "software_firmware",
+        "modality": "table",
+        "seed": 5018
+      }
+    },
+    {
+      "doc_id": "doc_gist_019_ranking_drones_sable_chart",
+      "type": "ranking_chart",
+      "title": "mission aborts by drone (Q3)",
+      "date": "2026-01-29",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_019_ranking_drones_sable_chart"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_019_ranking_drones_sable_chart.png",
+      "modality": "chart",
+      "gen": {
+        "template": "ranking",
+        "theme": "drones_sable",
+        "modality": "chart",
+        "seed": 5019
+      }
+    },
+    {
+      "doc_id": "doc_gist_020_threshold_supply_chain_chart",
+      "type": "threshold_chart",
+      "title": "camera lead time (days)",
+      "date": "2026-02-06",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_020_threshold_supply_chain_chart"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_020_threshold_supply_chain_chart.png",
+      "modality": "chart",
+      "gen": {
+        "template": "threshold",
+        "theme": "supply_chain",
+        "modality": "chart",
+        "seed": 5020
+      }
+    },
+    {
+      "doc_id": "doc_gist_021_correlation_sensors_chart",
+      "type": "correlation_chart",
+      "title": "false-positive rate vs calibration age (days)",
+      "date": "2026-02-14",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_021_correlation_sensors_chart"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_021_correlation_sensors_chart.png",
+      "modality": "chart",
+      "gen": {
+        "template": "correlation",
+        "theme": "sensors",
+        "modality": "chart",
+        "seed": 5021
+      }
+    },
+    {
+      "doc_id": "doc_gist_022_correlation_software_firmware_table",
+      "type": "correlation_table",
+      "title": "failure rate vs firmware age (months)",
+      "date": "2026-02-22",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_022_correlation_software_firmware_table"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_022_correlation_software_firmware_table.csv",
+      "modality": "table",
+      "gen": {
+        "template": "correlation",
+        "theme": "software_firmware",
+        "modality": "table",
+        "seed": 5022
+      }
+    },
+    {
+      "doc_id": "doc_gist_023_anomaly_supply_chain_log",
+      "type": "anomaly_log",
+      "title": "quality holds by component",
+      "date": "2026-03-02",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_023_anomaly_supply_chain_log"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_023_anomaly_supply_chain_log.log",
+      "modality": "log",
+      "gen": {
+        "template": "anomaly",
+        "theme": "supply_chain",
+        "modality": "log",
+        "seed": 5023
+      }
+    },
+    {
+      "doc_id": "doc_gist_024_trend_security_log",
+      "type": "trend_log",
+      "title": "operator patch compliance (%) (Jan-Jun)",
+      "date": "2026-03-10",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_024_trend_security_log"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_024_trend_security_log.log",
+      "modality": "log",
+      "gen": {
+        "template": "trend",
+        "theme": "security",
+        "modality": "log",
+        "seed": 5024
+      }
+    },
+    {
+      "doc_id": "doc_gist_025_period_delta_battery_energy_log",
+      "type": "period_delta_log",
+      "title": "thermal cutoffs: Q2 vs Q3",
+      "date": "2026-03-17",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_025_period_delta_battery_energy_log"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_025_period_delta_battery_energy_log.log",
+      "modality": "log",
+      "gen": {
+        "template": "period_delta",
+        "theme": "battery_energy",
+        "modality": "log",
+        "seed": 5025
+      }
+    },
+    {
+      "doc_id": "doc_gist_026_anomaly_sensors_chart",
+      "type": "anomaly_chart",
+      "title": "frame drops by sensor",
+      "date": "2026-03-25",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_026_anomaly_sensors_chart"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_026_anomaly_sensors_chart.png",
+      "modality": "chart",
+      "gen": {
+        "template": "anomaly",
+        "theme": "sensors",
+        "modality": "chart",
+        "seed": 5026
+      }
+    },
+    {
+      "doc_id": "doc_gist_027_ranking_sales_finance_log",
+      "type": "ranking_log",
+      "title": "orders by region (Q3)",
+      "date": "2026-04-02",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_027_ranking_sales_finance_log"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_027_ranking_sales_finance_log.log",
+      "modality": "log",
+      "gen": {
+        "template": "ranking",
+        "theme": "sales_finance",
+        "modality": "log",
+        "seed": 5027
+      }
+    },
+    {
+      "doc_id": "doc_gist_028_aggregate_sales_finance_table",
+      "type": "aggregate_table",
+      "title": "orders \u2014 Q2 2026",
+      "date": "2026-04-10",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_028_aggregate_sales_finance_table"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_028_aggregate_sales_finance_table.csv",
+      "modality": "table",
+      "gen": {
+        "template": "aggregate",
+        "theme": "sales_finance",
+        "modality": "table",
+        "seed": 5028
+      }
+    },
+    {
+      "doc_id": "doc_gist_029_ranking_supply_chain_table",
+      "type": "ranking_table",
+      "title": "late shipments by component (Q2)",
+      "date": "2026-04-18",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_029_ranking_supply_chain_table"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_029_ranking_supply_chain_table.csv",
+      "modality": "table",
+      "gen": {
+        "template": "ranking",
+        "theme": "supply_chain",
+        "modality": "table",
+        "seed": 5029
+      }
+    },
+    {
+      "doc_id": "doc_gist_030_period_delta_sensors_log",
+      "type": "period_delta_log",
+      "title": "sensor dropouts: H1 vs H2",
+      "date": "2026-04-26",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_030_period_delta_sensors_log"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_030_period_delta_sensors_log.log",
+      "modality": "log",
+      "gen": {
+        "template": "period_delta",
+        "theme": "sensors",
+        "modality": "log",
+        "seed": 5030
+      }
+    },
+    {
+      "doc_id": "doc_gist_031_anomaly_security_log",
+      "type": "anomaly_log",
+      "title": "intrusion alerts by gateway",
+      "date": "2026-05-04",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_031_anomaly_security_log"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_031_anomaly_security_log.log",
+      "modality": "log",
+      "gen": {
+        "template": "anomaly",
+        "theme": "security",
+        "modality": "log",
+        "seed": 5031
+      }
+    },
+    {
+      "doc_id": "doc_gist_032_ranking_security_table",
+      "type": "ranking_table",
+      "title": "policy violations by account_type (Q3)",
+      "date": "2026-05-12",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_032_ranking_security_table"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_032_ranking_security_table.csv",
+      "modality": "table",
+      "gen": {
+        "template": "ranking",
+        "theme": "security",
+        "modality": "table",
+        "seed": 5032
+      }
+    },
+    {
+      "doc_id": "doc_gist_033_correlation_sales_finance_chart",
+      "type": "correlation_chart",
+      "title": "gross margin % vs discount %",
+      "date": "2026-05-20",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_033_correlation_sales_finance_chart"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_033_correlation_sales_finance_chart.png",
+      "modality": "chart",
+      "gen": {
+        "template": "correlation",
+        "theme": "sales_finance",
+        "modality": "chart",
+        "seed": 5033
+      }
+    },
+    {
+      "doc_id": "doc_gist_034_threshold_supply_chain_log",
+      "type": "threshold_log",
+      "title": "Bellweather lead time (days)",
+      "date": "2026-05-28",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_034_threshold_supply_chain_log"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_034_threshold_supply_chain_log.log",
+      "modality": "log",
+      "gen": {
+        "template": "threshold",
+        "theme": "supply_chain",
+        "modality": "log",
+        "seed": 5034
+      }
+    },
+    {
+      "doc_id": "doc_gist_035_aggregate_support_crm_log",
+      "type": "aggregate_log",
+      "title": "escalations \u2014 Q2 2026",
+      "date": "2026-06-05",
+      "produced_by": "procedural",
+      "ki_ids": [
+        "ki_gist_035_aggregate_support_crm_log"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/gist_035_aggregate_support_crm_log.log",
+      "modality": "log",
+      "gen": {
+        "template": "aggregate",
+        "theme": "support_crm",
+        "modality": "log",
+        "seed": 5035
+      }
+    },
+    {
+      "doc_id": "doc_ngen_drift8_payload",
+      "type": "announcement",
+      "title": "Drift-8 AMR \u2014 max payload",
+      "date": "2026-05-12",
+      "produced_by": "narrative",
+      "ki_ids": [
+        "ki_ngen_drift8_payload"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/2026-05-12_drift8_payload.md",
+      "modality": "text"
+    },
+    {
+      "doc_id": "doc_ngen_drift8_runtime",
+      "type": "datasheet",
+      "title": "Drift-8 AMR \u2014 rated runtime",
+      "date": "2026-05-12",
+      "produced_by": "narrative",
+      "ki_ids": [
+        "ki_ngen_drift8_runtime"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/2026-05-12_drift8_runtime.md",
+      "modality": "text"
+    },
+    {
+      "doc_id": "doc_ngen_drift8_price",
+      "type": "announcement",
+      "title": "Drift-8 AMR \u2014 list price",
+      "date": "2026-05-12",
+      "produced_by": "narrative",
+      "ki_ids": [
+        "ki_ngen_drift8_price"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/2026-05-12_drift8_price.md",
+      "modality": "text"
+    },
+    {
+      "doc_id": "doc_ngen_drift8_speed",
+      "type": "datasheet",
+      "title": "Drift-8 AMR \u2014 top speed",
+      "date": "2026-05-12",
+      "produced_by": "narrative",
+      "ki_ids": [
+        "ki_ngen_drift8_speed"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/2026-05-12_drift8_speed.md",
+      "modality": "text"
+    },
+    {
+      "doc_id": "doc_ngen_sable_x3_flight",
+      "type": "announcement",
+      "title": "Sable-X3 drone \u2014 max flight time",
+      "date": "2026-06-03",
+      "produced_by": "narrative",
+      "ki_ids": [
+        "ki_ngen_sable_x3_flight"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/2026-06-03_sable_x3_flight.md",
+      "modality": "text"
+    },
+    {
+      "doc_id": "doc_ngen_sable_x3_range",
+      "type": "datasheet",
+      "title": "Sable-X3 drone \u2014 control range",
+      "date": "2026-06-03",
+      "produced_by": "narrative",
+      "ki_ids": [
+        "ki_ngen_sable_x3_range"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/2026-06-03_sable_x3_range.md",
+      "modality": "text"
+    },
+    {
+      "doc_id": "doc_ngen_sable_x3_price",
+      "type": "announcement",
+      "title": "Sable-X3 drone \u2014 list price",
+      "date": "2026-06-03",
+      "produced_by": "narrative",
+      "ki_ids": [
+        "ki_ngen_sable_x3_price"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/2026-06-03_sable_x3_price.md",
+      "modality": "text"
+    },
+    {
+      "doc_id": "doc_ngen_lumen_l3_range",
+      "type": "spec",
+      "title": "Lumen L3 LiDAR \u2014 max range",
+      "date": "2026-04-18",
+      "produced_by": "narrative",
+      "ki_ids": [
+        "ki_ngen_lumen_l3_range"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/2026-04-18_lumen_l3_range.md",
+      "modality": "text"
+    },
+    {
+      "doc_id": "doc_ngen_lumen_l3_rate",
+      "type": "spec",
+      "title": "Lumen L3 LiDAR \u2014 point rate",
+      "date": "2026-04-18",
+      "produced_by": "narrative",
+      "ki_ids": [
+        "ki_ngen_lumen_l3_rate"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/2026-04-18_lumen_l3_rate.md",
+      "modality": "text"
+    },
+    {
+      "doc_id": "doc_ngen_cortex43_version",
+      "type": "release_notes",
+      "title": "Cortex OS \u2014 latest version",
+      "date": "2026-06-20",
+      "produced_by": "narrative",
+      "ki_ids": [
+        "ki_ngen_cortex43_version"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/2026-06-20_cortex43_version.md",
+      "modality": "text"
+    },
+    {
+      "doc_id": "doc_ngen_warranty_standard",
+      "type": "policy",
+      "title": "Orveon standard warranty \u2014 coverage period",
+      "date": "2026-01-15",
+      "produced_by": "narrative",
+      "ki_ids": [
+        "ki_ngen_warranty_standard"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/2026-01-15_warranty_standard.md",
+      "modality": "text"
+    },
+    {
+      "doc_id": "doc_ngen_warranty_extended",
+      "type": "policy",
+      "title": "Orveon extended warranty \u2014 coverage period",
+      "date": "2026-01-15",
+      "produced_by": "narrative",
+      "ki_ids": [
+        "ki_ngen_warranty_extended"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/2026-01-15_warranty_extended.md",
+      "modality": "text"
+    },
+    {
+      "doc_id": "doc_ngen_return_window",
+      "type": "policy",
+      "title": "Orveon hardware return policy \u2014 return window",
+      "date": "2026-01-15",
+      "produced_by": "narrative",
+      "ki_ids": [
+        "ki_ngen_return_window"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/2026-01-15_return_window.md",
+      "modality": "text"
+    },
+    {
+      "doc_id": "doc_ngen_data_retention",
+      "type": "policy",
+      "title": "Orveon fleet data retention policy \u2014 retention period",
+      "date": "2026-02-10",
+      "produced_by": "narrative",
+      "ki_ids": [
+        "ki_ngen_data_retention"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/2026-02-10_data_retention.md",
+      "modality": "text"
+    },
+    {
+      "doc_id": "doc_ngen_sla_gold",
+      "type": "policy",
+      "title": "Orveon Gold SLA \u2014 uptime commitment",
+      "date": "2026-03-01",
+      "produced_by": "narrative",
+      "ki_ids": [
+        "ki_ngen_sla_gold"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/2026-03-01_sla_gold.md",
+      "modality": "text"
+    },
+    {
+      "doc_id": "doc_ngen_sla_silver",
+      "type": "policy",
+      "title": "Orveon Silver SLA \u2014 uptime commitment",
+      "date": "2026-03-01",
+      "produced_by": "narrative",
+      "ki_ids": [
+        "ki_ngen_sla_silver"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/2026-03-01_sla_silver.md",
+      "modality": "text"
+    },
+    {
+      "doc_id": "doc_ngen_partner_harborline",
+      "type": "announcement",
+      "title": "Harborline Freight partnership \u2014 fleet commitment",
+      "date": "2026-05-28",
+      "produced_by": "narrative",
+      "ki_ids": [
+        "ki_ngen_partner_harborline"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/2026-05-28_partner_harborline.md",
+      "modality": "text"
+    },
+    {
+      "doc_id": "doc_ngen_cert_soc2",
+      "type": "announcement",
+      "title": "Orveon SOC 2 Type II \u2014 audit window",
+      "date": "2026-02-22",
+      "produced_by": "narrative",
+      "ki_ids": [
+        "ki_ngen_cert_soc2"
+      ],
+      "is_distractor": false,
+      "depends_on": [],
+      "path": "kb/2026-02-22_cert_soc2.md",
+      "modality": "text"
     }
   ]
 }

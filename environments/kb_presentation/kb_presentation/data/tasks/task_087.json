@@ -1,0 +1,46 @@
+{
+  "task_name": "task_087",
+  "instruction": "Build a 5-slide HTML internal review deck for the board, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how often camera lead time exceeded its limit; (2) Orveon Robotics support top category. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "info": {
+    "as_of": "2026-08-15",
+    "requires_kis": [
+      "ki_gist_020_threshold_supply_chain_chart",
+      "ki_support_topcat"
+    ],
+    "required_values": [
+      21,
+      8,
+      14,
+      "lead time (days)",
+      "battery"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "how often camera lead time exceeded its limit",
+      "Orveon Robotics support top category"
+    ],
+    "required_insights": [
+      "camera lead time (days) exceeded the 21 limit on 8 of 14 days."
+    ],
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg",
+      "drift6_hero.png",
+      "sable_x2_hero.png"
+    ],
+    "min_chars": 800
+  },
+  "split": "train"
+}

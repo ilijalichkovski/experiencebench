@@ -49,6 +49,7 @@ class GistDataset:
     chart_type: str                 # bar | line | pie | scatter
     compatible_modalities: list[str] = field(default_factory=list)
     title: str = ""
+    topic: str = ""                 # value-free description of what to find (for task prompts)
 
     def required_values(self) -> list:
         out: list = []
@@ -283,23 +284,33 @@ def sample_gist(seed) -> tuple[GistDataset, str, str]:
     theme_name = r.choice(list(THEMES)); th = THEMES[theme_name]
     cat_name, cat_ents = r.choice(list(th["categories"].items()))
     if template == "aggregate":
-        g = t_aggregate(seed, measure=r.choice(th["events"]), period=r.choice(PERIODS))
+        meas = r.choice(th["events"]); per = r.choice(PERIODS)
+        g = t_aggregate(seed, measure=meas, period=per)
+        g.topic = f"how many {meas} occurred in {per}"
     elif template == "ranking":
-        g = t_ranking(seed, category=cat_name, measure=r.choice(th["events"]),
-                      period=r.choice(["Q1", "Q2", "Q3"]), entities=cat_ents, action=r.choice(ACTIONS))
+        meas = r.choice(th["events"])
+        g = t_ranking(seed, category=cat_name, measure=meas, period=r.choice(["Q1", "Q2", "Q3"]),
+                      entities=cat_ents, action=r.choice(ACTIONS))
+        g.topic = f"which {cat_name} had the most {meas}, and what action it needs"
     elif template == "anomaly":
-        g = t_anomaly(seed, category=cat_name, measure=r.choice(th["events"]), entities=cat_ents)
+        meas = r.choice(th["events"])
+        g = t_anomaly(seed, category=cat_name, measure=meas, entities=cat_ents)
+        g.topic = f"which {cat_name} is the outlier in {meas} (and by how much vs the median)"
     elif template == "period_delta":
-        a, b = r.choice(PERIOD_PAIRS)
-        g = t_period_delta(seed, event=r.choice(th["events"]), a_label=a, b_label=b)
+        a, b = r.choice(PERIOD_PAIRS); ev = r.choice(th["events"])
+        g = t_period_delta(seed, event=ev, a_label=a, b_label=b)
+        g.topic = f"how {ev} changed from {a} to {b}"
     elif template == "trend":
-        m, u = r.choice(th["timeseries"])
-        g = t_trend(seed, metric=f"{m} ({u})", entity=r.choice(cat_ents))
+        m, u = r.choice(th["timeseries"]); ent = r.choice(cat_ents)
+        g = t_trend(seed, metric=f"{m} ({u})", entity=ent)
+        g.topic = f"the {m} trend for {ent}"
     elif template == "threshold":
-        m, u, lim = th["threshold"]
-        g = t_threshold(seed, metric=f"{m} ({u})", limit=lim, entity=r.choice(cat_ents))
+        m, u, lim = th["threshold"]; ent = r.choice(cat_ents)
+        g = t_threshold(seed, metric=f"{m} ({u})", limit=lim, entity=ent)
+        g.topic = f"how often {ent} {m} exceeded its limit"
     else:  # correlation
         x, y = th["correlation"]
         g = t_correlation(seed, x=x, y=y)
+        g.topic = f"the relationship between {x} and {y}"
     modality = r.choice(g.compatible_modalities)
     return g, modality, theme_name

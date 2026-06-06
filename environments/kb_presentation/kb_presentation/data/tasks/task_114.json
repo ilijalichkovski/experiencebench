@@ -1,0 +1,49 @@
+{
+  "task_name": "task_114",
+  "instruction": "Build a 3-slide HTML sales one-pager for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how many SLA breaches occurred in FY2025; (2) Orveon Gold SLA uptime commitment; (3) Q1 dock-collision regression dock collision events q1. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "info": {
+    "as_of": "2026-08-15",
+    "requires_kis": [
+      "ki_gist_012_aggregate_deployments_table",
+      "ki_ngen_sla_gold",
+      "ki_q1_incident"
+    ],
+    "required_values": [
+      185,
+      "SLA breaches",
+      "FY2025",
+      99.5,
+      739,
+      "marker_occlusion"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "how many SLA breaches occurred in FY2025",
+      "Orveon Gold SLA uptime commitment",
+      "Q1 dock-collision regression dock collision events q1"
+    ],
+    "required_insights": [
+      "There were 185 SLA breaches in FY2025."
+    ],
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg",
+      "drift6_hero.png",
+      "sable_x2_hero.png"
+    ],
+    "min_chars": 800
+  },
+  "split": "train"
+}

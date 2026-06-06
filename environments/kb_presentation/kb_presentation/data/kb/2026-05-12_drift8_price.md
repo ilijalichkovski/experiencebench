@@ -1,0 +1,3 @@
+**announcement | 2026-05-12 | Drift-8 AMR**
+
+Effective immediately, the list price for the Drift-8 AMR is 47900 USD. This updates the previous list price of 49900 USD. The change reflects updated cost modeling and production efficiencies. All sales and quotations issued on or after 2026-05-12 must use the new list price. Existing contracts with confirmed pricing prior to this date remain unaffected. Resellers and distribution partners must adjust their pricing databases accordingly by 2026-05-15. For inquiries, contact pricing@orveon.com.

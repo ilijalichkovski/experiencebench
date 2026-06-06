@@ -1,0 +1,4 @@
+# Orveon Hardware Return Policy  
+**Effective Date:** 2026-01-15  
+
+All Orveon hardware purchases are eligible for return within a period of 45 days from the date of delivery. The 45-day return window is strictly enforced and begins on the delivery date as recorded in Orveon’s logistics system. Returns must be initiated through the official Orveon support portal and require a valid return authorization. Items must be in new, unopened, and resalable condition, including original packaging and all accessories. Shipping fees are non-refundable. Restocking fees do not apply. Return window = 45 days.

@@ -1,0 +1,46 @@
+{
+  "task_name": "task_029",
+  "instruction": "Build a 4-slide HTML internal review deck for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how thermal cutoffs changed from Q2 to Q3. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "info": {
+    "as_of": "2026-08-15",
+    "requires_kis": [
+      "ki_gist_025_period_delta_battery_energy_log"
+    ],
+    "required_values": [
+      381,
+      286,
+      25,
+      "fewer",
+      "Q2",
+      "Q3",
+      "thermal cutoffs"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "how thermal cutoffs changed from Q2 to Q3"
+    ],
+    "required_insights": [
+      "There were 25% fewer thermal cutoffs in Q3 than Q2 (381 -> 286)."
+    ],
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg",
+      "drift6_hero.png",
+      "sable_x2_hero.png"
+    ],
+    "min_chars": 800
+  },
+  "split": "train"
+}
