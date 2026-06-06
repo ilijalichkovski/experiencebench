@@ -39,3 +39,4 @@ environments/kb_presentation/kb_presentation/data/kb/*.log
 
 # cloned reference repo (inspection only)
 verifiers/
+_gist_samples/
