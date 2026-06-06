@@ -196,3 +196,110 @@ TEMPLATES = {
     "aggregate": t_aggregate, "ranking": t_ranking, "period_delta": t_period_delta,
     "trend": t_trend, "correlation": t_correlation, "anomaly": t_anomaly, "threshold": t_threshold,
 }
+
+# --------------------------------------------------------------------------- #
+# Theme catalog: flavor params (Orveon-domain, coined/arbitrary entities) that any template
+# can use in any modality. Each theme supplies category entity-sets, count events, time-series
+# metrics (+unit), a threshold metric (+limit), and a correlation pair.
+# --------------------------------------------------------------------------- #
+PERIOD_PAIRS = [("Q1", "Q2"), ("Q2", "Q3"), ("Q3", "Q4"), ("H1", "H2"), ("2024", "2025")]
+PERIODS = ["Q1 2026", "Q2 2026", "Q3 2026", "H1 2026", "FY2025"]
+ACTIONS = ["needs intervention", "should be prioritized for maintenance",
+           "warrants a site audit", "requires a remediation plan"]
+
+THEMES: dict[str, dict] = {
+    "fleet_reliability": {
+        "categories": {"site": SITES, "robot": [f"DR6-{i:03d}" for i in range(8)]},
+        "events": ["dock-collisions", "e-stops", "failed recoveries"],
+        "timeseries": [("mean uptime", "%"), ("MTBF", "hrs")],
+        "threshold": ("recovery time", "s", 90), "correlation": ("utilization %", "failure rate")},
+    "battery_energy": {
+        "categories": {"robot": [f"DR6-{i:03d}" for i in range(8)], "dock": [f"DOCK-{i}" for i in range(6)]},
+        "events": ["thermal cutoffs", "deep-discharge events", "charge faults"],
+        "timeseries": [("battery capacity", "%"), ("energy per 100 tasks", "kWh")],
+        "threshold": ("cell temperature", "C", 55), "correlation": ("charge cycles", "capacity loss %")},
+    "manufacturing_qa": {
+        "categories": {"supplier": ["Kestrel", "Halden", "Orrin", "Bellweather", "Tamsin"],
+                       "line": [f"LINE-{i}" for i in range(1, 5)]},
+        "events": ["defects", "reworks", "failed QA tests"],
+        "timeseries": [("line yield", "%"), ("units per shift", "units")],
+        "threshold": ("defect rate", "ppm", 800), "correlation": ("line speed", "defect rate")},
+    "software_firmware": {
+        "categories": {"service": ["ingest", "scheduler", "gateway", "telemetry", "auth"],
+                       "firmware": ["Cortex 3.8", "Cortex 4.0", "Cortex 4.1", "Cortex 4.2"]},
+        "events": ["API errors", "crash reports", "failed deploys"],
+        "timeseries": [("p95 latency", "ms"), ("rollout", "%")],
+        "threshold": ("p95 latency", "ms", 250), "correlation": ("firmware age (months)", "failure rate")},
+    "support_crm": {
+        "categories": {"category": ["battery", "navigation", "docking", "perception", "firmware"],
+                       "product": ["Drift-4", "Drift-6", "Sable-X2"]},
+        "events": ["tickets", "escalations", "reopened tickets"],
+        "timeseries": [("median resolution", "hrs"), ("CSAT", "%")],
+        "threshold": ("resolution time", "hrs", 48), "correlation": ("ticket volume", "churn %")},
+    "sales_finance": {
+        "categories": {"segment": ["Drift AMRs", "Sable drones", "Perception", "Support & SaaS"],
+                       "region": ["Cascadia", "Northbloc", "Harborline", "Meridian", "Sundace"]},
+        "events": ["orders", "cancellations", "upgrades"],
+        "timeseries": [("ARR", "$M"), ("units shipped", "units")],
+        "threshold": ("discount", "%", 20), "correlation": ("discount %", "gross margin %")},
+    "security": {
+        "categories": {"gateway": ["GW-A", "GW-B", "GW-C", "GW-D"],
+                       "account_type": ["operator", "admin", "service", "vendor"]},
+        "events": ["failed logins", "intrusion alerts", "policy violations"],
+        "timeseries": [("patch compliance", "%"), ("alerts per day", "alerts")],
+        "threshold": ("failed logins per hour", "count", 30), "correlation": ("exposure score", "incidents")},
+    "supply_chain": {
+        "categories": {"vendor": ["Kestrel", "Halden", "Orrin", "Bellweather", "Tamsin"],
+                       "component": ["LIDAR-mod", "drive-unit", "battery-pack", "MCU-board", "camera"]},
+        "events": ["stock-outs", "late shipments", "quality holds"],
+        "timeseries": [("lead time", "days"), ("BOM cost", "$")],
+        "threshold": ("lead time", "days", 21), "correlation": ("vendor concentration %", "delay days")},
+    "drones_sable": {
+        "categories": {"drone": [f"SX2-{i:03d}" for i in range(8)],
+                       "route": ["R-NORTH", "R-COAST", "R-INLAND", "R-RIDGE"]},
+        "events": ["geofence breaches", "mission aborts", "link drops"],
+        "timeseries": [("mission success", "%"), ("flight hours", "hrs")],
+        "threshold": ("wind speed at abort", "m/s", 12), "correlation": ("wind speed", "abort rate")},
+    "sensors": {
+        "categories": {"sensor": ["Lumen-L2", "Lumen-L3", "Tessera-V3"],
+                       "robot": [f"DR6-{i:03d}" for i in range(8)]},
+        "events": ["sensor dropouts", "miscalibrations", "frame drops"],
+        "timeseries": [("detection accuracy", "%"), ("false-positive rate", "%")],
+        "threshold": ("false-positive rate", "%", 5), "correlation": ("calibration age (days)", "false-positive rate")},
+    "deployments": {
+        "categories": {"customer": ["Northbloc Logistics", "Harborline Freight", "Meridian Foods",
+                                     "Cascade Retail", "Sundace Mfg"],
+                       "site": SITES},
+        "events": ["onboarding incidents", "SLA breaches", "support visits"],
+        "timeseries": [("fleet size", "robots"), ("SLA compliance", "%")],
+        "threshold": ("SLA breaches per month", "count", 3), "correlation": ("fleet size", "incident rate")},
+}
+
+
+def sample_gist(seed) -> tuple[GistDataset, str, str]:
+    """Draw template x theme x params; return (gist, modality, theme_name)."""
+    r = rng(seed)
+    template = r.choice(list(TEMPLATES))
+    theme_name = r.choice(list(THEMES)); th = THEMES[theme_name]
+    cat_name, cat_ents = r.choice(list(th["categories"].items()))
+    if template == "aggregate":
+        g = t_aggregate(seed, measure=r.choice(th["events"]), period=r.choice(PERIODS))
+    elif template == "ranking":
+        g = t_ranking(seed, category=cat_name, measure=r.choice(th["events"]),
+                      period=r.choice(["Q1", "Q2", "Q3"]), entities=cat_ents, action=r.choice(ACTIONS))
+    elif template == "anomaly":
+        g = t_anomaly(seed, category=cat_name, measure=r.choice(th["events"]), entities=cat_ents)
+    elif template == "period_delta":
+        a, b = r.choice(PERIOD_PAIRS)
+        g = t_period_delta(seed, event=r.choice(th["events"]), a_label=a, b_label=b)
+    elif template == "trend":
+        m, u = r.choice(th["timeseries"])
+        g = t_trend(seed, metric=f"{m} ({u})", entity=r.choice(cat_ents))
+    elif template == "threshold":
+        m, u, lim = th["threshold"]
+        g = t_threshold(seed, metric=f"{m} ({u})", limit=lim, entity=r.choice(cat_ents))
+    else:  # correlation
+        x, y = th["correlation"]
+        g = t_correlation(seed, x=x, y=y)
+    modality = r.choice(g.compatible_modalities)
+    return g, modality, theme_name
