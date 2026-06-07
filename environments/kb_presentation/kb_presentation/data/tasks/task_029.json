@@ -4,7 +4,7 @@
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_027_ranking_sales_finance_log"
+      "ki_gist_027_ranking_sales_finance_chart"
     ],
     "required_values": [
       "Cascadia",

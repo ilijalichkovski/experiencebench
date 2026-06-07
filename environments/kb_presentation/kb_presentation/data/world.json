@@ -665,10 +665,10 @@
         }
       ]
     },
-    "ki_gist_007_ranking_sales_finance_log": {
+    "ki_gist_007_ranking_sales_finance_chart": {
       "label": "Cascadia had the most cancellations in Q1 (157) and should be prioritized for maintenance.",
       "kind": "gist",
-      "modality": "log",
+      "modality": "chart",
       "template": "ranking",
       "theme": "sales_finance",
       "doc_ids": [
@@ -1211,10 +1211,10 @@
         }
       ]
     },
-    "ki_gist_027_ranking_sales_finance_log": {
+    "ki_gist_027_ranking_sales_finance_chart": {
       "label": "Cascadia had the most orders in Q3 (110) and should be prioritized for maintenance.",
       "kind": "gist",
-      "modality": "log",
+      "modality": "chart",
       "template": "ranking",
       "theme": "sales_finance",
       "doc_ids": [
@@ -1371,10 +1371,10 @@
         }
       ]
     },
-    "ki_gist_033_correlation_sales_finance_chart": {
+    "ki_gist_033_correlation_sales_finance_table": {
       "label": "Higher discount % is associated with higher gross margin % across the fleet (a positive correlation).",
       "kind": "gist",
-      "modality": "chart",
+      "modality": "table",
       "template": "correlation",
       "theme": "sales_finance",
       "doc_ids": [
@@ -2087,21 +2087,21 @@
     },
     {
       "doc_id": "doc_gist_007",
-      "type": "ranking_log",
+      "type": "ranking_chart",
       "title": "cancellations by region (Q1)",
       "date": "2025-10-20",
       "produced_by": "procedural",
       "ki_ids": [
-        "ki_gist_007_ranking_sales_finance_log"
+        "ki_gist_007_ranking_sales_finance_chart"
       ],
       "is_distractor": false,
       "depends_on": [],
-      "path": "kb/finance/logs/cancellations_by_region_q1_2025-10.log",
-      "modality": "log",
+      "path": "kb/finance/reports/cancellations_by_region_q1_2025-10.png",
+      "modality": "chart",
       "gen": {
         "template": "ranking",
         "theme": "sales_finance",
-        "modality": "log",
+        "modality": "chart",
         "seed": 5007
       }
     },
@@ -2487,21 +2487,21 @@
     },
     {
       "doc_id": "doc_gist_027",
-      "type": "ranking_log",
+      "type": "ranking_chart",
       "title": "orders by region (Q3)",
       "date": "2026-03-12",
       "produced_by": "procedural",
       "ki_ids": [
-        "ki_gist_027_ranking_sales_finance_log"
+        "ki_gist_027_ranking_sales_finance_chart"
       ],
       "is_distractor": false,
       "depends_on": [],
-      "path": "kb/finance/logs/orders_by_region_q3_2026-03.log",
-      "modality": "log",
+      "path": "kb/finance/reports/orders_by_region_q3_2026-03.png",
+      "modality": "chart",
       "gen": {
         "template": "ranking",
         "theme": "sales_finance",
-        "modality": "log",
+        "modality": "chart",
         "seed": 5027
       }
     },
@@ -2607,21 +2607,21 @@
     },
     {
       "doc_id": "doc_gist_033",
-      "type": "correlation_chart",
+      "type": "correlation_table",
       "title": "gross margin % vs discount %",
       "date": "2026-04-24",
       "produced_by": "procedural",
       "ki_ids": [
-        "ki_gist_033_correlation_sales_finance_chart"
+        "ki_gist_033_correlation_sales_finance_table"
       ],
       "is_distractor": false,
       "depends_on": [],
-      "path": "kb/finance/reports/gross-margin-vs-discount-2026-04-24.png",
-      "modality": "chart",
+      "path": "kb/finance/exports/gross-margin-vs-discount-2026-04-24.csv",
+      "modality": "table",
       "gen": {
         "template": "correlation",
         "theme": "sales_finance",
-        "modality": "chart",
+        "modality": "table",
         "seed": 5033
       }
     },

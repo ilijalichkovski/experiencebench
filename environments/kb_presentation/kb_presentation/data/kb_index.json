@@ -92,10 +92,10 @@
   },
   {
     "doc_id": "doc_gist_007",
-    "type": "ranking_log",
+    "type": "ranking_chart",
     "title": "cancellations by region (Q1)",
     "date": "2025-10-20",
-    "path": "kb/finance/logs/cancellations_by_region_q1_2025-10.log"
+    "path": "kb/finance/reports/cancellations_by_region_q1_2025-10.png"
   },
   {
     "doc_id": "doc_gist_008",
@@ -302,10 +302,10 @@
   },
   {
     "doc_id": "doc_gist_027",
-    "type": "ranking_log",
+    "type": "ranking_chart",
     "title": "orders by region (Q3)",
     "date": "2026-03-12",
-    "path": "kb/finance/logs/orders_by_region_q3_2026-03.log"
+    "path": "kb/finance/reports/orders_by_region_q3_2026-03.png"
   },
   {
     "doc_id": "doc_gist_028",
@@ -372,10 +372,10 @@
   },
   {
     "doc_id": "doc_gist_033",
-    "type": "correlation_chart",
+    "type": "correlation_table",
     "title": "gross margin % vs discount %",
     "date": "2026-04-24",
-    "path": "kb/finance/reports/gross-margin-vs-discount-2026-04-24.png"
+    "path": "kb/finance/exports/gross-margin-vs-discount-2026-04-24.csv"
   },
   {
     "doc_id": "doc_gist_034",

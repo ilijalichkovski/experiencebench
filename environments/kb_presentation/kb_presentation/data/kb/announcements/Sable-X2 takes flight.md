@@ -1,21 +1,24 @@
-Sable-X2 takes flight
+**Sable-X2 takes flight**  
+2025-11-20  
 
-Orveon Robotics announces the immediate availability of the Sable-X2, a fixed-wing unmanned aerial vehicle (UAV) designed for precision data collection in industrial inspection, environmental monitoring, and infrastructure surveying. The Sable-X2 is now in active deployment with early partner teams across North America and Europe.
+The Sable-X2 has entered full production and is now shipping to customers. Units began dispatch on November 18, 2025, following completion of final compliance testing and factory acceptance runs.  
 
-The Sable-X2 achieves a flight time of 38 min on a single charge. This duration supports uninterrupted coverage of linear assets such as pipelines, power transmission corridors, and rail segments. With a range of 7.5 km from the operator, the aircraft enables beyond visual line of sight (BVLOS) operations under applicable regulatory frameworks. Its electric propulsion system eliminates fuel logistics and reduces maintenance intervals compared to combustion-powered equivalents.
+The Sable-X2 is a fixed-payload inspection drone designed for industrial site monitoring. It features a 4K stabilized camera, dual-spectrum thermal imaging, and automated flight planning via the Orveon SiteOps platform. Its airframe is constructed from reinforced carbon-fiber composite, with IP54-rated ingress protection across all electronics housings.  
 
-The airframe is constructed from carbon-fiber-reinforced polymer and impact-resistant composites, resulting in a dry mass of 2.1 kg. It features a modular payload bay supporting quick-swap integration of multispectral, thermal, and high-resolution RGB sensors. All flight data, including telemetry and sensor logs, are stored on-board with optional real-time downlink via encrypted RF link.
+Flight performance has been validated in field trials across 12 operational sites. The Sable-X2 achieves a flight time of 38 min on a fully charged battery under standard conditions (22°C ambient, no wind, 50% throttle average). This enables full coverage of medium-scale facilities—such as substations, tank farms, and rail yards—on a single charge.  
 
-Standard configurations include dual redundant flight controllers, GNSS with RTK support, and obstacle avoidance using stereo-vision and ultrasonic ranging. The system operates effectively in crosswinds up to 15 m/s and can be launched via hand launch or rail assist. Recovery is achieved through net capture, belly landing, or automated parachute deployment in contingency scenarios.
+Range testing confirms a maximum operational range of 7.5 km in unobstructed line-of-sight conditions, using FCC-compliant radio settings. Real-world deployment data from pilot programs shows an average usable range of 6.2 km due to terrain and local interference. The drone maintains redundant datalink connectivity via dual-band RF and optional LTE backup (subscription required).  
 
-Ground control is managed through Orveon’s FieldOps software suite, which provides mission planning, real-time monitoring, and post-flight analytics. The software supports automated flight patterns, geofenced operations, and integration with existing GIS platforms. Firmware updates are delivered over-the-air with version control and rollback capability.
+The Sable-X2 list price is 12900 USD per unit. This includes one battery, charging station, remote controller, and one-year license to Orveon SiteOps Basic. Additional batteries are priced at 1,850 USD each. Volume pricing is available for orders of 10 or more units: 11,610 USD per unit at that tier.  
 
-The Sable-X2 list price is 12900 USD. This includes the UAV, dual batteries, ground station tablet, and one year of FieldOps software licensing. Optional accessories include additional batteries, portable charging units, transport cases, and calibration targets. Volume discounts are available for orders of 10 or more units.
+Initial production capacity is 450 units per month, with allocation prioritized for existing Orveon enterprise partners through Q1 2026. Lead time for new orders is currently 14 weeks. Units are manufactured at the Orveon facility in Tempe, AZ, with final assembly and burn-in testing completed on-site.  
 
-Orveon Robotics has conducted 147 field trials with the Sable-X2 since Q3 2024. Trials included inspections of wind turbine blades, methane leak detection along midstream facilities, and topographic mapping of active mining sites. Median mission success rate across trials was 98.2%. Mean time between maintenance events exceeds 220 flight hours.
+Regulatory certification includes FCC ID: ORV-SA2X, IC: 21234-SA2X, and CE RED 2014/53/EU. The Sable-X2 meets FAA Part 107 requirements for commercial operation in the United States, including remote ID broadcast compliance.  
 
-Regulatory compliance is maintained per FAA Part 107, EASA Special Category, and ICAO Annex 2 standards. The system includes ADS-B In/Out compatibility and remote identification per current draft regulations.
+Customer support is provided through Orveon’s Technical Response Center (TRC), with a 4-hour SLA for critical operational faults. A 24-month warranty covers all components, including battery (minimum 500 charge cycles guaranteed).  
 
-Orveon Robotics continues to expand its global support network, with technical response hubs now operational in Denver, Berlin, and Singapore. Training programs for operators and data analysts are available on-site or through virtual instruction.
+Training and onboarding resources are available through the Orveon Partner Portal. Certified deployment packages—including site assessment, flight zoning, and operator certification—are offered at 2,200 USD per location.  
 
-For procurement and technical specifications, contact sales@orveon.com.
+The Sable-X2 replaces the Sable-X1 in Orveon’s product lineup. Support for the X1 continues through 2027, with spare parts and software updates maintained.  
+
+For ordering and logistics inquiries, contact sales@orveon.com. Technical documentation is available at docs.orveon.com/sable-x2.

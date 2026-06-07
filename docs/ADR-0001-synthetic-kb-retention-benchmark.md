@@ -223,6 +223,37 @@ Supersedes parts of 7b (D13/D14). After inspecting the cloned verifiers repo
   task + a fresh sandbox/KB. Admit iff: (1) **novel** — 122B closed-book low; (2) **learnable** —
   122B open-book high; (3) **trainable** — 9B pass@k > pass@1.
 
+## 7e. Addendum (2026-06-07, 2) — reward, realism, frontier (CP4 build)
+
+- **D25 — Graded partial-credit reward** (`reward.compose`, single source of truth used by env +
+  admission). `reward = weighted(values_present, judge_overall, brand, length)` with SOFT
+  multiplicative penalties (stale ×0.4, off-brand hex ×0.6, unparsed ×0.5, fabricated assets ×0.85).
+  No hard-zero — partial decks earn partial credit (RL gradient); the judge runs on any deck ≥200
+  chars. Replaces the old binary gate (which zeroed near-correct decks → no gradient; diagnosed via
+  122B + claude-opus-4.8 runs saved in `runs/diagnose/`).
+- **D26 — No `submit` tool.** It signalled "evaluation" to the model. The rollout ends when the
+  agent stops calling tools or hits `max_turns` (40); the deck is read from `/app/deck.html`
+  regardless. `max_turns` raised 24→40 (diagnosis showed over-exploration + running out before
+  writing the deck was the dominant failure); system prompt nudges writing the deck early.
+- **D27 — Realistic KB (anti-"this is synthetic").** The model detected synthetic data from
+  procedurally-fake flat filenames (`gist_028_aggregate_sales_finance_table.csv`). Fix: `kb_world/
+  naming.py` produces natural foldered paths with real-world variability (mixed case, spaces, dates,
+  snake/kebab/title) under areas (`announcements/`, `engineering/releases/`, `finance/exports/`,
+  `operations/logs/`, `products/`, …); the sandbox KB tar preserves folders. Event logs use
+  irregular timestamps + random ids + distractor events.
+- **D28 — Modality realism constraints (minimal).** Gist shape ⊥ modality is preserved (variability
+  is the point), but a few combos are implausible: `sales_finance` and `manufacturing_qa` KPIs are
+  tables/charts, not raw event logs (`ALLOWED_MODALITIES` in `kb_world/gists.py`).
+- **D29 — Old flat procedural prototypes removed** from `world.py` (telemetry/support/uptime); the
+  narrative base is realistic+foldered; gist KIs (kb_world.gists) provide all procedural/latent KIs.
+- **D30 — Admission frontier (revised).** Frontier = `deepseek/deepseek-v4-pro` for text tasks +
+  `moonshotai/kimi-k2.6` (multimodal) for tasks that require a chart KI (deepseek is text-only).
+  Target = `Qwen/Qwen3.5-9B`. Closed-book uses fewer turns (15) since it fails anyway.
+  Admission bands tuned at calibration: novel `closed<0.30`, learnable `open>0.60`, trainable
+  9B `pass@k>pass@1` (reported even if weak — pass@k is preferred, not strictly required).
+- **D31 — Scope (this round): build-only.** Complete CP4 (admitted suite + split); **no Hub push,
+  no RL run**. Budget ceiling ~$200 (inference + sandboxes). RL deferred to explicit approval.
+
 ## 7. Open questions for later checkpoints
 
 - Final reward weights `w_det / w_judge` and the structural-gate cap policy (CP3).

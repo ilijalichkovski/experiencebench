@@ -1,69 +1,89 @@
-# Orveon Robotics universe — CP0 design
+# Orveon KB benchmark — converged design (Env 1: HTML decks)
 
-The shared synthetic universe behind all three envs. The agent never sees this design
-or the oracle; it only ever reads the rendered KB.
+A retention-probing RL environment. The agent is an analyst at the fictional **Orveon Robotics**
+who builds an on-brand HTML slide deck answering a task, using ONLY the company knowledge base.
+Every checkable fact is an arbitrary invented value, so the corpus is provably required. Full
+decision history in `docs/ADR-0001`.
 
-## Universe
-**Orveon Robotics** — fictional autonomy company. Four segments give every env natural
-material: **Drift** warehouse AMRs, **Sable** inspection drones, **Lumen/Tessera**
-perception modules, **Cortex OS** firmware. People, partners, customers, incidents and
-deployments are coined. Every checkable value (specs, prices, version strings, incident
-counts, chart numbers, brand hex) is **arbitrary and invented** → unguessable without the KB.
+## The universe (oracle)
+`world.json` is structured ground truth (never shown to the agent). Authored narrative facts +
+generated gist facts; the KB and every task's answer key are derived from it. Two KI types:
 
-## Oracle-first (the keystone)
-`world.json` is structured ground truth, authored/grown first; the KB and every task's
-answer key are *derived* from it. Full schema is documented at the top of `seed_world.py`.
-Three object types matter:
+- **Narrative KI** — a verbatim fact in dense prose (specs, prices, version strings, policies) with
+  a timeline; "current as-of D" = latest point ≤ D, earlier values are *forbidden* (temporal).
+- **Gist KI** — a *latent-essence* fact you can only get by processing data (a log/table/chart):
+  e.g. "739 dock-collisions in Q1", "16% fewer failures Q3 vs Q2", "NB-WEST is the worst site".
 
-- **Fact** — one `(subject, attribute)` with a **timeline** of `(effective_date, value,
-  source_doc)`. "Current as of D" = latest `effective_date ≤ D`; earlier values are
-  *superseded* and become forbidden in a deck dated D. (`current_value()` computes both.)
-- **Knowledge Item (KI)** — the **unit of retention** we probe. Groups the fact(s) + the
-  doc(s) that convey them, with a `modality` (text / log / chart / table). Tasks declare
-  `requires_kis`.
-- **Document** — a KB file the agent reads; `produced_by` = `narrative` (LLM) or
-  `procedural` (script-generated logs/charts/tables). Includes distractors.
+KIs are deliberately **reused across tasks** (and, later, envs) — the substrate for retention probes.
 
-The CP0 seed slice: 6 entities, 6 facts (4 with multi-point timelines), 6 KIs across
-text/log/chart modalities, 7 docs. It **validates clean** and demonstrates temporal
-resolution.
+## Gist-first verifiable generation (`kb_world/gists.py`, `gist_render.py`)
+A **gist = template × theme × params**; the data is constructed to embody it, so it is verifiable
+**by construction** (an independent reproduce-check re-parses any modality and recomputes the
+assertions via a filter→aggregate spec).
+- **7 templates:** aggregate, ranking, period_delta, trend, correlation, anomaly, threshold.
+- **11 themes:** fleet/battery/sensors/drones (ops), manufacturing, supply-chain, software/firmware
+  (engineering), support, finance, security, deployments.
+- **Shape ⊥ modality:** any gist renders as a **log / table / chart**, chosen randomly among
+  realistic options (minimal constraints: finance/QA KPIs are tables/charts, not raw logs).
+- **Rich + noisy:** logs/tables carry signal events among distractor events across many fields
+  (ts/id/src/sev/evt/…) → the agent must FILTER then aggregate (mere reading isn't enough). Charts
+  show the aggregate (PNG, load-bearing for the multimodal solver).
+- Each gist KI = a judge-checked **statement** + deterministic **required_values** + a value-free
+  **topic** (used to write task prompts without leaking answers).
 
-## Retention = the headline
-KIs are deliberately **reused across tasks and envs**: a KI exercised by a task in env 1
-may reappear in a task in env 2/3 (a *positive retention probe*), matched against KIs used
-once (*controls*). Because all three envs derive from this one oracle, we can later train on
-rollouts and test whether knowledge surfaced in env-1/task-N is retained at env-2/task-M.
-Each task JSON will carry `requires_kis`, and CP4 emits the KI-reuse graph + a split that
-guarantees train/eval share KIs in a controlled way. Temporal supersession is a *supporting*
-device (forces "find the latest" + mild anti-hack), **not** the headline.
+## KB realism
+Docs live in a natural folder tree (`announcements/`, `engineering/releases/`, `finance/exports/`,
+`operations/logs/`, `products/`, …) with realistic, varied filenames (`kb_world/naming.py`).
+No procedurally-fake names; event logs use irregular timestamps + random ids.
 
-## Reward (set at CP3)
-`reward = structural_gate · (w_det·deterministic + w_judge·anchored_judge)`. Deterministic
-gates (HTML parses, assets exist, brand hex present / forbidden hex absent, section count)
-cap trivial hacks; the **answer-key-anchored** judge (holds current values, forbidden stale
-values, required topics, expected aggregates) supplies graded partial credit and resists
-fooling. Corpus-dumping fails the forbidden-value checks.
+## The environment (v1, verifiers 0.1.14)
+`environments/kb_presentation/` — `vf.Env(taskset, harness)`.
+- **Harness = custom multimodal agent loop** (`harness.py`): runs host-side, drives the solver via
+  `state.get_client`, and owns a **Prime Sandbox** (create → upload KB → loop → read `/app/deck.html`
+  → delete). `enable_thinking=false` for Qwen3.5 (thinking-mode emits tool calls as unparsed XML;
+  llama.cpp#20837). KB is the only knowledge source.
+- **8 tools** (`tools.py`): `bash`, `read_file`, `write_file`, `edit`, `python` (persistent REPL),
+  `view_image` (returns a chart PNG as a user-role image message — Prime rejects images in tool
+  messages), `todo_write` (planning). **No `submit`** — the episode ends when the agent stops
+  calling tools or hits `max_turns=40`.
+- **Taskset** (`taskset.py`): `load_tasks` reads `data/tasks/*.json`; rows carry the deck
+  instruction (value-free topics) + `info` answer key (`required_values`, `forbidden_values`,
+  `required_insights`=gist statements, brand tokens, assets, `requires_kis`) + a retention-aware
+  train/eval split.
 
-## Models (locked at CP0 against live `/models`)
-| role | model | price (in/out per Mtok) | notes |
-|---|---|---|---|
-| solver / RL target | `Qwen/Qwen3.5-9B` | $0.18 / $0.54 | **multimodal thinking** — verified it reads a synthetic value off a chart PNG; thinking traces help reach the ~10k-token rollout target |
-| generator | `Qwen/Qwen3-235B-A22B-Instruct-2507` | $0.10 / $0.20 | strongest *and* cheapest; narrative docs + task phrasing |
-| judge | `Qwen/Qwen3-235B-A22B-Instruct-2507` | $0.10 / $0.20 | answer-key-anchored, non-thinking → fast/stable |
+## Reward (`reward.compose`, graded partial credit)
+`reward = weighted(values_present .45, judge_overall .30, brand .15, length .10)` × soft penalties
+(stale ×0.4, off-brand hex ×0.6, unparsed ×0.5, fabricated assets ×0.85), clipped to [0,1]. The
+**ground-truth-anchored judge** (`Qwen/Qwen3-235B-A22B-Instruct-2507`) holds the answer key and
+checks coverage/correctness/on-brand/structure → un-foolable; corpus-dumping is penalized
+(stale-value discount) yet partial work earns partial credit (RL gradient).
 
-`usage.cost` is returned per call → exact accounting. `kb_world/inference.py` persists a
-ledger and **hard-aborts at `--max-usd`** (default $100).
+## Admission (`scripts/22_admission.py`) — per task, single-task isolation
+1. **novel** — frontier closed-book (empty `/kb`) reward < 0.30
+2. **learnable** — frontier open-book reward > 0.60
+3. **trainable** — 9B open-book pass@k > pass@1
+Frontier = `deepseek/deepseek-v4-pro` (text) + `moonshotai/kimi-k2.6` (chart tasks). Target/RL =
+`Qwen/Qwen3.5-9B` (multimodal).
 
-## Cost projection (rough, full Env-1 pipeline)
-- Narrative docs (~50 × ~3k out): **~$0.04**
-- Task generation (~130 × ~2k out): **~$0.09**
-- Closed/open-book admission (~130 tasks × 2 conditions × 2 samples ≈ 520 Qwen3.5-9B
-  rollouts, ~12–40k in + ~10k out each): **~$4–8**
-- Judging those rollouts (~520 × ~5k tok): **~$0.3**
+## Models & budget
+| role | model | $/Mtok in·out |
+|---|---|---|
+| solver / RL target | Qwen/Qwen3.5-9B | 0.18 · 0.54 |
+| generator + judge | Qwen/Qwen3-235B-A22B-Instruct-2507 | 0.10 · 0.20 |
+| frontier (text) | deepseek/deepseek-v4-pro | 2.1 · 4.4 |
+| frontier (chart) | moonshotai/kimi-k2.6 | 0.95 · 4.0 |
 
-**Env-1 total ≈ $5–9**, comfortably inside $100 even with reruns. Procedural data
-(logs/charts/tables) costs **$0**.
+`kb_world/inference.py` keeps a persistent cost ledger with a hard cap. Procedural data costs $0.
 
-## Frozen here vs grown later
-Frozen: the schema, brand tokens, company bible, retention concept, model roles, reward shape.
-Grown at CP1 (procedural data) and CP2 (narrative docs) into the full ~40–80-doc KB; tasks at CP4.
+## Pipeline
+```
+kb_world/kb_render.py        narrative base -> world.json + foldered KB
+scripts/20_grow_oracle.py    + gist KIs (procedural, verifiable, foldered)
+scripts/20b_grow_narrative.py + narrative KIs (synthetic facts -> short LLM docs)
+scripts/21_generate_tasks.py  deck tasks (oracle answer keys, KI reuse, retention split)
+scripts/22_admission.py       novelty/learnability/trainability -> admitted set
+```
+
+## Status / scope
+CP0–CP3 done; CP4 = scale + admission. Three envs will share this universe (email, eng-docs next)
+for cross-env retention. Current round is build-only (no Hub push / RL).

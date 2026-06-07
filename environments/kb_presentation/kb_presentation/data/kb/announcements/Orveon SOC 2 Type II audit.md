@@ -1,4 +1,4 @@
-**announcement**  
+**Document type:** announcement  
 **Date:** 2026-02-22  
 **Subject:** Orveon SOC 2 Type II  
 

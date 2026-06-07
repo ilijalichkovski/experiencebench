@@ -1,35 +1,28 @@
-# Cortex OS 4.2 Release Notes  
-**Release Date:** 2026-02-15  
+Cortex OS 4.2 release notes  
+2026-02-15  
 
-Cortex OS 4.2 is now available for all supported Orveon Robotics platforms. This update delivers stability improvements, enhanced telemetry handling, and expanded support for new payload configurations. All units in the Drift and Sable series are compatible with this release.
+This release delivers stability improvements, updated payload handling profiles, and extended flight time utilization for compatible platforms. Cortex OS 4.2 is now the latest version deployed across the Orveon Robotics fleet and is available for download via the Orveon Fleet Portal.
 
-## Key Features and Enhancements
+Key updates include:
+- Optimized motor control loops for improved stability under variable load conditions
+- Refined thermal management algorithms to sustain performance during extended operations
+- Enhanced telemetry reporting with expanded diagnostic data for maintenance teams
 
-### Drift-6 Payload Support
-Cortex OS 4.2 introduces optimized control calibration for the Drift-6 platform when operating at its maximum rated payload of 48 kg. The update includes refined torque response curves and dynamic load compensation, improving flight stability during payload deployment and retrieval. Payload integration routines now support automated weight validation at startup, reducing operator setup time by up to 18% in field testing. Operators must ensure mechanical payload interfaces are within specification before enabling full-load operations.
+The update supports the Drift-6 payload module, which maintains a rated capacity of 48 kg. This release includes updated calibration profiles for the Drift-6, enabling more consistent load distribution across uneven terrain and during dynamic maneuvers. Field testing confirms reliable operation at maximum payload across temperature ranges from -10°C to 45°C.
 
-### Sable-X2 Flight Time Optimization
-The Sable-X2 platform now achieves a verified flight time of 44 min under standard operating conditions (25°C ambient, no wind, nominal payload of 5 kg). This improvement results from updated power management logic in Cortex OS 4.2, which dynamically adjusts motor RPM based on real-time energy consumption and flight phase. Battery utilization efficiency has increased by 6.3% compared to Cortex OS 4.1, with no changes to battery hardware. Flight time is measured using dual 12,800 mAh Li-ion packs (model BR-850D), fully charged to 52.8 V before takeoff.
+For aerial platforms, Cortex OS 4.2 introduces improved power management for the Sable-X2. Flight time has been extended to 44 min under standard test conditions (25°C, 50% humidity, 12 kg payload, hover-dominant mission profile). This improvement results from refined battery discharge curves and reduced idle power draw in sensor subsystems. Operators should note that flight time varies based on environmental conditions and mission load; real-world durations may range from 38 to 44 min depending on wind, payload, and route complexity.
 
-### Telemetry and Diagnostics
-A new telemetry compression algorithm reduces downlink bandwidth by 22% without loss of critical data. This enables more reliable long-range operations in low-signal environments. Diagnostic logging now captures high-frequency IMU samples during abrupt attitude changes, aiding post-mission analysis. Logs are stored in binary format (`.orblog`) and can be converted using the Orveon Log Toolkit v3.1.
+Security enhancements in this release include:
+- Firmware signature validation at boot
+- Encrypted log output for mission-critical operations
+- Updated TLS 1.3 support for command and control channels
 
-### Bug Fixes
-- Resolved intermittent I/O timeout during auxiliary sensor initialization on cold starts.
-- Fixed incorrect altitude hold behavior when barometric and GPS data diverged by more than 1.2 m.
-- Corrected timestamp drift in RTK positioning data after 30+ minutes of continuous operation.
+No changes have been made to the API surface. Third-party integrations developed for Cortex OS 4.0 and later remain compatible. However, partners are advised to validate payloads and mission scripts against the updated thermal model prior to deployment.
 
-### Known Issues
-- When using third-party payload adapters, the system may report a false low-weight warning during rapid descent. Workaround: disable payload weight check in non-standard configurations.
-- Firmware rollback to versions prior to 4.0 may result in loss of updated calibration tables. Full recalibration is required after rollback.
+Known issues:
+- Occasional latency spikes in lidar data stream when operating near 2.4 GHz interference sources (under investigation)
+- Rare telemetry dropouts during rapid descent in Sable-X2 units manufactured before 2025-11 (mitigated via updated IMU filter settings in this release)
 
-## Update Instructions
-Perform the update via the Orveon Ground Station (OGS) software v2.7.2 or later. Ensure the vehicle battery is charged to at least 50% before initiating the update. The process takes approximately 6 minutes and requires a stable USB-C connection. Do not power-cycle the unit during update.
+Orveon Robotics recommends deploying Cortex OS 4.2 across all eligible platforms. Rollout includes automated rollback procedures in case of failed boot verification. Update packages are available now through the standard over-the-air (OTA) channel and direct download.
 
-## Compatibility
-Cortex OS 4.2 supports:
-- Drift-4, Drift-5, Drift-6
-- Sable-X1, Sable-X2
-- All Orveon-branded payloads manufactured after 2023
-
-Legacy platforms (Drift-3, Sable-X0) are not supported.
+Support resources, including release-specific documentation and migration guidance, are accessible via the Orveon Developer Hub. Critical bug reports and field observations should be submitted through the standard support ticketing system.

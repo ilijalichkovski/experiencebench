@@ -69,7 +69,8 @@ def _slug(s: str) -> str:
 
 
 def _events(r, signal_evt, counts, group_field, noise_ratio=1.4):
-    """Build noisy event rows. `counts` = int (total signal) or {group_val: count}."""
+    """Build noisy event rows. `counts` = int (total signal) or {group_val: count}.
+    Realistic: irregular timestamps, random-ish event ids, mixed severities + distractor events."""
     rows: list[tuple] = []
     if isinstance(counts, dict):
         groups = list(counts)
@@ -84,10 +85,12 @@ def _events(r, signal_evt, counts, group_field, noise_ratio=1.4):
         rows.append((gv, r.choice(NOISE_EVENTS), r.choice(SEVS)))
     r.shuffle(rows)
     recs = []
-    for i, (gv, evt, sev) in enumerate(rows):
-        ts = (_BASE + dt.timedelta(seconds=i * 37)).isoformat() + "Z"
-        rec = {"ts": ts, "id": f"EVT-{1000000 + i}", "src": gv or f"node-{i % 17:02d}",
-               "sev": sev, "evt": evt, "dur_ms": r.randint(1, 5000)}
+    t = _BASE
+    for (gv, evt, sev) in rows:
+        t += dt.timedelta(seconds=r.randint(3, 240))   # irregular gaps
+        rec = {"ts": t.isoformat() + "Z", "id": f"EVT-{r.randint(100000, 999999)}",
+               "src": gv or f"node-{r.randint(1, 40):02d}", "sev": sev, "evt": evt,
+               "dur_ms": r.randint(1, 5000)}
         if group_field:
             rec[group_field] = gv
         recs.append(rec)
@@ -222,6 +225,14 @@ PERIODS = ["Q1 2026", "Q2 2026", "Q3 2026", "H1 2026", "FY2025"]
 ACTIONS = ["needs intervention", "should be prioritized for maintenance",
            "warrants a site audit", "requires a remediation plan"]
 
+# Minimal realism constraints: only restrict modalities where a format would be implausible
+# (e.g. revenue/financial KPIs are not raw event logs). Everything else keeps full variability —
+# in a real company a fact shows up in many forms (logs, exports, dashboards).
+ALLOWED_MODALITIES = {
+    "sales_finance": {"table", "chart"},        # revenue/orders KPIs: exports & dashboards, not raw logs
+    "manufacturing_qa": {"table", "chart"},     # yield/defect KPIs: QA dashboards & exports
+}
+
 THEMES: dict[str, dict] = {
     "fleet_reliability": {
         "categories": {"site": SITES, "robot": [f"DR6-{i:03d}" for i in range(8)]},
@@ -320,5 +331,7 @@ def sample_gist(seed) -> tuple[GistDataset, str, str]:
     else:
         x, y = th["correlation"]
         g = t_correlation(seed, x=x, y=y); g.topic = f"the relationship between {x} and {y}"
-    modality = r.choice(g.compatible_modalities)
+    allowed = ALLOWED_MODALITIES.get(theme_name)
+    mods = [m for m in g.compatible_modalities if (allowed is None or m in allowed)]
+    modality = r.choice(mods or g.compatible_modalities)
     return g, modality, theme_name

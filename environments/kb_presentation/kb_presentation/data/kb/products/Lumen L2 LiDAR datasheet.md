@@ -1,43 +1,47 @@
 # Lumen L2 LiDAR Datasheet
 
 ## Overview
-The Lumen L2 is a long-range, high-resolution LiDAR sensor designed for industrial automation, mobile robotics, and outdoor navigation applications. Engineered for reliability in dynamic environments, it delivers consistent performance under variable lighting and weather conditions.
+The Lumen L2 is a compact, solid-state LiDAR sensor designed for integration into mobile robotics platforms operating in dynamic indoor and outdoor environments. Engineered for reliability and consistent performance, the Lumen L2 delivers real-time 3D point cloud data with a maximum effective range of 95 m under standard reflectivity conditions (10% reflectivity, 0.1 klx ambient light).
 
-## Key Specifications
+## Performance Specifications
+- **Maximum Range**: 95 m (measured at 10% reflectivity, 905 nm wavelength)
+- **Field of View**: 120° horizontal × 25° vertical
+- **Angular Resolution**: 0.25° horizontal, 0.5° vertical
+- **Frame Rate**: 10 Hz at full field of view
+- **Point Rate**: 120,000 points per second
+- **Range Accuracy**: ±3 cm at 50 m
+- **Minimum Object Detectability**: 10 cm at 50 m distance (with 50% reflectivity)
 
-- **Maximum Range**: 95 m  
-- **Field of View (FoV)**: 360° horizontal, 30° vertical  
-- **Angular Resolution**: 0.25° horizontal, 0.4° vertical  
-- **Scan Rate**: 10 Hz  
-- **Distance Accuracy**: ±3 cm at 95 m  
-- **Beam Divergence**: 0.3 mrad  
-- **Wavelength**: 905 nm  
-- **Output Data Rate**: 120,000 points per second  
-- **Minimum Object Reflectivity**: 10% at 95 m  
-- **Operating Temperature**: -30°C to +60°C  
-- **IP Rating**: IP67  
-- **Power Supply**: 9–32 VDC  
-- **Power Consumption**: 8 W typical, 12 W peak  
-- **Communication Interface**: Gigabit Ethernet (IEEE 802.3), CAN 2.0B  
-- **Protocol Support**: UDP, CANopen  
-- **Dimensions**: 132 mm × 132 mm × 105 mm  
-- **Weight**: 1.4 kg  
-- **Mounting**: Standard M8 flange mount, three-point alignment  
+The sensor maintains stable range performance across temperatures from -20°C to +60°C. Performance degradation beyond 95 m is significant under low-reflectivity conditions, and detection at distances exceeding this value is not guaranteed. At 95 m, the minimum detectable object size is approximately 25 cm in width for surfaces with 10% reflectivity.
 
-## Performance
-The Lumen L2 achieves a maximum detection range of 95 m on targets with 10% reflectivity under clear conditions. Range performance is maintained across the full 360° horizontal field of view and 30° vertical aperture. The sensor resolves objects with angular precision of 0.25° horizontally and 0.4° vertically, enabling accurate spatial mapping in cluttered environments.
+## Optical System
+The Lumen L2 uses a 905 nm pulsed laser diode with Class 1 eye safety certification. Peak laser power is 75 W with a pulse width of 5 ns. The receiver employs a 32-channel SPAD (Single-Photon Avalanche Diode) array coupled with time-of-flight (ToF) processing. Optical beam steering is achieved via MEMS mirror technology, enabling solid-state scanning without rotating assemblies.
 
-Point cloud stability is ensured through time-synchronized scanning and internal temperature compensation. The system maintains ±3 cm distance accuracy at 95 m across the specified operating temperature range. Data is output at 120,000 points per second, supporting real-time localization and obstacle avoidance at vehicle speeds up to 15 km/h.
+## Mechanical and Environmental
+- **Dimensions**: 138 mm × 76 mm × 62 mm
+- **Weight**: 680 g
+- **Housing Material**: Die-cast aluminum with IP67-rated sealing
+- **Mounting**: Four M3 threaded inserts on base plate (standard 40 mm × 40 mm pattern)
+- **Operating Temperature**: -20°C to +60°C
+- **Storage Temperature**: -40°C to +85°C
+- **Vibration Tolerance**: 5 g RMS, 10–2000 Hz
+- **Shock Resistance**: 50 g, 11 ms half-sine pulse
 
-## Environmental Robustness
-Rated IP67, the Lumen L2 is sealed against dust ingress and withstands temporary water immersion. The housing is constructed from die-cast aluminum with a corrosion-resistant coating. The optical window features anti-reflective coating and hydrophobic treatment to reduce fogging and contamination buildup.
+## Electrical and Interface
+- **Supply Voltage**: 10–30 V DC
+- **Typical Power Consumption**: 8.5 W (idle), 12 W (full operation)
+- **Inrush Current**: <3 A peak
+- **Communication Interface**: 100BASE-TX Ethernet (RJ45), CAN 2.0B (optional)
+- **Data Output**: UDP packets with standardized point cloud format (Orveon PCL v2.1)
+- **Synchronization**: PPS input/output for time alignment with other sensors
 
-The sensor operates reliably in ambient temperatures from -30°C to +60°C and withstands shock up to 25 g (IEC 60068-2-27) and vibration up to 5 g (IEC 60068-2-64). EMI compliance includes EN 61000-6-2 and EN 61000-6-4.
-
-## Integration
-The Lumen L2 outputs point cloud data via UDP over Gigabit Ethernet. CAN 2.0B provides auxiliary status and diagnostic signals, including temperature, voltage, and fault codes. Configuration is performed through a command-line interface or vendor-provided SDK (Linux, ROS 2 support included).
-
-Synchronization is supported via PPS (pulse per second) input and hardware trigger. Multiple units can operate in proximity with configurable scan phase offsets to minimize interference.
+## Integration and Software
+The Lumen L2 is compatible with ROS 2 (Galactic and later) via the `orveon_lumen_driver` package. Factory calibration data is stored onboard and applied automatically. SDKs are available for C++, Python, and MATLAB. Firmware updates are performed over Ethernet.
 
 ## Compliance
-The Lumen L2 complies with IEC 60825-1:2014 for Class 1 laser safety. CE, UKCA, and UN R155 certifications are pending as of 2025-03-01.
+- CE, FCC Part 15 Class A
+- IEC 60825-1:2014 (Laser Safety)
+- ISO 16750-3 (Environmental Conditions for Automotive)
+
+## Warranty and Support
+Orveon Robotics provides a 24-month limited warranty covering defects in materials and workmanship. Technical support is available via support.orveon.com.

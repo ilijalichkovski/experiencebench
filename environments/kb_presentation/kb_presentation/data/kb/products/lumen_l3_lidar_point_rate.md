@@ -1,4 +1,3 @@
-- spec
-- 2026-04-18
-- Lumen L3 LiDAR
-- Lumen L3 LiDAR point rate = 320000 points/s
+- spec: Lumen L3 LiDAR  
+- date: 2026-04-18  
+- point rate: 320000 points/s

@@ -5,7 +5,7 @@
     "as_of": "2026-08-15",
     "requires_kis": [
       "ki_gist_019_ranking_drones_sable_chart",
-      "ki_gist_033_correlation_sales_finance_chart"
+      "ki_gist_033_correlation_sales_finance_table"
     ],
     "required_values": [
       "SX2-000",

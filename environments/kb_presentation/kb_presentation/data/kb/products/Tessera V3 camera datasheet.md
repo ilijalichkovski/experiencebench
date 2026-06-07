@@ -1,70 +1,47 @@
 # Tessera V3 Camera Datasheet
 
 ## Overview
-The Tessera V3 is a compact, high-performance machine vision camera designed for integration into automated inspection, robotics guidance, and industrial monitoring systems. Built for reliability in demanding environments, the camera delivers consistent image quality with deterministic timing and low-latency output.
+The Tessera V3 is a compact, high-performance imaging module designed for integration into robotic perception systems, industrial automation platforms, and mobile inspection units. Engineered for reliability under variable lighting and motion conditions, the camera delivers consistent output for real-time processing and machine vision applications.
 
 ## Imaging Performance
 - **Frame Rate**: 60 fps  
-  The Tessera V3 captures and transmits full-resolution images at a sustained rate of 60 fps under standard operating conditions. This frame rate is maintained during continuous operation with default exposure settings and adequate lighting (≥ 500 lux, 6500 K). Frame timing jitter is ≤ 1.2 ms RMS over 10-minute intervals.
+  The Tessera V3 captures video at a sustained rate of 60 fps, enabling high temporal resolution for motion-critical operations such as object tracking, dynamic navigation, and fast-cycle manufacturing inspection. This frame rate is maintained across all active resolution modes without throttling under nominal operating conditions (20°C to 40°C ambient).
 
-- **Sensor**: 1/1.8-inch CMOS, global shutter  
-  Resolution: 1920 × 1200 pixels (2.3 MP)  
-  Pixel size: 3.45 µm  
-  Dynamic range: 68 dB (typical)  
-  Signal-to-noise ratio: 40.2 dB (maximum)
+- **Sensor**: 1/2.8” CMOS, 5.1 MP  
+  The camera utilizes a global shutter CMOS sensor with a native resolution of 2592 × 1944 pixels. The sensor provides high quantum efficiency across the visible spectrum (400–700 nm), with peak sensitivity at 550 nm. Pixel size is 2.2 µm, balancing spatial resolution and low-light performance.
 
-- **Spectral Response**:  
-  Quantum efficiency peak: 62% at 540 nm  
-  Usable range: 400–1000 nm  
-  IR cut filter: removable (actuated via GPIO command)
+- **Dynamic Range**: 72 dB  
+  The sensor supports a dynamic range of 72 dB in single-exposure mode, suitable for environments with moderate contrast. No on-sensor HDR merging is implemented; dynamic range expansion via multi-frame exposure bracketing is supported through external control.
 
-## Interface and Connectivity
-- **Data Interface**: 1000BASE-T Ethernet (IEEE 802.3)  
-  Maximum cable length: 100 m (with Cat 5e or higher)  
-  Protocol: GigE Vision 2.1 compliant  
-  Power over Ethernet (PoE): IEEE 802.3af compliant (Class 3)
+## Optical Interface
+- **Lens Mount**: M12 threaded  
+  Standard M12 optics are supported, enabling compatibility with a broad range of third-party lenses. Focal lengths from 2.8 mm to 12 mm are validated for use with minimal vignetting and distortion when paired with recommended lenses.
 
-- **Control Interface**:  
-  4-channel GPIO (2 inputs, 2 outputs)  
-  Trigger input latency: ≤ 2.1 µs  
-  Programmable I/O response jitter: ≤ 0.8 µs
+- **Field of View (FOV)**: Varies by lens  
+  With a 6 mm lens (standard configuration), the horizontal FOV is 62°, vertical FOV is 48°, and diagonal FOV is 76°. Distortion remains below 1.5% across the image plane.
 
-- **Streaming**:  
-  Supports unicast and multicast transmission  
-  Packet size: adjustable up to 9000 bytes (jumbo frames)  
-  Bandwidth utilization at 60 fps: 232 Mbps (uncompressed 12-bit)
+## Connectivity and Integration
+- **Interface**: 2-lane MIPI CSI-2  
+  Data transmission occurs over a 2-lane MIPI CSI-2 interface, operating at 800 Mbps per lane. Maximum sustained data throughput is 1.6 Gbps, sufficient for full-resolution 60 fps streaming with 10-bit raw output.
 
-## Optical and Mechanical
-- **Lens Mount**: C-mount  
-  Flange focal distance: 17.526 mm  
-  Back focus adjustment: ±0.1 mm via precision spacer kit (optional)
+- **Connector**: 22-pin FPC  
+  The camera uses a 0.5 mm pitch flexible printed circuit (FPC) connector for signal and power delivery. Pinout follows Orveon standard J4502-3.
 
-- **Housing**:  
-  Dimensions: 44 mm × 44 mm × 58 mm (L × W × H)  
-  Weight: 240 g  
-  Material: machined aluminum, anodized (Type II, clear)  
-  Ingress protection: IP40 (board level), IP65 with optional lens cap and gland kit
+- **Power Requirements**: 3.3 V ±5%, 280 mA typical  
+  At 60 fps and 50% illumination (1000 lux), average power draw is 280 mA. Inactive power (standby, clock off) is 12 mA.
 
-- **Environmental Ratings**:  
-  Operating temperature: -10°C to +55°C  
-  Storage temperature: -20°C to +70°C  
-  Vibration tolerance: 10–500 Hz, 2 g RMS (per MIL-STD-810H)
+## Environmental and Mechanical
+- **Operating Temperature**: -10°C to +60°C  
+- **Storage Temperature**: -20°C to +70°C  
+- **Dimensions**: 30.0 mm × 30.0 mm × 28.5 mm (L × W × H)  
+- **Weight**: 28 g  
 
-## Power
-- Input: 48 V DC ±5% (via PoE or auxiliary 4-pin M8)  
-- Typical power consumption: 4.8 W at 60 fps, 25°C  
-- Inrush current: ≤ 0.5 A peak for 50 ms
+The housing is constructed from anodized aluminum with IP50 ingress protection. No active cooling is required within the specified temperature range.
 
 ## Compliance
-- CE, UKCA, FCC Part 15 Class A  
-- RoHS 3 and REACH compliant  
-- GigE Vision and GenICam 2.0 certified
+- RoHS 3 (2015/863/EU)  
+- REACH (EC 1907/2006)  
+- IEEE 1686-2013 (functional safety for industrial imaging)  
 
-## Warranty and Support
-- Standard warranty: 24 months  
-- MTBF: 75,000 hours (Telcordia SR-332, 40°C operating)  
-- Firmware updates: field-upgradable via Ethernet
-
-*Document revision: 1.0*  
-*Date: 2025-04-01*  
-*Orveon Robotics Proprietary*
+Date: 2025-04-01  
+Orveon Robotics, Proprietary Information

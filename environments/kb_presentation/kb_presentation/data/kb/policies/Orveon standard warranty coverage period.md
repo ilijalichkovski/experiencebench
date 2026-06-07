@@ -1,7 +1,4 @@
-**Document type:** policy  
-**Date:** 2026-01-15  
-**Subject:** Orveon standard warranty  
+# Orveon Standard Warranty Policy  
+**Effective Date:** 2026-01-15  
 
-Orveon standard warranty coverage period = 24 months.  
-
-This supersedes the previous standard warranty coverage period of 18 months, effective immediately for all products manufactured on or after 2026-01-15. The extended period applies to both direct and indirect sales channels. Warranty claims for units produced prior to this date remain governed by the original 18-month terms. All other conditions of the Orveon standard warranty, including coverage scope, exclusions, and service response timelines, remain unchanged. This update reflects Orveon’s commitment to product reliability and customer support, aligned with internal durability testing results and field performance metrics.
+The Orveon standard warranty coverage period is 24 months. This duration applies to all products manufactured and shipped on or after January 15, 2026. This policy supersedes the previous standard warranty period of 18 months. The 24-month warranty covers defects in materials and workmanship under normal use and service. Warranty claims must be submitted through authorized Orveon support channels with proof of purchase. Coverage is void if the product has been altered, improperly maintained, or damaged by external factors. This standard warranty is valid globally and is non-transferable upon resale. Extended warranty options remain available through certified partners. All warranty repairs or replacements will be conducted at Orveon-approved facilities. No additional terms or representations are implied.

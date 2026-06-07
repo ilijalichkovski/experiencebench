@@ -4,7 +4,7 @@
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_007_ranking_sales_finance_log",
+      "ki_gist_007_ranking_sales_finance_chart",
       "ki_gist_024_trend_security_log"
     ],
     "required_values": [
