@@ -1,22 +1,26 @@
 {
   "task_name": "task_038",
-  "instruction": "Build a 4-slide HTML internal review deck for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how many escalations occurred in Q2 2026. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML customer briefing for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how mission aborts changed from 2024 to 2025. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_035_aggregate_support_crm_log"
+      "ki_gist_013_period_delta_drones_sable_log"
     ],
     "required_values": [
-      223,
-      "escalations",
-      "Q2 2026"
+      334,
+      401,
+      20,
+      "more",
+      "2024",
+      "2025",
+      "mission aborts"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "how many escalations occurred in Q2 2026"
+      "how mission aborts changed from 2024 to 2025"
     ],
     "required_insights": [
-      "There were 223 escalations in Q2 2026."
+      "There were 20% more mission aborts in 2025 than 2024 (334 -> 401)."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

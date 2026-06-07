@@ -73,30 +73,29 @@ def verify(gist: GistDataset, computed: dict) -> tuple[bool, list[str]]:
 # --------------------------------------------------------------------------- #
 # render
 # --------------------------------------------------------------------------- #
-def render(gist: GistDataset, modality: str, out_dir: str, slug: str) -> dict:
-    out = Path(out_dir); (out / "kb").mkdir(parents=True, exist_ok=True)
+def render(gist: GistDataset, modality: str, out_dir: str, relpath: str) -> dict:
+    """relpath is the agent-visible path under the data dir (e.g. 'kb/finance/exports/orders 2026-07.csv')."""
+    p = Path(out_dir) / relpath
+    p.parent.mkdir(parents=True, exist_ok=True)
     if modality == "table":
-        p = out / "kb" / f"{slug}.csv"
-        fields = list(gist.records[0].keys())
         with p.open("w", newline="") as f:
-            w = csv.DictWriter(f, fieldnames=fields); w.writeheader(); w.writerows(gist.records)
-        return {"raw_paths": [f"kb/{slug}.csv"], "oracle_paths": [], "rows": len(gist.records)}
-    if modality == "log":
-        p = out / "kb" / f"{slug}.log"
+            w = csv.DictWriter(f, fieldnames=list(gist.records[0].keys()))
+            w.writeheader(); w.writerows(gist.records)
+    elif modality == "log":
         with p.open("w") as f:
             for rec in gist.records:
                 ts = rec.get("ts", "")
                 kv = " ".join((f'{k}="{rec[k]}"' if " " in str(rec[k]) else f"{k}={rec[k]}")
                               for k in rec if k != "ts")
                 f.write((f"{ts} " if ts else "") + kv + "\n")
-        return {"raw_paths": [f"kb/{slug}.log"], "oracle_paths": [], "rows": len(gist.records)}
-    if modality == "chart":
-        return _render_chart(gist, out, slug)
-    raise ValueError(modality)
+    elif modality == "chart":
+        _render_chart(gist, p)
+    else:
+        raise ValueError(modality)
+    return {"raw_paths": [relpath], "oracle_paths": [], "rows": len(gist.records)}
 
 
-def _render_chart(gist: GistDataset, out: Path, slug: str) -> dict:
-    png = out / "kb" / f"{slug}.png"
+def _render_chart(gist: GistDataset, png: Path) -> None:
     fig, ax = plt.subplots(figsize=(6.2, 3.8)); c = gist.compute; op = c["op"]
     if op in ("argmax", "outlier", "delta"):
         counts = _grouped_counts(gist.records, c)
@@ -117,7 +116,6 @@ def _render_chart(gist: GistDataset, out: Path, slug: str) -> dict:
         ax.scatter([float(r[c["x"]]) for r in gist.records],
                    [float(r[c["y"]]) for r in gist.records], color=TEAL)
     ax.set_title(gist.title); fig.tight_layout(); fig.savefig(png, dpi=120); plt.close(fig)
-    return {"raw_paths": [f"kb/{slug}.png"], "oracle_paths": [], "rows": len(gist.records)}
 
 
 # --------------------------------------------------------------------------- #

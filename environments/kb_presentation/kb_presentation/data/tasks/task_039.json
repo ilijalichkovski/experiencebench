@@ -1,19 +1,27 @@
 {
   "task_name": "task_039",
-  "instruction": "Build a 3-slide HTML operations review for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Sable-X3 drone list price. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 6-slide HTML customer briefing for the exec staff, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how sensor dropouts changed from H1 to H2. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_ngen_sable_x3_price"
+      "ki_gist_030_period_delta_sensors_log"
     ],
     "required_values": [
-      15400
+      339,
+      407,
+      20,
+      "more",
+      "H1",
+      "H2",
+      "sensor dropouts"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Sable-X3 drone list price"
+      "how sensor dropouts changed from H1 to H2"
     ],
-    "required_insights": [],
+    "required_insights": [
+      "There were 20% more sensor dropouts in H2 than H1 (339 -> 407)."
+    ],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",
@@ -34,5 +42,5 @@
     ],
     "min_chars": 800
   },
-  "split": "eval"
+  "split": "train"
 }

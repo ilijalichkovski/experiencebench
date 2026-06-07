@@ -1,29 +1,33 @@
 {
   "task_name": "task_107",
-  "instruction": "Build a 3-slide HTML customer briefing for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how reopened tickets changed from 2024 to 2025; (2) Orveon Robotics support median resolution. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 3-slide HTML customer briefing for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how thermal cutoffs changed from Q2 to Q3; (2) how often camera lead time exceeded its limit. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_004_period_delta_support_crm_table",
-      "ki_support_medres"
+      "ki_gist_025_period_delta_battery_energy_log",
+      "ki_gist_020_threshold_supply_chain_chart"
     ],
     "required_values": [
-      368,
-      324,
-      12,
+      381,
+      286,
+      25,
       "fewer",
-      "2024",
-      "2025",
-      "reopened tickets",
-      20.9
+      "Q2",
+      "Q3",
+      "thermal cutoffs",
+      21,
+      17,
+      30,
+      "lead time (days)"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "how reopened tickets changed from 2024 to 2025",
-      "Orveon Robotics support median resolution"
+      "how thermal cutoffs changed from Q2 to Q3",
+      "how often camera lead time exceeded its limit"
     ],
     "required_insights": [
-      "There were 12% fewer reopened tickets in 2025 than 2024 (368 -> 324)."
+      "There were 25% fewer thermal cutoffs in Q3 than Q2 (381 -> 286).",
+      "camera lead time (days) exceeded the 21 limit on 17 of 30 days."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",
@@ -45,5 +49,5 @@
     ],
     "min_chars": 800
   },
-  "split": "eval"
+  "split": "train"
 }

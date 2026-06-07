@@ -1,25 +1,29 @@
 {
   "task_name": "task_108",
-  "instruction": "Build a 3-slide HTML investor update for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which firmware had the most failed deploys, and what action it needs; (2) Cortex OS latest version. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML sales one-pager for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-6 top speed; (2) how sensor dropouts changed from H1 to H2. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_014_ranking_software_firmware_log",
-      "ki_ngen_cortex43_version"
+      "ki_drift6_speed",
+      "ki_gist_030_period_delta_sensors_log"
     ],
     "required_values": [
-      "Cortex 3.8",
-      126,
-      "failed deploys",
-      "4.3"
+      2.1,
+      339,
+      407,
+      20,
+      "more",
+      "H1",
+      "H2",
+      "sensor dropouts"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "which firmware had the most failed deploys, and what action it needs",
-      "Cortex OS latest version"
+      "Drift-6 top speed",
+      "how sensor dropouts changed from H1 to H2"
     ],
     "required_insights": [
-      "Cortex 3.8 had the most failed deploys in Q2 (126) and should be prioritized for maintenance."
+      "There were 20% more sensor dropouts in H2 than H1 (339 -> 407)."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",
@@ -41,5 +45,5 @@
     ],
     "min_chars": 800
   },
-  "split": "train"
+  "split": "eval"
 }

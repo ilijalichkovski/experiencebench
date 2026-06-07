@@ -1,19 +1,30 @@
 {
   "task_name": "task_076",
-  "instruction": "Build a 4-slide HTML all-hands summary for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon Robotics q2 revenue leading segment. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 3-slide HTML sales one-pager for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how many orders occurred in Q2 2026; (2) how often Bellweather lead time exceeded its limit. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_revenue_mix"
+      "ki_gist_028_aggregate_sales_finance_table",
+      "ki_gist_034_threshold_supply_chain_log"
     ],
     "required_values": [
-      "Sable drones"
+      195,
+      "orders",
+      "Q2 2026",
+      21,
+      11,
+      30,
+      "lead time (days)"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Orveon Robotics q2 revenue leading segment"
+      "how many orders occurred in Q2 2026",
+      "how often Bellweather lead time exceeded its limit"
     ],
-    "required_insights": [],
+    "required_insights": [
+      "There were 195 orders in Q2 2026.",
+      "Bellweather lead time (days) exceeded the 21 limit on 11 of 30 days."
+    ],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",

@@ -1,24 +1,19 @@
 {
   "task_name": "task_011",
-  "instruction": "Build a 5-slide HTML sales one-pager for the exec staff, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how often camera lead time exceeded its limit. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 6-slide HTML operations review for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Lumen L2 range. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_020_threshold_supply_chain_chart"
+      "ki_lumen_range"
     ],
     "required_values": [
-      21,
-      17,
-      30,
-      "lead time (days)"
+      95
     ],
     "forbidden_values": [],
     "required_topics": [
-      "how often camera lead time exceeded its limit"
+      "Lumen L2 range"
     ],
-    "required_insights": [
-      "camera lead time (days) exceeded the 21 limit on 17 of 30 days."
-    ],
+    "required_insights": [],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",

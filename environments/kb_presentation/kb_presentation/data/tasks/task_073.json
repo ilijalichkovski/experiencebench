@@ -1,21 +1,38 @@
 {
   "task_name": "task_073",
-  "instruction": "Build a 4-slide HTML sales one-pager for the exec staff, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-4 list price. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML all-hands summary for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Cortex OS latest; (2) how failed recoveries changed from Q2 to Q3; (3) which account_type had the most policy violations, and what action it needs. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_drift4_price"
+      "ki_cortex_version",
+      "ki_gist_010_period_delta_fleet_reliability_chart",
+      "ki_gist_032_ranking_security_table"
     ],
     "required_values": [
-      27500
+      "4.2",
+      357,
+      268,
+      25,
+      "fewer",
+      "Q2",
+      "Q3",
+      "failed recoveries",
+      "operator",
+      173,
+      "policy violations"
     ],
     "forbidden_values": [
-      29900
+      "4.0"
     ],
     "required_topics": [
-      "Drift-4 list price"
+      "Cortex OS latest",
+      "how failed recoveries changed from Q2 to Q3",
+      "which account_type had the most policy violations, and what action it needs"
     ],
-    "required_insights": [],
+    "required_insights": [
+      "There were 25% fewer failed recoveries in Q3 than Q2 (357 -> 268).",
+      "operator had the most policy violations in Q3 (173) and needs intervention."
+    ],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",
@@ -36,5 +53,5 @@
     ],
     "min_chars": 800
   },
-  "split": "eval"
+  "split": "train"
 }

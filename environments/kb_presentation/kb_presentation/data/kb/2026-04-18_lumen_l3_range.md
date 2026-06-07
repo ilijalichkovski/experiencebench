@@ -1,4 +1,0 @@
-- **Document type**: spec  
-- **Date**: 2026-04-18  
-- **Subject**: Lumen L3 LiDAR  
-- **Max range**: 140 m

@@ -1,23 +1,22 @@
 {
   "task_name": "task_064",
-  "instruction": "Build a 3-slide HTML operations review for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which robot is the outlier in sensor dropouts (and by how much vs the median). Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML QBR deck for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which region had the most cancellations, and what action it needs. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_017_anomaly_sensors_table"
+      "ki_gist_000_ranking_sales_finance_table"
     ],
     "required_values": [
-      "DR6-000",
-      42,
-      7,
-      6
+      "Cascadia",
+      142,
+      "cancellations"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "which robot is the outlier in sensor dropouts (and by how much vs the median)"
+      "which region had the most cancellations, and what action it needs"
     ],
     "required_insights": [
-      "DR6-000 is an outlier with 42 sensor dropouts, about 6x the fleet median (7)."
+      "Cascadia had the most cancellations in Q1 (142) and requires a remediation plan."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

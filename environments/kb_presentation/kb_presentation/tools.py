@@ -120,13 +120,9 @@ async def t_todo_write(ctx: ToolCtx, todos: list) -> ToolResult:
     return ToolResult(content="Updated plan:\n" + rendered)
 
 
-async def t_submit(ctx: ToolCtx) -> ToolResult:
-    return ToolResult(content="Deck submitted; episode will end.", done=True)
-
-
 HANDLERS = {
     "bash": t_bash, "read_file": t_read_file, "write_file": t_write_file, "edit": t_edit,
-    "python": t_python, "view_image": t_view_image, "todo_write": t_todo_write, "submit": t_submit,
+    "python": t_python, "view_image": t_view_image, "todo_write": t_todo_write,
 }
 
 
@@ -169,5 +165,4 @@ TOOL_SCHEMAS = [
     _fn("todo_write", "Record/update your task plan as a checklist of {content, status} items "
         "(status: pending|in_progress|completed).",
         {"todos": {"type": "array", "items": {"type": "object"}}}, ["todos"]),
-    _fn("submit", "Finalize: signal that /app/deck.html is complete and end the episode.", {}, []),
 ]

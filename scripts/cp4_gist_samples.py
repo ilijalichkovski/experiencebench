@@ -24,8 +24,8 @@ def main() -> None:
         print("  required_values:", gist.required_values())
         print("  modalities:", gist.compatible_modalities)
         for modality in gist.compatible_modalities:
-            slug = f"{name}_{modality}"
-            meta = R.render(gist, modality, OUT, slug)
+            ext = {"table": "csv", "log": "log", "chart": "png"}[modality]
+            meta = R.render(gist, modality, OUT, f"kb/{name}_{modality}.{ext}")
             agg = R.parse(modality, OUT, meta["raw_paths"], meta["oracle_paths"], gist)
             computed = R.recompute(gist, agg)
             ok, diffs = R.verify(gist, computed)

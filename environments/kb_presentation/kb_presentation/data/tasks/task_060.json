@@ -1,19 +1,17 @@
 {
   "task_name": "task_060",
-  "instruction": "Build a 6-slide HTML QBR deck for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Sable-X2 flight time. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML QBR deck for the exec staff, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Sable-X3 drone list price. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_sable_flight"
+      "ki_ngen_sable_x3_price"
     ],
     "required_values": [
-      44
+      15400
     ],
-    "forbidden_values": [
-      38
-    ],
+    "forbidden_values": [],
     "required_topics": [
-      "Sable-X2 flight time"
+      "Sable-X3 drone list price"
     ],
     "required_insights": [],
     "brand": {

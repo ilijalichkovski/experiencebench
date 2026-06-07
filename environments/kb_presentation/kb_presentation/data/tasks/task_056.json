@@ -1,23 +1,21 @@
 {
   "task_name": "task_056",
-  "instruction": "Build a 4-slide HTML internal review deck for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which firmware had the most failed deploys, and what action it needs. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 4-slide HTML investor update for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Sable-X2 flight time. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_014_ranking_software_firmware_log"
+      "ki_sable_flight"
     ],
     "required_values": [
-      "Cortex 3.8",
-      126,
-      "failed deploys"
+      44
     ],
-    "forbidden_values": [],
+    "forbidden_values": [
+      38
+    ],
     "required_topics": [
-      "which firmware had the most failed deploys, and what action it needs"
+      "Sable-X2 flight time"
     ],
-    "required_insights": [
-      "Cortex 3.8 had the most failed deploys in Q2 (126) and should be prioritized for maintenance."
-    ],
+    "required_insights": [],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",

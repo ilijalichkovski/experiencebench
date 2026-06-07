@@ -1,25 +1,25 @@
 {
   "task_name": "task_080",
-  "instruction": "Build a 4-slide HTML sales one-pager for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon Robotics support tickets h1 total; (2) the relationship between firmware age (months) and failure rate. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 6-slide HTML operations review for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-8 AMR top speed; (2) how many orders occurred in Q2 2026. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_support_volume",
-      "ki_gist_022_correlation_software_firmware_table"
+      "ki_ngen_drift8_speed",
+      "ki_gist_028_aggregate_sales_finance_table"
     ],
     "required_values": [
-      6200,
-      "positive",
-      "firmware age (months)",
-      "failure rate"
+      2.4,
+      195,
+      "orders",
+      "Q2 2026"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Orveon Robotics support tickets h1 total",
-      "the relationship between firmware age (months) and failure rate"
+      "Drift-8 AMR top speed",
+      "how many orders occurred in Q2 2026"
     ],
     "required_insights": [
-      "Higher firmware age (months) is associated with higher failure rate across the fleet (a positive correlation)."
+      "There were 195 orders in Q2 2026."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

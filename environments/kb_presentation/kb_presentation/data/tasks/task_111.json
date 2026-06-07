@@ -1,29 +1,30 @@
 {
   "task_name": "task_111",
-  "instruction": "Build a 4-slide HTML all-hands summary for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Q1 dock-collision regression dock collision worst site; (2) which sensor is the outlier in frame drops (and by how much vs the median); (3) Orveon hardware return policy return window. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML customer briefing for the board, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how many frame drops occurred in Q3 2026; (2) Sable-X2 range; (3) Drift-6 payload. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_q1_worstsite",
-      "ki_gist_026_anomaly_sensors_chart",
-      "ki_ngen_return_window"
+      "ki_gist_008_aggregate_sensors_table",
+      "ki_sable_range",
+      "ki_drift6_payload"
     ],
     "required_values": [
-      "NB-WEST",
-      "Tessera-V3",
-      120,
-      13,
-      9,
-      45
+      132,
+      "frame drops",
+      "Q3 2026",
+      7.5,
+      48
     ],
-    "forbidden_values": [],
+    "forbidden_values": [
+      40
+    ],
     "required_topics": [
-      "Q1 dock-collision regression dock collision worst site",
-      "which sensor is the outlier in frame drops (and by how much vs the median)",
-      "Orveon hardware return policy return window"
+      "how many frame drops occurred in Q3 2026",
+      "Sable-X2 range",
+      "Drift-6 payload"
     ],
     "required_insights": [
-      "Tessera-V3 is an outlier with 120 frame drops, about 9x the fleet median (13)."
+      "There were 132 frame drops in Q3 2026."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",
@@ -45,5 +46,5 @@
     ],
     "min_chars": 800
   },
-  "split": "train"
+  "split": "eval"
 }

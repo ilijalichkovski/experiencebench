@@ -1,20 +1,35 @@
 {
   "task_name": "task_071",
-  "instruction": "Build a 6-slide HTML QBR deck for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Q1 dock-collision regression dock collision events q1. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML investor update for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how often Bellweather lead time exceeded its limit; (2) which account_type had the most policy violations, and what action it needs; (3) Drift-6 list price. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_q1_incident"
+      "ki_gist_034_threshold_supply_chain_log",
+      "ki_gist_032_ranking_security_table",
+      "ki_drift6_price"
     ],
     "required_values": [
-      739,
-      "marker_occlusion"
+      21,
+      11,
+      30,
+      "lead time (days)",
+      "operator",
+      173,
+      "policy violations",
+      35900
     ],
-    "forbidden_values": [],
+    "forbidden_values": [
+      38500
+    ],
     "required_topics": [
-      "Q1 dock-collision regression dock collision events q1"
+      "how often Bellweather lead time exceeded its limit",
+      "which account_type had the most policy violations, and what action it needs",
+      "Drift-6 list price"
     ],
-    "required_insights": [],
+    "required_insights": [
+      "Bellweather lead time (days) exceeded the 21 limit on 11 of 30 days.",
+      "operator had the most policy violations in Q3 (173) and needs intervention."
+    ],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",

@@ -1,23 +1,23 @@
 {
   "task_name": "task_014",
-  "instruction": "Build a 4-slide HTML technical brief for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) the patch compliance trend for operator. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 4-slide HTML internal review deck for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which line is the outlier in defects (and by how much vs the median). Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_024_trend_security_log"
+      "ki_gist_037_anomaly_manufacturing_qa_chart"
     ],
     "required_values": [
-      "up",
-      69.94,
-      81.7,
-      "operator"
+      "LINE-2",
+      130,
+      14,
+      9
     ],
     "forbidden_values": [],
     "required_topics": [
-      "the patch compliance trend for operator"
+      "which line is the outlier in defects (and by how much vs the median)"
     ],
     "required_insights": [
-      "operator patch compliance (%) rose from 69.94 to 81.7 over Jan-Dec (trending up)."
+      "LINE-2 is an outlier with 130 defects, about 9x the fleet median (14)."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",
@@ -39,5 +39,5 @@
     ],
     "min_chars": 800
   },
-  "split": "eval"
+  "split": "train"
 }

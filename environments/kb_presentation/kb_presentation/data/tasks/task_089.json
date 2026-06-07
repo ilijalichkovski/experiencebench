@@ -1,33 +1,28 @@
 {
   "task_name": "task_089",
-  "instruction": "Build a 6-slide HTML investor update for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) the patch compliance trend for operator; (2) how stock-outs changed from H1 to H2. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 6-slide HTML all-hands summary for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Cortex OS latest version; (2) which region had the most orders, and what action it needs; (3) Orveon Gold SLA uptime commitment. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_024_trend_security_log",
-      "ki_gist_015_period_delta_supply_chain_table"
+      "ki_ngen_cortex43_version",
+      "ki_gist_027_ranking_sales_finance_log",
+      "ki_ngen_sla_gold"
     ],
     "required_values": [
-      "up",
-      69.94,
-      81.7,
-      "operator",
-      390,
-      437,
-      12,
-      "more",
-      "H1",
-      "H2",
-      "stock-outs"
+      "4.3",
+      "Cascadia",
+      110,
+      "orders",
+      99.5
     ],
     "forbidden_values": [],
     "required_topics": [
-      "the patch compliance trend for operator",
-      "how stock-outs changed from H1 to H2"
+      "Cortex OS latest version",
+      "which region had the most orders, and what action it needs",
+      "Orveon Gold SLA uptime commitment"
     ],
     "required_insights": [
-      "operator patch compliance (%) rose from 69.94 to 81.7 over Jan-Dec (trending up).",
-      "There were 12% more stock-outs in H2 than H1 (390 -> 437)."
+      "Cascadia had the most orders in Q3 (110) and should be prioritized for maintenance."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",
@@ -49,5 +44,5 @@
     ],
     "min_chars": 800
   },
-  "split": "train"
+  "split": "eval"
 }

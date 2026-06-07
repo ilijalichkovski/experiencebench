@@ -1,25 +1,27 @@
 {
   "task_name": "task_105",
-  "instruction": "Build a 6-slide HTML sales one-pager for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how many failed deploys occurred in Q1 2026; (2) Orveon SOC 2 Type II audit window. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 6-slide HTML internal review deck for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-8 AMR list price; (2) how many orders occurred in Q2 2026. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_018_aggregate_software_firmware_table",
-      "ki_ngen_cert_soc2"
+      "ki_ngen_drift8_price",
+      "ki_gist_028_aggregate_sales_finance_table"
     ],
     "required_values": [
-      244,
-      "failed deploys",
-      "Q1 2026",
-      12
+      47900,
+      195,
+      "orders",
+      "Q2 2026"
     ],
-    "forbidden_values": [],
+    "forbidden_values": [
+      49900
+    ],
     "required_topics": [
-      "how many failed deploys occurred in Q1 2026",
-      "Orveon SOC 2 Type II audit window"
+      "Drift-8 AMR list price",
+      "how many orders occurred in Q2 2026"
     ],
     "required_insights": [
-      "There were 244 failed deploys in Q1 2026."
+      "There were 195 orders in Q2 2026."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

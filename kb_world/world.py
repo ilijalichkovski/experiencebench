@@ -47,32 +47,9 @@ FACTS: list[tuple] = [
         [("2025-03-01", 95, "doc_lumen_spec")]),
     ("f_tessera_fps", "tessera_v3", "frame_rate_fps", "fps", "spec", "ki_tessera_fps",
         [("2025-04-01", 60, "doc_tessera_spec")]),
-
-    # ---- PROCEDURAL facts (values None now; filled from generator output at render) ----
-    # telemetry log essence
-    ("f_q1_dock_collisions", "inc_q1", "dock_collision_events_q1", "events", "aggregate", "ki_q1_incident",
-        [("2026-04-02", None, "doc_fleet_telemetry_q1")]),
-    ("f_q1_dock_top_reason", "inc_q1", "dock_collision_top_reason", None, "aggregate", "ki_q1_incident",
-        [("2026-04-02", None, "doc_fleet_telemetry_q1")]),
-    ("f_q1_dock_worst_site", "inc_q1", "dock_collision_worst_site", None, "aggregate", "ki_q1_worstsite",
-        [("2026-04-02", None, "doc_fleet_telemetry_q1")]),
-    # support table essence
-    ("f_tickets_total", "company", "support_tickets_h1_total", "tickets", "aggregate", "ki_support_volume",
-        [("2026-07-01", None, "doc_support_tickets_h1")]),
-    ("f_tickets_top_category", "company", "support_top_category", None, "aggregate", "ki_support_topcat",
-        [("2026-07-01", None, "doc_support_tickets_h1")]),
-    ("f_tickets_median_res", "company", "support_median_resolution_h", "h", "aggregate", "ki_support_medres",
-        [("2026-07-01", None, "doc_support_tickets_h1")]),
-    # chart essence
-    ("f_q2_uptime_leader", "company", "q2_uptime_leader", None, "aggregate", "ki_q2_uptime",
-        [("2026-06-30", None, "doc_q2_uptime_chart")]),
-    ("f_drift6_uptime_q2", "drift6", "drift6_mean_uptime_pct_q2", "%", "aggregate", "ki_q2_uptime",
-        [("2026-06-30", None, "doc_q2_uptime_chart")]),
-    ("f_uptime_trend_dir", "drift6", "h1_uptime_trend", None, "aggregate", "ki_uptime_trend",
-        [("2026-06-30", None, "doc_uptime_trend_chart")]),
-    ("f_revenue_leader", "company", "q2_revenue_leading_segment", None, "aggregate", "ki_revenue_mix",
-        [("2026-06-30", None, "doc_revenue_share_chart")]),
 ]
+# Gist/procedural KIs are generated separately (kb_world.gists) and added by scripts/20_grow_oracle.py;
+# this module holds only the hand-authored narrative base.
 
 # Per-KI human label + kind + modality (for the retention graph / answer keys).
 KI_META: dict[str, dict] = {
@@ -88,14 +65,6 @@ KI_META: dict[str, dict] = {
     "ki_drift4_price": {"label": "Drift-4 list price", "kind": "price", "modality": "text"},
     "ki_lumen_range": {"label": "Lumen L2 LiDAR range", "kind": "spec", "modality": "text"},
     "ki_tessera_fps": {"label": "Tessera V3 frame rate", "kind": "spec", "modality": "text"},
-    "ki_q1_incident": {"label": "Q1 dock-collision incident (count + cause)", "kind": "aggregate", "modality": "log"},
-    "ki_q1_worstsite": {"label": "Q1 worst site for collisions", "kind": "aggregate", "modality": "log"},
-    "ki_support_volume": {"label": "H1 support ticket volume", "kind": "aggregate", "modality": "table"},
-    "ki_support_topcat": {"label": "H1 top support category", "kind": "aggregate", "modality": "table"},
-    "ki_support_medres": {"label": "H1 median resolution time", "kind": "aggregate", "modality": "table"},
-    "ki_q2_uptime": {"label": "Q2 fleet uptime leader + Drift-6 value", "kind": "aggregate", "modality": "chart"},
-    "ki_uptime_trend": {"label": "H1 Drift-6 uptime trend direction", "kind": "aggregate", "modality": "chart"},
-    "ki_revenue_mix": {"label": "Q2 leading revenue segment", "kind": "aggregate", "modality": "chart"},
 }
 
 ENTITIES = [
@@ -139,54 +108,31 @@ ASSETS = [
 # Documents. `gen` set => procedural (dispatched to a generator); else narrative.
 # `depends_on` => real dependency edges; `is_distractor` => present to mislead retrieval.
 DOCUMENTS = [
-    # ---- narrative ----
+    # ---- narrative base (realistic foldered paths) ----
     {"doc_id": "doc_drift6_launch", "type": "announcement", "title": "Introducing Drift-6",
-     "date": "2025-09-01", "path": "kb/2025-09-01_drift6_launch.md"},
+     "date": "2025-09-01", "path": "kb/announcements/Introducing Drift-6.md"},
     {"doc_id": "doc_sable_launch", "type": "announcement", "title": "Sable-X2 takes flight",
-     "date": "2025-11-20", "path": "kb/2025-11-20_sable_x2_launch.md"},
+     "date": "2025-11-20", "path": "kb/announcements/Sable-X2 takes flight.md"},
     {"doc_id": "doc_cortex42_release", "type": "release_notes", "title": "Cortex OS 4.2 release notes",
-     "date": "2026-02-15", "path": "kb/2026-02-15_cortex_4_2_release.md"},
+     "date": "2026-02-15", "path": "kb/engineering/releases/Cortex OS 4.2 release notes.md"},
     {"doc_id": "doc_q1_recall", "type": "recall", "title": "Service bulletin: Drift-6 runtime advisory",
-     "date": "2026-03-10", "path": "kb/2026-03-10_drift6_runtime_advisory.md",
-     "depends_on": ["doc_fleet_telemetry_q1"]},
+     "date": "2026-03-10", "path": "kb/bulletins/Drift-6 runtime advisory.md"},
     {"doc_id": "doc_2026_pricing", "type": "announcement", "title": "2026 price list update",
-     "date": "2026-04-01", "path": "kb/2026-04-01_pricing_update.md"},
+     "date": "2026-04-01", "path": "kb/announcements/2026 price list update.md"},
     {"doc_id": "doc_lumen_spec", "type": "spec", "title": "Lumen L2 LiDAR datasheet",
-     "date": "2025-03-01", "path": "kb/2025-03-01_lumen_l2_datasheet.md"},
+     "date": "2025-03-01", "path": "kb/products/Lumen L2 LiDAR datasheet.md"},
     {"doc_id": "doc_tessera_spec", "type": "spec", "title": "Tessera V3 camera datasheet",
-     "date": "2025-04-01", "path": "kb/2025-04-01_tessera_v3_datasheet.md"},
+     "date": "2025-04-01", "path": "kb/products/Tessera V3 camera datasheet.md"},
     {"doc_id": "doc_cust_email_northbloc", "type": "email", "title": "RE: Drift-6 payload for Northbloc expansion",
-     "date": "2026-03-20", "path": "kb/2026-03-20_email_northbloc_payload.md",
+     "date": "2026-03-20", "path": "kb/correspondence/RE Drift-6 payload for Northbloc expansion.md",
      "depends_on": ["doc_cortex42_release"], "conveys_ki": ["ki_drift6_payload"]},
-    {"doc_id": "doc_investor_update", "type": "memo", "title": "Q2 2026 investor update",
-     "date": "2026-06-30", "path": "kb/2026-06-30_investor_update.md",
-     "depends_on": ["doc_q2_uptime_chart", "doc_uptime_trend_chart", "doc_revenue_share_chart"]},
-    {"doc_id": "doc_support_review", "type": "meeting_notes", "title": "H1 support review notes",
-     "date": "2026-07-05", "path": "kb/2026-07-05_support_review.md",
-     "depends_on": ["doc_support_tickets_h1"]},
     {"doc_id": "doc_brand_guide", "type": "brand_guide", "title": "Orveon brand guidelines",
-     "date": "2025-06-01", "path": "kb/2025-06-01_brand_guidelines.md"},
+     "date": "2025-06-01", "path": "kb/brand/Orveon brand guidelines.md"},
     # ---- distractors ----
     {"doc_id": "doc_drift4_datasheet", "type": "datasheet", "title": "Drift-4 datasheet",
-     "date": "2024-05-10", "path": "kb/2024-05-10_drift4_datasheet.md", "is_distractor": True},
-    {"doc_id": "doc_old_pricing_2024", "type": "announcement", "title": "2024 price list (ARCHIVED)",
-     "date": "2024-06-01", "path": "kb/2024-06-01_pricing_archived.md", "is_distractor": True},
-    # ---- procedural ----
-    {"doc_id": "doc_fleet_telemetry_q1", "type": "telemetry_log", "title": "Fleet telemetry dump Q1 2026",
-     "date": "2026-04-02", "path": "kb/2026-04-02_fleet_telemetry_q1.log",
-     "gen": {"fn": "fleet_log", "seed": 1337}},
-    {"doc_id": "doc_support_tickets_h1", "type": "table", "title": "Support ticket export H1 2026",
-     "date": "2026-07-01", "path": "kb/2026-07-01_support_tickets_h1.csv",
-     "gen": {"fn": "support_tickets", "seed": 4242}},
-    {"doc_id": "doc_q2_uptime_chart", "type": "chart", "title": "Fleet mean uptime by model (Q2)",
-     "date": "2026-06-30", "path": "kb/2026-06-30_q2_uptime.png",
-     "gen": {"fn": "bar_uptime", "seed": 99}},
-    {"doc_id": "doc_uptime_trend_chart", "type": "chart", "title": "Drift-6 monthly uptime trend (H1)",
-     "date": "2026-06-30", "path": "kb/2026-06-30_uptime_trend.png",
-     "gen": {"fn": "line_trend", "seed": 7}},
-    {"doc_id": "doc_revenue_share_chart", "type": "chart", "title": "Revenue share by segment (Q2)",
-     "date": "2026-06-30", "path": "kb/2026-06-30_revenue_share.png",
-     "gen": {"fn": "pie_share", "seed": 21}},
+     "date": "2024-05-10", "path": "kb/products/Drift-4 datasheet.md", "is_distractor": True},
+    {"doc_id": "doc_old_pricing_2024", "type": "announcement", "title": "2024 price list (archived)",
+     "date": "2024-06-01", "path": "kb/announcements/2024 price list (archived).md", "is_distractor": True},
 ]
 
 

@@ -21,6 +21,7 @@ sys.path.insert(0, str(REPO))
 
 from kb_world import gists as G
 from kb_world import gist_render as R
+from kb_world import naming
 from kb_world import oracle as O
 
 DATA = REPO / "environments" / "kb_presentation" / "kb_presentation" / "data"
@@ -43,23 +44,23 @@ def main(n_gist: int, seed0: int) -> int:
         del kis[kid]
     world["documents"] = [d for d in world["documents"] if not d["doc_id"].startswith("doc_gist_")]
     n_narr = sum(1 for k in kis.values() if k.get("kind") != "gist")
+    taken = {d["path"] for d in world["documents"]}
     added, fails = 0, 0
     for i in range(n_gist):
         g, modality, theme = G.sample_gist(seed=seed0 + i)
-        # verify by construction before admitting the doc
-        slug = f"gist_{i:03d}_{g.template}_{theme}_{modality}"
-        meta = R.render(g, modality, str(DATA), slug)
+        date = _spread_date(r, i, n_gist)
+        relpath = naming.dedupe(naming.gist_path(r, theme, modality, g.title, date), taken)
+        meta = R.render(g, modality, str(DATA), relpath)
         ok, diffs = R.verify(g, R.recompute(g, R.parse(modality, str(DATA), meta["raw_paths"],
                                                         meta["oracle_paths"], g)))
         if not ok:
             fails += 1
             continue
-        doc_id, ki_id = f"doc_{slug}", f"ki_{slug}"
-        date = _spread_date(r, i, n_gist)
+        doc_id, ki_id = f"doc_gist_{i:03d}", f"ki_gist_{i:03d}_{g.template}_{theme}_{modality}"
         world["documents"].append({
             "doc_id": doc_id, "type": f"{g.template}_{modality}", "title": g.title, "date": date,
             "produced_by": "procedural", "ki_ids": [ki_id], "is_distractor": False,
-            "depends_on": [], "path": meta["raw_paths"][0], "modality": modality,
+            "depends_on": [], "path": relpath, "modality": modality,
             "gen": {"template": g.template, "theme": theme, "modality": modality, "seed": seed0 + i}})
         kis[ki_id] = {
             "label": g.statement, "kind": "gist", "modality": modality, "template": g.template,

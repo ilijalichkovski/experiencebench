@@ -1,26 +1,25 @@
 {
   "task_name": "task_101",
-  "instruction": "Build a 5-slide HTML operations review for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon Robotics support tickets h1 total; (2) which sensor is the outlier in frame drops (and by how much vs the median). Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 4-slide HTML all-hands summary for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which account_type had the most policy violations, and what action it needs; (2) Drift-8 AMR rated runtime. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_support_volume",
-      "ki_gist_026_anomaly_sensors_chart"
+      "ki_gist_032_ranking_security_table",
+      "ki_ngen_drift8_runtime"
     ],
     "required_values": [
-      6200,
-      "Tessera-V3",
-      120,
-      13,
-      9
+      "operator",
+      173,
+      "policy violations",
+      11.0
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Orveon Robotics support tickets h1 total",
-      "which sensor is the outlier in frame drops (and by how much vs the median)"
+      "which account_type had the most policy violations, and what action it needs",
+      "Drift-8 AMR rated runtime"
     ],
     "required_insights": [
-      "Tessera-V3 is an outlier with 120 frame drops, about 9x the fleet median (13)."
+      "operator had the most policy violations in Q3 (173) and needs intervention."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

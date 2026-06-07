@@ -1,23 +1,26 @@
 {
   "task_name": "task_104",
-  "instruction": "Build a 4-slide HTML customer briefing for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Q1 dock-collision regression dock collision events q1; (2) Orveon SOC 2 Type II audit window. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML operations review for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how many failed deploys occurred in Q1 2026; (2) Cortex OS latest version. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_q1_incident",
-      "ki_ngen_cert_soc2"
+      "ki_gist_018_aggregate_software_firmware_table",
+      "ki_ngen_cortex43_version"
     ],
     "required_values": [
-      739,
-      "marker_occlusion",
-      12
+      244,
+      "failed deploys",
+      "Q1 2026",
+      "4.3"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Q1 dock-collision regression dock collision events q1",
-      "Orveon SOC 2 Type II audit window"
+      "how many failed deploys occurred in Q1 2026",
+      "Cortex OS latest version"
     ],
-    "required_insights": [],
+    "required_insights": [
+      "There were 244 failed deploys in Q1 2026."
+    ],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",
@@ -38,5 +41,5 @@
     ],
     "min_chars": 800
   },
-  "split": "eval"
+  "split": "train"
 }

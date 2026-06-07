@@ -1,0 +1,10 @@
+- **Date:** 2026-06-20  
+- **Document Type:** release_notes  
+- **Subject:** Cortex OS  
+- **Cortex OS latest version = 4.3**  
+- Version 4.3 includes optimized task scheduling, improved sensor latency (reduced by up to 18%), and enhanced security protocols for inter-node communication.  
+- Compatibility updates for Orveon Actuator Firmware v2.1 and Sensor Suite v3.0.  
+- Resolved critical bug in motion planning module (ORV-CX-9421).  
+- Power management efficiency improved by 12% under standard load.  
+- Release validated on Cortex-H and Cortex-X hardware platforms.  
+- No changes to API surface; backward compatible with v4.0–v4.2 configurations.

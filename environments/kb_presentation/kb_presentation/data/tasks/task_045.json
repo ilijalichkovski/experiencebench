@@ -1,23 +1,23 @@
 {
   "task_name": "task_045",
-  "instruction": "Build a 5-slide HTML investor update for the board, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which service is the outlier in failed deploys (and by how much vs the median). Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML internal review deck for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which category is the outlier in tickets (and by how much vs the median). Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_011_anomaly_software_firmware_table"
+      "ki_gist_002_anomaly_support_crm_chart"
     ],
     "required_values": [
-      "auth",
-      66,
-      12,
-      6
+      "battery",
+      105,
+      15,
+      7
     ],
     "forbidden_values": [],
     "required_topics": [
-      "which service is the outlier in failed deploys (and by how much vs the median)"
+      "which category is the outlier in tickets (and by how much vs the median)"
     ],
     "required_insights": [
-      "auth is an outlier with 66 failed deploys, about 6x the fleet median (12)."
+      "battery is an outlier with 105 tickets, about 7x the fleet median (15)."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

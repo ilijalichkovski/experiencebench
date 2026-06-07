@@ -1,22 +1,30 @@
 {
   "task_name": "task_103",
-  "instruction": "Build a 5-slide HTML customer briefing for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Tessera V3 frame rate; (2) Lumen L3 LiDAR point rate. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML QBR deck for the exec staff, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon extended warranty coverage period; (2) Sable-X2 list price; (3) which gateway is the outlier in intrusion alerts (and by how much vs the median). Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_tessera_fps",
-      "ki_ngen_lumen_l3_rate"
+      "ki_ngen_warranty_extended",
+      "ki_sable_price",
+      "ki_gist_031_anomaly_security_log"
     ],
     "required_values": [
       60,
-      320000
+      12900,
+      "GW-D",
+      64,
+      10,
+      6
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Tessera V3 frame rate",
-      "Lumen L3 LiDAR point rate"
+      "Orveon extended warranty coverage period",
+      "Sable-X2 list price",
+      "which gateway is the outlier in intrusion alerts (and by how much vs the median)"
     ],
-    "required_insights": [],
+    "required_insights": [
+      "GW-D is an outlier with 64 intrusion alerts, about 6x the fleet median (10)."
+    ],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",

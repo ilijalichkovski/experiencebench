@@ -1,23 +1,20 @@
 {
   "task_name": "task_098",
-  "instruction": "Build a 4-slide HTML all-hands summary for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon Robotics q2 uptime leader; (2) Drift-6 payload. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 3-slide HTML investor update for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-6 top speed; (2) Sable-X3 drone max flight time. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_q2_uptime",
-      "ki_drift6_payload"
+      "ki_drift6_speed",
+      "ki_ngen_sable_x3_flight"
     ],
     "required_values": [
-      "Drift-4",
-      64.8,
-      48
+      2.1,
+      52
     ],
-    "forbidden_values": [
-      40
-    ],
+    "forbidden_values": [],
     "required_topics": [
-      "Orveon Robotics q2 uptime leader",
-      "Drift-6 payload"
+      "Drift-6 top speed",
+      "Sable-X3 drone max flight time"
     ],
     "required_insights": [],
     "brand": {
@@ -40,5 +37,5 @@
     ],
     "min_chars": 800
   },
-  "split": "train"
+  "split": "eval"
 }

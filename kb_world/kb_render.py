@@ -240,13 +240,7 @@ def main(force: bool, limit: int | None) -> int:
     print(f"authored: {len(world['entities'])} entities, {len(world['facts'])} facts, "
           f"{len(world['knowledge_items'])} KIs, {len(world['documents'])} docs")
 
-    print("\n[1/3] procedural generators...")
-    world = run_procedural(world)
-    for d in world["documents"]:
-        if "_gen_stats" in d:
-            print(f"  {d['doc_id']:28s} {d['_gen_stats']}")
-
-    print("\n[2/3] narrative rendering...")
+    print("\n[1/2] narrative rendering...")
     client = PrimeClient()
     docs = [d for d in world["documents"] if d.get("produced_by") != "procedural"]
     if limit:

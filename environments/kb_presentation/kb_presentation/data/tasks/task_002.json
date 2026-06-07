@@ -1,23 +1,21 @@
 {
   "task_name": "task_002",
-  "instruction": "Build a 3-slide HTML internal review deck for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how many e-stops occurred in Q3 2026. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 4-slide HTML operations review for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-6 payload. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_039_aggregate_fleet_reliability_table"
+      "ki_drift6_payload"
     ],
     "required_values": [
-      238,
-      "e-stops",
-      "Q3 2026"
+      48
     ],
-    "forbidden_values": [],
+    "forbidden_values": [
+      40
+    ],
     "required_topics": [
-      "how many e-stops occurred in Q3 2026"
+      "Drift-6 payload"
     ],
-    "required_insights": [
-      "There were 238 e-stops in Q3 2026."
-    ],
+    "required_insights": [],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",

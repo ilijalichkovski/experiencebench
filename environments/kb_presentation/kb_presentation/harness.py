@@ -49,15 +49,15 @@ Tools:
 - `view_image` — view a chart `.png` (it is rendered so you can read its contents).
 - `write_file` / `edit` — create and revise `/app/deck.html`.
 - `todo_write` — maintain a short plan/checklist as you work.
-- `submit` — call this once `/app/deck.html` is complete; it ends the episode.
+
+Your deliverable is the file `/app/deck.html`.
 
 Recommended workflow: explore `/kb` → plan with `todo_write` → read the relevant documents and
 derive any needed aggregates (with `python`) and chart facts (with `view_image`) → write
-`/app/deck.html` → verify it → `submit`.
+`/app/deck.html` → verify and refine it.
 
 Manage your turn budget: do NOT over-explore. Once you have the needed facts, WRITE
-`/app/deck.html` early (you can refine it afterward), and make sure you `write_file` the deck and
-call `submit` before you run out of turns — a partial, submitted deck is far better than none."""
+`/app/deck.html` early (you can refine it afterward) — a partial deck is far better than none."""
 
 
 class KbAgentHarnessConfig(vf.HarnessConfig):
@@ -73,17 +73,18 @@ class KbAgentHarnessConfig(vf.HarnessConfig):
 
 
 def _build_kb_tar() -> bytes:
-    """Tar the agent-visible KB (docs + assets) — NOT the oracle (world.json/_oracle)."""
+    """Tar the agent-visible KB (docs + assets), preserving the folder hierarchy. NOT the oracle
+    (world.json/_oracle)."""
     buf = io.BytesIO()
     with tarfile.open(fileobj=buf, mode="w:gz") as tar:
         if KB_DIR.exists():
-            for p in sorted(KB_DIR.iterdir()):
+            for p in sorted(KB_DIR.rglob("*")):
                 if p.is_file():
-                    tar.add(p, arcname=p.name)
+                    tar.add(p, arcname=str(p.relative_to(KB_DIR)))
         if ASSETS_DIR.exists():
-            for p in sorted(ASSETS_DIR.iterdir()):
+            for p in sorted(ASSETS_DIR.rglob("*")):
                 if p.is_file():
-                    tar.add(p, arcname=f"assets/{p.name}")
+                    tar.add(p, arcname=f"assets/{p.relative_to(ASSETS_DIR)}")
     return buf.getvalue()
 
 
@@ -143,9 +144,8 @@ async def run_agent(task: vf.Task, state: vf.State, cfg: "KbAgentHarnessConfig")
             msg = resp.choices[0].message
             messages.append(_assistant_msg(msg))
             if not getattr(msg, "tool_calls", None):
-                break  # standard tool-loop: no tool call ends the rollout (honest signal)
+                break  # agent stopped calling tools -> done (no submit tool; deck read from /app)
             images: list[str] = []
-            done = False
             for tc in msg.tool_calls:
                 try:
                     args = json.loads(tc.function.arguments or "{}")
@@ -154,12 +154,9 @@ async def run_agent(task: vf.Task, state: vf.State, cfg: "KbAgentHarnessConfig")
                 res = await exec_tool(tc.function.name, args, ctx)
                 messages.append({"role": "tool", "tool_call_id": tc.id, "content": res.content})
                 images.extend(res.images)
-                done = done or res.done
             if images:  # Prime rejects images in tool messages → deliver as a user message
                 messages.append({"role": "user",
                                  "content": [{"type": "image_url", "image_url": {"url": u}} for u in images]})
-            if done:
-                break
 
         deck = ""
         try:

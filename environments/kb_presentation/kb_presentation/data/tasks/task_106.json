@@ -1,26 +1,27 @@
 {
   "task_name": "task_106",
-  "instruction": "Build a 5-slide HTML investor update for the board, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon Robotics support top category; (2) how many failed deploys occurred in Q1 2026. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 3-slide HTML internal review deck for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Sable-X2 list price; (2) Sable-X3 drone list price; (3) Drift-6 runtime. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_support_topcat",
-      "ki_gist_018_aggregate_software_firmware_table"
+      "ki_sable_price",
+      "ki_ngen_sable_x3_price",
+      "ki_drift6_runtime"
     ],
     "required_values": [
-      "battery",
-      244,
-      "failed deploys",
-      "Q1 2026"
+      12900,
+      15400,
+      8.0
     ],
-    "forbidden_values": [],
+    "forbidden_values": [
+      9.5
+    ],
     "required_topics": [
-      "Orveon Robotics support top category",
-      "how many failed deploys occurred in Q1 2026"
+      "Sable-X2 list price",
+      "Sable-X3 drone list price",
+      "Drift-6 runtime"
     ],
-    "required_insights": [
-      "There were 244 failed deploys in Q1 2026."
-    ],
+    "required_insights": [],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",

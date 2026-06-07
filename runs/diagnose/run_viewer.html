@@ -147,7 +147,7 @@
 
     .summary {
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
       gap: 12px;
       margin-bottom: 18px;
     }
@@ -223,6 +223,48 @@
       color: var(--muted);
       font-size: 12px;
       font-weight: 700;
+    }
+
+    .chip.token-chip {
+      color: #79c0ff;
+      border-color: rgba(88, 166, 255, 0.42);
+      background: rgba(31, 111, 235, 0.12);
+    }
+
+    .token-note {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .token-bars {
+      display: grid;
+      gap: 8px;
+    }
+
+    .token-row {
+      display: grid;
+      grid-template-columns: 86px minmax(0, 1fr) 84px;
+      gap: 10px;
+      align-items: center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .token-track {
+      display: block;
+      height: 10px;
+      border-radius: 999px;
+      background: #090d12;
+      border: 1px solid var(--border);
+      overflow: hidden;
+    }
+
+    .token-fill {
+      display: block;
+      height: 100%;
+      min-width: 2px;
+      border-radius: inherit;
+      background: linear-gradient(90deg, var(--user), var(--assistant));
     }
 
     .timeline {
@@ -564,6 +606,65 @@ python3 -m http.server 8765</pre>
       return "score-bad";
     }
 
+    function formatInt(value) {
+      return Number(value || 0).toLocaleString();
+    }
+
+    function estimateTextTokens(text) {
+      const input = String(text ?? "");
+      if (!input.trim()) return 0;
+      const pieces = input.match(/[\p{L}\p{N}_]+|[^\s\p{L}\p{N}_]/gu) || [];
+      return pieces.reduce((total, piece) => {
+        if (/^[\p{L}\p{N}_]+$/u.test(piece) && piece.length > 10) {
+          return total + Math.ceil(piece.length / 4);
+        }
+        return total + 1;
+      }, 0);
+    }
+
+    function collapseImages(value) {
+      if (Array.isArray(value)) {
+        return value.map(collapseImages);
+      }
+      if (value && typeof value === "object") {
+        if (value.type === "image_url") {
+          const url = value.image_url?.url || "";
+          const label = url.startsWith("data:")
+            ? `[image data URL omitted, ${url.length.toLocaleString()} chars]`
+            : url;
+          return { type: "image_url", image_url: { url: label } };
+        }
+        return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, collapseImages(item)]));
+      }
+      return value;
+    }
+
+    function estimateMessageTokens(message, options = {}) {
+      const payload = options.includeImageData ? message : collapseImages(message);
+      return estimateTextTokens(JSON.stringify(payload));
+    }
+
+    function tokenStats(data) {
+      const transcript = Array.isArray(data?.transcript) ? data.transcript : [];
+      let cumulative = 0;
+      const perMessage = transcript.map((message) => {
+        const messageTokens = estimateMessageTokens(message);
+        const storedTokens = estimateMessageTokens(message, { includeImageData: true });
+        cumulative += messageTokens;
+        return { messageTokens, storedTokens, cumulative };
+      });
+      const textContextTokens = perMessage.reduce((total, row) => total + row.messageTokens, 0);
+      const storedTrajectoryTokens = estimateTextTokens(JSON.stringify(transcript));
+      const deckTokens = estimateTextTokens(data?.deck_html || "");
+      return {
+        perMessage,
+        textContextTokens,
+        storedTrajectoryTokens,
+        maxContextTokens: cumulative,
+        deckTokens
+      };
+    }
+
     function contentToParts(content) {
       if (Array.isArray(content)) {
         return content.map((part) => {
@@ -626,12 +727,14 @@ python3 -m http.server 8765</pre>
     function renderTimeline() {
       const query = els.search.value.trim().toLowerCase();
       const transcript = Array.isArray(state.data?.transcript) ? state.data.transcript : [];
+      const tokens = tokenStats(state.data).perMessage;
 
       els.timeline.innerHTML = transcript.map((msg, index) => {
         const role = msg.role || "unknown";
         const searchable = messageSearchText(msg, index);
         const hidden = query && !searchable.includes(query);
         const calls = Array.isArray(msg.tool_calls) ? msg.tool_calls : [];
+        const tokenRow = tokens[index] || { messageTokens: 0, cumulative: 0 };
         const callHtml = calls.length
           ? `<div class="tool-grid">${calls.map(renderToolCall).join("")}</div>`
           : "";
@@ -641,7 +744,11 @@ python3 -m http.server 8765</pre>
           <article class="card message ${hidden ? "hidden" : ""}" data-index="${index}">
             <div class="message-header">
               <div class="role role-${escapeHtml(role)}"><span class="dot"></span>${escapeHtml(role)} <span class="muted">#${index + 1}</span></div>
-              <div class="chips">${toolId}${calls.length ? `<span class="chip">${calls.length} tool call${calls.length === 1 ? "" : "s"}</span>` : ""}</div>
+              <div class="chips">
+                <span class="chip token-chip">${formatInt(tokenRow.messageTokens)} msg toks</span>
+                <span class="chip token-chip">${formatInt(tokenRow.cumulative)} ctx after</span>
+                ${toolId}${calls.length ? `<span class="chip">${calls.length} tool call${calls.length === 1 ? "" : "s"}</span>` : ""}
+              </div>
             </div>
             <div class="message-body${responseClass}">
               ${renderContent(msg.content)}
@@ -656,11 +763,14 @@ python3 -m http.server 8765</pre>
       const data = state.data || {};
       const breakdown = data.breakdown || {};
       const judge = data.judge || {};
+      const tokens = tokenStats(data);
       const items = [
         ["Reward", data.reward, formatScore(data.reward), scoreClass(data.reward)],
         ["Det score", breakdown.det_score, formatScore(breakdown.det_score), scoreClass(breakdown.det_score)],
         ["Judge overall", judge.overall, formatScore(judge.overall), scoreClass(judge.overall)],
-        ["Messages", data.n_msgs ?? (data.transcript || []).length, data.n_msgs ?? (data.transcript || []).length, ""]
+        ["Messages", data.n_msgs ?? (data.transcript || []).length, data.n_msgs ?? (data.transcript || []).length, ""],
+        ["Text ctx toks", tokens.textContextTokens, formatInt(tokens.textContextTokens), "score-good"],
+        ["Stored traj toks", tokens.storedTrajectoryTokens, formatInt(tokens.storedTrajectoryTokens), "score-mid"]
       ];
 
       els.summary.innerHTML = items.map(([label, raw, value, cls]) => `
@@ -679,6 +789,8 @@ python3 -m http.server 8765</pre>
       const toolCounts = data.tools_used || countTools(transcript);
       const requiredValues = data.required_values || [];
       const insights = data.required_insights || [];
+      const tokens = tokenStats(data);
+      const maxStored = Math.max(tokens.storedTrajectoryTokens, tokens.textContextTokens, tokens.deckTokens, 1);
 
       els.overview.innerHTML = `
         <div>
@@ -699,6 +811,27 @@ python3 -m http.server 8765</pre>
           <dd>${insights.length ? insights.map((v) => `<div>${escapeHtml(v)}</div>`).join("") : '<span class="empty">none</span>'}</dd>
           <dt>Tools used</dt>
           <dd>${Object.keys(toolCounts).length ? Object.entries(toolCounts).map(([name, count]) => `<span class="chip">${escapeHtml(name)} ${escapeHtml(count)}</span>`).join(" ") : '<span class="empty">none</span>'}</dd>
+          <dt>Token estimate</dt>
+          <dd>
+            <div class="token-bars">
+              <div class="token-row">
+                <span>text ctx</span>
+                <span class="token-track"><span class="token-fill" style="width:${Math.max(1, (tokens.textContextTokens / maxStored) * 100)}%"></span></span>
+                <strong>${formatInt(tokens.textContextTokens)}</strong>
+              </div>
+              <div class="token-row">
+                <span>stored traj</span>
+                <span class="token-track"><span class="token-fill" style="width:${Math.max(1, (tokens.storedTrajectoryTokens / maxStored) * 100)}%"></span></span>
+                <strong>${formatInt(tokens.storedTrajectoryTokens)}</strong>
+              </div>
+              <div class="token-row">
+                <span>deck html</span>
+                <span class="token-track"><span class="token-fill" style="width:${Math.max(1, (tokens.deckTokens / maxStored) * 100)}%"></span></span>
+                <strong>${formatInt(tokens.deckTokens)}</strong>
+              </div>
+            </div>
+            <div class="token-note">Approximate offline count. Text context collapses embedded base64/image payloads; stored trajectory counts the saved transcript string.</div>
+          </dd>
         </dl>
       `;
     }
@@ -730,6 +863,7 @@ python3 -m http.server 8765</pre>
         ["messages", transcript.length],
         ["tool calls", toolCalls],
         ["images", images],
+        ["text ctx toks", formatInt(tokenStats(data).textContextTokens)],
         ...Object.entries(counts)
       ];
       els.contents.innerHTML = items.map(([label, count]) => `<span class="chip">${escapeHtml(label)} ${escapeHtml(count)}</span>`).join("");

@@ -1,22 +1,30 @@
 {
   "task_name": "task_091",
-  "instruction": "Build a 4-slide HTML all-hands summary for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-8 AMR top speed; (2) Orveon SOC 2 Type II audit window. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML operations review for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which region had the most orders, and what action it needs; (2) which sensor is the outlier in frame drops (and by how much vs the median). Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_ngen_drift8_speed",
-      "ki_ngen_cert_soc2"
+      "ki_gist_027_ranking_sales_finance_log",
+      "ki_gist_026_anomaly_sensors_chart"
     ],
     "required_values": [
-      2.4,
-      12
+      "Cascadia",
+      110,
+      "orders",
+      "Tessera-V3",
+      120,
+      13,
+      9
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Drift-8 AMR top speed",
-      "Orveon SOC 2 Type II audit window"
+      "which region had the most orders, and what action it needs",
+      "which sensor is the outlier in frame drops (and by how much vs the median)"
     ],
-    "required_insights": [],
+    "required_insights": [
+      "Cascadia had the most orders in Q3 (110) and should be prioritized for maintenance.",
+      "Tessera-V3 is an outlier with 120 frame drops, about 9x the fleet median (13)."
+    ],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",

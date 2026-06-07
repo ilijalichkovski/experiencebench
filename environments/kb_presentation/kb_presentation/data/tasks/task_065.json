@@ -1,17 +1,19 @@
 {
   "task_name": "task_065",
-  "instruction": "Build a 5-slide HTML QBR deck for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Tessera V3 frame rate. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 3-slide HTML sales one-pager for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-4 list price. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_tessera_fps"
+      "ki_drift4_price"
     ],
     "required_values": [
-      60
+      27500
     ],
-    "forbidden_values": [],
+    "forbidden_values": [
+      29900
+    ],
     "required_topics": [
-      "Tessera V3 frame rate"
+      "Drift-4 list price"
     ],
     "required_insights": [],
     "brand": {

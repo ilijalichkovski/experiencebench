@@ -1,22 +1,25 @@
 {
   "task_name": "task_075",
-  "instruction": "Build a 3-slide HTML sales one-pager for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how many SLA breaches occurred in FY2025. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML internal review deck for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Harborline Freight partnership fleet commitment; (2) how many escalations occurred in Q2 2026. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_012_aggregate_deployments_table"
+      "ki_ngen_partner_harborline",
+      "ki_gist_035_aggregate_support_crm_log"
     ],
     "required_values": [
-      185,
-      "SLA breaches",
-      "FY2025"
+      240,
+      223,
+      "escalations",
+      "Q2 2026"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "how many SLA breaches occurred in FY2025"
+      "Harborline Freight partnership fleet commitment",
+      "how many escalations occurred in Q2 2026"
     ],
     "required_insights": [
-      "There were 185 SLA breaches in FY2025."
+      "There were 223 escalations in Q2 2026."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",
@@ -38,5 +41,5 @@
     ],
     "min_chars": 800
   },
-  "split": "eval"
+  "split": "train"
 }

@@ -1,26 +1,31 @@
 {
   "task_name": "task_088",
-  "instruction": "Build a 6-slide HTML operations review for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon Silver SLA uptime commitment; (2) which service is the outlier in failed deploys (and by how much vs the median). Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 4-slide HTML all-hands summary for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Sable-X3 drone control range; (2) Cortex OS latest; (3) which category is the outlier in tickets (and by how much vs the median). Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_ngen_sla_silver",
-      "ki_gist_011_anomaly_software_firmware_table"
+      "ki_ngen_sable_x3_range",
+      "ki_cortex_version",
+      "ki_gist_002_anomaly_support_crm_chart"
     ],
     "required_values": [
-      98.0,
-      "auth",
-      66,
-      12,
-      6
+      9.2,
+      "4.2",
+      "battery",
+      105,
+      15,
+      7
     ],
-    "forbidden_values": [],
+    "forbidden_values": [
+      "4.0"
+    ],
     "required_topics": [
-      "Orveon Silver SLA uptime commitment",
-      "which service is the outlier in failed deploys (and by how much vs the median)"
+      "Sable-X3 drone control range",
+      "Cortex OS latest",
+      "which category is the outlier in tickets (and by how much vs the median)"
     ],
     "required_insights": [
-      "auth is an outlier with 66 failed deploys, about 6x the fleet median (12)."
+      "battery is an outlier with 105 tickets, about 7x the fleet median (15)."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

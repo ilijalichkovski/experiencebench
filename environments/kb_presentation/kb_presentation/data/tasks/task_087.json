@@ -1,32 +1,35 @@
 {
   "task_name": "task_087",
-  "instruction": "Build a 4-slide HTML sales one-pager for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which drone had the most mission aborts, and what action it needs; (2) how thermal cutoffs changed from Q2 to Q3. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 6-slide HTML investor update for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Sable-X3 drone control range; (2) which service is the outlier in failed deploys (and by how much vs the median); (3) how stock-outs changed from H1 to H2. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_019_ranking_drones_sable_chart",
-      "ki_gist_025_period_delta_battery_energy_log"
+      "ki_ngen_sable_x3_range",
+      "ki_gist_011_anomaly_software_firmware_table",
+      "ki_gist_015_period_delta_supply_chain_table"
     ],
     "required_values": [
-      "SX2-000",
-      177,
-      "mission aborts",
-      381,
-      286,
-      25,
-      "fewer",
-      "Q2",
-      "Q3",
-      "thermal cutoffs"
+      9.2,
+      "auth",
+      66,
+      12,
+      6,
+      390,
+      437,
+      "more",
+      "H1",
+      "H2",
+      "stock-outs"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "which drone had the most mission aborts, and what action it needs",
-      "how thermal cutoffs changed from Q2 to Q3"
+      "Sable-X3 drone control range",
+      "which service is the outlier in failed deploys (and by how much vs the median)",
+      "how stock-outs changed from H1 to H2"
     ],
     "required_insights": [
-      "SX2-000 had the most mission aborts in Q3 (177) and requires a remediation plan.",
-      "There were 25% fewer thermal cutoffs in Q3 than Q2 (381 -> 286)."
+      "auth is an outlier with 66 failed deploys, about 6x the fleet median (12).",
+      "There were 12% more stock-outs in H2 than H1 (390 -> 437)."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

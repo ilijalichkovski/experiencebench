@@ -1,28 +1,25 @@
 {
   "task_name": "task_090",
-  "instruction": "Build a 6-slide HTML operations review for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which service had the most API errors, and what action it needs; (2) how often Tessera-V3 false-positive rate exceeded its limit. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML internal review deck for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how often Tessera-V3 false-positive rate exceeded its limit; (2) Orveon Gold SLA uptime commitment. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_005_ranking_software_firmware_log",
-      "ki_gist_016_threshold_sensors_log"
+      "ki_gist_016_threshold_sensors_log",
+      "ki_ngen_sla_gold"
     ],
     "required_values": [
-      "ingest",
-      118,
-      "API errors",
       5,
       10,
       30,
-      "false-positive rate (%)"
+      "false-positive rate (%)",
+      99.5
     ],
     "forbidden_values": [],
     "required_topics": [
-      "which service had the most API errors, and what action it needs",
-      "how often Tessera-V3 false-positive rate exceeded its limit"
+      "how often Tessera-V3 false-positive rate exceeded its limit",
+      "Orveon Gold SLA uptime commitment"
     ],
     "required_insights": [
-      "ingest had the most API errors in Q2 (118) and requires a remediation plan.",
       "Tessera-V3 false-positive rate (%) exceeded the 5 limit on 10 of 30 days."
     ],
     "brand": {

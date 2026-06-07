@@ -15,8 +15,10 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO))
 
+from kb_world import naming
 from kb_world import oracle as O
 from kb_world.inference import PrimeClient
+from kb_world.procedural.common import rng as _rng
 
 DATA = REPO / "environments" / "kb_presentation" / "kb_presentation" / "data"
 
@@ -63,13 +65,15 @@ def main() -> int:
         del kis[kid]
     world["documents"] = [d for d in world["documents"] if not d["doc_id"].startswith("doc_ngen_")]
     client = PrimeClient()
+    rng = _rng(20260607)
+    taken = {d["path"] for d in world["documents"]}
     added = 0
     for slug, dtype, date, subject, attr, unit, timeline in FACTS:
         cur = timeline[-1][1]
         forbidden = [v for _, v in timeline[:-1]]
         ulab = f" {unit}" if unit else ""
         statement = f"{subject} {attr} is {cur}{ulab}."
-        path = f"kb/{date}_{slug}.md"
+        path = naming.dedupe(naming.narrative_path(rng, dtype, f"{subject} {attr}", date), taken)
         user = (f"Document type: {dtype}. Date: {date}. Subject: {subject}.\n"
                 f"State this fact exactly: {subject} {attr} = {cur}{ulab}."
                 + (f" (This supersedes the earlier value of {forbidden[-1]}{ulab}; you MAY mention "
@@ -83,6 +87,7 @@ def main() -> int:
                 {"role": "assistant", "content": txt},
                 {"role": "user", "content": f"You omitted the exact value {cur}. Rewrite including it verbatim."}])
             txt = reply.content.strip()
+        (DATA / path).parent.mkdir(parents=True, exist_ok=True)
         (DATA / path).write_text(txt)
         doc_id, ki_id = f"doc_ngen_{slug}", f"ki_ngen_{slug}"
         world["documents"].append({"doc_id": doc_id, "type": dtype, "title": f"{subject} — {attr}",

@@ -1,17 +1,17 @@
 {
   "task_name": "task_037",
-  "instruction": "Build a 3-slide HTML internal review deck for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon Gold SLA uptime commitment. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 6-slide HTML operations review for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon SOC 2 Type II audit window. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_ngen_sla_gold"
+      "ki_ngen_cert_soc2"
     ],
     "required_values": [
-      99.5
+      12
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Orveon Gold SLA uptime commitment"
+      "Orveon SOC 2 Type II audit window"
     ],
     "required_insights": [],
     "brand": {

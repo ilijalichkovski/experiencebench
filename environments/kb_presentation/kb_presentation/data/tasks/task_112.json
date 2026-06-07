@@ -1,25 +1,26 @@
 {
   "task_name": "task_112",
-  "instruction": "Build a 4-slide HTML investor update for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon extended warranty coverage period; (2) which account_type had the most policy violations, and what action it needs. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 3-slide HTML sales one-pager for the board, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how often Lumen-L3 false-positive rate exceeded its limit; (2) Sable-X2 list price. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_ngen_warranty_extended",
-      "ki_gist_032_ranking_security_table"
+      "ki_gist_038_threshold_sensors_log",
+      "ki_sable_price"
     ],
     "required_values": [
-      60,
-      "operator",
-      173,
-      "policy violations"
+      5,
+      8,
+      30,
+      "false-positive rate (%)",
+      12900
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Orveon extended warranty coverage period",
-      "which account_type had the most policy violations, and what action it needs"
+      "how often Lumen-L3 false-positive rate exceeded its limit",
+      "Sable-X2 list price"
     ],
     "required_insights": [
-      "operator had the most policy violations in Q3 (173) and needs intervention."
+      "Lumen-L3 false-positive rate (%) exceeded the 5 limit on 8 of 30 days."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

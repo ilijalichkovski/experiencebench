@@ -1,26 +1,22 @@
 {
   "task_name": "task_026",
-  "instruction": "Build a 6-slide HTML internal review deck for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how mission aborts changed from 2024 to 2025. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 6-slide HTML sales one-pager for the exec staff, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how many failed deploys occurred in Q1 2026. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_013_period_delta_drones_sable_log"
+      "ki_gist_018_aggregate_software_firmware_table"
     ],
     "required_values": [
-      334,
-      401,
-      20,
-      "more",
-      "2024",
-      "2025",
-      "mission aborts"
+      244,
+      "failed deploys",
+      "Q1 2026"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "how mission aborts changed from 2024 to 2025"
+      "how many failed deploys occurred in Q1 2026"
     ],
     "required_insights": [
-      "There were 20% more mission aborts in 2025 than 2024 (334 -> 401)."
+      "There were 244 failed deploys in Q1 2026."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

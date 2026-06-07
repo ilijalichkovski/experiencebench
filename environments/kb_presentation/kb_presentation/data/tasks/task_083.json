@@ -1,35 +1,28 @@
 {
   "task_name": "task_083",
-  "instruction": "Build a 5-slide HTML all-hands summary for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how stock-outs changed from H1 to H2; (2) Sable-X2 range; (3) which component had the most late shipments, and what action it needs. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML internal review deck for the board, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which drone had the most mission aborts, and what action it needs; (2) the relationship between discount % and gross margin %. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_015_period_delta_supply_chain_table",
-      "ki_sable_range",
-      "ki_gist_029_ranking_supply_chain_table"
+      "ki_gist_019_ranking_drones_sable_chart",
+      "ki_gist_033_correlation_sales_finance_chart"
     ],
     "required_values": [
-      390,
-      437,
-      12,
-      "more",
-      "H1",
-      "H2",
-      "stock-outs",
-      7.5,
-      "LIDAR-mod",
-      160,
-      "late shipments"
+      "SX2-000",
+      177,
+      "mission aborts",
+      "positive",
+      "discount %",
+      "gross margin %"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "how stock-outs changed from H1 to H2",
-      "Sable-X2 range",
-      "which component had the most late shipments, and what action it needs"
+      "which drone had the most mission aborts, and what action it needs",
+      "the relationship between discount % and gross margin %"
     ],
     "required_insights": [
-      "There were 12% more stock-outs in H2 than H1 (390 -> 437).",
-      "LIDAR-mod had the most late shipments in Q2 (160) and should be prioritized for maintenance."
+      "SX2-000 had the most mission aborts in Q3 (177) and requires a remediation plan.",
+      "Higher discount % is associated with higher gross margin % across the fleet (a positive correlation)."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

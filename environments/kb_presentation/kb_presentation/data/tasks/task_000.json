@@ -1,23 +1,19 @@
 {
   "task_name": "task_000",
-  "instruction": "Build a 3-slide HTML internal review deck for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which region had the most cancellations, and what action it needs. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 3-slide HTML technical brief for regional sales, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-8 AMR max payload. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_000_ranking_sales_finance_table"
+      "ki_ngen_drift8_payload"
     ],
     "required_values": [
-      "Cascadia",
-      142,
-      "cancellations"
+      62
     ],
     "forbidden_values": [],
     "required_topics": [
-      "which region had the most cancellations, and what action it needs"
+      "Drift-8 AMR max payload"
     ],
-    "required_insights": [
-      "Cascadia had the most cancellations in Q1 (142) and requires a remediation plan."
-    ],
+    "required_insights": [],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",

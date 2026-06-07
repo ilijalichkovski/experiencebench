@@ -1,23 +1,23 @@
 {
   "task_name": "task_022",
-  "instruction": "Build a 6-slide HTML technical brief for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which component is the outlier in quality holds (and by how much vs the median). Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 6-slide HTML technical brief for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how often Tessera-V3 false-positive rate exceeded its limit. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_023_anomaly_supply_chain_log"
+      "ki_gist_016_threshold_sensors_log"
     ],
     "required_values": [
-      "camera",
-      88,
-      13,
-      7
+      5,
+      10,
+      30,
+      "false-positive rate (%)"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "which component is the outlier in quality holds (and by how much vs the median)"
+      "how often Tessera-V3 false-positive rate exceeded its limit"
     ],
     "required_insights": [
-      "camera is an outlier with 88 quality holds, about 7x the fleet median (13)."
+      "Tessera-V3 false-positive rate (%) exceeded the 5 limit on 10 of 30 days."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",
@@ -39,5 +39,5 @@
     ],
     "min_chars": 800
   },
-  "split": "eval"
+  "split": "train"
 }

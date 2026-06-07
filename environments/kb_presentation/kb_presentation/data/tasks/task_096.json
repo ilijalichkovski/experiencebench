@@ -1,30 +1,32 @@
 {
   "task_name": "task_096",
-  "instruction": "Build a 3-slide HTML QBR deck for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how often Bellweather lead time exceeded its limit; (2) Orveon Robotics q2 uptime leader; (3) Q1 dock-collision regression dock collision worst site. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 5-slide HTML investor update for the board, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-8 AMR rated runtime; (2) the relationship between ticket volume and churn %; (3) which component is the outlier in quality holds (and by how much vs the median). Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_034_threshold_supply_chain_log",
-      "ki_q2_uptime",
-      "ki_q1_worstsite"
+      "ki_ngen_drift8_runtime",
+      "ki_gist_001_correlation_support_crm_chart",
+      "ki_gist_023_anomaly_supply_chain_log"
     ],
     "required_values": [
-      21,
-      11,
-      30,
-      "lead time (days)",
-      "Drift-4",
-      64.8,
-      "NB-WEST"
+      11.0,
+      "positive",
+      "ticket volume",
+      "churn %",
+      "camera",
+      88,
+      13,
+      7
     ],
     "forbidden_values": [],
     "required_topics": [
-      "how often Bellweather lead time exceeded its limit",
-      "Orveon Robotics q2 uptime leader",
-      "Q1 dock-collision regression dock collision worst site"
+      "Drift-8 AMR rated runtime",
+      "the relationship between ticket volume and churn %",
+      "which component is the outlier in quality holds (and by how much vs the median)"
     ],
     "required_insights": [
-      "Bellweather lead time (days) exceeded the 21 limit on 11 of 30 days."
+      "Higher ticket volume is associated with higher churn % across the fleet (a positive correlation).",
+      "camera is an outlier with 88 quality holds, about 7x the fleet median (13)."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

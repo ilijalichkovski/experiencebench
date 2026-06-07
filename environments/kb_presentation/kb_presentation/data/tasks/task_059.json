@@ -1,19 +1,24 @@
 {
   "task_name": "task_059",
-  "instruction": "Build a 6-slide HTML customer briefing for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon Silver SLA uptime commitment. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 4-slide HTML all-hands summary for the exec staff, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how often camera lead time exceeded its limit. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_ngen_sla_silver"
+      "ki_gist_020_threshold_supply_chain_chart"
     ],
     "required_values": [
-      98.0
+      21,
+      17,
+      30,
+      "lead time (days)"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Orveon Silver SLA uptime commitment"
+      "how often camera lead time exceeded its limit"
     ],
-    "required_insights": [],
+    "required_insights": [
+      "camera lead time (days) exceeded the 21 limit on 17 of 30 days."
+    ],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",

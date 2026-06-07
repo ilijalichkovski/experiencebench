@@ -1,19 +1,24 @@
 {
   "task_name": "task_050",
-  "instruction": "Build a 3-slide HTML internal review deck for the board, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Orveon SOC 2 Type II audit window. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 6-slide HTML QBR deck for an enterprise customer, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) which component is the outlier in quality holds (and by how much vs the median). Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_ngen_cert_soc2"
+      "ki_gist_023_anomaly_supply_chain_log"
     ],
     "required_values": [
-      12
+      "camera",
+      88,
+      13,
+      7
     ],
     "forbidden_values": [],
     "required_topics": [
-      "Orveon SOC 2 Type II audit window"
+      "which component is the outlier in quality holds (and by how much vs the median)"
     ],
-    "required_insights": [],
+    "required_insights": [
+      "camera is an outlier with 88 quality holds, about 7x the fleet median (13)."
+    ],
     "brand": {
       "primary_hex": "#1F6F6B",
       "secondary_hex": "#E8743B",

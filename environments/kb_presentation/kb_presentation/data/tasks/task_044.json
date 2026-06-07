@@ -1,26 +1,22 @@
 {
   "task_name": "task_044",
-  "instruction": "Build a 3-slide HTML operations review for field-reliability engineers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how thermal cutoffs changed from Q2 to Q3. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 3-slide HTML all-hands summary for the exec staff, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) how many orders occurred in Q2 2026. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_gist_025_period_delta_battery_energy_log"
+      "ki_gist_028_aggregate_sales_finance_table"
     ],
     "required_values": [
-      381,
-      286,
-      25,
-      "fewer",
-      "Q2",
-      "Q3",
-      "thermal cutoffs"
+      195,
+      "orders",
+      "Q2 2026"
     ],
     "forbidden_values": [],
     "required_topics": [
-      "how thermal cutoffs changed from Q2 to Q3"
+      "how many orders occurred in Q2 2026"
     ],
     "required_insights": [
-      "There were 25% fewer thermal cutoffs in Q3 than Q2 (381 -> 286)."
+      "There were 195 orders in Q2 2026."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",

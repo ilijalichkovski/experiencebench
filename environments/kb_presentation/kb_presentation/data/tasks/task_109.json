@@ -1,22 +1,20 @@
 {
   "task_name": "task_109",
-  "instruction": "Build a 3-slide HTML internal review deck for the board, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Drift-6 list price; (2) Orveon Robotics q2 revenue leading segment. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 6-slide HTML investor update for the board, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Tessera V3 frame rate; (2) Lumen L3 LiDAR max range. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_drift6_price",
-      "ki_revenue_mix"
+      "ki_tessera_fps",
+      "ki_ngen_lumen_l3_range"
     ],
     "required_values": [
-      35900,
-      "Sable drones"
+      60,
+      140
     ],
-    "forbidden_values": [
-      38500
-    ],
+    "forbidden_values": [],
     "required_topics": [
-      "Drift-6 list price",
-      "Orveon Robotics q2 revenue leading segment"
+      "Tessera V3 frame rate",
+      "Lumen L3 LiDAR max range"
     ],
     "required_insights": [],
     "brand": {
@@ -39,5 +37,5 @@
     ],
     "min_chars": 800
   },
-  "split": "eval"
+  "split": "train"
 }

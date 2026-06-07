@@ -1,27 +1,36 @@
 {
   "task_name": "task_115",
-  "instruction": "Build a 6-slide HTML internal review deck for warehouse-ops buyers, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Sable-X2 flight time; (2) the relationship between discount % and gross margin %. Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
+  "instruction": "Build a 4-slide HTML all-hands summary for the leadership team, current as of 2026-08-15, following the Orveon brand guidelines (read them in the knowledge base). Cover: (1) Sable-X2 list price; (2) how failed recoveries changed from Q2 to Q3; (3) which category is the outlier in tickets (and by how much vs the median). Use ONLY the company knowledge base in /kb to find the facts (some require reading logs/tables/charts and deriving the insight). Write the deck to /app/deck.html and call submit when done.",
   "info": {
     "as_of": "2026-08-15",
     "requires_kis": [
-      "ki_sable_flight",
-      "ki_gist_009_correlation_sales_finance_chart"
+      "ki_sable_price",
+      "ki_gist_010_period_delta_fleet_reliability_chart",
+      "ki_gist_002_anomaly_support_crm_chart"
     ],
     "required_values": [
-      44,
-      "positive",
-      "discount %",
-      "gross margin %"
+      12900,
+      357,
+      268,
+      25,
+      "fewer",
+      "Q2",
+      "Q3",
+      "failed recoveries",
+      "battery",
+      105,
+      15,
+      7
     ],
-    "forbidden_values": [
-      38
-    ],
+    "forbidden_values": [],
     "required_topics": [
-      "Sable-X2 flight time",
-      "the relationship between discount % and gross margin %"
+      "Sable-X2 list price",
+      "how failed recoveries changed from Q2 to Q3",
+      "which category is the outlier in tickets (and by how much vs the median)"
     ],
     "required_insights": [
-      "Higher discount % is associated with higher gross margin % across the fleet (a positive correlation)."
+      "There were 25% fewer failed recoveries in Q3 than Q2 (357 -> 268).",
+      "battery is an outlier with 105 tickets, about 7x the fleet median (15)."
     ],
     "brand": {
       "primary_hex": "#1F6F6B",
@@ -43,5 +52,5 @@
     ],
     "min_chars": 800
   },
-  "split": "train"
+  "split": "eval"
 }

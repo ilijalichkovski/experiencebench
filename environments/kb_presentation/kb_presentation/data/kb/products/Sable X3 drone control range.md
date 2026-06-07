@@ -1,0 +1,1 @@
+Sable-X3 drone control range = 9.2 km.

@@ -22,8 +22,8 @@ def main() -> int:
     print(f"=== {N} random gists (template x theme x modality) ===")
     for i in range(N):
         g, modality, theme = G.sample_gist(seed=1000 + i)
-        slug = f"{i:02d}_{g.template}_{theme}_{modality}"
-        meta = R.render(g, modality, OUT, slug)
+        ext = {"table": "csv", "log": "log", "chart": "png"}[modality]
+        meta = R.render(g, modality, OUT, f"kb/{i:02d}_{g.template}_{theme}_{modality}.{ext}")
         agg = R.parse(modality, OUT, meta["raw_paths"], meta["oracle_paths"], g)
         ok, diffs = R.verify(g, R.recompute(g, agg))
         fails += 0 if ok else 1
