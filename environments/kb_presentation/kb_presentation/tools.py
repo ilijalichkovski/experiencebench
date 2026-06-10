@@ -1,10 +1,11 @@
-"""The agent's 8 tools, executed against a Prime Sandbox.
+"""The agent's 7 tools, executed against a Prime Sandbox.
 
 Design: the harness loop calls `exec_tool(name, args, ctx)`; each returns a `ToolResult`
-with the text that becomes the `role=tool` message, optional `images` (data URLs appended
-as a following `role=user` message — Prime rejects images inside tool messages), and `done`
-(set by `submit`). Everything operates over one sandbox filesystem, treated uniformly:
-text via bash/read_file, images via view_image.
+with the text that becomes the `role=tool` message and optional `images` (data URLs appended
+as a following `role=user` message — Prime rejects images inside tool messages). Everything
+operates over one sandbox filesystem, treated uniformly: text via bash/read_file, images via
+view_image. There is no `submit` tool — the episode ends when the agent stops calling tools
+after writing /app/deck.html (or at max_turns).
 """
 from __future__ import annotations
 

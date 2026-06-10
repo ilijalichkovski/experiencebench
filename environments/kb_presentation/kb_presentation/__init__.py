@@ -1,18 +1,23 @@
-"""Orveon KB → HTML presentation environment (v1 taskset + custom multimodal harness)."""
+"""Orveon KB → HTML presentation environment (verifiers v1 taskset + custom multimodal harness)."""
 from __future__ import annotations
 
 import verifiers as vf
 
-from .harness import KbAgentHarnessConfig, load_harness
-from .taskset import KbDeckTasksetConfig, load_taskset
+from .harness import KbAgentHarnessConfig, kb_agent_program, load_harness
+from .taskset import KbDeckTaskset, KbDeckTasksetConfig, load_taskset
 
-__all__ = ["KbDeckTasksetConfig", "KbAgentHarnessConfig", "load_taskset", "load_harness",
-           "load_environment"]
+__all__ = ["KbDeckTasksetConfig", "KbDeckTaskset", "KbAgentHarnessConfig",
+           "kb_agent_program", "load_taskset", "load_harness", "load_environment"]
 
 
-def load_environment(config: vf.EnvConfig | None = None) -> vf.Env:
+class KbEnvConfig(vf.EnvConfig):
+    taskset: KbDeckTasksetConfig = KbDeckTasksetConfig()
+    harness: KbAgentHarnessConfig = KbAgentHarnessConfig()
+
+
+def load_environment(config: KbEnvConfig | None = None) -> vf.Env:
     vf.ensure_keys(["PRIME_API_KEY"])  # judge runs on every rollout
-    config = config or vf.EnvConfig()
+    config = config or KbEnvConfig()
     return vf.Env(
         taskset=load_taskset(config=config.taskset),
         harness=load_harness(config=config.harness),

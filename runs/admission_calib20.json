@@ -1,0 +1,362 @@
+[
+  {
+    "task": "task_039",
+    "frontier": "deepseek-v4-pro",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_083",
+    "frontier": "kimi-k2.6",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_071",
+    "frontier": "deepseek-v4-pro",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_093",
+    "frontier": "deepseek-v4-pro",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_090",
+    "frontier": "deepseek-v4-pro",
+    "chart": false,
+    "closed": 0.19,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_051",
+    "frontier": "deepseek-v4-pro",
+    "chart": false,
+    "closed": 0.22,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": false,
+    "trainable": true,
+    "admit": false
+  },
+  {
+    "task": "task_052",
+    "frontier": "kimi-k2.6",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_116",
+    "frontier": "kimi-k2.6",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_023",
+    "frontier": "deepseek-v4-pro",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_035",
+    "frontier": "deepseek-v4-pro",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_079",
+    "frontier": "deepseek-v4-pro",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_028",
+    "frontier": "kimi-k2.6",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.83,
+    "p9b": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": true,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_059",
+    "frontier": "kimi-k2.6",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.753,
+    "p9b": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": true,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_084",
+    "frontier": "deepseek-v4-pro",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_015",
+    "frontier": "deepseek-v4-pro",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_086",
+    "frontier": "deepseek-v4-pro",
+    "chart": false,
+    "closed": 0.19,
+    "open": 0.376,
+    "p9b": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_045",
+    "frontier": "kimi-k2.6",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_098",
+    "frontier": "deepseek-v4-pro",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_101",
+    "frontier": "deepseek-v4-pro",
+    "chart": false,
+    "closed": 0.287,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_109",
+    "frontier": "deepseek-v4-pro",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  }
+]

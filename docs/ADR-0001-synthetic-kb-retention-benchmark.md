@@ -254,6 +254,70 @@ Supersedes parts of 7b (D13/D14). After inspecting the cloned verifiers repo
 - **D31 — Scope (this round): build-only.** Complete CP4 (admitted suite + split); **no Hub push,
   no RL run**. Budget ceiling ~$200 (inference + sandboxes). RL deferred to explicit approval.
 
+## 7f. Addendum (2026-06-07, overnight) — completion breakthrough, frontier, cost
+
+- **D32 — Empty-completion retry is the real completion fix (root cause found).** With the realistic
+  foldered KB, Qwen3.5-9B was scoring 0 on every task: transcripts (`runs/diagnose/`) showed it
+  *found the right data* (e.g. read the sensor-dropout CSV) then emitted a run of **degenerate EMPTY
+  completions** (no content, no tool calls) and the loop bailed (4 idle turns) before it could write
+  the deck. `enable_thinking=False` did not prevent these empties. Fix: in `run_agent`, when a
+  completion has neither content nor tool calls, **resample the same request (no message injection)
+  up to 3× before accepting it.** This is infra robustness for a malformed response — NOT a behavior
+  nudge (nothing is injected) — distinct from the removed empty-turn nudge. Result: 9B open-book
+  jumped to **0.85 (text task_039)** and **0.70 (chart task_028)**; judge overall 0.90–0.93.
+- **D33 — `submit` removed again (final).** It was briefly re-added while diagnosing completion, but
+  D32 showed the empties (not the missing submit) were the cause: in the fixed runs the agent never
+  calls submit — it writes `/app/deck.html`, stops calling tools, and the loop ends on the
+  deck-written-yield path. So `submit` is non-load-bearing and is removed (honors D26 / the user's
+  "unrealistic, signals evaluation" instruction). Tools now number **7**.
+- **D34 — Frontier = `moonshotai/kimi-k2.6` for ALL tasks (supersedes D30's deepseek-text).**
+  `deepseek/deepseek-v4-pro` is unusable as an *agentic* frontier: it over-explores (bash/read for
+  the full 40 turns) and never writes the `/app/deck.html` artifact, so its reward is ~0 regardless
+  of capability — it cannot serve as the learnability ceiling. kimi-k2.6 (multimodal) reliably
+  produces the deck (0.75–0.83 on charts earlier) and handles text tasks too, so it is the single
+  frontier. **Flagged for morning review.**
+- **D35 — Cost tracking added.** Rollouts (`vf.Harness`) and the judge (`AsyncOpenAI`) bypass the
+  `kb_world/inference.py` ledger, so admission/diagnosis spend was previously invisible. Added a
+  process-global `reward.track()/spend()` that sums `usage.cost` with a **token×price fallback**
+  (Prime does not populate `usage.cost` for the 9B/kimi models); `22_admission.py` prints SPEND.
+  Measured: one 9B open-book agent rollout (~40 turns) + judge ≈ **$0.09**.
+- **D36 — Admission is 9B-centric** (`scripts/22_admission.py --no-frontier`). Forced by D34 (no
+  frontier is both functional AND affordable): novelty from 9B closed-book (`<0.30`), learnability
+  from 9B best-of-k open-book (`>0.60`), trainability from 9B pass@k (`≥1` of k `≥0.55`). Full
+  120-task run: **novel 119/120** (mean closed **0.009**), **ADMITTED 75/120** (text 57/93, chart
+  18/27), spend **$22.48**. 31 admitted tasks show pass@k variance (ideal RL gradient), 44 saturated.
+  **`task_010` is the lone non-novel task** (closed-book 0.55 → reward leak) — exclude or harden.
+- **D37 — Retention split** (`scripts/24_make_split.py` → `data/splits.json`). Over the 75 admitted:
+  train 60 / **eval_retention 8** (every KI also in ≥1 train task → recall+reuse probe) / **eval_control
+  7** (KIs never trained → baseline). The headline retention metric = probe accuracy ≫ control
+  accuracy after RL. CP4 (scale → admission → split) functionally complete; awaiting ratification of
+  D32/D34/D36 before commit + RL.
+
+## 7g. Addendum (2026-06-08) — natural-language scale-up + RL-as-admission
+
+- **D38 — Mode-collapse fix + 3,000 natural tasks** (`scripts/25_generate_natural_tasks.py`). The
+  v1 generator emitted one hardcoded sentence template (every task identical but for 4 slots + a
+  constant date) → the policy would learn the template, not instruction-following. New generator:
+  the structured spec stays ground truth; **Qwen3-235B rewrites only the ask into natural prose**
+  with diversity axes **rotated systematically** (9 formats — email/slack/jira/verbal/memo/sticky/
+  DM/meeting-prep/handoff; 7 tones; 3 verbosity; 12 personas; brand-mention/path/cover/date styles)
+  so each is uniformly covered. **Full structural variety**: varied as-of dates (12 base KIs are
+  date-sensitive; sampling 2025-12-01+ keeps every KI current and changes which value is
+  current-vs-forbidden), slide counts, explicit-vs-implicit path/brand. The model sees value-free
+  TOPICS only (required_insights, which contain values, are never sent) → no leak (audited); a
+  salient-token coverage guard guarantees no topic is dropped. **3,000 tasks for $0.32**, ~333/format,
+  55 distinct dates, instruction length 201–1657 chars.
+- **D39 — Splits for the retention experiment.** ~8 KIs reserved CONTROL-only (never trained); train
+  draws from the other ~62. Output: **train 2,700 / eval_retention 150** (KI also trained → recall+
+  reuse probe) **/ eval_control 150** (KI never trained → baseline). `taskset._load_rows` matches
+  split by prefix so `eval` = retention+control, carrying the sub-split into `info["split"]`.
+- **D40 — RL run is the admission (per user).** No paid per-task admission at scale: generation is
+  free/cheap and novelty is structural, so we train on the full pool and let GRPO self-ignore
+  zero-gradient tasks. Solvability spot-check (12 rollouts, natural prose): **deck written 7/12
+  (~58%, matches v1)**, healthy per-task pass@k variance (`[0.82,0.0]`, `[0.79,0.0]`, `[0.0,0.7]`)
+  → strong gradient at group size 16–32. The curated 75-admission (D36) and `kimi-k2.5` (tool-calls
+  but never writes the deck → unusable as frontier, like deepseek/k2.6) are recorded for reference.
+
 ## 7. Open questions for later checkpoints
 
 - Final reward weights `w_det / w_judge` and the structural-gate cap policy (CP3).

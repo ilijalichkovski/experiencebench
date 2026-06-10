@@ -1,47 +1,67 @@
-"""KbDeck taskset (verifiers 0.1.14 function API): loads HTML-deck tasks + scores them.
+"""KbDeck taskset (verifiers v1 class API): loads HTML-deck tasks from HF + scores them.
 
-reward = gate ? (W_DET*deterministic + W_JUDGE*anchored_judge) : GATE_FAIL_CREDIT*deterministic
-(small partial credit when a hard gate fails, to keep an RL gradient).
+Tasks live in the private HF dataset `ilijalichkovski/expbench-0` (not packaged). `load_tasks`
+returns serializable records; the deck reward / metrics are module-level @vf.reward/@vf.metric
+callables referenced by name in the config. The graded reward logic lives in `reward.compose`.
 """
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 
 import verifiers as vf
 
 from . import reward as R
 
-TASKS_DIR = Path(__file__).resolve().parent / "data" / "tasks"
+TASKS_DIR = Path(__file__).resolve().parent / "data" / "tasks"   # dev-only; not in the package
+HF_DATASET = "ilijalichkovski/expbench-0"
 
 
 class KbDeckTasksetConfig(vf.TasksetConfig):
+    hf_dataset: str = HF_DATASET
     tasks_dir: str | None = None
+    rewards: list = ["deck_reward"]
+    metrics: list = ["judge_overall", "values_present", "gate_passed", "deck_fill"]
 
 
-def _load_rows(tasks_dir: Path, split: str) -> list[dict]:
-    rows = []
-    for p in sorted(tasks_dir.glob("*.json")):
-        spec = json.loads(p.read_text())
-        if spec.get("split", "train") != split:
-            continue
-        info = dict(spec["info"])
-        info.setdefault("instruction", spec["instruction"])
-        rows.append({
-            "task_id": spec["task_name"],
+def _spec_to_record(spec: dict, split: str) -> dict | None:
+    """`split` matches by prefix: "eval" → eval_retention + eval_control; sub-split kept in info."""
+    s = spec.get("split", "train")
+    if not (s == split or s.startswith(split + "_")):
+        return None
+    info = dict(spec["info"])
+    info.setdefault("instruction", spec["instruction"])
+    info["split"] = s
+    return {"task_id": spec["task_name"], "id": spec["task_name"],
             "prompt": [{"role": "user", "content": spec["instruction"]}],
-            "info": info,
-            "answer": "",
-        })
-    return rows
+            "info": info, "answer": ""}
 
 
+def _records_local(tasks_dir: Path, split: str) -> list[dict]:
+    rows = [_spec_to_record(json.loads(p.read_text()), split) for p in sorted(tasks_dir.glob("*.json"))]
+    return [r for r in rows if r]
+
+
+def _records_hf(repo: str, split: str) -> list[dict]:
+    from datasets import load_dataset
+    hf_split = "train" if split == "train" else "eval"
+    ds = load_dataset(repo, split=hf_split, token=os.environ.get("HF_TOKEN"))
+    rows = [_spec_to_record(json.loads(r["data"]), split) for r in ds]
+    return [r for r in rows if r]
+
+
+# --------------------------------------------------------------------------- #
+# reward + metrics (module-level callables, referenced by name in the config)
+# --------------------------------------------------------------------------- #
 @vf.reward(weight=1.0)
-async def deck_reward(task, state) -> float:
+async def deck_reward(task: vf.Task, state: vf.State) -> float:
     deck = state.get("deck_html") or ""
-    total, bd = await R.compose(deck, dict(task["info"]), R.get_judge_client())
-    state["kb_breakdown"] = bd
-    return total
+    info = dict(task["info"])
+    total, bd = await R.compose(deck, info, R.get_judge_client())
+    # keep state JSON-serializable (training asserts this); force any odd types to JSON
+    state["kb_breakdown"] = json.loads(json.dumps(bd, default=str))
+    return float(total)
 
 
 def _bd(state) -> dict:
@@ -49,50 +69,37 @@ def _bd(state) -> dict:
 
 
 @vf.metric
-async def judge_overall(task, state) -> float:
+async def judge_overall(task: vf.Task, state: vf.State) -> float:
     return float(_bd(state).get("judge", {}).get("overall", 0.0))
 
 
 @vf.metric
-async def det_score(task, state) -> float:
-    return float(_bd(state).get("det_score", 0.0))
-
-
-@vf.metric
-async def values_present(task, state) -> float:
+async def values_present(task: vf.Task, state: vf.State) -> float:
     return float(_bd(state).get("values_present", 0.0))
 
 
 @vf.metric
-async def gate_passed(task, state) -> float:
+async def gate_passed(task: vf.Task, state: vf.State) -> float:
     return 1.0 if _bd(state).get("gate") else 0.0
 
 
 @vf.metric
-async def stale_hit(task, state) -> float:
-    return 1.0 if _bd(state).get("stale_hits") else 0.0
-
-
-@vf.metric
-async def deck_fill(task, state) -> float:
-    # normalized [0,1] (raw char count is kept in state['kb_breakdown']['deck_chars']);
-    # verifiers zeroes metric values outside [0,1], so report a ratio.
+async def deck_fill(task: vf.Task, state: vf.State) -> float:
     return min(1.0, float(_bd(state).get("deck_chars", 0)) / 4000.0)
 
 
-METRICS = [judge_overall, det_score, values_present, gate_passed, stale_hit, deck_fill]
+class KbDeckTaskset(vf.Taskset):
+    # config type is inferred from this annotation (Taskset[...] subscription is unavailable here)
+    config: KbDeckTasksetConfig
+
+    def load_tasks(self, split: vf.TaskSplit = "train") -> vf.Tasks:
+        cfg = self.config
+        if cfg.tasks_dir:
+            return _records_local(Path(cfg.tasks_dir), split)
+        if TASKS_DIR.exists() and any(TASKS_DIR.glob("*.json")):
+            return _records_local(TASKS_DIR, split)
+        return _records_hf(cfg.hf_dataset, split)
 
 
-def load_taskset(config: vf.TasksetConfig | None = None) -> vf.Taskset:
-    cfg = config if isinstance(config, KbDeckTasksetConfig) else KbDeckTasksetConfig(config) \
-        if config is not None else KbDeckTasksetConfig()
-    tdir = Path(cfg.tasks_dir) if cfg.tasks_dir else TASKS_DIR
-
-    def source():
-        return _load_rows(tdir, "train")
-
-    def eval_source():
-        return _load_rows(tdir, "eval")
-
-    return vf.Taskset(source=source, eval_source=eval_source,
-                      rewards=[deck_reward], metrics=METRICS, config=cfg)
+def load_taskset(config: KbDeckTasksetConfig | None = None) -> KbDeckTaskset:
+    return KbDeckTaskset(config=config)

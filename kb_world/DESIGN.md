@@ -41,11 +41,14 @@ No procedurally-fake names; event logs use irregular timestamps + random ids.
 - **Harness = custom multimodal agent loop** (`harness.py`): runs host-side, drives the solver via
   `state.get_client`, and owns a **Prime Sandbox** (create → upload KB → loop → read `/app/deck.html`
   → delete). `enable_thinking=false` for Qwen3.5 (thinking-mode emits tool calls as unparsed XML;
-  llama.cpp#20837). KB is the only knowledge source.
-- **8 tools** (`tools.py`): `bash`, `read_file`, `write_file`, `edit`, `python` (persistent REPL),
+  llama.cpp#20837). KB is the only knowledge source. **Empty-completion retry:** Qwen3.5-9B
+  frequently returns degenerate empty completions (no content, no tool calls) mid-task; the loop
+  resamples the same request up to 3× before accepting one (infra robustness, no injection). This
+  was the difference between 0 and ~0.85 reward for the 9B target.
+- **7 tools** (`tools.py`): `bash`, `read_file`, `write_file`, `edit`, `python` (persistent REPL),
   `view_image` (returns a chart PNG as a user-role image message — Prime rejects images in tool
   messages), `todo_write` (planning). **No `submit`** — the episode ends when the agent stops
-  calling tools or hits `max_turns=40`.
+  calling tools after writing the deck, or hits `max_turns=40`.
 - **Taskset** (`taskset.py`): `load_tasks` reads `data/tasks/*.json`; rows carry the deck
   instruction (value-free topics) + `info` answer key (`required_values`, `forbidden_values`,
   `required_insights`=gist statements, brand tokens, assets, `requires_kis`) + a retention-aware
@@ -62,16 +65,16 @@ checks coverage/correctness/on-brand/structure → un-foolable; corpus-dumping i
 1. **novel** — frontier closed-book (empty `/kb`) reward < 0.30
 2. **learnable** — frontier open-book reward > 0.60
 3. **trainable** — 9B open-book pass@k > pass@1
-Frontier = `deepseek/deepseek-v4-pro` (text) + `moonshotai/kimi-k2.6` (chart tasks). Target/RL =
-`Qwen/Qwen3.5-9B` (multimodal).
+Frontier = `moonshotai/kimi-k2.6` (multimodal, all tasks). `deepseek/deepseek-v4-pro` was dropped:
+as an agent it over-explores and never writes the deck artifact (reward ~0), so it can't measure
+learnability. Target/RL = `Qwen/Qwen3.5-9B` (multimodal).
 
 ## Models & budget
 | role | model | $/Mtok in·out |
 |---|---|---|
 | solver / RL target | Qwen/Qwen3.5-9B | 0.18 · 0.54 |
 | generator + judge | Qwen/Qwen3-235B-A22B-Instruct-2507 | 0.10 · 0.20 |
-| frontier (text) | deepseek/deepseek-v4-pro | 2.1 · 4.4 |
-| frontier (chart) | moonshotai/kimi-k2.6 | 0.95 · 4.0 |
+| frontier (all tasks) | moonshotai/kimi-k2.6 | 0.95 · 4.0 |
 
 `kb_world/inference.py` keeps a persistent cost ledger with a hard cap. Procedural data costs $0.
 
@@ -80,9 +83,15 @@ Frontier = `deepseek/deepseek-v4-pro` (text) + `moonshotai/kimi-k2.6` (chart tas
 kb_world/kb_render.py        narrative base -> world.json + foldered KB
 scripts/20_grow_oracle.py    + gist KIs (procedural, verifiable, foldered)
 scripts/20b_grow_narrative.py + narrative KIs (synthetic facts -> short LLM docs)
-scripts/21_generate_tasks.py  deck tasks (oracle answer keys, KI reuse, retention split)
-scripts/22_admission.py       novelty/learnability/trainability -> admitted set
+scripts/21_generate_tasks.py  deck tasks v1 (templated; superseded by 25 — mode-collapsed prose)
+scripts/25_generate_natural_tasks.py  deck tasks v2: 3,000 NATURAL tasks (Qwen-235B prose rewrite,
+                              systematically-rotated format/persona/tone/date diversity; value-free,
+                              leak-audited). Splits: train 2700 / eval_retention 150 / eval_control 150.
+scripts/22_admission.py       novelty/learnability/trainability (9B-centric --no-frontier) -> admitted
+scripts/24_make_split.py      retention-aware split over an admitted set
 ```
+Scale plan: generation is free/cheap; **the RL run is the admission** (GRPO self-ignores
+zero-gradient tasks), so we train on the full 2,700 pool and hold out 300 eval (retention+control).
 
 ## Status / scope
 CP0–CP3 done; CP4 = scale + admission. Three envs will share this universe (email, eng-docs next)

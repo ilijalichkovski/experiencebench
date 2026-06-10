@@ -1,0 +1,43 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# SMOKE run — verify the hosted pipeline end-to-end before the full run.
+# Confirms: cluster installs the slim env, authenticates to HF (HF_TOKEN) to load the
+# dataset, reaches Prime for judge+sandboxes (PRIME_API_KEY), and produces SCORED rollouts.
+#
+# batch_size 64, rollouts_per_example 8, max_steps 5, max_turns 40.
+#   - Train rollouts = 64 * 10 = 640 (+16 base-eval) = 656.
+#   - COST ~ $33 central; up to ~$105 if rollouts run to the 40-turn cap. Expect ~$35–80.
+#
+# Launch:
+#   set -a; . ./.env; set +a
+#   prime train rl_smoke.toml -e HF_TOKEN -e PRIME_API_KEY
+# ─────────────────────────────────────────────────────────────────────────────
+
+name = "kb-presentation--qwen3.5-4b--smoke"
+model = "Qwen/Qwen3.5-4B"
+loss = "rl"
+max_steps = 10
+
+batch_size = 64
+rollouts_per_example = 8
+learning_rate = 1e-5
+
+[sampling]
+max_tokens = 12000          # deck-writing emits full HTML in one completion — must not truncate
+temperature = 0.6
+enable_thinking = false     # Qwen3.5: avoids degenerate empty/thinking turns (matches harness)
+
+[[env]]
+id = "ilijalichkovski/kb-presentation"
+
+# Minimal base-model eval at step 0 — confirms the eval + retention/control path also works.
+[eval]
+interval = 25               # won't trigger within 5 steps; base eval below is what runs
+num_examples = 16
+rollouts_per_example = 1
+eval_base_model = true
+
+[[eval.env]]
+id = "ilijalichkovski/kb-presentation"
+
+[buffer]
+online_difficulty_filtering = false

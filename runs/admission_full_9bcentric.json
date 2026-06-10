@@ -1,0 +1,1922 @@
+[
+  {
+    "task": "task_039",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_083",
+    "frontier": "Qwen3.5-9B",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_071",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_093",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      1.0,
+      1.0
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_090",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_051",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      1.0,
+      1.0
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_052",
+    "frontier": "Qwen3.5-9B",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_116",
+    "frontier": "Qwen3.5-9B",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.85,
+    "p9b": [
+      0.85,
+      0.8
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_023",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.565,
+    "p9b": [
+      0.0,
+      0.56
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": false,
+    "trainable": true,
+    "admit": false
+  },
+  {
+    "task": "task_035",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      0.0,
+      1.0
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_079",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.67,
+    "p9b": [
+      0.67,
+      0.0
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_028",
+    "frontier": "Qwen3.5-9B",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.814,
+    "p9b": [
+      0.43,
+      0.81
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_059",
+    "frontier": "Qwen3.5-9B",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.631,
+    "p9b": [
+      0.63,
+      0.58
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_084",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.88,
+    "p9b": [
+      0.88,
+      0.59
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_015",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.988,
+    "p9b": [
+      0.99,
+      0.96
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_086",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      1.0,
+      0.0
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_045",
+    "frontier": "Qwen3.5-9B",
+    "chart": true,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      1.0,
+      1.0
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_098",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      1.0,
+      1.0
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_101",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_109",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      1.0,
+      1.0
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_092",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_057",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.39,
+    "p9b": [
+      0.39,
+      0.39
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_078",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      1.0,
+      1.0
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_009",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      0.98,
+      1.0
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_000",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      0.0,
+      1.0
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_065",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      1.0,
+      1.0
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_115",
+    "frontier": "Qwen3.5-9B",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.817,
+    "p9b": [
+      0.82,
+      0.73
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_031",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      1.0,
+      1.0
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_025",
+    "frontier": "Qwen3.5-9B",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.766,
+    "p9b": [
+      0.77,
+      0.51
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_011",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      0.0,
+      1.0
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_002",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.39,
+    "p9b": [
+      0.0,
+      0.39
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_061",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_119",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_099",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.94,
+    "p9b": [
+      0.0,
+      0.94
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_007",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      0.98,
+      1.0
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_018",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      0.94,
+      1.0
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_048",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.988,
+    "p9b": [
+      0.99,
+      0.0
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_040",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_013",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      1.0,
+      1.0
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_006",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      1.0,
+      1.0
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_041",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.864,
+    "p9b": [
+      0.86,
+      0.84
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_058",
+    "frontier": "Qwen3.5-9B",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.97,
+    "p9b": [
+      0.68,
+      0.97
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_111",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.39,
+    "p9b": [
+      0.39,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_087",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.66,
+    "p9b": [
+      0.66,
+      0.6
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_010",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.55,
+    "open": 0.847,
+    "p9b": [
+      0.85,
+      0.0
+    ],
+    "succ9b": 1,
+    "novel": false,
+    "learnable": true,
+    "trainable": true,
+    "admit": false
+  },
+  {
+    "task": "task_044",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_042",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.4,
+    "p9b": [
+      0.4,
+      0.39
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_067",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.296,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_068",
+    "frontier": "Qwen3.5-9B",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_088",
+    "frontier": "Qwen3.5-9B",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.865,
+    "p9b": [
+      0.81,
+      0.86
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_043",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_021",
+    "frontier": "Qwen3.5-9B",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.747,
+    "p9b": [
+      0.0,
+      0.75
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_014",
+    "frontier": "Qwen3.5-9B",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.946,
+    "p9b": [
+      0.61,
+      0.95
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_064",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_062",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.936,
+    "p9b": [
+      0.94,
+      0.0
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_037",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_112",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_022",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_036",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.964,
+    "p9b": [
+      0.96,
+      0.0
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_102",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      1.0,
+      1.0
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_053",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.83,
+    "p9b": [
+      0.83,
+      0.28
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_032",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.39,
+    "p9b": [
+      0.39,
+      0.33
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_026",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      1.0,
+      1.0
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_082",
+    "frontier": "Qwen3.5-9B",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.786,
+    "p9b": [
+      0.79,
+      0.0
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_055",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.859,
+    "p9b": [
+      0.86,
+      0.71
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_105",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_027",
+    "frontier": "Qwen3.5-9B",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_063",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_072",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.1,
+    "open": 1.0,
+    "p9b": [
+      1.0,
+      0.97
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_004",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.871,
+    "p9b": [
+      0.0,
+      0.87
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_012",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      1.0,
+      1.0
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_046",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      0.99,
+      1.0
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_017",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.677,
+    "p9b": [
+      0.68,
+      0.0
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_056",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.386,
+    "p9b": [
+      0.39,
+      0.1
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_073",
+    "frontier": "Qwen3.5-9B",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.797,
+    "p9b": [
+      0.8,
+      0.0
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_096",
+    "frontier": "Qwen3.5-9B",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.895,
+    "p9b": [
+      0.0,
+      0.9
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_054",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.964,
+    "p9b": [
+      0.96,
+      0.0
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_089",
+    "frontier": "Qwen3.5-9B",
+    "chart": true,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      1.0,
+      0.0
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_076",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_097",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.934,
+    "p9b": [
+      0.59,
+      0.93
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_034",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      0.98,
+      1.0
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_003",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.739,
+    "p9b": [
+      0.74,
+      0.69
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_038",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.973,
+    "p9b": [
+      0.97,
+      0.0
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_005",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      1.0,
+      1.0
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_118",
+    "frontier": "Qwen3.5-9B",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.976,
+    "p9b": [
+      0.98,
+      0.98
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_020",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      1.0,
+      0.0
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_110",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_085",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_108",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      1.0,
+      0.92
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_049",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      1.0,
+      1.0
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_066",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.1,
+    "open": 1.0,
+    "p9b": [
+      1.0,
+      0.85
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_094",
+    "frontier": "Qwen3.5-9B",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.861,
+    "p9b": [
+      0.85,
+      0.86
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_095",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.298,
+    "p9b": [
+      0.3,
+      0.25
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_103",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.904,
+    "p9b": [
+      0.9,
+      0.0
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_019",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      1.0,
+      1.0
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_081",
+    "frontier": "Qwen3.5-9B",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_050",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_100",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.39,
+    "p9b": [
+      0.39,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_104",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      0.89,
+      1.0
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_117",
+    "frontier": "Qwen3.5-9B",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_106",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      0.84,
+      1.0
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_091",
+    "frontier": "Qwen3.5-9B",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_024",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_029",
+    "frontier": "Qwen3.5-9B",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.976,
+    "p9b": [
+      0.0,
+      0.98
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_070",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.918,
+    "p9b": [
+      0.0,
+      0.92
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_033",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_113",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.672,
+    "p9b": [
+      0.67,
+      0.0
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_107",
+    "frontier": "Qwen3.5-9B",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_001",
+    "frontier": "Qwen3.5-9B",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_114",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.959,
+    "p9b": [
+      0.96,
+      0.0
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_008",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      1.0,
+      0.0
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_074",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.834,
+    "p9b": [
+      0.0,
+      0.83
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_080",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_060",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      1.0,
+      1.0
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_077",
+    "frontier": "Qwen3.5-9B",
+    "chart": true,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      1.0,
+      0.0
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_047",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.875,
+    "p9b": [
+      0.86,
+      0.88
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_016",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      0.0,
+      1.0
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_069",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_075",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 1.0,
+    "p9b": [
+      1.0,
+      1.0
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_030",
+    "frontier": "Qwen3.5-9B",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  }
+]

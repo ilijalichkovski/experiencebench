@@ -31,7 +31,13 @@ from kb_presentation import reward as R
 DATA = REPO / "environments" / "kb_presentation" / "kb_presentation" / "data"
 TASKS = DATA / "tasks"
 PRIME = "https://api.pinference.ai/api/v1"
-FRONTIER_TEXT, FRONTIER_CHART, TARGET = "deepseek/deepseek-v4-pro", "moonshotai/kimi-k2.6", "Qwen/Qwen3.5-9B"
+# Frontier choice (see ADR D34, revised twice):
+#  - deepseek-v4-pro: over-explores (bash/read for 40 turns), never writes /app/deck.html → reward ~0.
+#  - kimi-k2.6: does not emit OpenAI tool_calls in this harness → empty decks → reward ~0.
+#  - claude-opus-4.8: tool-calls + writes decks reliably, incl. chart tasks (task_083=1.0) → the one
+#    working agentic frontier. Pricier ($15/$75 Mtok), so use sparingly. FLAGGED for review.
+FRONTIER_TEXT = FRONTIER_CHART = "anthropic/claude-opus-4.8"
+TARGET = "Qwen/Qwen3.5-9B"
 TAU_LOW, TAU_HIGH, TAU_SUCCESS = 0.30, 0.60, 0.55
 OPEN_TURNS, CLOSED_TURNS = 40, 15
 
@@ -68,7 +74,7 @@ async def rollout(spec: dict, model: str, closed: bool, max_turns: int, sem: asy
     return 0.0
 
 
-async def main(n: int, k: int, conc: int, seed: int, tag: str) -> int:
+async def main(n: int, k: int, conc: int, seed: int, tag: str, no_frontier: bool) -> int:
     specs = [json.loads(p.read_text()) for p in sorted(TASKS.glob("*.json"))]
     random.Random(seed).shuffle(specs)
     if n:
@@ -77,15 +83,30 @@ async def main(n: int, k: int, conc: int, seed: int, tag: str) -> int:
     t0 = time.time()
 
     async def per_task(spec):
-        frontier = FRONTIER_CHART if needs_chart(spec) else FRONTIER_TEXT
-        res = await asyncio.gather(
-            rollout(spec, frontier, True, CLOSED_TURNS, sem),
-            rollout(spec, frontier, False, OPEN_TURNS, sem),
-            *[rollout(spec, TARGET, False, OPEN_TURNS, sem) for _ in range(k)])
-        c, o, ns = res[0], res[1], res[2:]
+        # 9B-centric mode (no_frontier): claude frontier costs ~$7-8/open rollout → prohibitive at
+        # scale (deepseek/kimi don't function as agents here). Certify with the TARGET itself:
+        # novelty from 9B closed-book, learnable+trainable from 9B open-book pass@k.
+        if no_frontier:
+            res = await asyncio.gather(
+                rollout(spec, TARGET, True, CLOSED_TURNS, sem),
+                *[rollout(spec, TARGET, False, OPEN_TURNS, sem) for _ in range(k)])
+            c, ns = res[0], res[1:]
+            o = max(ns) if ns else 0.0
+            frontier = TARGET
+        else:
+            frontier = FRONTIER_CHART if needs_chart(spec) else FRONTIER_TEXT
+            res = await asyncio.gather(
+                rollout(spec, frontier, True, CLOSED_TURNS, sem),
+                rollout(spec, frontier, False, OPEN_TURNS, sem),
+                *[rollout(spec, TARGET, False, OPEN_TURNS, sem) for _ in range(k)])
+            c, o, ns = res[0], res[1], res[2:]
         succ = sum(1 for x in ns if x >= TAU_SUCCESS)
-        flags = {"novel": c < TAU_LOW, "learnable": o > TAU_HIGH,
-                 "trainable": 0 < succ < k or (succ >= 1 and ns[0] < TAU_SUCCESS)}
+        if no_frontier:  # learnable proven by the target itself reaching TAU_HIGH at least once
+            flags = {"novel": c < TAU_LOW, "learnable": max(ns) > TAU_HIGH if ns else False,
+                     "trainable": succ >= 1}
+        else:
+            flags = {"novel": c < TAU_LOW, "learnable": o > TAU_HIGH,
+                     "trainable": 0 < succ < k or (succ >= 1 and ns[0] < TAU_SUCCESS)}
         return {"task": spec["task_name"], "frontier": frontier.split("/")[-1], "chart": needs_chart(spec),
                 "closed": round(c, 3), "open": round(o, 3), "p9b": [round(x, 2) for x in ns],
                 "succ9b": succ, **flags, "admit": all(flags.values())}
@@ -100,6 +121,9 @@ async def main(n: int, k: int, conc: int, seed: int, tag: str) -> int:
     print(f"\nnovel={sum(r['novel'] for r in rows)}/{N} learnable={sum(r['learnable'] for r in rows)}/{N} "
           f"trainable={sum(r['trainable'] for r in rows)}/{N} ADMITTED={sum(r['admit'] for r in rows)}/{N}")
     print(f"mean closed={sum(r['closed'] for r in rows)/N:.3f} mean open={sum(r['open'] for r in rows)/N:.3f}")
+    sp = R.spend()
+    print(f"SPEND this run: ${sp['usd']:.3f} over {sp['calls']} model calls "
+          f"(~${sp['usd']/max(N,1):.3f}/task)")
     (REPO / "runs").mkdir(exist_ok=True)
     (REPO / "runs" / f"admission_{tag}.json").write_text(json.dumps(rows, indent=2))
     return 0
@@ -112,5 +136,8 @@ if __name__ == "__main__":
     ap.add_argument("--concurrency", type=int, default=8)
     ap.add_argument("--seed", type=int, default=3)
     ap.add_argument("--tag", default="calib")
+    ap.add_argument("--no-frontier", action="store_true",
+                    help="9B-centric admission: certify novelty + learnability + trainability from "
+                         "the target alone (skip the costly claude frontier).")
     a = ap.parse_args()
-    raise SystemExit(asyncio.run(main(a.n, a.k, a.concurrency, a.seed, a.tag)))
+    raise SystemExit(asyncio.run(main(a.n, a.k, a.concurrency, a.seed, a.tag, a.no_frontier)))

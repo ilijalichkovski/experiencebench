@@ -24,8 +24,8 @@ from kb_presentation import reward as R
 TASKS = REPO / "environments" / "kb_presentation" / "kb_presentation" / "data" / "tasks"
 OUT = REPO / "runs" / "diagnose"
 PRIME = "https://api.pinference.ai/api/v1"
-DEFAULT_TASKS = ["task_083", "task_052", "task_093", "task_057"]
-MODELS = ["Qwen/Qwen3.5-122B-A10B", "anthropic/claude-opus-4.8"]
+DEFAULT_TASKS = ["task_039", "task_071"]
+MODELS = ["Qwen/Qwen3.5-9B"]
 
 
 async def diagnose(task_name: str, model: str, sem: asyncio.Semaphore) -> dict:

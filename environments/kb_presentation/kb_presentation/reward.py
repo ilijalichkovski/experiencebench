@@ -15,6 +15,37 @@ import re
 JUDGE_MODEL = os.environ.get("KB_JUDGE_MODEL", "Qwen/Qwen3-235B-A22B-Instruct-2507")
 PRIME_BASE = "https://api.pinference.ai/api/v1"
 
+# Process-global spend tracker. Rollout (vf.Harness) and judge (AsyncOpenAI) calls bypass the
+# kb_world/inference.py ledger, so we sum spend here. Prime often does NOT populate `usage.cost`
+# for these models, so we fall back to a token×price estimate (USD per Mtok, in·out).
+_SPEND = {"usd": 0.0, "calls": 0}
+_PRICES = {
+    "Qwen/Qwen3.5-9B": (0.18, 0.54),
+    "Qwen/Qwen3-235B-A22B-Instruct-2507": (0.10, 0.20),
+    "moonshotai/kimi-k2.6": (0.95, 4.0),
+    "moonshotai/kimi-k2.5": (0.60, 2.5),
+    "deepseek/deepseek-v4-pro": (2.1, 4.4),
+    "anthropic/claude-opus-4.8": (15.0, 75.0),
+}
+
+
+def track(usage, model: str = "") -> float:
+    if usage is None:
+        return 0.0
+    c = getattr(usage, "cost", None)
+    if c is None:
+        pin, pout = _PRICES.get(model, (0.0, 0.0))
+        in_tok = getattr(usage, "prompt_tokens", 0) or 0
+        out_tok = getattr(usage, "completion_tokens", 0) or 0
+        c = in_tok / 1e6 * pin + out_tok / 1e6 * pout
+    _SPEND["usd"] += float(c)
+    _SPEND["calls"] += 1
+    return float(c)
+
+
+def spend() -> dict:
+    return dict(_SPEND)
+
 # graded partial credit (single source of truth; used by taskset, admission, diagnosis)
 W_VALUES, W_JUDGE, W_BRAND, W_LEN = 0.45, 0.30, 0.15, 0.10
 PEN_STALE, PEN_HEX, PEN_HTML, PEN_ASSET = 0.4, 0.6, 0.5, 0.85
@@ -163,6 +194,7 @@ async def judge(deck_html: str, info: dict, instruction: str, client) -> dict:
         r = await client.chat.completions.create(
             model=JUDGE_MODEL, temperature=0, max_tokens=600,
             messages=[{"role": "system", "content": JUDGE_SYS}, {"role": "user", "content": user}])
+        track(getattr(r, "usage", None), JUDGE_MODEL)
         raw = r.choices[0].message.content or ""
         m = re.search(r"\{.*\}", raw, re.S)
         data = json.loads(m.group(0)) if m else {}

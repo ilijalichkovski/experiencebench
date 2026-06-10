@@ -1,0 +1,36 @@
+# 50-step RL training — Orveon kb-presentation, target Qwen/Qwen3.5-4B (user-authorized).
+# batch_size 64 / rollouts_per_example 8 (= 8 examples per weight update) / max_steps 50 / max_turns 40.
+# Total train rollouts = 64 * 50 = 3,200 (+ evals). 4B is ~half 9B per-token cost → est. ~$90–150.
+# HARD BUDGET: keep cumulative spend < $200 (monitor prime train usage / wallet; stop if approaching).
+#
+# Launch:
+#   set -a; . ./.env; set +a
+#   prime train rl_train.toml -e HF_TOKEN -e PRIME_API_KEY
+name = "kb-presentation--qwen3.5-4b--train50"
+model = "Qwen/Qwen3.5-4B"
+loss = "rl"
+max_steps = 50
+
+batch_size = 64
+rollouts_per_example = 8
+learning_rate = 1e-5
+
+[sampling]
+max_tokens = 12000
+temperature = 0.6
+enable_thinking = false
+
+[[env]]
+id = "ilijalichkovski/kb-presentation"
+
+[eval]
+interval = 10               # eval at steps 10/20/30/40/50 to track the reward curve + retention
+num_examples = 32
+rollouts_per_example = 2
+eval_base_model = true
+
+[[eval.env]]
+id = "ilijalichkovski/kb-presentation"
+
+[buffer]
+online_difficulty_filtering = false

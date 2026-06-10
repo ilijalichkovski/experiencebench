@@ -1,0 +1,55 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# RL run — Orveon kb-presentation deck builder, target Qwen/Qwen3.5-9B
+#
+# batch_size 64, rollouts_per_example 8, max_steps 100, max_turns 40 (harness default).
+#   - 64 / 8 = 8 distinct prompts per step.
+#   - Total train rollouts = batch_size * max_steps = 64 * 100 = 6,400 (+~256 eval).
+#   - COST ~ $336 central; ~$580 if rollouts flail toward the 40-turn cap early (range ~$340–$1,060).
+#
+# Tasks load from the PRIVATE HF dataset (ilijalichkovski/expbench-0); they are NOT in the env
+# package (ilijalichkovski/kb-presentation, already pushed). The run needs HF_TOKEN (+ PRIME_API_KEY
+# for the judge/sandboxes). Launch with:
+#   set -a; . ./.env; set +a
+#   prime train rl_pilot.toml -e HF_TOKEN -e PRIME_API_KEY
+# ─────────────────────────────────────────────────────────────────────────────
+
+name = "kb-presentation--qwen3.5-9b--run"
+model = "Qwen/Qwen3.5-4B"
+loss = "rl"
+max_steps = 100
+
+# Training
+batch_size = 64             # TOTAL rollouts per step (= 8 groups of 8)
+rollouts_per_example = 8    # GRPO group size
+learning_rate = 1e-5        # conservative for 9B RL; raise if reward is flat & stable
+
+[sampling]
+# Deck-writing turns emit the FULL HTML in one completion — must NOT be truncated,
+# or the deck breaks and reward collapses. Keep this high (matches the harness's 12k).
+max_tokens = 12000
+temperature = 0.6           # matches the harness agent temperature
+enable_thinking = false     # Qwen3.5: avoids degenerate empty/thinking turns (matches harness)
+
+[[env]]
+id = "ilijalichkovski/kb-presentation"   # <-- must exist via `prime env push`
+# max_turns defaults to 40 (KbAgentHarnessConfig.agent_max_turns); no arg needed to keep 40.
+
+# Online evaluation — measures the retention signal (eval split = retention + control).
+[eval]
+interval = 25               # eval at steps 25/50/75/100
+num_examples = 32
+rollouts_per_example = 2
+eval_base_model = true      # baseline before any training (step 0)
+
+[[eval.env]]
+id = "ilijalichkovski/kb-presentation"
+
+# Difficulty filtering OFF for the pilot: gives a clean, predictable per-step cost and
+# lets us SEE the raw always-fail/always-pass fractions on the new dataset. Turn ON
+# (online_difficulty_filtering = true) for the production run to skip zero-gradient groups.
+[buffer]
+online_difficulty_filtering = false
+
+[checkpoints]
+interval = 50               # save at steps 50 and 100
+keep_cloud = -1

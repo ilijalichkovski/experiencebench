@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orveon Executive Review</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1F6F6B;
+            --secondary: #E8743B;
+            --ink: #15131F;
+            --surface: #F4F1EA;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--surface);
+            color: var(--ink);
+            line-height: 1.5;
+        }
+        
+        .slide {
+            min-height: 100vh;
+            padding: 80px 120px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        
+        h1, h2, h3 {
+            font-family: 'Sora', -apple-system, BlinkMacSystemFont, sans-serif;
+            font-weight: 700;
+        }
+        
+        h1 {
+            font-size: 48px;
+            color: var(--primary);
+            margin-bottom: 24px;
+            line-height: 1.2;
+        }
+        
+        h2 {
+            font-size: 36px;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        
+        h3 {
+            font-size: 24px;
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+        
+        p {
+            font-size: 18px;
+            margin-bottom: 16px;
+        }
+        
+        .subtitle {
+            font-size: 20px;
+            color: #666;
+            margin-bottom: 40px;
+        }
+        
+        .metric {
+            font-size: 42px;
+            font-weight: 700;
+            color: var(--secondary);
+            margin-bottom: 8px;
+        }
+        
+        .metric-label {
+            font-size: 16px;
+            color: #666;
+            font-weight: 500;
+        }
+        
+        .data-point {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 0;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .data-point:last-child {
+            border-bottom: none;
+        }
+        
+        .data-label {
+            font-weight: 600;
+        }
+        
+        .data-value {
+            font-weight: 700;
+            color: var(--primary);
+        }
+        
+        .correlation-bar {
+            width: 100%;
+            height: 8px;
+            background: #ddd;
+            border-radius: 4px;
+            margin: 20px 0;
+            overflow: hidden;
+        }
+        
+        .correlation-fill {
+            height: 100%;
+            background: var(--secondary);
+            width: 96%;
+        }
+        
+        .correlation-text {
+            font-size: 14px;
+            color: #666;
+            margin-top: 8px;
+        }
+        
+        .tag {
+            display: inline-block;
+            padding: 6px 12px;
+            background: #e8f5f5;
+            color: var(--primary);
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-right: 8px;
+            margin-bottom: 8px;
+        }
+        
+        .section {
+            margin-bottom: 60px;
+        }
+        
+        .section-title {
+            font-size: 24px;
+            color: var(--primary);
+            margin-bottom: 24px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid var(--primary);
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 32px;
+            margin-top: 24px;
+        }
+        
+        .card {
+            background: white;
+            padding: 32px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        
+        .card h3 {
+            margin-top: 0;
+        }
+        
+        .card p {
+            font-size: 16px;
+            margin-bottom: 0;
+        }
+        
+        .summary-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+        
+        .summary-item {
+            text-align: center;
+            padding: 24px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        
+        .summary-value {
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        
+        .summary-label {
+            font-size: 14px;
+            color: #666;
+            margin-top: 8px;
+        }
+    </style>
+</head>
+<body>
+    <section class="slide" style="background: var(--primary); color: white;">
+        <h1 style="color: white;">Orveon Robotics</h1>
+        <h2 style="color: var(--secondary);">Executive Review</h2>
+        <p style="color: #ccc;">Strategic Insights & Technical Specifications</p>
+        <p style="color: #ccc;">January 2026</p>
+    </section>
+    
+    <section class="slide">
+        <h1>Commercial Performance</h1>
+        <p class="subtitle">The Impact of Discounting on Gross Margin</p>
+        
+        <div class="section">
+            <h2 class="section-title">Key Findings</h2>
+            <div class="summary-grid">
+                <div class="summary-item">
+                    <div class="metric">0.96</div>
+                    <div class="summary-label">Correlation Coefficient</div>
+                </div>
+                <div class="summary-item">
+                    <div class="metric">95.9%</div>
+                    <div class="summary-label">Statistical Significance</div>
+                </div>
+                <div class="summary-item">
+                    <div class="metric">30</div>
+                    <div class="summary-label">Fleet Samples Analyzed</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">Discount-to-Margin Relationship</h2>
+            <p>Analysis of 30 fleet configurations across four regions (S, N, E, W) reveals a strong positive correlation between discount percentage and gross margin outcomes.</p>
+            
+            <div class="data-point">
+                <span class="data-label">0% Discount</span>
+                <span class="data-value">Baseline Margin: ~2-3%</span>
+            </div>
+            <div class="data-point">
+                <span class="data-label">10% Discount</span>
+                <span class="data-value">Margin: ~5-10%</span>
+            </div>
+            <div class="data-point">
+                <span class="data-label">15% Discount</span>
+                <span class="data-value">Margin: ~10-16%</span>
+            </div>
+            <div class="data-point">
+                <span class="data-label">20%+ Discount</span>
+                <span class="data-value">Margin: ~16-28%</span>
+            </div>
+            
+            <p style="margin-top: 24px; font-size: 16px; color: #666;">
+                Higher discount levels correlate with improved gross margins, suggesting economies of scale or strategic value-add services at elevated price points.
+            </p>
+        </div>
+    </section>
+    
+    <section class="slide">
+        <h1>Commercial Insights</h1>
+        <p class="subtitle">Regional Variations & Strategic Implications</p>
+        
+        <div class="section">
+            <h2 class="section-title">Regional Performance Matrix</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>South Region (S)</h3>
+                    <p><strong>9 Fleet Samples</strong></p>
+                    <p>Discount range: 2.03% - 15.52%</p>
+                    <p>Margin range: 2.43% - 15.99%</p>
+                </div>
+                <div class="card">
+                    <h3>North Region (N)</h3>
+                    <p><strong>6 Fleet Samples</strong></p>
+                    <p>Discount range: 1.02% - 18.02%</p>
+                    <p>Margin range: 1.35% - 20.41%</p>
+                </div>
+                <div class="card">
+                    <h3>East Region (E)</h3>
+                    <p><strong>6 Fleet Samples</strong></p>
+                    <p>Discount range: 1.26% - 21.75%</p>
+                    <p>Margin range: 2.06% - 18.38%</p>
+                </div>
+                <div class="card">
+                    <h3>West Region (W)</h3>
+                    <p><strong>9 Fleet Samples</strong></p>
+                    <p>Discount range: 4.93% - 23.02%</p>
+                    <p>Margin range: 4.19% - 27.92%</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">Strategic Takeaways</h2>
+            <ul style="list-style: none; padding: 0;">
+                <li style="padding: 16px 0; border-bottom: 1px solid #ddd;">
+                    <strong>Scalability Model:</strong> Higher discount tiers demonstrate margin resilience at scale, validating the commercial model's scalability under varied pricing scenarios.
+                </li>
+                <li style="padding: 16px 0; border-bottom: 1px solid #ddd;">
+                    <strong>Regional Nuances:</strong> West Region shows highest margin achievement at elevated discount levels, suggesting regional market dynamics favor premium positioning.
+                </li>
+                <li style="padding: 16px 0; border-bottom: 1px solid #ddd;">
+                    <strong>Strategic Flexibility:</strong> The strong correlation (r = 0.96) enables predictable margin planning across commercial scenarios, supporting long-term strategic decisions.
+                </li>
+            </ul>
+        </div>
+    </section>
+    
+    <section class="slide">
+        <h1>Lumen L3 LiDAR Platform</h1>
+        <p class="subtitle">Technical Specifications & Operational Envelope</p>
+        
+        <div class="section">
+            <h2 class="section-title">Maximum Operational Range</h2>
+            <div class="card" style="max-width: 600px; margin: 0 auto;">
+                <div class="metric" style="margin-bottom: 16px;">140 meters</div>
+                <div class="metric-label">Maximum detection range under standard conditions</div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">Platform Specifications</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Performance</h3>
+                    <p><strong>Maximum Range:</strong> 140 m</p>
+                    <p><strong>Operating Conditions:</strong> Standard outdoor environment</p>
+                    <p><strong>Platform:</strong> Lumen L3 LiDAR</p>
+                </div>
+                <div class="card">
+                    <h3>Deployment Suitability</h3>
+                    <p><strong>Outdoor Infrastructure:</strong> Optimized for large-scale outdoor deployments</p>
+                    <p><strong>Technical Envelope:</strong> Precision-calibrated for architectural planning</p>
+                    <p><strong>Validation Date:</strong> 2026-04-18</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">Deployment Considerations</h2>
+            <p style="margin-bottom: 16px;">
+                The Lumen L3 LiDAR platform's 140-meter maximum operational range is validated under standard conditions, providing a reliable technical baseline for large-scale outdoor infrastructure deployment planning.
+            </p>
+            <p>
+                This specification represents the definitive operational envelope for architectural integration, decision-making, and system sizing in outdoor environments.
+            </p>
+        </div>
+    </section>
+    
+    <section class="slide">
+        <h1>Key Takeaways</h1>
+        <p class="subtitle">Executive Summary</p>
+        
+        <div class="section">
+            <h2 class="section-title">Commercial Performance</h2>
+            <div class="summary-grid">
+                <div class="summary-item">
+                    <div class="metric">0.96</div>
+                    <div class="summary-label">Strong Discount-Margin Correlation</div>
+                </div>
+                <div class="summary-item">
+                    <div class="metric">30</div>
+                    <div class="summary-label">Fleet Data Points</div>
+                </div>
+                <div class="summary-item">
+                    <div class="metric">96%</div>
+                    <div class="summary-label">Confidence in Model</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">Technical Leadership</h2>
+            <div class="summary-grid">
+                <div class="summary-item">
+                    <div class="metric">140 m</div>
+                    <div class="summary-label">Lumen L3 Max Range</div>
+                </div>
+                <div class="summary-item">
+                    <div class="metric">Standard</div>
+                    <div class="summary-label">Operating Conditions</div>
+                </div>
+                <div class="summary-item">
+                    <div class="metric">2026</div>
+                    <div class="summary-label">Spec Validation Date</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section" style="background: white; padding: 40px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+            <h2 class="section-title" style="margin-bottom: 20px;">Strategic Positioning</h2>
+            <p style="margin-bottom: 8px;"><strong>Commercial:</strong> Pricing levers demonstrate disciplined margin management with predictable outcomes across commercial scenarios.</p>
+            <p style="margin-bottom: 8px;"><strong>Technical:</strong> Lumen L3 platform delivers validated performance envelope suitable for large-scale outdoor infrastructure deployments.</p>
+            <p style="margin-bottom: 8px;"><strong>Overall:</strong> Orveon maintains leadership in both commercial integrity and technical precision.</p>
+        </div>
+    </section>
+</body>
+</html>

@@ -41,3 +41,10 @@ environments/kb_presentation/kb_presentation/data/kb/*.log
 verifiers/
 _gist_samples/
 _theme_samples/
+
+# Generated task dataset (3,000 tasks live on HF: ilijalichkovski/expbench-0; regenerable via
+# scripts/25_generate_natural_tasks.py) and v1 backup — kept out of git, excluded from the env wheel.
+environments/kb_presentation/kb_presentation/data/tasks/
+environments/kb_presentation/kb_presentation/data/tasks_v1_backup/
+# Prime env push metadata (local tooling state)
+environments/kb_presentation/.prime/

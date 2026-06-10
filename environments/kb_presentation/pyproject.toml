@@ -2,13 +2,14 @@
 name = "kb-presentation"
 description = "Orveon KB → HTML presentation builder (v1 taskset + custom multimodal harness)"
 tags = ["v1", "taskset", "harness", "multimodal", "agent", "train", "eval"]
-version = "0.1.0"
+version = "0.1.15"
 requires-python = ">=3.11"
 dependencies = [
     "verifiers>=0.1.14",
     "prime-sandboxes>=0.2.10",
     "openai>=1.40",
     "beautifulsoup4>=4.12",
+    "datasets>=2.14",          # tasks load from the private HF dataset (not packaged)
 ]
 
 [build-system]
@@ -17,9 +18,23 @@ build-backend = "hatchling.build"
 
 [tool.hatch.build]
 include = ["kb_presentation/**", "pyproject.toml", "README.md"]
+# The 3,000 task JSONs live in the HF dataset (ilijalichkovski/expbench-0), not the package.
+# Keep the KB/assets/world (needed by the harness + judge at rollout time); drop tasks + dev samples.
+exclude = [
+    "kb_presentation/data/tasks/**",
+    "kb_presentation/data/tasks_v1_backup/**",
+    "kb_presentation/data/_gist_samples/**",
+    "kb_presentation/data/_theme_samples/**",
+]
 
 [tool.hatch.build.targets.wheel]
 packages = ["kb_presentation"]
+exclude = [
+    "kb_presentation/data/tasks/**",
+    "kb_presentation/data/tasks_v1_backup/**",
+    "kb_presentation/data/_gist_samples/**",
+    "kb_presentation/data/_theme_samples/**",
+]
 
 [tool.verifiers.eval]
 num_examples = 5

@@ -1,0 +1,162 @@
+[
+  {
+    "task": "task_039",
+    "frontier": "kimi-k2.6",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.94,
+      0.94
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_083",
+    "frontier": "kimi-k2.6",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_071",
+    "frontier": "kimi-k2.6",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.37,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_093",
+    "frontier": "kimi-k2.6",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      1.0,
+      0.99
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_090",
+    "frontier": "kimi-k2.6",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_051",
+    "frontier": "kimi-k2.6",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      1.0,
+      1.0
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_052",
+    "frontier": "kimi-k2.6",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.0
+    ],
+    "succ9b": 0,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  },
+  {
+    "task": "task_116",
+    "frontier": "kimi-k2.6",
+    "chart": true,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      0.0,
+      0.88
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": false,
+    "trainable": true,
+    "admit": false
+  },
+  {
+    "task": "task_023",
+    "frontier": "kimi-k2.6",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.803,
+    "p9b": [
+      0.94,
+      0.0
+    ],
+    "succ9b": 1,
+    "novel": true,
+    "learnable": true,
+    "trainable": true,
+    "admit": true
+  },
+  {
+    "task": "task_035",
+    "frontier": "kimi-k2.6",
+    "chart": false,
+    "closed": 0.0,
+    "open": 0.0,
+    "p9b": [
+      1.0,
+      1.0
+    ],
+    "succ9b": 2,
+    "novel": true,
+    "learnable": false,
+    "trainable": false,
+    "admit": false
+  }
+]
