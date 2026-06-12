@@ -117,7 +117,27 @@ def _build_prompt(task) -> str:
             f"from ./kb. The file is your ONLY graded output.")
 
 
-def _run_turn(ws: Path, prompt: str, model: str, session_id: str | None) -> str | None:
+# Prime inference price for the agent model ($/1M tokens). OpenCode reports tokens but cost=0 for the
+# custom Prime provider, so we price it ourselves. Qwen3-235B-A22B-Instruct-2507 = $0.10 in / $0.20 out.
+PRICE_IN_PER_M = float(os.environ.get("ICL_PRICE_IN", "0.10"))
+PRICE_OUT_PER_M = float(os.environ.get("ICL_PRICE_OUT", "0.20"))
+
+
+def _sum_tokens(out: str) -> tuple[int, int]:
+    """Sum input/output tokens across every LLM-call usage record in OpenCode's JSONL stream."""
+    tin = tout = 0
+    for mt in re.finditer(r'"tokens"\s*:\s*\{([^}]*)\}', out):
+        body = mt.group(1)
+        mi = re.search(r'"input"\s*:\s*(\d+)', body)
+        mo = re.search(r'"output"\s*:\s*(\d+)', body)
+        if mi:
+            tin += int(mi.group(1))
+        if mo:
+            tout += int(mo.group(1))
+    return tin, tout
+
+
+def _run_turn(ws: Path, prompt: str, model: str, session_id: str | None) -> tuple[str | None, int, int]:
     cmd = [OPENCODE, "run", "--dir", str(ws), "-m", f"prime/{model}",
            "--format", "json", "--dangerously-skip-permissions"]
     if session_id:
@@ -127,7 +147,8 @@ def _run_turn(ws: Path, prompt: str, model: str, session_id: str | None) -> str 
     proc = subprocess.run(cmd, capture_output=True, text=True, timeout=900, env=env, cwd=str(ws))
     out = (proc.stdout or "") + "\n" + (proc.stderr or "")
     m = re.search(r'"sessionID"\s*:\s*"([^"]+)"', out) or re.search(r'"session"\s*:\s*"([^"]+)"', out)
-    return m.group(1) if m else session_id
+    tin, tout = _sum_tokens(proc.stdout or "")
+    return (m.group(1) if m else session_id), tin, tout
 
 
 def main(a) -> int:
@@ -139,6 +160,8 @@ def main(a) -> int:
     (ws / "kb").mkdir(exist_ok=True)
     log = (ws / f"icl_{a.family}_{a.split}.jsonl").open("w")
     session_id, prev = None, None
+    tot_in = tot_out = 0
+    judge0 = R.spend()["usd"]
     print(f"ICL stream: {len(tasks)} {a.family}/{a.split} tasks, model={a.model}, ws={ws}")
     for i, t in enumerate(tasks):
         info = t["info"]; as_of = info["as_of"]; fam = info["family"]
@@ -146,24 +169,35 @@ def main(a) -> int:
         deliverable = ws / DELIVERABLE[fam]
         deliverable.unlink(missing_ok=True)
         t0 = time.time()
-        session_id = _run_turn(ws, _build_prompt(t), a.model, session_id)
+        session_id, tin, tout = _run_turn(ws, _build_prompt(t), a.model, session_id)
+        tot_in += tin; tot_out += tout
         text = deliverable.read_text() if deliverable.exists() else ""
         code_exec = score_code_local(ws, info.get("expected_bindings", {})) if fam == "code" else None
         import asyncio
         total, bd = asyncio.run(R.compose(text, info, R.get_judge_client(), code_exec=code_exec))
+        agent_usd = (tin / 1e6) * PRICE_IN_PER_M + (tout / 1e6) * PRICE_OUT_PER_M
         rec = {"i": i, "task": t["task_name"], "family": fam, "split": t.get("split", ""), "as_of": as_of,
                "reward": round(total, 4), "new_docs": new_docs, "kb_docs": len(list((ws/"kb").rglob("*.md"))),
                "sec": round(time.time()-t0, 1), "bindings": f"{bd.get('bindings_correct','-')}/{bd.get('bindings_total','-')}",
-               "values": bd.get("values_present"), "judge": bd.get("judge", {}).get("overall")}
+               "values": bd.get("values_present"), "judge": bd.get("judge", {}).get("overall"),
+               "tok_in": tin, "tok_out": tout, "agent_usd": round(agent_usd, 4)}
         log.write(json.dumps(rec) + "\n"); log.flush()
-        print(f"  [{i:02d}] {as_of} r={total:.3f} new_docs={new_docs} kb={rec['kb_docs']} "
-              f"vals={rec['values']} {rec['sec']}s")
+        print(f"  [{i:02d}] {as_of} r={total:.3f} kb={rec['kb_docs']} vals={rec['values']} "
+              f"tok={tin//1000}k/{tout//1000}k ${agent_usd:.4f} {rec['sec']}s")
         prev = as_of
-    rewards = []
-    for line in (ws / f"icl_{a.family}_{a.split}.jsonl").read_text().splitlines():
-        rewards.append(json.loads(line)["reward"])
-    print(f"\nmean reward: {sum(rewards)/len(rewards):.3f} over {len(rewards)} tasks  "
-          f"(spend ${R.spend()['usd']:.3f})")
+    rewards = [json.loads(l)["reward"] for l in
+               (ws / f"icl_{a.family}_{a.split}.jsonl").read_text().splitlines()]
+    n = len(rewards)
+    judge_usd = R.spend()["usd"] - judge0
+    agent_usd = (tot_in / 1e6) * PRICE_IN_PER_M + (tot_out / 1e6) * PRICE_OUT_PER_M
+    per_task = (agent_usd + judge_usd) / max(n, 1)
+    print(f"\nmean reward: {sum(rewards)/n:.3f} over {n} tasks")
+    print(f"tokens: {tot_in/1e6:.2f}M in / {tot_out/1e6:.2f}M out  |  "
+          f"agent ${agent_usd:.3f} + judge ${judge_usd:.3f} = ${agent_usd+judge_usd:.3f}")
+    print(f"PER-TASK avg cost: ${per_task:.4f}")
+    for label, count in [("per-family eval (45)", 45), ("per-family full (300)", 300),
+                          ("all-families train stream (765)", 765), ("all 900 tasks", 900)]:
+        print(f"  projected {label:34s}: ${per_task*count:7.2f}")
     return 0
 
 
