@@ -104,7 +104,10 @@ from kb_presentation.harness import SYSTEM_PROMPT as _DECK_SYS, TECHDOC_PROMPT a
     CODE_PROMPT as _CODE_SYS
 
 def _rewrite_paths(s: str) -> str:
-    return s.replace("/app/", "./").replace("`/kb`", "`./kb`").replace("/kb", "./kb")
+    # Single, non-overlapping pass: `/app/...` -> `./...`, `/app` -> `.`, and `/kb` -> `./kb`
+    # (one regex sub so we never double-rewrite `./kb` into `../kb`).
+    s = s.replace("/app/", "./").replace("/app", ".")
+    return re.sub(r"/kb\b", "./kb", s)
 
 _FAMILY_SYS = {"deck": _rewrite_paths(_DECK_SYS), "techdoc": _rewrite_paths(_TECH_SYS),
                "code": _rewrite_paths(_CODE_SYS)}
