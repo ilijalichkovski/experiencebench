@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0040",
+  "instruction": "Handoff Note  \nFrom: Priya, Engineering Manager  \n\nPlease prepare a formal release note in Markdown format for internal circulation, documenting key updates as of late February 2025. This document must be saved to `/app/DOC.md` upon completion.  \n\nThe release note should follow a structured format and include the following sections exactly as titled: Summary, Changes, Affected Models, and Upgrade Notes. Under each heading, provide thorough but concise content reflecting the current state of the product portfolio per our internal knowledge base.\n\nSpecifically, ensure the following coverage points are accurately represented:  \n- Under \"Changes,\" include a reference to the updated warranty period for the Drift-4 model, which now includes an extended warranty duration measured in months.  \n- The \"Affected Models\" section must explicitly call out Drift-4 as a model impacted by this change.  \n- The \"Upgrade Notes\" section should summarize any relevant guidance related to warranty tracking or customer communications tied to the Drift-4\u2019s revised warranty terms.  \n\nAll information must reflect system specifications and configurations current as of late February 2025. Maintain a formal tone consistent with enterprise release documentation, and ensure technical accuracy by sourcing details only from the internal knowledge base.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-02-24",
+    "requires_kis": [
+      "ki_drift4_warranty_months"
+    ],
+    "required_values": [
+      12
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_warranty_months": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "formal",
+    "verb": "verbose",
+    "as_of": "2025-02-24",
+    "n_kis": 1
+  }
+}

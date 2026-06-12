@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0073",
+  "instruction": "To: Technical Documentation Team  \nFrom: Ravi, RevOps  \nDate: 5 July 2025  \nSubject: Request for Sable-X3 Camera Specification Sheet  \n\nDear Team,\n\nI hope you're doing well. As we prepare for the upcoming product integration cycle, we need an internal specification sheet for the Sable-X3 camera to ensure alignment across ops, sales engineering, and support teams.\n\nPlease prepare a Markdown document detailing the current configuration and performance metrics of the Sable-X3 camera, based on the latest available data as of early July 2025. Kindly save the final document to `/app/DOC.md`.\n\nThe spec sheet should include the following sections:\n\n- **Overview** \u2013 A concise introduction to the Sable-X3 camera, including its primary use cases and role in our sensor ecosystem.  \n- **Specifications** \u2013 Technical details of the device, with a specific focus on the Lumen L2 accuracy, which must be documented in millimeters.  \n- **Operating Notes** \u2013 Practical guidance for deployment and maintenance, including environmental tolerances and firmware considerations.\n\nPlease ensure all information reflects current official specs from internal sources as of early July 2025. Let me know if you need any clarification.\n\nBest regards,  \nRavi",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-07-04",
+    "requires_kis": [
+      "ki_sable_x3_camera_mp",
+      "ki_lumen_l2_accuracy_mm"
+    ],
+    "required_values": [
+      48,
+      28
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 camera",
+      "Lumen L2 accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_camera_mp": "2025-06-12",
+      "ki_lumen_l2_accuracy_mm": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2025-07-04",
+    "n_kis": 2
+  }
+}

@@ -46,5 +46,12 @@ _theme_samples/
 # scripts/25_generate_natural_tasks.py) and v1 backup — kept out of git, excluded from the env wheel.
 environments/kb_presentation/kb_presentation/data/tasks/
 environments/kb_presentation/kb_presentation/data/tasks_v1_backup/
+# v2 rebuild intermediates/backups (data/world.json is the canonical committed oracle)
+environments/kb_presentation/kb_presentation/data/world2.json
+environments/kb_presentation/kb_presentation/data/world_v1_backup.json
+environments/kb_presentation/kb_presentation/data/kb_v1_backup/
 # Prime env push metadata (local tooling state)
 environments/kb_presentation/.prime/
+
+# ICL runtime temp (code-family extractor shim written by icl/run_icl.py)
+icl/_extract.py

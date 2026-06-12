@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0087",
+  "instruction": "[INTERNAL-347]  \nFROM: Marcus, Chief of Staff  \nPRIORITY: High  \nDUE: Immediate  \n\nCreate a fault code reference document in Markdown format to be saved at /app/DOC.md, effective as of July 29, 2025.  \n\nDocument must include the following sections:  \n- Summary  \n- Fault Codes  \n- Recommended Actions  \n\nUnder Fault Codes, document must cover Drift-4 charge time. Ensure all information reflects current system specifications per internal knowledge base.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-07-29",
+    "requires_kis": [
+      "ki_drift4_charge_time_h"
+    ],
+    "required_values": [
+      2.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 charge time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_charge_time_h": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "formal",
+    "verb": "terse",
+    "as_of": "2025-07-29",
+    "n_kis": 1
+  }
+}

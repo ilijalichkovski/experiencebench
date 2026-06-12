@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0248",
+  "instruction": "[PT-742] Create Sable-X4 and Sable-X2 Spec Sheet (Markdown)\n\nFrom: Lena, Product Manager  \nAs of: 2026-08-23  \n\nPlease prepare a Markdown spec sheet for internal use, to be saved at `/app/DOC.md`, covering both the Sable-X4 and Sable-X2 models. This document should be structured with the following headings: Overview, Specifications, and Operating Notes.\n\nUnder Overview, include a brief summary distinguishing the Sable-X4 and Sable-X2 platforms, focusing on their intended use cases and key differentiators.\n\nThe Specifications section must state the following:\n- The Sable-X4 has a total weight of 12.8 kg and supports a maximum payload of 3.2 kg.\n- The Sable-X2 weighs 9.1 kg.\n\nEnsure all values reflect current configurations as of 2026-08-23.\n\nThe Operating Notes section should provide concise guidance for field teams, including handling recommendations based on the weight and payload characteristics of each model.  \n\nPlease complete this document promptly so it can be referenced in upcoming integration planning.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-08-23",
+    "requires_kis": [
+      "ki_sable_x4_weight_g",
+      "ki_sable_x4_payload_kg",
+      "ki_sable_x2_weight_g"
+    ],
+    "required_values": [
+      1400,
+      3.6,
+      2150
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 weight",
+      "Sable-X4 payload",
+      "Sable-X2 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_weight_g": "2026-07-09",
+      "ki_sable_x4_payload_kg": "2026-07-09",
+      "ki_sable_x2_weight_g": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-08-23",
+    "n_kis": 3
+  }
+}

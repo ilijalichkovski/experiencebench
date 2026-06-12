@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0157",
+  "instruction": "Marcus  \nhey \u2014 need a Python file at /app/solution.py by EOD that defines a dict called `catalog`. should hold current values from /kb as of February 4, 2026. specifically:  \n\n- catalog[\"tessera_v3\"][\"fov_deg\"] = current Tessera V3 field of view in degrees  \n\npopulate it with the actual value from /kb and add assert statements that document each one. keep it tight, no fluff. thanks.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-02-04",
+    "requires_kis": [
+      "ki_tessera_v3_fov_deg"
+    ],
+    "required_values": [
+      120
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V3 fov"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v3_fov_deg": "2025-01-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.tessera_v3.fov_deg": 120
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2026-02-04",
+    "n_kis": 1
+  }
+}

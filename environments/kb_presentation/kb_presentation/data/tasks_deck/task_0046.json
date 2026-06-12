@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0046",
+  "instruction": "To: Leadership Team  \nFrom: Sol, CEO  \nDate: March 21, 2025  \nSubject: Request for Updated Strategic Overview Presentation  \n\nPlease prepare a comprehensive slide deck for the upcoming executive review, intended for the leadership team. The presentation should reflect the current state of key operational capabilities as of March 21, 2025.\n\nSpecifically, the deck must include an assessment of the Halo Fleet Manager\u2019s maximum supported fleet size, detailing the system\u2019s current scalability limits under standard operating conditions. Additionally, provide an overview of the Sable-X2\u2019s control range, with emphasis on real-world performance metrics and operational constraints.\n\nEnsure all technical figures and system specifications are drawn from verified internal data sources and reflect the most up-to-date configurations. The presentation should be aligned with our current strategic framework and maintained in brand-standard format.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-03-21",
+    "requires_kis": [
+      "ki_halo_max_fleet_size",
+      "ki_sable_x2_control_range_km"
+    ],
+    "required_values": [
+      100,
+      4.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Halo Fleet Manager max fleet size",
+      "Sable-X2 control range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_halo_max_fleet_size": "2025-03-20",
+      "ki_sable_x2_control_range_km": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2025-03-21",
+    "n_kis": 2
+  }
+}

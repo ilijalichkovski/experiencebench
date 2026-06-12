@@ -1,0 +1,71 @@
+{
+  "task_name": "task_0194",
+  "instruction": "Hey, Nina here \u2014 I just wanted to send a quick thank-you first off for how responsive the engineering team's been lately; it really makes a difference on our end when we can give customers confident answers. I know this is a small ask, but it actually unblocks a few customer conversations we\u2019re in right now, so I truly appreciate you taking it on.\n\nWould you mind putting together a little Python file at `/app/solution.py` that captures a snapshot of some key device specs as of early May 2026? Specifically, we\u2019d like a dict called `catalog` that reflects the current state of things in `/kb`, so we can treat it like a lightweight reference catalog for onboarding and validation scripts.\n\nCould you please include exactly these entries \u2014 pulling the current values straight from `/kb`, of course:\n\n- `catalog[\"cortex6\"][\"supported_models\"]` \u2014 that\u2019s the list of models supported on Cortex 6 Edge,\n- `catalog[\"cortex6\"][\"min_ram_mb\"]` \u2014 the minimum RAM required for Cortex 6 Edge,\n- `catalog[\"drift6\"][\"weight_kg\"]` \u2014 the weight of the Drift-6 unit,\n- and for the Sable-X3, we need three interface flags: `catalog[\"sable_x3\"][\"iface_USB-C\"]`, `catalog[\"sable_x3\"][\"iface_EtherCAT\"]`, and `catalog[\"sable_x3\"][\"iface_GPIO-8\"]`.\n\nIt\u2019d be super helpful if each of those values is backed by an `assert` statement in the file to document what the expected current value is \u2014 that way we can use it in regression checks and keep the internal docs in sync.\n\nThanks again \u2014 this little file is going to serve as a really clean spec anchor for our team, and I\u2019m grateful for your help making it accurate and up to date.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-05-05",
+    "requires_kis": [
+      "ki_cortex6_supported_models",
+      "ki_cortex6_min_ram_mb",
+      "ki_drift6_weight_kg",
+      "ki_sable_x3_interfaces"
+    ],
+    "required_values": [
+      "Drift + Sable",
+      1024,
+      115,
+      "io @ 10 Gbps (service + logs)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex 6 Edge supported models",
+      "Cortex 6 Edge min ram",
+      "Drift-6 weight",
+      "the I/O interfaces of Sable-X3"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_supported_models": "2026-04-01",
+      "ki_cortex6_min_ram_mb": "2026-04-01",
+      "ki_drift6_weight_kg": "2025-02-10",
+      "ki_sable_x3_interfaces": "2025-07-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.cortex6.supported_models": "Drift + Sable",
+      "catalog.cortex6.min_ram_mb": 1024,
+      "catalog.drift6.weight_kg": 115,
+      "catalog.sable_x3.iface_USB-C": "io @ 10 Gbps (service + logs)",
+      "catalog.sable_x3.iface_EtherCAT": "bus @ 100 Mbps (high-rate telemetry)",
+      "catalog.sable_x3.iface_GPIO-8": "io @ n/a (aux peripherals)"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2026-05-05",
+    "n_kis": 4
+  }
+}

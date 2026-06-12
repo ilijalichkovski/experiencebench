@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0194",
+  "instruction": "Hey there, hope you're doing well! I just wanted to send a quick thank-you for all the incredibly thorough work you've been putting into the docs lately \u2014 it's really making a difference on the front lines with our clients. I\u2019m coming to you with a new request, if you\u2019ve got a moment. \n\nWould you be able to put together a spec sheet in Markdown format? We need it saved to /app/DOC.md when it\u2019s ready. This one\u2019s for internal use, and it\u2019s going to support some updated onboarding materials we\u2019re building for the team. Since we\u2019re now solidly in early May 2026, we want to make sure everything reflects the current state of the hardware.\n\nWhenever you get a chance, could you include the following sections: Overview, Specifications, and Operating Notes? Under Overview, just a brief but clear summary of the current supported lineup would be perfect. Then in Specifications, we definitely need to list which Cortex 6 Edge models are currently supported \u2014 that\u2019s been a frequent question from support. Also critical: include the Drift-6 weight \u2014 that number keeps getting misquoted, so having it documented officially will be a lifesaver.\n\nThen in Operating Notes, maybe a few lines about real-world deployment tips or known considerations when running these models on the Edge platform? Nothing too deep, but helpful context the team can lean on.\n\nAgain, really appreciate how consistently you deliver clear, accurate docs \u2014 it doesn\u2019t go unnoticed. Let me know if anything here is unclear, but otherwise, no rush \u2014 just whenever you can fit it in.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-05-05",
+    "requires_kis": [
+      "ki_cortex6_supported_models",
+      "ki_drift6_weight_kg"
+    ],
+    "required_values": [
+      "Drift + Sable",
+      115
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex 6 Edge supported models",
+      "Drift-6 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_supported_models": "2026-04-01",
+      "ki_drift6_weight_kg": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2026-05-05",
+    "n_kis": 2
+  }
+}

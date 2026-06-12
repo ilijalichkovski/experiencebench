@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0111",
+  "instruction": "Hi team,  \n\nCould you please share the latest slide deck for the systems integrator audience as of 2025-10-02?  \n\nJust need to confirm it includes the Drift-8 AMR\u2019s navigation accuracy in millimeters and the Sable-X3\u2019s maximum wind tolerance.  \n\nThanks!  \nBea",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-10-02",
+    "requires_kis": [
+      "ki_drift8_nav_accuracy_mm",
+      "ki_sable_x3_max_wind_ms"
+    ],
+    "required_values": [
+      38,
+      10.1
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR nav accuracy mm",
+      "Sable-X3 max wind"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_nav_accuracy_mm": "2025-09-22",
+      "ki_sable_x3_max_wind_ms": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2025-10-02",
+    "n_kis": 2
+  }
+}

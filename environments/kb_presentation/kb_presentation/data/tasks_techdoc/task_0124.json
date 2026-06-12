@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0124",
+  "instruction": "Hi there,\n\nI hope you're having a great week! I just wanted to take a moment to express how much I truly appreciate the work you've been putting into our internal documentation\u2014it\u2019s making a huge difference across teams, especially on the sales side. Your clarity and attention to detail help us communicate more confidently with clients, and it doesn\u2019t go unnoticed.\n\nWith that in mind, I\u2019d like to request a release note to capture an important update we\u2019ve just finalized. Could you please draft a Markdown document summarizing the latest changes, and save it to `/app/DOC.md`? We're working off the state of things as of early November 2025, so please base everything on that timeline.\n\nThe release note should be clear and technical but accessible\u2014sales engineers and customer-facing teams will be referencing it, so precision matters. If you could structure it with the following sections, that\u2019d be fantastic:\n\n- **Summary** \u2013 a concise overview of the key update  \n- **Changes** \u2013 detailed description of what\u2019s new or modified  \n- **Affected Models** \u2013 specifically list which models are impacted  \n- **Upgrade Notes** \u2013 any guidance or considerations for upgrading  \n\nOne key point to cover is the improvement to the Drift-6 turning radius\u2014we\u2019ve finalized new specs that significantly enhance maneuverability, and that needs to be clearly documented across the appropriate sections. This is a big selling point now, so accuracy here is critical.\n\nThanks so much for your support on this. I know it\u2019s a busy time, but I really value how you consistently deliver high-quality content that bridges the gap between engineering and the rest of the org. Let me know if you need any clarification!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-11-06",
+    "requires_kis": [
+      "ki_drift6_turning_radius_m"
+    ],
+    "required_values": [
+      1.25
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 turning radius"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_turning_radius_m": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2025-11-06",
+    "n_kis": 1
+  }
+}

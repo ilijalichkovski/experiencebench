@@ -1,0 +1,66 @@
+{
+  "task_name": "task_0240",
+  "instruction": "Alright, thanks everyone for jumping on this. Hey team, I really appreciate the work going into prepping for the regional sales kickoff \u2014 you\u2019ve all been crushing it. For the deck you\u2019re building, could we make sure to include a clear breakdown of the Sable-X4 fault codes and what each one actually means in the field? That\u2019s been coming up a lot with support, and sales needs to understand it to communicate confidently. Also, please cover the Sable-X4 camera \u2014 not just specs, but how it stands out in real use, like low-light performance and integration. And don\u2019t forget to highlight the Lumen L2 range; we want the team to be able to speak to its positioning, range advantages, and where it fits in the customer workflow. Use all the most current info \u2014 as of today, August 13, 2026. This deck is key for getting the regions aligned and ready, so I\u2019m counting on you to make it practical and on-brand. Thanks again \u2014 really great work so far.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-08-13",
+    "requires_kis": [
+      "ki_sable_x4_faultcodes",
+      "ki_sable_x4_camera_mp",
+      "ki_lumen_l2_range_m"
+    ],
+    "required_values": [
+      "Dock alignment out of tolerance",
+      "Emergency stop engaged",
+      "Firmware older than required",
+      "Vehicle outside geofence",
+      "IMU heading drift over threshold",
+      "LiDAR returns lost > 200 ms",
+      "Drive motor over temperature",
+      "Payload exceeds rated limit",
+      "Primary sensor occluded",
+      24,
+      148
+    ],
+    "forbidden_values": [
+      135
+    ],
+    "required_topics": [
+      "the fault codes and meanings for Sable-X4",
+      "Sable-X4 camera",
+      "Lumen L2 range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_faultcodes": "2026-07-31",
+      "ki_sable_x4_camera_mp": "2026-07-09",
+      "ki_lumen_l2_range_m": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2026-08-13",
+    "n_kis": 3
+  }
+}

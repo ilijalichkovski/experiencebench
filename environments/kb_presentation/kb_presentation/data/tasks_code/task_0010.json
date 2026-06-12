@@ -1,0 +1,66 @@
+{
+  "task_name": "task_0010",
+  "instruction": "Hey Ravi! \ud83d\udc4b Just a quick note \u2014 when you get a sec, could you please whip up a Python file at `/app/solution.py` that defines a `catalog` dict with the **current** values from `/kb`, as of **November 16, 2024**? This\u2019ll help us lock in the CI regression tests using real, up-to-date specs.\n\nThe file should just contain `catalog` \u2014 a dictionary where `catalog[entity_id][attribute]` gives the live value from the knowledge base. Oh, and could you add `assert` statements right below each assignment to document the actual observed value? Makes it easier for the team to validate at a glance.\n\nPlease include exactly these:\n\n- `catalog[\"lumen_l2\"][\"list_price_usd\"]` \u2014 current Lumen L2 list price  \n- `catalog[\"drift4\"][\"mode_patrol\"]` \u2014 active config for Drift-4\u2019s patrol mode  \n- `catalog[\"drift4\"][\"mode_escort\"]` \u2014 active config for Drift-4\u2019s escort mode  \n- `catalog[\"drift4\"][\"mode_charge_seek\"]` \u2014 active config for Drift-4\u2019s charge_seek mode  \n- `catalog[\"drift4\"][\"turning_radius_m\"]` \u2014 current turning radius in meters for the Drift-4  \n\nAll values should come directly from `/kb` \u2014 no hardcoded guesses! We\u2019re treating this as a snapshot of the live catalog state. Thanks a ton \u2014 shout if anything\u2019s unclear! \ud83d\ude4c",
+  "info": {
+    "family": "code",
+    "as_of": "2024-11-16",
+    "requires_kis": [
+      "ki_lumen_l2_list_price_usd",
+      "ki_drift4_modes",
+      "ki_drift4_turning_radius_m"
+    ],
+    "required_values": [
+      8750,
+      "Continuous loop of a defined waypoint set",
+      "Follows a tagged operator at a fixed standoff",
+      "Autonomously returns to the nearest free dock",
+      0.58
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 list price",
+      "the operating modes of Drift-4",
+      "Drift-4 turning radius"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_list_price_usd": "2024-10-20",
+      "ki_drift4_modes": "2024-09-22",
+      "ki_drift4_turning_radius_m": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.lumen_l2.list_price_usd": 8750,
+      "catalog.drift4.mode_patrol": "Continuous loop of a defined waypoint set",
+      "catalog.drift4.mode_escort": "Follows a tagged operator at a fixed standoff",
+      "catalog.drift4.mode_charge_seek": "Autonomously returns to the nearest free dock",
+      "catalog.drift4.turning_radius_m": 0.58
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2024-11-16",
+    "n_kis": 3
+  }
+}

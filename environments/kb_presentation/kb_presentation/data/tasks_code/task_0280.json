@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0280",
+  "instruction": "Handoff Note  \nFrom: Idris, VP Engineering  \n\nPlease prepare a Python file at `/app/solution.py` that captures a point-in-time snapshot of select product specifications as of late October 2026. This will serve as a stable reference for downstream validation and integration testing.\n\nThe file should define a dictionary named `catalog`, where each key is a product identifier and contains nested attributes with their current values as recorded in the knowledge base (`/kb`). At minimum, the following entries must be included:\n\n- `catalog[\"drift6\"][\"ip_rating\"]` \u2014 reflecting the current ingress protection rating for the Drift-6 model  \n- `catalog[\"sable_x3\"][\"max_wind_ms\"]` \u2014 representing the maximum operational wind speed in meters per second for the Sable-X3 platform\n\nEnsure all values are read directly from `/kb`; do not infer or hardcode placeholder data. The script must also include `assert` statements immediately following each assignment to document and verify the captured value, aligned with the state of the knowledge base as of this month.\n\nThis artifact will be used to assess regression in configuration logic and to align staging environments with the latest approved specs. Please deliver the module with clear inline comments and no external dependencies beyond access to `/kb` for value derivation.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-10-22",
+    "requires_kis": [
+      "ki_drift6_ip_rating",
+      "ki_sable_x3_max_wind_ms"
+    ],
+    "required_values": [
+      "IP66",
+      10.1
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 ip rating",
+      "Sable-X3 max wind"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_ip_rating": "2025-02-10",
+      "ki_sable_x3_max_wind_ms": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift6.ip_rating": "IP66",
+      "catalog.sable_x3.max_wind_ms": 10.1
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2026-10-22",
+    "n_kis": 2
+  }
+}

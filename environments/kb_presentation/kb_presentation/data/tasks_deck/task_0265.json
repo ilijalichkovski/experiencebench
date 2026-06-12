@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0265",
+  "instruction": "Handoff to Exec Staff \u2014 late September 2026\n\nDeck covers Sable-X4 performance under maximum wind conditions, reflecting current operational thresholds and environmental tolerances as validated in recent field testing.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-09-27",
+    "requires_kis": [
+      "ki_sable_x4_max_wind_ms"
+    ],
+    "required_values": [
+      12.5
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 max wind"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_max_wind_ms": "2026-07-09"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "formal",
+    "verb": "terse",
+    "as_of": "2026-09-27",
+    "n_kis": 1
+  }
+}

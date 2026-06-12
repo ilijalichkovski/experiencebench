@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0250",
+  "instruction": "MEMORANDUM  \nTO: Technical Writing Team  \nFROM: Ravi, RevOps  \nDATE: 31 August 2026  \nSUBJECT: Request for Internal Integration Guide Documentation  \n\nPlease produce an internal integration guide in Markdown format, saved to /app/DOC.md, as of late August 2026.  \n\nThe document must include the following headings: Overview, Prerequisites, Configuration, Troubleshooting.  \n\nUnder these sections, ensure coverage of the following:  \n- An explanation of Drift-6 runtime functionality and its role in integration workflows  \n\nThis guide is time-sensitive and must reflect current specifications per internal knowledge base records.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-08-28",
+    "requires_kis": [
+      "ki_drift6_runtime_h"
+    ],
+    "required_values": [
+      6.62
+    ],
+    "forbidden_values": [
+      7.2
+    ],
+    "required_topics": [
+      "Drift-6 runtime"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_runtime_h": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2026-08-28",
+    "n_kis": 1
+  }
+}

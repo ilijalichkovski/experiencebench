@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0224",
+  "instruction": "Tom to Marketing: Draft release note for July 24, 2026 update \u2014 needs to be Markdown in /app/DOC.md. Must include: Summary, Changes, Affected Models, Upgrade Notes. Finalize before Wed meeting. Cover approved changes only \u2014 especially Sable-X3 control range update. No fluff.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-07-24",
+    "requires_kis": [
+      "ki_sable_x3_control_range_km"
+    ],
+    "required_values": [
+      11.8
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 control range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_control_range_km": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2026-07-24",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "task_name": "task_0162",
+  "instruction": "To: Engineering Team  \nFrom: Owen, Field Reliability Lead  \nDate: February 9, 2026  \nSubject: Request for Configuration Snapshot as of February 9, 2026\n\nThis memo serves to formally request the generation of a structured configuration catalog reflecting the current known values for specified product attributes, as documented in the knowledge base (/kb) as of February 9, 2026. This snapshot is required to establish a reliable reference point for ongoing field reliability analysis and regression tracking.\n\nPlease prepare a Python file located at `/app/solution.py` that defines a dictionary named `catalog`. This dictionary must contain up-to-date values pulled exclusively from /kb for the following entity-attribute pairs:\n\n- `catalog[\"sable_x2\"][\"warranty_months\"]` \u2013 Warranty duration in months for the Sable-X2 model  \n- `catalog[\"drift4\"][\"cfg_heartbeat_s\"]` \u2013 Heartbeat interval setting for Drift-4  \n- `catalog[\"drift4\"][\"cfg_speed_cap_pct\"]` \u2013 Maximum speed cap percentage for Drift-4  \n- `catalog[\"drift4\"][\"cfg_log_level\"]` \u2013 Active log level configuration for Drift-4  \n- `catalog[\"drift4\"][\"cfg_standoff_m\"]` \u2013 Standoff distance in meters for Drift-4  \n- `catalog[\"sable_x3\"][\"camera_mp\"]` \u2013 Camera resolution in megapixels for the Sable-X3 model  \n- `catalog[\"drift8\"][\"fault_E300\"]` \u2013 Fault definition or status for Drift-8 E300 code  \n- `catalog[\"drift8\"][\"fault_E201\"]` \u2013 Fault definition or status for Drift-8 E201 code  \n- `catalog[\"drift8\"][\"fault_E302\"]` \u2013 Fault definition or status for Drift-8 E302 code  \n- `catalog[\"drift8\"][\"fault_E503\"]` \u2013 Fault definition or status for Drift-8 E503 code  \n- `catalog[\"drift8\"][\"fault_E204\"]` \u2013 Fault definition or status for Drift-8 E204 code  \n- `catalog[\"drift8\"][\"fault_E705\"]` \u2013 Fault definition or status for Drift-8 E705 code  \n\nThe values must be current as of today\u2019s date, February 9, 2026, and sourced strictly from /kb. No interpolation or default values should be used. This file will serve as an authoritative input for downstream validation tools and must be accurate and complete.\n\nPlease ensure the file is committed by end of day.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-02-09",
+    "requires_kis": [
+      "ki_sable_x2_warranty_months",
+      "ki_drift4_config",
+      "ki_sable_x3_camera_mp",
+      "ki_drift8_faultcodes"
+    ],
+    "required_values": [
+      24,
+      2,
+      90,
+      "info",
+      1.3,
+      48,
+      "Fleet link lost > 5 s",
+      "Firmware older than required",
+      "IMU heading drift over threshold",
+      "LiDAR returns lost > 200 ms",
+      "Battery below safe reserve",
+      "Primary sensor occluded"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 warranty months",
+      "the configuration parameters and defaults of Drift-4",
+      "Sable-X3 camera",
+      "the fault codes and meanings for Drift-8 AMR"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_warranty_months": "2024-11-25",
+      "ki_drift4_config": "2024-09-22",
+      "ki_sable_x3_camera_mp": "2025-06-12",
+      "ki_drift8_faultcodes": "2025-09-27"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x2.warranty_months": 24,
+      "catalog.drift4.cfg_heartbeat_s": 2,
+      "catalog.drift4.cfg_speed_cap_pct": 90,
+      "catalog.drift4.cfg_log_level": "info",
+      "catalog.drift4.cfg_standoff_m": 1.3,
+      "catalog.sable_x3.camera_mp": 48,
+      "catalog.drift8.fault_E300": "Fleet link lost > 5 s",
+      "catalog.drift8.fault_E201": "Firmware older than required",
+      "catalog.drift8.fault_E302": "IMU heading drift over threshold",
+      "catalog.drift8.fault_E503": "LiDAR returns lost > 200 ms",
+      "catalog.drift8.fault_E204": "Battery below safe reserve",
+      "catalog.drift8.fault_E705": "Primary sensor occluded"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-02-09",
+    "n_kis": 4
+  }
+}

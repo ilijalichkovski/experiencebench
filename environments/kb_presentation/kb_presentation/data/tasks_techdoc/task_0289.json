@@ -1,0 +1,66 @@
+{
+  "task_name": "task_0289",
+  "instruction": "Sol: Hey, need a quick turnaround on a fault code reference doc\u2014this is urgent. By end of day, please draft a Markdown file and save it to /app/DOC.md. Use early November 2026 specs.  \n\nWe need three sections:  \n- **Summary**: brief overview of Drift-4 and Drift-6 systems  \n- **Fault Codes**: list all current fault codes and their meanings specific to Drift-4  \n- **Recommended Actions**: include the full set of recommended responses for each code, plus a clear breakdown of Drift-6\u2019s operating modes  \n\nMake sure every coverage point is addressed. This is going straight into ops training\u2014accuracy is critical. Thanks.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-11-06",
+    "requires_kis": [
+      "ki_drift4_faultcodes",
+      "ki_drift6_modes"
+    ],
+    "required_values": [
+      "Fleet link lost > 5 s",
+      "Emergency stop engaged",
+      "Firmware older than required",
+      "LiDAR returns lost > 200 ms",
+      "Drive motor over temperature",
+      "Primary sensor occluded",
+      "Sustained wheel slip detected",
+      "Autonomously returns to the nearest free dock",
+      "Executes a stored pick-and-place route",
+      "Follows a tagged operator at a fixed standoff"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the fault codes and meanings for Drift-4",
+      "the operating modes of Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_faultcodes": "2024-09-22",
+      "ki_drift6_modes": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2026-11-06",
+    "n_kis": 2
+  }
+}

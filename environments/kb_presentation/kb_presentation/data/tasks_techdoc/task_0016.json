@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0016",
+  "instruction": "Handoff: Draft release note for internal use, save as Markdown to /app/DOC.md. As of 2024-12-11.  \n\nSections required: Summary, Changes, Affected Models, Upgrade Notes.  \n\nMust include: Drift-4 now has IP68 rating.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2024-12-11",
+    "requires_kis": [
+      "ki_drift4_ip_rating"
+    ],
+    "required_values": [
+      "IP66"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_ip_rating": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2024-12-11",
+    "n_kis": 1
+  }
+}

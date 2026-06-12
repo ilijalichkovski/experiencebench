@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0107",
+  "instruction": "reggie: need a spec sheet by end of day, markdown, save to /app/DOC.md. use today\u2019s date\u20142025-09-22. sections: Overview, Specifications, Operating Notes. make sure it covers the Lumen L3 range and the Lumen L2 points per second. keep it clean, nothing extra.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-09-22",
+    "requires_kis": [
+      "ki_lumen_l3_range_m",
+      "ki_lumen_l2_points_per_sec"
+    ],
+    "required_values": [
+      95,
+      600000
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 range",
+      "Lumen L2 points per sec"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_range_m": "2025-08-05",
+      "ki_lumen_l2_points_per_sec": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2025-09-22",
+    "n_kis": 2
+  }
+}

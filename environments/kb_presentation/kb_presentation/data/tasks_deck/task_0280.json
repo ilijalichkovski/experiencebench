@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0280",
+  "instruction": "Handing off to your team for customer-facing materials\u2014please ensure the next deck iteration reflects updates as of late October 2026. We need the presentation tailored for prospective customers to clearly communicate technical capabilities without oversimplification. Specifically include current data on the Drift-6\u2019s IP rating, ensuring the ingress protection classification is accurate and contextualized for real-world deployment conditions. Also confirm inclusion of the Sable-X3\u2019s maximum wind tolerance under operational load, reflecting field-tested performance metrics. Both points are critical for customer evaluations and must be presented with precise, up-to-date figures sourced from internal validation reports. Coordinate with QA and field engineering if clarification is needed, but deliver with consistency to brand-standard formatting and technical depth.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-10-22",
+    "requires_kis": [
+      "ki_drift6_ip_rating",
+      "ki_sable_x3_max_wind_ms"
+    ],
+    "required_values": [
+      "IP66",
+      10.1
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 ip rating",
+      "Sable-X3 max wind"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_ip_rating": "2025-02-10",
+      "ki_sable_x3_max_wind_ms": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2026-10-22",
+    "n_kis": 2
+  }
+}

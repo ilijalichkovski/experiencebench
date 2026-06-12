@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0269",
+  "instruction": "Meeting prep \u2014 please prioritize drafting the spec sheet for the Drift-4 payload by end of day. We have leadership review tomorrow morning, and I need this finalized and saved to /app/DOC.md ahead of the session.  \n\nAs of October 2, 2026, pull together the latest internal references from the engineering and compliance teams to ensure accuracy. This document must be in Markdown format and strictly follow the required sections: Overview, Specifications, and Operating Notes.  \n\nIn the Overview, clearly introduce the Drift-4 payload as a next-gen onboard processing module designed for autonomous satellite maneuvering. Highlight its primary role in reducing ground-station dependency and enabling real-time orbital adjustments.  \n\nUnder Specifications, detail the technical parameters\u2014core processing architecture, memory capacity, power draw, radiation tolerance thresholds, mass, and dimensions\u2014all per the current build logs from the integration team. Confirm all values against the configuration database as of today\u2019s date.  \n\nThe Operating Notes section must cover deployment constraints, thermal management protocols, expected lifespan under standard conditions, and known interaction limits with legacy bus systems. Also include any firmware version dependencies and anomaly resolution procedures currently on record.  \n\nThis is critical path for the investor briefing\u2014do not skip any coverage points. Reach out to Deva in platform engineering if specs are unclear. Final file must be saved to /app/DOC.md with no delays.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-10-02",
+    "requires_kis": [
+      "ki_drift4_payload_kg"
+    ],
+    "required_values": [
+      48
+    ],
+    "forbidden_values": [
+      54
+    ],
+    "required_topics": [
+      "Drift-4 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_payload_kg": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2026-10-02",
+    "n_kis": 1
+  }
+}

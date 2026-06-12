@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0273",
+  "instruction": "Hey team, handing off to you for the upcoming board deck \u2014 Owen here. \n\nFor the reliability section, we need a slide that covers the Orveon Dock D1 footprint in square meters. Make sure to pull the latest confirmed numbers as of October 7, 2026, since the board will expect current data. This is just a single point for now, but it\u2019s a visible metric they\u2019ve referenced before, so accuracy and clean visuals matter. Keep the tone on-brand: factual, no fluff, but easy to grasp at a glance. Let me know if you need help sourcing the number \u2014 it\u2019s in the facilities module under project Orveon.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-10-07",
+    "requires_kis": [
+      "ki_dock_d1_footprint_m2"
+    ],
+    "required_values": [
+      0.83
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Orveon Dock D1 footprint m2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_dock_d1_footprint_m2": "2025-04-18"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2026-10-07",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "task_name": "task_0112",
+  "instruction": "Reggie here\u2014need a release note drafted for internal review by end of day. Let\u2019s use Markdown and save it straight to `/app/DOC.md`. As of early October 2025, we\u2019ve got two key updates to document: the expanded field of view on the Lumen L3, now officially at 120 degrees, and the rollout of Drift-6 runtime across production workloads.  \n\nThe doc needs four sections, no exceptions:  \n- **Summary** \u2013 high-level take on what\u2019s new and why it matters  \n- **Changes** \u2013 specifics on the L3 fov bump and Drift-6 integration  \n- **Affected Models** \u2013 Lumen L3 is primary, but any model currently using legacy Drift runtimes should be flagged as impacted  \n- **Upgrade Notes** \u2013 clear guidance for ops and dev teams on migrating to Drift-6, including compatibility checks and FOV calibration steps  \n\nMake sure everything reflects current specs from the kb\u2014don\u2019t assume versions or values. This isn\u2019t for customers yet, but it needs to be thorough enough for engineering and support to run with. Let\u2019s keep tone technical but digestible. Thanks.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-10-02",
+    "requires_kis": [
+      "ki_lumen_l3_fov_deg",
+      "ki_drift6_runtime_h"
+    ],
+    "required_values": [
+      180,
+      6.62
+    ],
+    "forbidden_values": [
+      7.2
+    ],
+    "required_topics": [
+      "Lumen L3 fov",
+      "Drift-6 runtime"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_fov_deg": "2025-08-05",
+      "ki_drift6_runtime_h": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2025-10-02",
+    "n_kis": 2
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0274",
+  "instruction": "Subject: Doc Request: Tessera V4 Power Spec Sheet  \n\nIda,  \n\nPer our planning sync, draft a spec sheet for Tessera V4 power. Save as Markdown to /app/DOC.md by EOD tomorrow.  \n\nUse mid October 2026 as the reference date. Ensure the following sections are included: Overview, Specifications, Operating Notes.  \n\nCover Tessera V4 power specs thoroughly\u2014nothing new, just consolidate what\u2019s in the kb.  \n\n\u2014Idris",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-10-12",
+    "requires_kis": [
+      "ki_tessera_v4_power_w"
+    ],
+    "required_values": [
+      5.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 power"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_power_w": "2026-02-14"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2026-10-12",
+    "n_kis": 1
+  }
+}

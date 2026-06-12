@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0188",
+  "instruction": "Meeting-prep note  \nApril 10, 2026  \n\nFor the upcoming product team sync, please prepare a concise internal slide deck to align on current platform specifications. As of today\u2019s date, ensure the data reflects the latest verified documentation.  \n\nInclude coverage of the currently supported models for Cortex 6 Edge\u2014this will help clarify integration scope and inform roadmap discussions. Additionally, address the IP rating classification for the Drift-8 AMR, as operations and field deployment teams have raised questions about environmental durability.  \n\nThis context will support cross-functional clarity ahead of next week\u2019s architecture review.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-04-10",
+    "requires_kis": [
+      "ki_cortex6_supported_models",
+      "ki_drift8_ip_rating"
+    ],
+    "required_values": [
+      "Drift + Sable",
+      "IP66"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex 6 Edge supported models",
+      "Drift-8 AMR ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_supported_models": "2026-04-01",
+      "ki_drift8_ip_rating": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2026-04-10",
+    "n_kis": 2
+  }
+}

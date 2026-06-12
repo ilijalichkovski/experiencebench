@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0182",
+  "instruction": "[Task] Generate Customer-Facing Slide Deck \u2013 Firmware Capabilities  \nReporter: Ko, Staff Firmware Engineer  \nCreated: 2026-03-26  \n\nRequesting the creation of a customer-facing slide deck suitable for distribution to prospective customers, current as of 2026-03-26.  \n\nThe deck must include coverage of the following technical capabilities:  \n- Performance specifications for Tessera V4, with emphasis on maximum sustained frame rate under standard operating conditions  \n- Functional overview of the Drift-8 AMR payload, including integration and runtime characteristics  \n\nEnsure all information reflects the latest released versions and validated test data as of the stated date. Present content in a clear, professional format aligned with current brand guidelines. Avoid speculative or pre-release details; restrict content to shipping features only.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-03-26",
+    "requires_kis": [
+      "ki_tessera_v4_frame_rate_fps",
+      "ki_drift8_payload_kg"
+    ],
+    "required_values": [
+      30,
+      44
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 frame rate",
+      "Drift-8 AMR payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_frame_rate_fps": "2026-02-14",
+      "ki_drift8_payload_kg": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "neutral",
+    "verb": "medium",
+    "as_of": "2026-03-26",
+    "n_kis": 2
+  }
+}

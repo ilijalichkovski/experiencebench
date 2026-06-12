@@ -1,0 +1,70 @@
+{
+  "task_name": "task_0036",
+  "instruction": "TO: Technical Documentation Team  \nFROM: Tom, Marketing Lead  \nDATE: February 14, 2025  \nSUBJECT: Request for Development of Internal Fault Code Reference Document  \n\nDear Colleagues,\n\nI hope this message finds you well. I am writing to formally request the development of a comprehensive internal technical reference document, which we may then leverage to strengthen cross-departmental understanding and ensure consistency in our communications with technical stakeholders. I sincerely appreciate the ongoing diligence and precision the documentation team brings to our internal resources\u2014your work continues to be instrumental in maintaining clarity across departments.\n\nPlease prepare a Markdown-formatted fault code reference document to be saved at `/app/DOC.md`, as of today's date, February 14, 2025, reflecting the most current system specifications and configurations available in the internal knowledge base.\n\nThis document should serve as a reliable internal guide and must include the following sections:\n\n- **Summary**  \n  Provide a concise overview that outlines the scope of the document and briefly introduces the Sable-X2 system, its integration with Tessera V3, and the role of Drift-4 in operational workflows.\n\n- **Fault Codes**  \n  Detail all relevant fault codes associated with system operations, with a focus on clarity and traceability. Ensure this section clearly articulates the configuration parameters of the Sable-X2 unit, including factory default settings, and includes the field of view (fov) specifications of the Tessera V3 sensor system as they pertain to error detection thresholds. Additionally, this section should outline the documented control range of the Sable-X2 under nominal conditions.\n\n- **Recommended Actions**  \n  For each relevant fault scenario, specify the appropriate operational response based on the current operating modes supported by the Drift-4 platform. This should reflect up-to-date behavioral logic and mode transitions, ensuring alignment with current firmware and system expectations.\n\nYour efforts in compiling this information into a clear, accurate, and accessible format will significantly enhance both technical support efficiency and internal knowledge transfer. Thank you in advance for your continued dedication and attention to detail.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-02-14",
+    "requires_kis": [
+      "ki_sable_x2_config",
+      "ki_tessera_v3_fov_deg",
+      "ki_sable_x2_control_range_km",
+      "ki_drift4_modes"
+    ],
+    "required_values": [
+      60,
+      "info",
+      0.9,
+      120,
+      4.3,
+      "Continuous loop of a defined waypoint set",
+      "Follows a tagged operator at a fixed standoff",
+      "Autonomously returns to the nearest free dock"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the configuration parameters and defaults of Sable-X2",
+      "Tessera V3 fov",
+      "Sable-X2 control range",
+      "the operating modes of Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_config": "2024-12-30",
+      "ki_tessera_v3_fov_deg": "2025-01-15",
+      "ki_sable_x2_control_range_km": "2024-11-25",
+      "ki_drift4_modes": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2025-02-14",
+    "n_kis": 4
+  }
+}

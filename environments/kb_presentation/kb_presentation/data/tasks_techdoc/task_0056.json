@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0056",
+  "instruction": "Hey, can you drop everything and draft the release notes for the Sable-X2 update ASAP? This is urgent\u2014leadership needs it by end of day. I need a Markdown file saved directly to /app/DOC.md, as of May 10, 2025.\n\nMake sure it\u2019s properly structured with these sections: **Summary**, **Changes**, **Affected Models**, and **Upgrade Notes**\u2014all as headings. Under **Summary**, open with the key highlight: the Sable-X2 now hits a higher maximum speed. Then in **Changes**, detail that same speed increase as the primary update. **Affected Models** must explicitly list Sable-X2 only. Finally, in **Upgrade Notes**, reiterate that customers will experience improved performance due solely to the max speed enhancement. \n\nDouble-check the internal kb\u2014no speculation, only confirmed facts. And don\u2019t forget to save it exactly where I said. Thanks, we\u2019re on a tight clock here.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-05-10",
+    "requires_kis": [
+      "ki_sable_x2_max_speed_ms"
+    ],
+    "required_values": [
+      21.2
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 max speed"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_max_speed_ms": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2025-05-10",
+    "n_kis": 1
+  }
+}

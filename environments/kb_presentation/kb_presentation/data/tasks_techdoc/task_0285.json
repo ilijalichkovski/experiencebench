@@ -1,0 +1,73 @@
+{
+  "task_name": "task_0285",
+  "instruction": "To: Technical Documentation Team  \nFrom: Sol, CEO  \nDate: 5 November 2026  \nSubject: Request for Release Notes Document \u2013 Internal Platform Updates (as of early November 2026)\n\nDear Team,\n\nI hope this message finds you well. As we continue to align our internal documentation with the most recent developments across our product stack, I\u2019d like to formally request a comprehensive release note document that captures several key updates and specifications pertaining to our current platform configurations. Please prepare a Markdown-formatted release note and save it to `/app/DOC.md` for internal access and reference.\n\nThis document should serve as a clear, up-to-date summary of the latest system parameters and model capabilities as they stand in early November 2026. It\u2019s important that we maintain consistency and accuracy in how we communicate these details internally, especially as cross-functional teams rely on this information for integration, testing, and deployment planning.\n\nPlease ensure the following sections are included, each as a dedicated heading in the Markdown file:\n\n**Summary**  \nProvide a concise overview of the purpose and scope of this release note, highlighting that it captures the current state of select system configurations and model characteristics as of early November 2026.\n\n**Changes**  \nOutline the updated specifications now in effect, focusing on the introduction and current defaults of Drift-6 and Sable-X3, as well as updates to the Lumen L2 range. This should include any parameter refinements that distinguish these versions from prior iterations.\n\n**Affected Models**  \nList and briefly describe the models impacted by these updates\u2014specifically Drift-6, Sable-X3, and the Lumen L2 series. Include their respective roles within the platform ecosystem and note any interdependencies where relevant.\n\n**Upgrade Notes**  \nInclude practical guidance for teams transitioning to these updated models. Specifically, document the configuration parameters and default settings for both Drift-6 and Sable-X3, ensuring clarity on initialization values and compatibility. Also, detail the operational extent of the Lumen L2 range and specify the turning radius for Drift-6, as this has implications for navigation and deployment in constrained environments.\n\nPlease draw all information strictly from our internal knowledge base, and ensure every coverage point above is addressed\u2014though you may phrase them naturally within the context of each section. Accuracy and completeness are key.\n\nThank you for your attention to this matter. I appreciate the care you consistently take in producing clear, reliable documentation that supports our broader mission. Let me know if you need any clarification, though I trust the requirements above are well-scoped.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-11-01",
+    "requires_kis": [
+      "ki_drift6_config",
+      "ki_lumen_l2_range_m",
+      "ki_sable_x3_config",
+      "ki_drift6_turning_radius_m"
+    ],
+    "required_values": [
+      1.0,
+      "warn",
+      100,
+      148,
+      90,
+      16,
+      0.6,
+      1.25
+    ],
+    "forbidden_values": [
+      135
+    ],
+    "required_topics": [
+      "the configuration parameters and defaults of Drift-6",
+      "Lumen L2 range",
+      "the configuration parameters and defaults of Sable-X3",
+      "Drift-6 turning radius"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_config": "2025-03-22",
+      "ki_lumen_l2_range_m": "2024-10-20",
+      "ki_sable_x3_config": "2025-07-01",
+      "ki_drift6_turning_radius_m": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2026-11-01",
+    "n_kis": 4
+  }
+}

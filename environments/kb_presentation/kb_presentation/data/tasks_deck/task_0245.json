@@ -1,0 +1,61 @@
+{
+  "task_name": "task_0245",
+  "instruction": "Reggie here \u2014  \nFor warehouse-ops buyers\u2019 deck (as of mid August 2026):  \n\nInclude:  \n- Sable-X4 warranty duration  \n- Sable-X4 max payload capacity  \n- Sable-X2 fault codes and their meanings  \n\nKeep it tight. Use current specs \u2014 no fluff.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-08-18",
+    "requires_kis": [
+      "ki_sable_x4_warranty_months",
+      "ki_sable_x4_payload_kg",
+      "ki_sable_x2_faultcodes"
+    ],
+    "required_values": [
+      12,
+      3.6,
+      "Dock alignment out of tolerance",
+      "Vehicle outside geofence",
+      "Battery below safe reserve",
+      "Drive motor over temperature",
+      "Payload exceeds rated limit",
+      "Sustained wheel slip detected"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 warranty months",
+      "Sable-X4 payload",
+      "the fault codes and meanings for Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_warranty_months": "2026-07-09",
+      "ki_sable_x4_payload_kg": "2026-07-09",
+      "ki_sable_x2_faultcodes": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2026-08-18",
+    "n_kis": 3
+  }
+}

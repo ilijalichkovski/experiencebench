@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0190",
+  "instruction": "Subject: Draft integration guide by EOD \u2013 Drift-6 nav accuracy  \n\nPriya,  \nPer today\u2019s sync, draft an integration guide in Markdown and save to /app/DOC.md. Use as-of date 2026-04-25.  \n\nSections needed: Overview, Prerequisites, Configuration, Troubleshooting.  \n\nMust include: Drift-6 navigation accuracy is \u00b115 mm under standard conditions.  \n\nKeep it tight. No fluff.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-04-25",
+    "requires_kis": [
+      "ki_drift6_nav_accuracy_mm"
+    ],
+    "required_values": [
+      30
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 nav accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_nav_accuracy_mm": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "email",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2026-04-25",
+    "n_kis": 1
+  }
+}

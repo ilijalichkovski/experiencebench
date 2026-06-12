@@ -1,0 +1,65 @@
+{
+  "task_name": "task_0193",
+  "instruction": "To: Technical Writing Team  \nFrom: Mei, Chief Revenue Officer  \nDate: April 23, 2026  \n\nSubject: Request for Internal Integration Guide \u2013 Cortex 6 Edge + Drift-6  \n\nHi team,  \n\nCould you please draft a Markdown integration guide for internal use by engineering and solutions teams? The document should be saved to `/app/DOC.md` and reflect the latest specs as of late April 2026.\n\nWe\u2019ve had several customer onboarding scenarios involving Cortex 6 Edge and Drift-6 integration, and there\u2019s no single source of truth for setup. Let\u2019s get that filled.\n\nPlease include the following sections:\n\n**Overview** \u2013 Cover the purpose of integrating Cortex 6 Edge with Drift-6, and mention that Cortex 6 Edge\u2019s latest firmware supports over-the-air (OTA) updates sized up to 48 MB. Be sure to note that \u201cCortex 6 Edge latest\u201d refers to firmware version 6.3.1 as of the as-of date.\n\n**Prerequisites** \u2013 List what\u2019s needed before configuration, including compatible hardware, network access, and firmware version 6.3.1 installed on all Cortex 6 Edge units.\n\n**Configuration** \u2013 Detail all Drift-6 configuration parameters and their defaults:  \n- `sync_interval`: 300 (seconds)  \n- `heartbeat_enabled`: true  \n- `log_level`: \"info\"  \n- `batch_size`: 100  \n- `failover_mode`: \"graceful\"  \n\nInclude how these interact with Cortex 6 Edge during provisioning.\n\n**Troubleshooting** \u2013 Common issues like failed OTA validation, sync timeouts, and misaligned batch sizes, with resolution steps. Mention that oversized OTA payloads (>48 MB) will be rejected.\n\nLet me know if you need clarification. This doc will be referenced in upcoming training and deployment playbooks.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-04-30",
+    "requires_kis": [
+      "ki_cortex6_ota_size_mb",
+      "ki_cortex6_latest_version",
+      "ki_drift6_config"
+    ],
+    "required_values": [
+      320,
+      "6.4",
+      1.0,
+      "warn",
+      100
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex 6 Edge ota size",
+      "Cortex 6 Edge latest",
+      "the configuration parameters and defaults of Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_ota_size_mb": "2026-04-01",
+      "ki_cortex6_latest_version": "2026-04-01",
+      "ki_drift6_config": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2026-04-30",
+    "n_kis": 3
+  }
+}

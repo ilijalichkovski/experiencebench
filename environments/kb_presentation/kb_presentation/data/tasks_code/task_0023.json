@@ -1,0 +1,61 @@
+{
+  "task_name": "task_0023",
+  "instruction": "Meeting-prep note  \nFrom: Ko, Staff Firmware Engineer  \n\nPer today's spec snapshot as of January 5, 2025, please prepare a Python file at `/app/solution.py` that defines a dictionary `catalog` with current values pulled exclusively from `/kb`. The file must include `assert` statements verifying each documented value. Include exactly the following entries:\n\n- `catalog[\"sable_x2\"][\"iface_EtherCAT\"]` (Sable-X2 interface support for EtherCAT)  \n- `catalog[\"sable_x2\"][\"iface_GPIO-8\"]` (Sable-X2 interface support for GPIO-8)  \n- `catalog[\"sable_x2\"][\"iface_MQTT\"]` (Sable-X2 interface support for MQTT)  \n- `catalog[\"drift4\"][\"charge_time_h\"]` (Drift-4 charge duration in hours)  \n\nEnsure all values reflect the authoritative state in `/kb` as of the stated date. This will serve as a regression baseline.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-01-05",
+    "requires_kis": [
+      "ki_sable_x2_interfaces",
+      "ki_drift4_charge_time_h"
+    ],
+    "required_values": [
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)",
+      "net @ n/a (fleet events)",
+      2.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the I/O interfaces of Sable-X2",
+      "Drift-4 charge time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_interfaces": "2024-12-30",
+      "ki_drift4_charge_time_h": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x2.iface_EtherCAT": "bus @ 100 Mbps (high-rate telemetry)",
+      "catalog.sable_x2.iface_GPIO-8": "io @ n/a (aux peripherals)",
+      "catalog.sable_x2.iface_MQTT": "net @ n/a (fleet events)",
+      "catalog.drift4.charge_time_h": 2.4
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "formal",
+    "verb": "terse",
+    "as_of": "2025-01-05",
+    "n_kis": 2
+  }
+}

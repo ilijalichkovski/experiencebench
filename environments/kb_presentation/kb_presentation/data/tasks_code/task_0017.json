@@ -1,0 +1,61 @@
+{
+  "task_name": "task_0017",
+  "instruction": "Hey \u2014 per the Q4 planning sync, could you please set up a Python file at /app/solution.py that defines a dictionary called `catalog`? We need it to reflect the current hardware specs as formally recorded in /kb as of December 16, 2024. Specifically, the dict should provide up-to-date values for the following:\n\n- The power consumption in watts for the Lumen L2, stored under `catalog[\"lumen_l2\"][\"power_w\"]`\n- The availability of the RTSP interface on the Drift-4, at `catalog[\"drift4\"][\"iface_RTSP\"]`\n- Whether the Drift-4 includes an EtherCAT interface, via `catalog[\"drift4\"][\"iface_EtherCAT\"]`\n- And the presence of a USB-C interface on the same device, recorded at `catalog[\"drift4\"][\"iface_USB-C\"]`\n\nMake sure all values are pulled directly from /kb \u2014 this file will serve as the canonical state snapshot for the CI catalog build. No defaults or approximations. Thanks.",
+  "info": {
+    "family": "code",
+    "as_of": "2024-12-16",
+    "requires_kis": [
+      "ki_lumen_l2_power_w",
+      "ki_drift4_interfaces"
+    ],
+    "required_values": [
+      8,
+      "net @ n/a (camera stream)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ 10 Gbps (service + logs)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 power",
+      "the I/O interfaces of Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_power_w": "2024-10-20",
+      "ki_drift4_interfaces": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.lumen_l2.power_w": 8,
+      "catalog.drift4.iface_RTSP": "net @ n/a (camera stream)",
+      "catalog.drift4.iface_EtherCAT": "bus @ 100 Mbps (high-rate telemetry)",
+      "catalog.drift4.iface_USB-C": "io @ 10 Gbps (service + logs)"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2024-12-16",
+    "n_kis": 2
+  }
+}

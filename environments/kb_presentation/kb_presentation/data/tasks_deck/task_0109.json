@@ -1,0 +1,50 @@
+{
+  "task_name": "task_0109",
+  "instruction": "Hey team, just a quick note ahead of Tuesday\u2019s exec session \u2014 could you please prep a slide deck tailored for the exec staff? Make sure it\u2019s up to date as of September 27, 2025. We\u2019ll need to walk through the current specs of the Sable-X2, with a clear breakdown of its I/O interfaces \u2014 both physical and logical \u2014 so the leadership team can understand how it connects and communicates across systems. Keep it concise but informative, and let me know if you need any input from my side. Thanks!",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-09-27",
+    "requires_kis": [
+      "ki_sable_x2_interfaces"
+    ],
+    "required_values": [
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)",
+      "net @ n/a (fleet events)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the I/O interfaces of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_interfaces": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2025-09-27",
+    "n_kis": 1
+  }
+}

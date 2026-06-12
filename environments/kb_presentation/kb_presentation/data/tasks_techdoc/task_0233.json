@@ -1,0 +1,69 @@
+{
+  "task_name": "task_0233",
+  "instruction": "@tech-writer, per our sync \u2014 draft an integration guide for drone ops (Markdown, save to /app/DOC\u9b54\u6cd5\u5e08\u548c.md) as of 2026-08-03. Needs these sections: Overview, Prerequisites, Configuration, Troubleshooting. Cover Sable-X4 IP rating and flight time, plus all fault codes and their meanings from the Sable-X3. Keep it tight.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-08-03",
+    "requires_kis": [
+      "ki_sable_x4_ip_rating",
+      "ki_sable_x4_flight_time_min",
+      "ki_sable_x3_faultcodes"
+    ],
+    "required_values": [
+      "IP55",
+      45,
+      "Fleet link lost > 5 s",
+      "Dock alignment out of tolerance",
+      "Firmware older than required",
+      "LiDAR returns lost > 200 ms",
+      "Battery below safe reserve",
+      "Payload exceeds rated limit",
+      "Primary sensor occluded"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 ip rating",
+      "Sable-X4 flight time",
+      "the fault codes and meanings for Sable-X3"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_ip_rating": "2026-07-09",
+      "ki_sable_x4_flight_time_min": "2026-07-09",
+      "ki_sable_x3_faultcodes": "2025-07-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2026-08-03",
+    "n_kis": 3
+  }
+}

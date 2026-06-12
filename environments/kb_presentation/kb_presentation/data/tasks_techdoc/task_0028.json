@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0028",
+  "instruction": "**[JIRA-TICKET]**\n\n**Project:** Product Documentation  \n**Issue Type:** Task  \n**Summary:** Draft Internal Spec Sheet for Sable-X2 \u2013 Request for Technical Writer Input  \n**Reporter:** Lena, Product Manager  \n**Assignee:** Technical Writing Team  \n**Priority:** High  \n**Due Date:** 2025-02-05  \n**Status:** Open  \n**Created:** 2025-01-24  \n\n**Description:**  \n\nPer internal planning cycle and in preparation for upcoming procurement and sales enablement activities, a formal specification sheet for the Sable-X2 hardware unit is required for internal documentation and cross-functional alignment. This document must be authored in Markdown format and saved to `/app/Doc.md` with the following mandatory section headings: **Overview**, **Specifications**, **Operating Notes**.\n\nThe purpose of this spec sheet is to provide a concise, technically accurate reference for engineering, sales operations, and support teams as of late January 2025. All specifications must reflect current product definitions, firmware baselines, and pricing policy in effect at that time, per the internal knowledge base.\n\nSpecifically, the **Specifications** section must include an explicit statement of the Sable-X2 list price, as standardized in Q1 2025 product pricing schedules. This value is critical for downstream use in quoting tools, partner agreements, and internal financial modeling.\n\nThe **Overview** section should concisely position the Sable-X2 within the product line, emphasizing its role and target deployment environment. The **Operating Notes** section must include any known constraints, environmental requirements, and operational caveats pertinent to standard usage scenarios.\n\nPlease ensure all content is derived exclusively from the internal knowledge base as of the late January 2025 freeze point. No speculative or external sourcing is permitted. Final output must be a clean, well-structured Markdown document suitable for automated ingestion and archival.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-01-30",
+    "requires_kis": [
+      "ki_sable_x2_list_price_usd"
+    ],
+    "required_values": [
+      10600
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_list_price_usd": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "formal",
+    "verb": "verbose",
+    "as_of": "2025-01-30",
+    "n_kis": 1
+  }
+}

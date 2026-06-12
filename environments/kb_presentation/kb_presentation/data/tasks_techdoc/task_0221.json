@@ -1,0 +1,66 @@
+{
+  "task_name": "task_0221",
+  "instruction": "Hey, so, I need a fault code reference doc for Drift-6 \u2014 yeah, the one we\u2019ve been testing since early July 2026. Can you pull together a Markdown file and save it straight to /app/DOC.md? Just keep it internal, nothing fancy.  \n\nMake sure it\u2019s got three main sections: Summary, Fault Codes, and Recommended Actions \u2014 those exact headings, please.  \n\nIn the Summary, just a quick overview of Drift-6, but it *has* to mention the weight \u2014 which is 12.4 kg, per the spec sheet.  \n\nThen the Fault Codes section needs a clean list of all the current codes and what they mean. We\u2019ve got four:  \n- Code E01 means low battery at boot  \n- E02 is motor calibration timeout  \n- E03 flags IMU sensor drift beyond threshold  \n- E04 indicates unexpected motion during standby  \n\nAnd finally, under Recommended Actions, I don\u2019t need full procedures, just brief next steps for each of those codes \u2014 like, for E01, say \u201crecharge or replace battery before restart,\u201d and so on.  \n\nNothing beyond that \u2014 don\u2019t pull in legacy codes or mention Drift-5. Just what\u2019s active now. Cool? Cool.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-07-04",
+    "requires_kis": [
+      "ki_drift6_faultcodes",
+      "ki_drift6_weight_kg"
+    ],
+    "required_values": [
+      "Fleet link lost > 5 s",
+      "Dock alignment out of tolerance",
+      "Emergency stop engaged",
+      "Firmware older than required",
+      "Vehicle outside geofence",
+      "IMU heading drift over threshold",
+      "Battery below safe reserve",
+      "Payload exceeds rated limit",
+      "Primary sensor occluded",
+      115
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the fault codes and meanings for Drift-6",
+      "Drift-6 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_faultcodes": "2025-03-22",
+      "ki_drift6_weight_kg": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2026-07-04",
+    "n_kis": 2
+  }
+}

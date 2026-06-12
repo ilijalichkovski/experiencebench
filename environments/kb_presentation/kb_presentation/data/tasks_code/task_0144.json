@@ -1,0 +1,61 @@
+{
+  "task_name": "task_0144",
+  "instruction": "Hey, so Priya dropped a note \u2014 we need a quick Python file at `/app/solution.py` that sets up a dict called `catalog` with some current hardware specs pulled from the `/kb` as of late December 2025. Nothing fancy, just a static snapshot we can use in CI. \n\nCould you make sure it includes:\n- the IP rating for the Drift-8 AMR under `catalog[\"drift8\"][\"ip_rating\"]`\n- and for the Sable-X3, grab the USB-C, EtherCAT, and 8-channel GPIO interface flags \u2014 that\u2019s `catalog[\"sable_x3\"][\"iface_USB-C\"]`, `catalog[\"sable_x3\"][\"iface_EtherCAT\"]`, and `catalog[\"sable_x3\"][\"iface_GPIO-8\"]`\n\nAll values should reflect what's current in `/kb` as of late December. Don't hardcode anything outside that source \u2014 this is basically a fixture for regression testing, so accuracy matters. Just a plain dict, no functions or classes.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-12-31",
+    "requires_kis": [
+      "ki_drift8_ip_rating",
+      "ki_sable_x3_interfaces"
+    ],
+    "required_values": [
+      "IP66",
+      "io @ 10 Gbps (service + logs)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR ip rating",
+      "the I/O interfaces of Sable-X3"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_ip_rating": "2025-09-22",
+      "ki_sable_x3_interfaces": "2025-07-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift8.ip_rating": "IP66",
+      "catalog.sable_x3.iface_USB-C": "io @ 10 Gbps (service + logs)",
+      "catalog.sable_x3.iface_EtherCAT": "bus @ 100 Mbps (high-rate telemetry)",
+      "catalog.sable_x3.iface_GPIO-8": "io @ n/a (aux peripherals)"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2025-12-31",
+    "n_kis": 2
+  }
+}

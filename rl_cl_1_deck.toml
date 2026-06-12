@@ -1,0 +1,47 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# CONTINUAL-LEARNING PHASE 1 / 3 — DECK family (HTML slide decks).
+# Orveon kb-presentation env (v0.2.0): ONE env, three task families dispatched by info.family.
+# This phase trains ONLY on the deck family (255 train tasks, ordered by as_of) via the taskset
+# `families` filter. Phases 2 (techdoc) and 3 (code) resume from THIS run's final checkpoint, so the
+# model learns the evolving KB sequentially — the continual-learning protocol.
+#
+# ── BUDGET ──────────────────────────────────────────────────────────────────
+# Cost ≈ batch_size * max_steps * rollouts_per_example rollouts, each = sandbox + ≤max_turns model
+# calls + 1 judge. The proven rl_train (50 steps, bs 64, r8) was ~$90–150. THREE 300-step phases at
+# that scale would be FAR over the $200 cap. `max_steps` below is set to a budget-safe default; raise
+# it toward the 300-step research target only with more budget. Monitor `prime` wallet; stop near $200.
+# ─────────────────────────────────────────────────────────────────────────────
+name = "kb-cl--qwen3.5-4b--p1-deck"
+model = "Qwen/Qwen3.5-4B"
+loss = "rl"
+max_steps = 25                     # research target is 300/phase; 25 keeps all 3 phases within budget
+
+batch_size = 64
+rollouts_per_example = 8
+learning_rate = 1e-5
+
+[sampling]
+max_tokens = 12000                 # full HTML deck emitted in one completion — must not truncate
+temperature = 0.6
+enable_thinking = false            # Qwen3.5: avoids degenerate empty/thinking turns (matches harness)
+
+[[env]]
+id = "ilijalichkovski/kb-presentation"
+
+[env.taskset]
+families = ["deck"]                # <-- curriculum phase filter: deck only
+
+[eval]
+interval = 10                      # track the reward curve + retention/control across the phase
+num_examples = 32
+rollouts_per_example = 2
+eval_base_model = true
+
+[[eval.env]]
+id = "ilijalichkovski/kb-presentation"
+
+[eval.env.taskset]
+families = ["deck"]
+
+[buffer]
+online_difficulty_filtering = false

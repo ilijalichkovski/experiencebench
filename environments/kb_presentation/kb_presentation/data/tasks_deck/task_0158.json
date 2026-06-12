@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0158",
+  "instruction": "To: Support Organization  \nFrom: Idris, VP Engineering  \nDate: 5 February 2026  \nSubject: Upcoming Product Update Briefing for Support Teams  \n\nDear Support Team,\n\nI want to express my sincere appreciation for the consistent dedication and technical expertise you bring to every customer interaction. Your frontline insights are invaluable as we continue to refine our product roadmap and support infrastructure.\n\nIn preparation for the upcoming release cycle, I\u2019m requesting a slide deck be prepared for the support organization to ensure full alignment ahead of customer inquiries. This briefing should be available by mid-February, leveraging current data as of early February 2026.\n\nOf particular importance is comprehensive coverage of the Drift-4 battery enhancements\u2014its extended performance cycle, safety refinements, and real-world usage implications. These updates represent a significant advancement, and your understanding will be critical in addressing customer questions with confidence.\n\nThank you for your ongoing commitment to technical excellence and customer success. I look forward to reviewing the deck and ensuring our teams are fully equipped for what\u2019s ahead.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-02-04",
+    "requires_kis": [
+      "ki_drift4_battery_kwh"
+    ],
+    "required_values": [
+      1.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 battery"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_battery_kwh": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2026-02-04",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0132",
+  "instruction": "yara: need a release note in markdown, save to /app/DOC.md\u2014use late November 2025 as reference. keep it to the facts. sections must be Summary, Changes, Affected Models, Upgrade Notes. document the Drift-8 AMR top speed change. that's the only update. make sure it\u2019s clear and goes in the file.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-11-26",
+    "requires_kis": [
+      "ki_drift8_top_speed_ms"
+    ],
+    "required_values": [
+      1.7
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR top speed"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_top_speed_ms": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2025-11-26",
+    "n_kis": 1
+  }
+}

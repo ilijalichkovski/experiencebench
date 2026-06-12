@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0266",
+  "instruction": "Hey, could you put together a fault code reference doc by end of day? Save it to /app/DOC.md. Use today\u2019s specs (as of 2026-10-02). Needs three sections: Summary (include Lumen L2 list price), Fault Codes, and Recommended Actions. Really appreciate it\u2014this\u2019ll help the team close faster.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-10-02",
+    "requires_kis": [
+      "ki_lumen_l2_list_price_usd"
+    ],
+    "required_values": [
+      8750
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_list_price_usd": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "appreciative",
+    "verb": "terse",
+    "as_of": "2026-10-02",
+    "n_kis": 1
+  }
+}

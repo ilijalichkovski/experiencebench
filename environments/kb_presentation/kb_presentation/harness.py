@@ -76,6 +76,73 @@ MUST `write_file` the deck. Do not over-explore — once you have the key facts 
 first several turns), write a first COMPLETE draft of `/app/deck.html`, then refine it. A partial
 saved deck is far better than none; a deck you only describe in chat does not count."""
 
+_KB_INTRO = """You are an autonomous analyst agent at Orveon Robotics. You work ONLY from the company's
+internal knowledge base, mounted read-only at `/kb` (dated `.md`/`.csv`/`.log` documents). It is the
+ONLY authoritative source — never invent specs, prices, versions, names, or numbers; find every fact
+in `/kb`. The KB evolves over time: use the value CURRENT as of the date in the task; do NOT state
+superseded/older values. Tools: `bash`, `read_file`, `python`, `write_file`, `edit`, `todo_write`."""
+
+TECHDOC_PROMPT = _KB_INTRO + """
+
+Your job: write a STRUCTURED Markdown technical document to `/app/DOC.md` that answers the task. It
+MUST include every required section as a Markdown heading, and state the CURRENT specs/versions/
+fault-codes verbatim from `/kb`. Be complete, accurate, and well-structured.
+
+Your ONLY deliverable is `/app/DOC.md`. Explore `/kb`, find the current values, then `write_file` a
+complete `/app/DOC.md`. A document you only describe in chat does not count — you MUST write the file."""
+
+CODE_PROMPT = _KB_INTRO + """
+
+Your job: write a Python file to `/app/solution.py` that defines a dict named `catalog` where
+`catalog[entity_id][attribute]` is the CURRENT value read from `/kb`, for exactly the (entity,
+attribute) entries the task lists. Use the canonical entity_ids and attribute names as written in the
+task. The file must be valid Python that runs without error (a CI step imports `catalog` and checks
+the values against ground truth). Do NOT invent values — read each from `/kb`.
+
+Your ONLY deliverable is `/app/solution.py`. Explore `/kb`, recall the current values, then
+`write_file` the complete module. Code you only describe in chat does not count."""
+
+# per-family: (deliverable_path, system_prompt). The state slot "deck_html" is reused as the generic
+# deliverable-text channel for ALL families (keeps a single reward + the prime-rl state schema intact).
+FAMILY_DELIVERABLE = {
+    "deck":    ("/app/deck.html",   SYSTEM_PROMPT),
+    "techdoc": ("/app/DOC.md",      TECHDOC_PROMPT),
+    "code":    ("/app/solution.py", CODE_PROMPT),
+}
+
+# fixed extractor: exec the agent's solution.py in the sandbox, resolve each expected dotted path,
+# print JSON of {path: value}. The agent only supplies `catalog`; this harness code does the checking.
+_CODE_EXTRACTOR = r'''
+import json, runpy, sys
+paths = json.loads(sys.argv[1])
+ns = {}
+exec_ok = True
+try:
+    ns = runpy.run_path("/app/solution.py")
+except Exception as e:
+    exec_ok = False
+def resolve(p):
+    cur = ns
+    for part in p.split("."):
+        if isinstance(cur, dict) and part in cur:
+            cur = cur[part]
+        elif isinstance(cur, dict):
+            # allow string keys that look numeric/mismatched
+            return None, False
+        else:
+            return None, False
+    return cur, True
+out = {}
+for p in paths:
+    v, ok = resolve(p)
+    try:
+        json.dumps(v)
+    except Exception:
+        v = str(v)
+    out[p] = v if ok else None
+print(json.dumps({"exec_ok": exec_ok, "bindings": out}))
+'''
+
 
 class KbAgentHarnessConfig(vf.HarnessConfig):
     """Execution settings. max_turns defaults to 40 (the agent's hard turn cap)."""
@@ -130,10 +197,15 @@ async def kb_agent_program(task: vf.Task, state: vf.State) -> vf.State:
 
     runtime = _get_runtime(state)
     tool_defs = _tool_defs()
-    state["deck_html"] = ""   # always present even if the rollout errors before writing
+    state["deck_html"] = ""   # generic deliverable-text slot (present even if the rollout errors)
+
+    info = dict(task["info"]) if "info" in task else {}
+    family = info.get("family", "deck")
+    deck_path, sys_prompt = FAMILY_DELIVERABLE.get(family, FAMILY_DELIVERABLE["deck"])
+    deck_name = deck_path.rsplit("/", 1)[-1]
 
     messages = [
-        *normalize_messages([{"role": "system", "content": SYSTEM_PROMPT}]),
+        *normalize_messages([{"role": "system", "content": sys_prompt}]),
         *normalize_messages(state.get("prompt", []), field_name="state.prompt"),
     ]
     # mode="json" so every value is JSON-native (state is asserted JSON-serializable in training)
@@ -222,7 +294,7 @@ async def kb_agent_program(task: vf.Task, state: vf.State) -> vf.State:
                 res = await exec_tool(tc.name, args, ctx)
                 messages.append(ToolMessage(tool_call_id=tc.id, content=res.content))
                 images.extend(res.images)
-                if tc.name in ("write_file", "edit") and "deck.html" in str(args.get("path", "")):
+                if tc.name in ("write_file", "edit") and deck_name in str(args.get("path", "")):
                     deck_written = True
             sync_completion()
             if images:
@@ -238,11 +310,28 @@ async def kb_agent_program(task: vf.Task, state: vf.State) -> vf.State:
         deck = ""
         try:
             r = await sb.execute_command(
-                sandbox_id=sid, command=f"cat {DECK_PATH} 2>/dev/null | head -c 200000")
+                sandbox_id=sid, command=f"cat {deck_path} 2>/dev/null | head -c 200000")
             deck = r.stdout or ""
         except Exception:
             pass
         state["deck_html"] = deck
+
+        # code family: execute the agent's solution.py in the sandbox + extract the bindings,
+        # while the sandbox ctx is still live (no second sandbox at reward time).
+        if family == "code" and sid is not None:
+            try:
+                import base64 as _b64
+                paths = list((info.get("expected_bindings") or {}).keys())
+                b64 = _b64.b64encode(_CODE_EXTRACTOR.encode()).decode()
+                await sb.execute_command(
+                    sandbox_id=sid,
+                    command=f"printf %s {b64} | base64 -d > /tmp/_extract.py")
+                pj = __import__("shlex").quote(json.dumps(paths))
+                r = await sb.execute_command(
+                    sandbox_id=sid, command=f"cd /app && python3 /tmp/_extract.py {pj} 2>/dev/null")
+                state["code_exec"] = json.loads((r.stdout or "{}").strip().splitlines()[-1])
+            except Exception:
+                state["code_exec"] = {"exec_ok": False, "bindings": {}}
     except Exception:
         # The program must NEVER raise: a rollout that errors yields a malformed RolloutOutput
         # (sampling_args=None) that crashes prime-rl's interleave_rollout at training time.

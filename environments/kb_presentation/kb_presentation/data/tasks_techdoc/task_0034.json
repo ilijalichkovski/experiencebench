@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0034",
+  "instruction": "Hey team \u2014 can you please put together a fault code reference document for the Lumen L2 fov as of February 9, 2025? We need this for internal alignment between sales and support, so accuracy is key. Please format it as a Markdown file and save it to `/app/DOC.md`.\n\nThe document should include the following sections:  \n- **Summary** \u2013 a brief overview of the Lumen L2 fov system and its fault reporting behavior  \n- **Fault Codes** \u2013 a comprehensive list of all active fault codes, including their numeric IDs, descriptive labels, and trigger conditions  \n- **Recommended Actions** \u2013 clear, step-by-step guidance for support staff on how to respond to each fault code, including resets, diagnostics, and escalation paths  \n\nMake sure all info reflects the current system state as of February 9, 2025. Let me know if you need access to the latest firmware specs or support logs. Appreciate the help on this.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-02-09",
+    "requires_kis": [
+      "ki_lumen_l2_fov_deg"
+    ],
+    "required_values": [
+      360
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 fov"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_fov_deg": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2025-02-09",
+    "n_kis": 1
+  }
+}

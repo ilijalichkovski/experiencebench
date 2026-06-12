@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0265",
+  "instruction": "Hand off to technical writing team: draft a spec sheet in Markdown, save to /app/DOC.md.  \nAs of late September 2026, include sections: Overview, Specifications, Operating Notes.  \nEnsure Specifications covers Sable-X4 maximum wind tolerance. Keep it precise.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-09-27",
+    "requires_kis": [
+      "ki_sable_x4_max_wind_ms"
+    ],
+    "required_values": [
+      12.5
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 max wind"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_max_wind_ms": "2026-07-09"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "formal",
+    "verb": "terse",
+    "as_of": "2026-09-27",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0010",
+  "instruction": "Hey team \u2014 Ravi here. \ud83d\ude0a  \n\nQuick one: Could you please put together a slide deck for prospective customers, using the latest info as of November 16, 2024? Would love for it to highlight how Drift-4\u2019s exceptionally tight turning radius makes it super agile in dynamic warehouse environments \u2014 perfect for tight aisles and high-efficiency workflows. Let\u2019s make sure that point really stands out so folks can visualize the operational advantage.  \n\nThanks! You\u2019re all rockstars \ud83c\udf1f",
+  "info": {
+    "family": "deck",
+    "as_of": "2024-11-16",
+    "requires_kis": [
+      "ki_drift4_turning_radius_m"
+    ],
+    "required_values": [
+      0.58
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 turning radius"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_turning_radius_m": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2024-11-16",
+    "n_kis": 1
+  }
+}

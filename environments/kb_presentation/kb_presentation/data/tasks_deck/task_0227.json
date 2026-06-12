@@ -1,0 +1,64 @@
+{
+  "task_name": "task_0227",
+  "instruction": "hey team \u2014 looping in late July 2026 data for the upcoming integrations deck, whenever you\u2019ve got bandwidth. we\u2019re trying to sync everything up ahead of the Q3 platform alignment, so it\u2019d be super helpful if we could get a clean slide deck pulled together that covers a few key specs.  \n\nspecifically, can we highlight the latest Drift-6 nav accuracy in millimeters? there\u2019s been some field tuning since the spring update, and i want to make sure we\u2019re reflecting the most stable numbers. also\u2014real quick\u2014can we include the current seat pricing for Halo Fleet Manager? finance\u2019s been asking for consistency in comms, so using the exact figure as of this month matters.  \n\nwhile we\u2019re in the Drift ecosystem, let\u2019s recap the max grade tolerance the unit can handle, especially under mixed terrain conditions. it\u2019s come up a lot with off-grid deployments. and on the hardware side, we should clarify the full set of operating modes available on the Sable-X2\u2014especially the low-power and coordinated swarm behaviors that rolled in with v3.1.  \n\ndeck doesn\u2019t need to be flashy, just accurate and clear for internal alignment. let me know if you need access to the latest test logs or pricing repo. thanks!",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-07-24",
+    "requires_kis": [
+      "ki_drift6_nav_accuracy_mm",
+      "ki_halo_seat_price_usd",
+      "ki_drift6_max_grade_pct",
+      "ki_sable_x2_modes"
+    ],
+    "required_values": [
+      30,
+      243,
+      12,
+      "Autonomously returns to the nearest free dock",
+      "Follows a tagged operator at a fixed standoff",
+      "Direct teleoperation via the Halo console"
+    ],
+    "forbidden_values": [
+      270
+    ],
+    "required_topics": [
+      "Drift-6 nav accuracy mm",
+      "Halo Fleet Manager seat price",
+      "Drift-6 max grade",
+      "the operating modes of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_nav_accuracy_mm": "2025-02-10",
+      "ki_halo_seat_price_usd": "2025-03-20",
+      "ki_drift6_max_grade_pct": "2025-02-10",
+      "ki_sable_x2_modes": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2026-07-24",
+    "n_kis": 4
+  }
+}

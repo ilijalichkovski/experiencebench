@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0048",
+  "instruction": "Hey, can you whip up a fault code reference for the Sable-X2? Need it in Markdown and saved to /app/DOC: \n\n- **Summary** \u2013 include the I/O interfaces  \n- **Fault Codes**  \n- **Recommended Actions**  \n\nUse specs as of 2025-03-31. Keep it tight.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-03-31",
+    "requires_kis": [
+      "ki_sable_x2_interfaces"
+    ],
+    "required_values": [
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)",
+      "net @ n/a (fleet events)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the I/O interfaces of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_interfaces": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "casual",
+    "verb": "terse",
+    "as_of": "2025-03-31",
+    "n_kis": 1
+  }
+}

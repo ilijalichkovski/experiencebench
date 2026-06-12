@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0045",
+  "instruction": "Hey team,\n\nHope you're all doing well! Could you help me pull together a quick snapshot of the current product specs from the knowledge base? I need a small Python file at `/app/solution.py` that defines a dictionary called `catalog` \u2014 this will be used as a reference fixture for an upcoming review.\n\nAs of late March 2025, please pull the latest values directly from `/kb` and include just this one entry for now:\n\n- `catalog[\"lumen_l2\"][\"range_m\"]` \u2014 current range in meters for the Lumen L2\n\nMake sure the value reflects what's live in the knowledge base right now. No defaults or guesses \u2014 we want this to be an accurate snapshot of the current state.\n\nThanks in advance \u2014 this\u2019ll help us align a few things on the product side!",
+  "info": {
+    "family": "code",
+    "as_of": "2025-03-21",
+    "requires_kis": [
+      "ki_lumen_l2_range_m"
+    ],
+    "required_values": [
+      135
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_range_m": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.lumen_l2.range_m": 135
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2025-03-21",
+    "n_kis": 1
+  }
+}

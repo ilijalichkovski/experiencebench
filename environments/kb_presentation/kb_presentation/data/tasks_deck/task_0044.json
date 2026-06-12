@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0044",
+  "instruction": "[Task] Create internal slide deck for Support Org  \nReporter: Dana, VP of Sales  \nCreated: mid March 2025  \nPriority: High  \nLabels: enablement, support, drift-products  \n\nHey team,\n\nCan we please get a dedicated slide deck built for the Support org? They\u2019ve been flying blind a bit during the last few escalations, and I want to make sure they\u2019re fully up to speed with the current product specs\u2014especially as we see more Drift-6 units hitting the field.\n\nWe need this deck to be internal-facing and tailored specifically for support engineers and frontline reps who handle customer inquiries. It should include up-to-date details as of mid March 2025, so they\u2019re not quoting outdated info.\n\nKey points to cover:\n- The current Drift-6 runtime performance under standard conditions\u2014how long customers can actually expect it to last on a charge without edge-case overpromising.  \n- The official warranty period for Drift-6 units, so support knows exactly how many months of coverage we provide out of the box.  \n- Real-world charge time for the Drift-4, based on latest firmware and typical grid conditions\u2014nothing theoretical. They need to give accurate answers when customers ask how long it takes to top up.  \n\nLet\u2019s keep the tone clear and practical. No fluff. The support team just needs to quickly find and relay correct info. Bonus if we can flag any known variances (like cold-weather impacts) but only if it\u2019s verified.\n\nThis isn\u2019t for customers directly, so we can skip the marketing polish. Just facts, clean layout, and something they can reference fast during live tickets.\n\nThanks!",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-03-16",
+    "requires_kis": [
+      "ki_drift6_runtime_h",
+      "ki_drift6_warranty_months",
+      "ki_drift4_charge_time_h"
+    ],
+    "required_values": [
+      7.2,
+      24,
+      2.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 runtime",
+      "Drift-6 warranty months",
+      "Drift-4 charge time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_runtime_h": "2025-02-10",
+      "ki_drift6_warranty_months": "2025-02-10",
+      "ki_drift4_charge_time_h": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2025-03-16",
+    "n_kis": 3
+  }
+}

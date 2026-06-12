@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0195",
+  "instruction": "Dear Support Organization Team,\n\nI hope this message finds you well. I am reaching out to request a comprehensive internal slide deck tailored specifically for the support organization, to be utilized in ongoing training and reference activities. Given the evolving technical landscape of our field systems, it is imperative that support teams are equipped with up-to-date, accurate, and actionable information to maintain service excellence.\n\nPlease ensure the deck is prepared using data and specifications current as of \u7780\u0660May 5, 2026, to guarantee alignment with the latest operational benchmarks. The content must focus on two critical areas requiring immediate attention across support touchpoints.\n\nFirst, the deck should provide a detailed technical overview of the Cortex 6 Edge latest release, including its core functionalities, integration capabilities, and system requirements. Emphasis should be placed on field-observed behaviors, known performance patterns, and any revised maintenance protocols introduced in this version.\n\nSecond, the presentation must comprehensively cover the fault codes associated with the Sable-X3 platform, along with their precise interpretations and troubleshooting implications. Each active and diagnostic code in use as of the as-of date should be clearly defined, with guidance on root cause analysis and escalation pathways based on observed symptoms.\n\nThis material will serve as a foundational reference for frontline support personnel, and as such, it must reflect the most current understanding from our field reliability findings. Please ensure the deck adheres to internal branding standards and is structured for clarity, accuracy, and ease of use in high-pressure support scenarios.\n\nKindly coordinate with the technical documentation team to verify all content against the internal knowledge base prior to finalizing.\n\nBest regards,  \nOwen  \nField Reliability Lead",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-05-05",
+    "requires_kis": [
+      "ki_cortex6_latest_version",
+      "ki_sable_x3_faultcodes"
+    ],
+    "required_values": [
+      "6.4",
+      "Fleet link lost > 5 s",
+      "Dock alignment out of tolerance",
+      "Firmware older than required",
+      "LiDAR returns lost > 200 ms",
+      "Battery below safe reserve",
+      "Payload exceeds rated limit",
+      "Primary sensor occluded"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex 6 Edge latest",
+      "the fault codes and meanings for Sable-X3"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_latest_version": "2026-04-01",
+      "ki_sable_x3_faultcodes": "2025-07-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "formal",
+    "verb": "verbose",
+    "as_of": "2026-05-05",
+    "n_kis": 2
+  }
+}

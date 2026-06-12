@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0176",
+  "instruction": "Handoff to engineering: please implement /app/solution.py as of March 16, 2026. File must define a dict `catalog` with current values pulled exclusively from /kb. Include these entries:  \n- catalog[\"tessera_v4\"][\"frame_rate_fps\"] (current frame rate for Tessera V4)  \n- catalog[\"tessera_v4\"][\"latency_ms\"] (current latency for Tessera V4)  \n- catalog[\"tessera_v3\"][\"latency_ms\"] (current latency for Tessera V3)  \n\nEnsure all values reflect the latest state in /kb as of that date. No placeholders.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-03-16",
+    "requires_kis": [
+      "ki_tessera_v4_frame_rate_fps",
+      "ki_tessera_v4_latency_ms",
+      "ki_tessera_v3_latency_ms"
+    ],
+    "required_values": [
+      30,
+      16,
+      24
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 frame rate",
+      "Tessera V4 latency",
+      "Tessera V3 latency"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_frame_rate_fps": "2026-02-14",
+      "ki_tessera_v4_latency_ms": "2026-02-14",
+      "ki_tessera_v3_latency_ms": "2025-01-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.tessera_v4.frame_rate_fps": 30,
+      "catalog.tessera_v4.latency_ms": 16,
+      "catalog.tessera_v3.latency_ms": 24
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2026-03-16",
+    "n_kis": 3
+  }
+}

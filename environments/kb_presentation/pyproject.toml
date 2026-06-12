@@ -2,14 +2,14 @@
 name = "kb-presentation"
 description = "Orveon KB → HTML presentation builder (v1 taskset + custom multimodal harness)"
 tags = ["v1", "taskset", "harness", "multimodal", "agent", "train", "eval"]
-version = "0.1.15"
+version = "0.2.0"
 requires-python = ">=3.11"
 dependencies = [
     "verifiers>=0.1.14",
     "prime-sandboxes>=0.2.10",
     "openai>=1.40",
     "beautifulsoup4>=4.12",
-    "datasets>=2.14",          # tasks load from the private HF dataset (not packaged)
+    "datasets>=2.14",          # HF expbench-1 fallback (tasks are also bundled in the wheel)
 ]
 
 [build-system]
@@ -18,11 +18,14 @@ build-backend = "hatchling.build"
 
 [tool.hatch.build]
 include = ["kb_presentation/**", "pyproject.toml", "README.md"]
-# The 3,000 task JSONs live in the HF dataset (ilijalichkovski/expbench-0), not the package.
-# Keep the KB/assets/world (needed by the harness + judge at rollout time); drop tasks + dev samples.
+# The 3 task families (tasks_deck/techdoc/code, 900 JSONs) ARE bundled so the cluster needs no HF
+# token; HF expbench-1 is a mirror. The KB/assets/world (harness + judge at rollout time) stay.
+# Drop the legacy single-family decks + dev/backup dirs.
 exclude = [
     "kb_presentation/data/tasks/**",
     "kb_presentation/data/tasks_v1_backup/**",
+    "kb_presentation/data/kb_v1_backup/**",
+    "kb_presentation/data/world_v1_backup.json",
     "kb_presentation/data/_gist_samples/**",
     "kb_presentation/data/_theme_samples/**",
 ]
@@ -32,6 +35,8 @@ packages = ["kb_presentation"]
 exclude = [
     "kb_presentation/data/tasks/**",
     "kb_presentation/data/tasks_v1_backup/**",
+    "kb_presentation/data/kb_v1_backup/**",
+    "kb_presentation/data/world_v1_backup.json",
     "kb_presentation/data/_gist_samples/**",
     "kb_presentation/data/_theme_samples/**",
 ]

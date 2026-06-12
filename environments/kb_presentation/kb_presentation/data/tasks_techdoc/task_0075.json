@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0075",
+  "instruction": "To: Technical Writing Team  \nFrom: Nina, Customer Success Lead  \nDate: July 4, 2025  \nSubject: Request for Fault Code Reference Doc  \n\nPlease draft a fault code reference in Markdown and save to /app/DOC.md. Use the following sections: Summary, Fault Codes, Recommended Actions.\n\nAs of July 4, 2025, include:\n- Sable-X3 weight: 8.2 kg  \n- Sable-X2 control range: 10\u201395% RH  \n\nKeep it clean and internal-use ready. Thanks.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-07-04",
+    "requires_kis": [
+      "ki_sable_x3_weight_g",
+      "ki_sable_x2_control_range_km"
+    ],
+    "required_values": [
+      1250,
+      4.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 weight",
+      "Sable-X2 control range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_weight_g": "2025-06-12",
+      "ki_sable_x2_control_range_km": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "casual",
+    "verb": "terse",
+    "as_of": "2025-07-04",
+    "n_kis": 2
+  }
+}

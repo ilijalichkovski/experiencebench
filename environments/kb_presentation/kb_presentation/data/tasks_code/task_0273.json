@@ -1,0 +1,61 @@
+{
+  "task_name": "task_0273",
+  "instruction": "Hey team \u2014 quick handoff from field reliability.  \n\nOwen here. We're setting up a new regression check for the warehouse config validator, and I need a snapshot of key platform specs as of **2026-10-07** pulled into code. Can you whip up a Python file at `/app/solution.py` that defines a dict called `catalog`? It should hold the *current* values from `/kb` \u2014 nothing estimated or hardcoded from memory.\n\nSpecifically, I need these four entries in there:\n- `catalog[\"dock_d1\"][\"footprint_m2\"]` \u2014 the footprint in square meters for the Orveon Dock D1\n- `catalog[\"drift6\"][\"mode_charge_seek\"]` \u2014 Drift-6\u2019s charge_seek mode setting\n- `catalog[\"drift6\"][\"mode_pick_path\"]` \u2014 its pick_path mode setting\n- `catalog[\"drift6\"][\"mode_escort\"]` \u2014 and the escort mode setting\n\nAll values must come straight from `/kb` as of today\u2019s date (2026-10-07), nothing inferred. This\u2019ll act as our ground-truth reference for the next round of CI checks.  \n\nThanks \u2014 ping me when it\u2019s staged.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-10-07",
+    "requires_kis": [
+      "ki_dock_d1_footprint_m2",
+      "ki_drift6_modes"
+    ],
+    "required_values": [
+      0.83,
+      "Autonomously returns to the nearest free dock",
+      "Executes a stored pick-and-place route",
+      "Follows a tagged operator at a fixed standoff"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Orveon Dock D1 footprint m2",
+      "the operating modes of Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_dock_d1_footprint_m2": "2025-04-18",
+      "ki_drift6_modes": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.dock_d1.footprint_m2": 0.83,
+      "catalog.drift6.mode_charge_seek": "Autonomously returns to the nearest free dock",
+      "catalog.drift6.mode_pick_path": "Executes a stored pick-and-place route",
+      "catalog.drift6.mode_escort": "Follows a tagged operator at a fixed standoff"
+    }
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2026-10-07",
+    "n_kis": 2
+  }
+}

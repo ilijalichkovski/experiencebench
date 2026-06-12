@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0005",
+  "instruction": "Hey, can you draft a fault code reference for Cortex OS? Save it as /app/DOC.md.  \n\nNeed it by EOD, using info current as of November 6, 2024.  \n\nKeep it clean: Summary, Fault Codes, then Recommended Actions.  \n\nMake sure it covers which models are supported under Cortex OS. Just the facts, no fluff.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2024-11-06",
+    "requires_kis": [
+      "ki_cortex_supported_models"
+    ],
+    "required_values": [
+      "Drift + Sable"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex OS supported models"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex_supported_models": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "casual",
+    "verb": "terse",
+    "as_of": "2024-11-06",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0038",
+  "instruction": "**[Jira Ticket]**\n\n**Title:** URGENT: Draft Integration Guide for Sable-X2 Device \u2013 Due by EOD Feb 15  \n**Reporter:** Mei, Chief Revenue Officer  \n**Priority:** High  \n**Due Date:** End of Day, February 15, 2025  \n**Project:** Customer Enablement  \n**Component:** Technical Documentation  \n\nWe need a clear, internal-facing integration guide for the Sable-X2 device\u2014this is blocking onboarding for three enterprise clients who\u2019ve just signed. Please produce a Markdown document and save it to `/app/DOC.md` by EOD on Feb 15. Use current specs as of mid-February 2025.\n\nThe guide must include the following sections:\n\n- **Overview** \u2013 Briefly introduce the Sable-X2 and its primary integration use cases in field deployments. Mention that the device is designed for outdoor, high-moisture environments due to its ingress protection rating.\n- **Prerequisites** \u2013 List required hardware, software dependencies, and account permissions needed before setup. Include the Sable-X2\u2019s IP rating here as a key environmental prerequisite.\n- **Configuration** \u2013 Step-by-step instructions for initial device setup and network pairing. Reinforce conditions under which the IP rating remains valid (e.g., proper enclosure sealing).\n- **Troubleshooting** \u2013 Common issues during integration, especially those related to environmental exposure (e.g., moisture detection alerts, connectivity drops in wet conditions) and how to verify the device\u2019s sealed integrity.\n\nMake sure to explicitly state the Sable-X2 has an IP68 rating throughout the relevant sections, particularly in Prerequisites and Overview. Do not omit this\u2014it\u2019s critical for deployment guidance.\n\nThis is time-sensitive. Coordinate with Hardware Ops if clarification is needed, but do not delay delivery.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-02-19",
+    "requires_kis": [
+      "ki_sable_x2_ip_rating"
+    ],
+    "required_values": [
+      "IP54"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_ip_rating": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2025-02-19",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0000",
+  "instruction": "MEMORANDUM  \nTO: Support Organization  \nFROM: Bea, Technical Writer  \nDATE: November 1, 2024  \nSUBJECT: Urgent: Update Support Materials with Cortex OS Minimum RAM Requirement  \n\nEffective immediately, revise all customer-facing support documentation to reflect the minimum RAM requirement for Cortex OS. As of November 1, 2024, the validated configuration mandates a minimum of 8 GB RAM for standard deployment. Ensure troubleshooting guides, onboarding checklists, and system readiness resources are updated to prevent misconfiguration and support escalations. Accuracy is critical\u2014verify all materials against the internal knowledge base before publication.",
+  "info": {
+    "family": "deck",
+    "as_of": "2024-11-01",
+    "requires_kis": [
+      "ki_cortex_min_ram_mb"
+    ],
+    "required_values": [
+      512
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex OS min ram"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex_min_ram_mb": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "urgent",
+    "verb": "terse",
+    "as_of": "2024-11-01",
+    "n_kis": 1
+  }
+}

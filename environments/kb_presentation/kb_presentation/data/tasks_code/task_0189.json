@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0189",
+  "instruction": "Hey team,  \n\nJust a quick handoff note from field ops\u2014appreciate all the support you\u2019ve been giving us to tighten up the reliability tracking. As we stabilize the Q2 field data pipeline, I need a small but key piece to lock in regression baselines.\n\nCould you please generate a Python file at `/app/solution.py` that defines a dictionary called `catalog`? This should reflect the *current* hardware specs as formally recorded in `/kb`, as of early April 2026. We're treating this as a spec snapshot to align simulations, so accuracy matters.\n\nSpecifically, the dict must include:\n- `catalog[\"drift6\"][\"max_grade_pct\"]` for the Drift-6 unit\u2019s maximum supported incline\n- `catalog[\"dock_d1\"][\"footprint_m2\"]` for the Orveon Dock D1\u2019s footprint in square meters\n\nThese values should be pulled *only* from `/kb`\u2014no defaults or estimates. This file will serve as a lightweight fixture for CI checks going forward, so let\u2019s keep it precise.\n\nThanks for moving quickly on this\u2014we\u2019re counting on it for the next round of terrain modeling validation.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-04-10",
+    "requires_kis": [
+      "ki_drift6_max_grade_pct",
+      "ki_dock_d1_footprint_m2"
+    ],
+    "required_values": [
+      12,
+      0.83
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 max grade",
+      "Orveon Dock D1 footprint m2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_max_grade_pct": "2025-02-10",
+      "ki_dock_d1_footprint_m2": "2025-04-18"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift6.max_grade_pct": 12,
+      "catalog.dock_d1.footprint_m2": 0.83
+    }
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2026-04-10",
+    "n_kis": 2
+  }
+}

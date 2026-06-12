@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0188",
+  "instruction": "Lena,  \nCould you please prepare a spec sheet for our upcoming review meeting with the engineering team? We need a clear, consolidated reference document in Markdown format saved to /app/DOC.md, reflecting the latest available data as of April 10, 2026.  \n\nThe document should be structured with the following sections: Overview, Specifications, and Operating Notes. Under Overview, include context on supported device models, specifically the Cortex 6 Edge platform\u2014please list all currently supported models per the internal hardware matrix. In Specifications, be sure to detail environmental ratings, including the IP rating for the Drift-8 AMR as officially recorded. Finally, in Operating Notes, summarize any relevant field performance considerations tied to those specifications.  \n\nThis will serve as our baseline technical reference, so accuracy and completeness are key. Let me know if any discrepancies come up during drafting.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-04-10",
+    "requires_kis": [
+      "ki_cortex6_supported_models",
+      "ki_drift8_ip_rating"
+    ],
+    "required_values": [
+      "Drift + Sable",
+      "IP66"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex 6 Edge supported models",
+      "Drift-8 AMR ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_supported_models": "2026-04-01",
+      "ki_drift8_ip_rating": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2026-04-10",
+    "n_kis": 2
+  }
+}

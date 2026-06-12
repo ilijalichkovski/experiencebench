@@ -1,0 +1,68 @@
+{
+  "task_name": "task_0274",
+  "instruction": "From: Idris, VP Engineering  \nSubject: Catalog snapshot for mid October 2026  \n\nGenerate /app/solution.py defining `catalog` dict with current values from /kb as of mid October 2026.  \n\nInclude:  \n- catalog[\"tessera_v4\"][\"power_w\"]  \n- catalog[\"drift6\"][\"iface_RTSP\"]  \n- catalog[\"drift6\"][\"iface_CAN-2\"]  \n- catalog[\"drift6\"][\"iface_MQTT\"]  \n- catalog[\"drift6\"][\"iface_USB-C\"]  \n- catalog[\"sable_x3\"][\"camera_mp\"]  \n\nPull only from /kb. No extras. Run this now.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-10-12",
+    "requires_kis": [
+      "ki_tessera_v4_power_w",
+      "ki_drift6_interfaces",
+      "ki_sable_x3_camera_mp"
+    ],
+    "required_values": [
+      5.3,
+      "net @ n/a (camera stream)",
+      "bus @ 1 Mbps (drive + safety)",
+      "net @ n/a (fleet events)",
+      "io @ 10 Gbps (service + logs)",
+      48
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 power",
+      "the I/O interfaces of Drift-6",
+      "Sable-X3 camera"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_power_w": "2026-02-14",
+      "ki_drift6_interfaces": "2025-03-22",
+      "ki_sable_x3_camera_mp": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.tessera_v4.power_w": 5.3,
+      "catalog.drift6.iface_RTSP": "net @ n/a (camera stream)",
+      "catalog.drift6.iface_CAN-2": "bus @ 1 Mbps (drive + safety)",
+      "catalog.drift6.iface_MQTT": "net @ n/a (fleet events)",
+      "catalog.drift6.iface_USB-C": "io @ 10 Gbps (service + logs)",
+      "catalog.sable_x3.camera_mp": 48
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2026-10-12",
+    "n_kis": 3
+  }
+}

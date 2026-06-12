@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0196",
+  "instruction": "Meeting-prep note  \n\nFrom: Nina, Customer Success Lead  \n\nPrepare a Python file at /app/solution.py that defines a dictionary named `catalog`, capturing the current state of specified entities and attributes from the knowledge base as of 2026-05-05. This file will serve as a regression reference for upcoming client discussions and must reflect only values as they exist in /kb on that date.  \n\nPlease ensure the file includes a dictionary `catalog` such that `catalog[\"drift8\"][\"runtime_h\"]` holds the current runtime value for the Drift-8 AMR. This is the only entity-attribute pair to be included at this time.  \n\nAdditionally, include `assert` statements immediately following the dictionary definition to explicitly document the expected value of each entry based on /kb. These assertions must reflect the actual data from the knowledge base as of 2026-05-05 and not rely on defaults or assumptions.  \n\nThis snapshot will be used to validate configuration consistency across customer environments, so accuracy and fidelity to /kb are critical.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-05-05",
+    "requires_kis": [
+      "ki_drift8_runtime_h"
+    ],
+    "required_values": [
+      6.03
+    ],
+    "forbidden_values": [
+      6.7
+    ],
+    "required_topics": [
+      "Drift-8 AMR runtime"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_runtime_h": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift8.runtime_h": 6.03
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-05-05",
+    "n_kis": 1
+  }
+}

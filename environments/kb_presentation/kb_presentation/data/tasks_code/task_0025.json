@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0025",
+  "instruction": "Marcus, Chief of Staff  \nURGENT \u2014 need a Python file at `/app/solution.py` by EOD today (January 15, 2025) that defines a dict called `catalog` with current values pulled *only* from `/kb` \u2014 do not hardcode or infer, just reflect what\u2019s live *as of right now*.  \n\nThis is for a critical CI catalog snapshot and regression baseline, so precision matters. The script must set `catalog[\"drift4\"][\"top_speed_ms\"]` to the current top speed value for Drift-4 as recorded in the knowledge base.  \n\nAgain, only use `/kb` as source \u2014 we\u2019re auditing real-time data fidelity. Drop everything else, just make sure that one entry is accurate and present.  \n\nThanks \u2014 ping me when it\u2019s in.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-01-15",
+    "requires_kis": [
+      "ki_drift4_top_speed_ms"
+    ],
+    "required_values": [
+      1.5
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 top speed"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_top_speed_ms": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift4.top_speed_ms": 1.5
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2025-01-15",
+    "n_kis": 1
+  }
+}

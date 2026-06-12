@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0041",
+  "instruction": "MEMORANDUM  \nTO: Technical Writing Team  \nFROM: Ko, Staff Firmware Engineer  \nDATE: 18 April 2025  \nSUBJECT: Release Note Preparation \u2013 Firmware Update as of Late February 2025  \n\nPrepare a formal release note in Markdown format and save it to /app/DOC.md. The document must be current as of late February 2025. Include the following sections: Summary, Changes, Affected Models, and Upgrade Notes.  \n\nThe note must document the integration of the Drift-4 weight calibration parameter into the firmware baseline. Ensure all referenced models reflect this update accurately. Keep content concise and technically precise.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-02-24",
+    "requires_kis": [
+      "ki_drift4_weight_kg"
+    ],
+    "required_values": [
+      155
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_weight_kg": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "formal",
+    "verb": "terse",
+    "as_of": "2025-02-24",
+    "n_kis": 1
+  }
+}

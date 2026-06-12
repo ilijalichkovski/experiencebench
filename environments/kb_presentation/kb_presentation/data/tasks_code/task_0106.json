@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0106",
+  "instruction": "To: Engineering Team  \nFrom: Priya, Engineering Manager  \nDate: 2025-09-17  \nSubject: Catalog Snapshot Request for Regression Baseline  \n\nPrepare a Python file at /app/solution.py that defines a dictionary named `catalog`. The values must reflect the current state in /kb as of 2025-09-17.  \n\nInclude the following entries:  \n- catalog[\"lumen_l3\"][\"list_price_usd\"] with the current list price of Lumen L3 in USD  \n- catalog[\"lumen_l3\"][\"points_per_sec\"] with the current points-per-second rating for Lumen L3  \n- catalog[\"drift4\"][\"runtime_h\"] with the current runtime in hours for Drift-4  \n\nEnsure all values are sourced exclusively from /kb. Do not infer or default.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-09-17",
+    "requires_kis": [
+      "ki_lumen_l3_list_price_usd",
+      "ki_lumen_l3_points_per_sec",
+      "ki_drift4_runtime_h"
+    ],
+    "required_values": [
+      6450,
+      1200000,
+      6.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 list price",
+      "Lumen L3 points per sec",
+      "Drift-4 runtime"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_list_price_usd": "2025-08-05",
+      "ki_lumen_l3_points_per_sec": "2025-08-05",
+      "ki_drift4_runtime_h": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.lumen_l3.list_price_usd": 6450,
+      "catalog.lumen_l3.points_per_sec": 1200000,
+      "catalog.drift4.runtime_h": 6.3
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2025-09-17",
+    "n_kis": 3
+  }
+}

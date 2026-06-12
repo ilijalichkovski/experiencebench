@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0168",
+  "instruction": "Hey \u2014 Owen here, Field Reliability. I need a slide deck pulled together ASAP for the warehouse-ops buyers \u2014 like today, 2026-02-24 fresh. We\u2019ve got a review coming up and they\u2019re laser-focused on operational precision, so I need hard data on the Drift-8 AMR\u2019s navigation accuracy in millimeters. Not estimates \u2014 actual field-tested mm deviation stats. They\u2019re pushing back on fleet consistency, so we\u2019ve got to show we\u2019re holding tight on positional integrity across real warehouse floors. Make sure it\u2019s current, make it detailed, and highlight any variance trends by environment type \u2014 they\u2019ll drill in. Let\u2019s get that in front of them before the afternoon sync.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-02-24",
+    "requires_kis": [
+      "ki_drift8_nav_accuracy_mm"
+    ],
+    "required_values": [
+      38
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR nav accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_nav_accuracy_mm": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2026-02-24",
+    "n_kis": 1
+  }
+}

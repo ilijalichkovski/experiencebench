@@ -1,0 +1,61 @@
+{
+  "task_name": "task_0283",
+  "instruction": "Tom: draft integration guide for Sable-X3 + Tessera V3 by Friday \u2014 save as /app/DOC.md. Use Markdown, as-of October 27, 2026. Needs: Overview, Prerequisites, Configuration (include Sable-X3 config params and defaults), Troubleshooting. Must cover Tessera V3 resolution info. Keep it concise.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-10-27",
+    "requires_kis": [
+      "ki_sable_x3_config",
+      "ki_tessera_v3_resolution_mp"
+    ],
+    "required_values": [
+      90,
+      16,
+      0.6,
+      20
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the configuration parameters and defaults of Sable-X3",
+      "Tessera V3 resolution"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_config": "2025-07-01",
+      "ki_tessera_v3_resolution_mp": "2025-01-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2026-10-27",
+    "n_kis": 2
+  }
+}

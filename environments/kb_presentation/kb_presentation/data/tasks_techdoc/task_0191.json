@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0191",
+  "instruction": "Hey team, huge thanks for all the hard work getting us to the finish line on this release \u2014 really impressive stuff. I\u2019d like to get our release notes wrapped up to capture everything clearly for internal stakeholders.\n\nCould someone draft a release note in Markdown and save it to `/app/DOC.md`? Please use the as-of date 2026-04-25 and make sure it covers the latest Cortex OS release.\n\nWe need the following sections:  \n- **Summary** \u2013 high-level overview of the release  \n- **Changes** \u2013 what\u2019s new or updated  \n- **Affected Models** \u2013 which models are impacted  \n- **Upgrade Notes** \u2013 any steps or considerations for upgrading  \n\nLet\u2019s make sure all info reflects current specs\u2014pulling only from the internal knowledge base. Appreciate you getting this across the line!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-04-25",
+    "requires_kis": [
+      "ki_cortex_latest_version"
+    ],
+    "required_values": [
+      "6.1"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex OS latest"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex_latest_version": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2026-04-25",
+    "n_kis": 1
+  }
+}

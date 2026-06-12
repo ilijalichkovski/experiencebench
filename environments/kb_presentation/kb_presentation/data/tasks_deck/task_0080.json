@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0080",
+  "instruction": "Hey team \u2014 for the enterprise deck we\u2019re prepping for mid July 2025, make sure we include the current list pricing for both Sable-X3 and Drift-6. Client\u2019s doing a budget review and needs official numbers on file, so let\u2019s pull the most up-to-date figures as of mid-July. Keep it clean and consistent with our usual brand deck format. Thanks!",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-07-14",
+    "requires_kis": [
+      "ki_sable_x3_list_price_usd",
+      "ki_drift6_list_price_usd"
+    ],
+    "required_values": [
+      13800,
+      52900
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 list price",
+      "Drift-6 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_list_price_usd": "2025-06-12",
+      "ki_drift6_list_price_usd": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2025-07-14",
+    "n_kis": 2
+  }
+}

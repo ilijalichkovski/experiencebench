@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0072",
+  "instruction": "MEMORANDUM  \nFROM: Marcus, Chief of Staff  \nDATE: 2025-06-29  \nTO: Field-Reliability Engineers  \nRE: Request for Updated Slide Deck  \n\nPrepare a concise slide deck using data as of 2025-06-29. Include current specifications for Sable-X3 maximum wind tolerance and Lumen L2 points-per-second throughput. Ensure figures reflect live system benchmarks. Deliver by close of business Thursday.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-06-29",
+    "requires_kis": [
+      "ki_sable_x3_max_wind_ms",
+      "ki_lumen_l2_points_per_sec"
+    ],
+    "required_values": [
+      10.1,
+      600000
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 max wind",
+      "Lumen L2 points per sec"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_max_wind_ms": "2025-06-12",
+      "ki_lumen_l2_points_per_sec": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2025-06-29",
+    "n_kis": 2
+  }
+}

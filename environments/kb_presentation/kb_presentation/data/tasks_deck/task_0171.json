@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0171",
+  "instruction": "Hey team\u2014can someone pull a quick deck for the exec staff? Needs to cover Tessera V4\u2019s frame rate performance and Drift-8 AMR\u2019s warranty period (how many months). Please use data current as of early March 2026. Thanks!",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-03-01",
+    "requires_kis": [
+      "ki_tessera_v4_frame_rate_fps",
+      "ki_drift8_warranty_months"
+    ],
+    "required_values": [
+      30,
+      12
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 frame rate",
+      "Drift-8 AMR warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_frame_rate_fps": "2026-02-14",
+      "ki_drift8_warranty_months": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2026-03-01",
+    "n_kis": 2
+  }
+}

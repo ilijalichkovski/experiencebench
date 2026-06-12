@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0052",
+  "instruction": "hey \u2014 can you whip up a quick python file at /app/solution.py for me? need a dict called `catalog` that reflects the current state from /kb as of 2025-04-10. nothing fancy, just a snapshot we can use in a couple scripts.\n\nspecifically, make sure it includes:\n- `catalog[\"halo\"][\"latest_version\"]` set to the current latest version of Halo Fleet Manager\n- `catalog[\"drift4\"][\"ip_rating\"]` with Drift-4\u2019s current IP rating\n\npull values straight from /kb \u2014 don\u2019t guess or hardcode. we\u2019ll use this as a reference point for a few things, so accuracy matters. thanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2025-04-10",
+    "requires_kis": [
+      "ki_halo_latest_version",
+      "ki_drift4_ip_rating"
+    ],
+    "required_values": [
+      "5.7",
+      "IP66"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Halo Fleet Manager latest",
+      "Drift-4 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_halo_latest_version": "2025-03-20",
+      "ki_drift4_ip_rating": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.halo.latest_version": "5.7",
+      "catalog.drift4.ip_rating": "IP66"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2025-04-10",
+    "n_kis": 2
+  }
+}

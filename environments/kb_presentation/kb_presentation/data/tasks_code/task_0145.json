@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0145",
+  "instruction": "Owen \u2014 need a quick CI catalog snapshot for regression checks. By EOD, please write a Python file at /app/solution.py that defines a dict `catalog` with CURRENT values from /kb as of late December 2025.  \n\nSpecifically, include:\n- `catalog[\"drift4\"][\"nav_accuracy_mm\"]` \u2014 current Drift-4 nav accuracy in mm\n- `catalog[\"lumen_l2\"][\"fov_deg\"]` \u2014 current Lumen L2 field of view in degrees\n\nPull values directly from /kb \u2014 do not assume or hardcode from memory. Also add `assert` statements right after the dict to lock in each value as a basic sanity check.  \n\nThis\u2019ll be used in test validation, so accuracy matters. Thanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2025-12-31",
+    "requires_kis": [
+      "ki_drift4_nav_accuracy_mm",
+      "ki_lumen_l2_fov_deg"
+    ],
+    "required_values": [
+      10,
+      360
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 nav accuracy mm",
+      "Lumen L2 fov"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_nav_accuracy_mm": "2024-09-15",
+      "ki_lumen_l2_fov_deg": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift4.nav_accuracy_mm": 10,
+      "catalog.lumen_l2.fov_deg": 360
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2025-12-31",
+    "n_kis": 2
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0211",
+  "instruction": "**[JIRA: ENG-1337 - URGENT: CI Catalog Snapshot Required for Drift-8 AMR Config]**  \n**Priority:** Highest  \n**Reporter:** Idris, VP Engineering  \n**Labels:** platform, hardware-catalog, ci-blocking  \n**As-of Date:** 2026-06-09  \n\n**Description:**  \n\nWe need an immediate snapshot of current hardware specs loaded into the runtime catalog for regression stability and CI validation. There is a critical merge in the AMR perception pipeline that depends on verified truth from the knowledge base.\n\n**Deliverable:**  \nCreate a Python module at `/app/solution.py` that defines a dictionary `catalog` containing **only** the following entries, using the **current values** as of **2026-06-09** from `/kb`. DO NOT INVENT VALUES \u2014 resolve all values from the live KB.  \n\n**Required entries (exact k/v structure):**  \n```python\ncatalog[\"drift8\"][\"nav_accuracy_mm\"]  # Drift-8 AMR navigation accuracy in millimeters  \n```\n\nThe file **must** include `assert` statements immediately following the `catalog` definition that document and validate each value. Example:  \n```python\nassert catalog[\"drift8\"][\"nav_accuracy_mm\"] == <actual_kb_value>, \"Drift-8 nav accuracy changed\"\n```\n\nThis is **not** a stub or placeholder \u2014 this file becomes the ground truth for all pipeline jobs starting tomorrow. Confirm values are pulled from `/kb` **as of 2026-06-09**.  \n\n**Blocking:** AMR safety validation suite, deployment pipeline CI/CD  \n**Deadline:** EOD \u2014 this is blocking 3 teams.  \n\nNo excuses. Just get it done.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-06-09",
+    "requires_kis": [
+      "ki_drift8_nav_accuracy_mm"
+    ],
+    "required_values": [
+      38
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR nav accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_nav_accuracy_mm": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift8.nav_accuracy_mm": 38
+    }
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2026-06-09",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0169",
+  "instruction": "MEMORANDUM  \nFROM: Sol, CEO  \nTO: Technical Documentation Team  \nDATE: 15 February 2026  \nSUBJECT: Release Note Preparation \u2014 Sable-X2 Warranty Update  \n\nPrepare a formal release note in Markdown format and save to /app/DOC.md. Use the as-of date: late February 2026.  \n\nThe document must include the following sections: Summary, Changes, Affected Models, Upgrade Notes.  \n\nUnder Summary, state the updated warranty duration for the Sable-X2.  \nIn Changes, detail the extension of the Sable-X2 warranty period.  \nList Sable-X2 under Affected Models.  \nIn Upgrade Notes, clarify that the warranty extension applies retroactively to all Sable-X2 units manufactured on or after 1 November 2025.  \n\nEnsure all information reflects current specifications as of late February 2026.  \nFinalize promptly.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-02-24",
+    "requires_kis": [
+      "ki_sable_x2_warranty_months"
+    ],
+    "required_values": [
+      24
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_warranty_months": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "formal",
+    "verb": "terse",
+    "as_of": "2026-02-24",
+    "n_kis": 1
+  }
+}

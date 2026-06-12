@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0136",
+  "instruction": "Hey team,  \n\nJust a quick note as we prep for next week\u2019s session with the support org\u2014friendly reminder that we\u2019ll need a dedicated slide deck by EOD Monday. Please make sure it\u2019s built with our frontline support folks in mind, keeping things clear and actionable.  \n\nThe deck should cover the fault codes and their meanings specific to the Drift-6 model\u2014this is critical for troubleshooting consistency. Since configurations and alerts can vary, we want to ensure everyone interprets and responds to these signals the same way.  \n\nAnd heads up: please pull all current info as of December 6, 2025, so we\u2019re aligned with the latest firmware behavior and documented code definitions.  \n\nLet me know if you need any context from recent customer cases\u2014we\u2019ve had a few repeat tickets that highlight why this clarity matters. Thanks for getting this polished and ready!",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-12-06",
+    "requires_kis": [
+      "ki_drift6_faultcodes"
+    ],
+    "required_values": [
+      "Fleet link lost > 5 s",
+      "Dock alignment out of tolerance",
+      "Emergency stop engaged",
+      "Firmware older than required",
+      "Vehicle outside geofence",
+      "IMU heading drift over threshold",
+      "Battery below safe reserve",
+      "Payload exceeds rated limit",
+      "Primary sensor occluded"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the fault codes and meanings for Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_faultcodes": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2025-12-06",
+    "n_kis": 1
+  }
+}

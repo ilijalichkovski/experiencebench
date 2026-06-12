@@ -1,0 +1,67 @@
+{
+  "task_name": "task_0132",
+  "instruction": "Hey\u2014can you write a Python file at /app/solution.py that defines a dict called `catalog` with the current values from /kb as of late November 2025? Need it structured so `catalog[\"drift8\"][<attribute>]` gives the live reading. Include exactly these: fault_E300, fault_E201, fault_E302, fault_E503, fault_E204, fault_E705, and top_speed_ms for the Drift-8 AMR. Pull all values directly from /kb\u2014don\u2019t hardcode anything made up.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-11-26",
+    "requires_kis": [
+      "ki_drift8_faultcodes",
+      "ki_drift8_top_speed_ms"
+    ],
+    "required_values": [
+      "Fleet link lost > 5 s",
+      "Firmware older than required",
+      "IMU heading drift over threshold",
+      "LiDAR returns lost > 200 ms",
+      "Battery below safe reserve",
+      "Primary sensor occluded",
+      1.7
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the fault codes and meanings for Drift-8 AMR",
+      "Drift-8 AMR top speed"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_faultcodes": "2025-09-27",
+      "ki_drift8_top_speed_ms": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift8.fault_E300": "Fleet link lost > 5 s",
+      "catalog.drift8.fault_E201": "Firmware older than required",
+      "catalog.drift8.fault_E302": "IMU heading drift over threshold",
+      "catalog.drift8.fault_E503": "LiDAR returns lost > 200 ms",
+      "catalog.drift8.fault_E204": "Battery below safe reserve",
+      "catalog.drift8.fault_E705": "Primary sensor occluded",
+      "catalog.drift8.top_speed_ms": 1.7
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2025-11-26",
+    "n_kis": 2
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0292",
+  "instruction": "Hey, can you draft a release note in Markdown and save it to /app/DOC.md? Need it by tomorrow\u2019s sync.  \n\nPer the latest specs as of 2026-11-11, include these sections:  \n- **Summary**  \n- **Changes** \u2013 must mention Drift-6 weight  \n- **Affected Models**  \n- **Upgrade Notes**  \n\nKeep it clear and internal-facing. Thanks!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-11-11",
+    "requires_kis": [
+      "ki_drift6_weight_kg"
+    ],
+    "required_values": [
+      115
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_weight_kg": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2026-11-11",
+    "n_kis": 1
+  }
+}

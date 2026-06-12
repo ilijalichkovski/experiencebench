@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0063",
+  "instruction": "hey reggie, can you throw together an integration guide for Drift-6? need it in markdown and saved to /app/DOC.md by end of day if possible. as of 2025-05-25, so we\u2019re working with current specs.\n\njust make sure it\u2019s got these sections: Overview, Prerequisites, Configuration, and Troubleshooting. oh and be sure to include a note about Drift-6\u2019s top speed in there \u2014 that\u2019s coming up a lot in onboarding lately. thanks!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-05-25",
+    "requires_kis": [
+      "ki_drift6_top_speed_ms"
+    ],
+    "required_values": [
+      1.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 top speed"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_top_speed_ms": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2025-05-25",
+    "n_kis": 1
+  }
+}

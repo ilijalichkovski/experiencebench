@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0297",
+  "instruction": "[OpsDoc-442]  \n**Create Integration Guide for Drift-8 AMR and Tessera V4 \u2014 Internal Markdown Doc**  \n*Reporter:* Reggie, Operations Lead  \n*Created:* 2026-12-03  \n*Priority:* Medium  \n*Labels:* docs, integration, hardware, amr  \n\nHey team,\n\nCould we get an internal integration guide drafted for connecting the Drift-8 AMR with the Tessera V4 system? We're rolling out a few new units in early December 2026, and having a clear reference will help both ops and field techs.\n\nPlease create a Markdown document and save it to `/app/DOC.md`. The guide should be straightforward but cover all key points based on the current specs as of early December 2026.\n\n**Required sections:**\n\n- **Overview**  \n  Include a brief summary of the integration, highlighting the Drift-8 Autonomous Mobile Robot\u2019s role and how it interfaces with the Tessera V4 platform.\n\n- **Prerequisites**  \n  List required hardware, software versions, and access permissions. Specifically note the Drift-8 AMR\u2019s operating weight and the Tessera V4 power requirements.\n\n- **Configuration**  \n  Step-by-step setup instructions. Be sure to reference the Drift-8 AMR weight and Tessera V4 power specs again in context\u2014these impact deployment safety and power planning.\n\n- **Troubleshooting**  \n  Common issues during integration and their fixes. Include weight-related stability warnings and power mismatch errors tied to Tessera V4.\n\nLet me know if you need hardware logs or vendor spec sheets\u2014we\u2019ve got them on file. Thanks for pulling this together!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-12-06",
+    "requires_kis": [
+      "ki_drift8_weight_kg",
+      "ki_tessera_v4_power_w"
+    ],
+    "required_values": [
+      215,
+      5.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR weight",
+      "Tessera V4 power"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_weight_kg": "2025-09-22",
+      "ki_tessera_v4_power_w": "2026-02-14"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2026-12-06",
+    "n_kis": 2
+  }
+}

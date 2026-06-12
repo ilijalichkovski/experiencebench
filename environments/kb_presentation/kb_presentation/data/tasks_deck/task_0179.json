@@ -1,0 +1,50 @@
+{
+  "task_name": "task_0179",
+  "instruction": "Handoff to Integrations Team \u2014 as of late March 2026\n\nPlease prepare a slide deck outlining the current configuration parameters and default settings for Sable-X3. Ensure all specifications reflect the latest stable release as of late March 2026. This information will support alignment on integration requirements and help identify any deviations from expected behavior.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-03-21",
+    "requires_kis": [
+      "ki_sable_x3_config"
+    ],
+    "required_values": [
+      90,
+      16,
+      0.6
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the configuration parameters and defaults of Sable-X3"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_config": "2025-07-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "neutral",
+    "verb": "medium",
+    "as_of": "2026-03-21",
+    "n_kis": 1
+  }
+}

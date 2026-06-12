@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0074",
+  "instruction": "Marcus: \"Alright, I need you to produce an integration guide in Markdown format\u2014please ensure it's saved to /app/DOC.md. This should be a formal internal document, so maintain a professional tone throughout. As of early July 2025, we're aligning with current specifications, and this guide must reflect up-to-date standards. The document must include the following sections: Overview, Prerequisites, Configuration, and Troubleshooting\u2014each as a heading. Under these, you must cover, among other relevant details, the OTA update size for Cortex OS, ensuring that specific point is clearly addressed within the appropriate section. Please ensure all information is derived strictly from our internal knowledge base\u2014do not extrapolate or introduce external assumptions. This guide will be referenced across teams, so completeness and accuracy are critical.\"",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-07-04",
+    "requires_kis": [
+      "ki_cortex_ota_size_mb"
+    ],
+    "required_values": [
+      300
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex OS ota size"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex_ota_size_mb": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "formal",
+    "verb": "verbose",
+    "as_of": "2025-07-04",
+    "n_kis": 1
+  }
+}

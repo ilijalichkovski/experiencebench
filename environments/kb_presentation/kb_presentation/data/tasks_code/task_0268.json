@@ -1,0 +1,67 @@
+{
+  "task_name": "task_0268",
+  "instruction": "Handing off to you \u2014 thanks for squeezing this in. Could you please create `/app/solution.py` that defines a `catalog` dict with the current values from `/kb` as of early October 2026?  \n\nPlease include exact entries for:  \n- `catalog[\"sable_x2\"][\"max_wind_ms\"]` (Sable-X2 max wind tolerance)  \n- `catalog[\"cortex\"][\"min_ram_mb\"]` (Cortex OS minimum RAM)  \n- `catalog[\"drift8\"][\"nav_accuracy_mm\"]` (Drift-8 AMR navigation accuracy in mm)  \n- `catalog[\"drift4\"][\"runtime_h\"]` (Drift-4 runtime in hours)  \n\nAlso add `assert` statements that verify each expected value from `/kb`. This will help us lock in the spec snapshot for the CI catalog.  \n\nAppreciate it!",
+  "info": {
+    "family": "code",
+    "as_of": "2026-10-02",
+    "requires_kis": [
+      "ki_sable_x2_max_wind_ms",
+      "ki_cortex_min_ram_mb",
+      "ki_drift8_nav_accuracy_mm",
+      "ki_drift4_runtime_h"
+    ],
+    "required_values": [
+      12.6,
+      512,
+      38,
+      6.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 max wind",
+      "Cortex OS min ram",
+      "Drift-8 AMR nav accuracy mm",
+      "Drift-4 runtime"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_max_wind_ms": "2024-11-25",
+      "ki_cortex_min_ram_mb": "2024-08-01",
+      "ki_drift8_nav_accuracy_mm": "2025-09-22",
+      "ki_drift4_runtime_h": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x2.max_wind_ms": 12.6,
+      "catalog.cortex.min_ram_mb": 512,
+      "catalog.drift8.nav_accuracy_mm": 38,
+      "catalog.drift4.runtime_h": 6.3
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "appreciative",
+    "verb": "terse",
+    "as_of": "2026-10-02",
+    "n_kis": 4
+  }
+}

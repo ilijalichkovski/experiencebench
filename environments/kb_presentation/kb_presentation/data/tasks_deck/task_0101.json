@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0101",
+  "instruction": "[FIELD-2025-0902-01]  \nFROM: Owen, Field Reliability Lead  \nPRIORITY: High  \nAS-OF DATE: September 2, 2025  \n\nRequesting development of a detailed internal slide deck tailored for a systems integrator audience. This is time-sensitive and must reflect current product and pricing data as of September 2, 2025.\n\nDeck must cover, at minimum:  \n- Technical specifications and field performance benchmarks of the Lumen L3 power system, including power delivery efficiency, thermal resilience under sustained loads, and integration requirements in mixed-vendor environments.  \n- The official list pricing structure for the Sable-X2 platform, broken down by base configuration and key optional modules, with notes on volume discount thresholds available to partners.\n\nAudience is a Tier-1 systems integrator currently evaluating hardware partners for a distributed edge deployment\u2014clarity, precision, and real-world applicability are critical. Avoid marketing fluff; emphasize technical credibility and cost transparency.  \n\nDeliverables: Approved slide deck in standard internal template, cleared for external sharing with partner engineering leads.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-09-02",
+    "requires_kis": [
+      "ki_lumen_l3_power_w",
+      "ki_sable_x2_list_price_usd"
+    ],
+    "required_values": [
+      11,
+      10600
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 power",
+      "Sable-X2 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_power_w": "2025-08-05",
+      "ki_sable_x2_list_price_usd": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2025-09-02",
+    "n_kis": 2
+  }
+}

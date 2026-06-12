@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0017",
+  "instruction": "Per our planning cycle as of December 16, 2024, please prepare a slide deck for the product team outlining the current financial and technical considerations around Lumen L2 power requirements, particularly as they relate to efficiency targets and thermal envelope constraints, and include a detailed breakdown of the I/O interfaces on Drift-4, covering bandwidth capacity, signal integrity margins, and compatibility with next-gen peripheral protocols. This will support alignment ahead of the architecture review next week.",
+  "info": {
+    "family": "deck",
+    "as_of": "2024-12-16",
+    "requires_kis": [
+      "ki_lumen_l2_power_w",
+      "ki_drift4_interfaces"
+    ],
+    "required_values": [
+      8,
+      "net @ n/a (camera stream)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ 10 Gbps (service + logs)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 power",
+      "the I/O interfaces of Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_power_w": "2024-10-20",
+      "ki_drift4_interfaces": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2024-12-16",
+    "n_kis": 2
+  }
+}

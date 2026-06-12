@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0174",
+  "instruction": "Handoff to Tech Writer:  \nPer internal knowledge base, draft an integration guide in Markdown format and save to /app/DOC.md. Use formal tone, keep content terse. Document as of mid March 2026.  \n\nRequired sections:  \n- Overview  \n- Prerequisites  \n- Configuration  \n- Troubleshooting  \n\nEnsure all sections are included and cover the following: the control range of Sable-X2 must be clearly defined in the relevant section. Base all details strictly on /kb.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-03-11",
+    "requires_kis": [
+      "ki_sable_x2_control_range_km"
+    ],
+    "required_values": [
+      4.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 control range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_control_range_km": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "formal",
+    "verb": "terse",
+    "as_of": "2026-03-11",
+    "n_kis": 1
+  }
+}

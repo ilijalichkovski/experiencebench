@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0104",
+  "instruction": "Hey \u2014 looping you in on a quick request for the integration team:  \n\nCould you please create a Python file at `/app/solution.py` that defines a dictionary called `catalog`, capturing the current known values for specific product specs as of **September 7, 2025**? This is to lock in a reference snapshot from the knowledge base for regression tracking and CI validation.  \n\nSpecifically, we need:  \n- `catalog[\"drift4\"][\"charge_time_h\"]` \u2014 this should hold the current charge time in hours for the Drift-4, pulled directly from `/kb`.\n\nPlease ensure all values are read from `/kb` only \u2014 no defaults or assumptions. This is strictly to reflect what\u2019s live in the system today.  \n\nThanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2025-09-07",
+    "requires_kis": [
+      "ki_drift4_charge_time_h"
+    ],
+    "required_values": [
+      2.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 charge time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_charge_time_h": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift4.charge_time_h": 2.4
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2025-09-07",
+    "n_kis": 1
+  }
+}

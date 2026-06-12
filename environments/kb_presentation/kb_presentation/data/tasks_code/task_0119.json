@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0119",
+  "instruction": "Subject: URGENT: Update solution.py with current catalog values from /kb  \n\nWe need the `catalog` dict in `/app/solution.\u200bpy` updated **now** with current values from `/kb` as of late October 2025.  \n\nDefine:  \n- `catalog[\"drift8\"][\"nav_accuracy_mm\"]` \u2014 Drift-8 AMR nav accuracy in mm  \n- `catalog[\"sable_x2\"][\"max_wind_ms\"]` \u2014 Sable-X2 max wind speed in m/s  \n\nInclude `assert` statements verifying each value. Pull only from `/kb` \u2014 no guesses. This is for a critical CI check.  \n\nDo this today.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-10-27",
+    "requires_kis": [
+      "ki_drift8_nav_accuracy_mm",
+      "ki_sable_x2_max_wind_ms"
+    ],
+    "required_values": [
+      38,
+      12.6
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR nav accuracy mm",
+      "Sable-X2 max wind"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_nav_accuracy_mm": "2025-09-22",
+      "ki_sable_x2_max_wind_ms": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift8.nav_accuracy_mm": 38,
+      "catalog.sable_x2.max_wind_ms": 12.6
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "urgent",
+    "verb": "terse",
+    "as_of": "2025-10-27",
+    "n_kis": 2
+  }
+}

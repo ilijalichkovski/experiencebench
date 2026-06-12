@@ -1,0 +1,53 @@
+{
+  "task_name": "task_0298",
+  "instruction": "Hey team \u2014 per our alignment on December 6, 2026, please generate a slide deck for the integrations group covering the fault codes and their corresponding meanings specific to the Sable-X2. Need clarity on every defined fault condition so downstream systems can interpret and respond appropriately. Make sure the info reflects current firmware behavior as of the as-of date \u2014 no legacy assumptions. Keep it tight but thorough; they\u2019ll be building alert logic off this.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-12-06",
+    "requires_kis": [
+      "ki_sable_x2_faultcodes"
+    ],
+    "required_values": [
+      "Dock alignment out of tolerance",
+      "Vehicle outside geofence",
+      "Battery below safe reserve",
+      "Drive motor over temperature",
+      "Payload exceeds rated limit",
+      "Sustained wheel slip detected"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the fault codes and meanings for Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_faultcodes": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2026-12-06",
+    "n_kis": 1
+  }
+}

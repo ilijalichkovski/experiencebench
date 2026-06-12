@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0152",
+  "instruction": "Hey team \u2014 need a draft of the exec slide deck ready by tomorrow morning. It\u2019s for the support org and needs to reflect where we stand as of mid-January 2026. \n\nMost urgent item: make sure we clearly cover the Lumen L2 field of view specs \u2014 support teams need the latest clarity on that before the leadership sync. Keep the tone on-brand, nothing speculative. Just facts from the internal KB, no fluff.\n\nLet\u2019s lock this down ASAP \u2014 I\u2019ll be reviewing first thing.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-01-20",
+    "requires_kis": [
+      "ki_lumen_l2_fov_deg"
+    ],
+    "required_values": [
+      360
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 fov"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_fov_deg": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2026-01-20",
+    "n_kis": 1
+  }
+}

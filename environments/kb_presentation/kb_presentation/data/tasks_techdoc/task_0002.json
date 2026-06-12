@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0002",
+  "instruction": "This is Sol, CEO. I\u2019d like you to prepare an integration guide in Markdown format for internal use, to be saved specifically at /app/DOC.md. Please ensure the document is dated as of early November 2024 to reflect the current specifications and system requirements.  \n\nI need the guide structured with the following sections: Overview, Prerequisites, Configuration, and Troubleshooting\u2014each as a distinct heading. Under Overview, provide a concise introduction that frames the purpose and scope of the integration. The Prerequisites section must include, among other dependencies, a clear statement on the minimum RAM requirement for Cortex OS, as defined in our internal knowledge base.  \n\nIn Configuration, outline the necessary setup steps and key parameters needed to successfully integrate the system, ensuring alignment with current operational standards. The Troubleshooting section should anticipate common issues and provide actionable resolution steps.  \n\nAll information must be drawn exclusively from our internal knowledge base\u2014do not assume, estimate, or introduce external details. Please take care to cover every required point, using accurate and formal language consistent with our technical documentation standards. The final document should be self-contained, precise, and ready for immediate use by the engineering teams.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2024-11-01",
+    "requires_kis": [
+      "ki_cortex_min_ram_mb"
+    ],
+    "required_values": [
+      512
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex OS min ram"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex_min_ram_mb": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "formal",
+    "verb": "verbose",
+    "as_of": "2024-11-01",
+    "n_kis": 1
+  }
+}

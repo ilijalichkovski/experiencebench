@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0008",
+  "instruction": "hey \u2014 per revops sync, toss a /app/solution.py together with a `catalog` dict using CURRENT /kb values as of Nov 11, 2024  \nneed just:\n- catalog[\"lumen_l2\"][\"fov_deg\"] \u2192 Lumen L2 fov  \n- catalog[\"cortex\"][\"min_ram_mb\"] \u2192 Cortex OS min ram  \nand slap an `assert` under each showing the actual value from /kb  \nthx",
+  "info": {
+    "family": "code",
+    "as_of": "2024-11-11",
+    "requires_kis": [
+      "ki_lumen_l2_fov_deg",
+      "ki_cortex_min_ram_mb"
+    ],
+    "required_values": [
+      360,
+      512
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 fov",
+      "Cortex OS min ram"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_fov_deg": "2024-10-20",
+      "ki_cortex_min_ram_mb": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.lumen_l2.fov_deg": 360,
+      "catalog.cortex.min_ram_mb": 512
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "casual",
+    "verb": "terse",
+    "as_of": "2024-11-11",
+    "n_kis": 2
+  }
+}

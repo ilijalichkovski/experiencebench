@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0287",
+  "instruction": "Dana to Tech Writing Team \u2014 Meet-prep note  \n\nWe need a release note drafted for the upcoming product update\u2014please have it saved as Markdown at /app/DOC.md by EOD tomorrow. Use today\u2019s date as the as-of: November 6, 2026.  \n\nKeep it clear and concise. The sections must be: Summary, Changes, Affected Models, and Upgrade Notes.  \n\nMake sure it includes the new Sable-X2 list price and the updated weight spec for the Lumen L3\u2014double-check the internal KB for the exact figures. This doc will be shared internally with field teams ahead of the client briefing, so accuracy is critical. Let me know if anything\u2019s missing.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-11-06",
+    "requires_kis": [
+      "ki_sable_x2_list_price_usd",
+      "ki_lumen_l3_weight_g"
+    ],
+    "required_values": [
+      10600,
+      450
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 list price",
+      "Lumen L3 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_list_price_usd": "2024-11-25",
+      "ki_lumen_l3_weight_g": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "brisk",
+    "verb": "medium",
+    "as_of": "2026-11-06",
+    "n_kis": 2
+  }
+}

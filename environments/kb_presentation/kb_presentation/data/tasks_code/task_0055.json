@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0055",
+  "instruction": "Subject: Request for Catalog Snapshot as of 2025-04-25\n\nHi there,\n\nHope you're doing well! I'm putting together a baseline snapshot of key product specs for this month\u2019s CI/CD validation suite, and I\u2019d really appreciate your help in capturing a consistent point-in-time view of the knowledge base.\n\nCould you please write a Python file at `/app/solution.py` that defines a dictionary called `catalog` with the current values from `/kb`, as of **2025-04-25**? This will help us ensure our test fixtures stay in sync with actual product data.\n\nSpecifically, I need just one entry included right now:  \n- `catalog[\"drift6\"][\"charge_time_h\"]` \u2014 this should reflect the current charge time for the Drift-6 model.\n\nPlease make sure the value comes directly from `/kb` \u2014 no defaults or assumed values. This file will serve as a reference for downstream checks, so accuracy is key.\n\nThanks so much for supporting this effort \u2014 having a reliable catalog snapshot makes a big difference in catching regressions early.\n\nBest,  \nReggie  \nOperations Lead",
+  "info": {
+    "family": "code",
+    "as_of": "2025-04-25",
+    "requires_kis": [
+      "ki_drift6_charge_time_h"
+    ],
+    "required_values": [
+      1.0
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 charge time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_charge_time_h": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift6.charge_time_h": 1.0
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2025-04-25",
+    "n_kis": 1
+  }
+}

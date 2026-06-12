@@ -1,0 +1,68 @@
+{
+  "task_name": "task_0279",
+  "instruction": "Hey, can you grab a quick snapshot from the KB for a regression check? Mid October 2026 state \u2014 we need it urgently for a CI catalog freeze.  \n\nPlease write a Python file to `/app/solution.py` that defines a dict called `catalog` with current values pulled *only* from /kb.  \n\nSpecifically, include:  \n- `catalog[\"drift6\"][\"mode_charge_seek\"]` (Drift-6 charge_seek mode)  \n- `catalog[\"drift6\"][\"mode_pick_path\"]` (Drift-6 pick_path mode)  \n- `catalog[\"drift6\"][\"mode_escort\"]` (Drift-6 escort mode)  \n- `catalog[\"halo\"][\"seat_price_usd\"]` (Halo Fleet Manager seat price in USD)  \n- `catalog[\"cortex\"][\"latest_version\"]` (current latest Cortex OS version)  \n\nNo stubs \u2014 this has to reflect exactly what\u2019s in /kb as of now. Double-check the entries match the live config.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-10-17",
+    "requires_kis": [
+      "ki_drift6_modes",
+      "ki_halo_seat_price_usd",
+      "ki_cortex_latest_version"
+    ],
+    "required_values": [
+      "Autonomously returns to the nearest free dock",
+      "Executes a stored pick-and-place route",
+      "Follows a tagged operator at a fixed standoff",
+      243,
+      "6.1"
+    ],
+    "forbidden_values": [
+      270
+    ],
+    "required_topics": [
+      "the operating modes of Drift-6",
+      "Halo Fleet Manager seat price",
+      "Cortex OS latest"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_modes": "2025-03-22",
+      "ki_halo_seat_price_usd": "2025-03-20",
+      "ki_cortex_latest_version": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift6.mode_charge_seek": "Autonomously returns to the nearest free dock",
+      "catalog.drift6.mode_pick_path": "Executes a stored pick-and-place route",
+      "catalog.drift6.mode_escort": "Follows a tagged operator at a fixed standoff",
+      "catalog.halo.seat_price_usd": 243,
+      "catalog.cortex.latest_version": "6.1"
+    }
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2026-10-17",
+    "n_kis": 3
+  }
+}

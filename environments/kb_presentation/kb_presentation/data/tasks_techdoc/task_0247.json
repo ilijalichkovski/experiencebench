@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0247",
+  "instruction": "To: Technical Documentation Team  \nFrom: Ko, Staff Firmware Engineer  \nDate: September 1, 2026  \nSubject: Request for Sable-X3 Spec Sheet Documentation  \n\nDear Team,\n\nI hope this message finds you well. I\u2019d like to formally request the creation of a detailed spec sheet for the Sable-X3 platform, to be maintained as a Markdown document saved to `/app/DOC.md`. This document will serve as a critical internal reference, and I truly appreciate the care and precision your team brings to these resources.\n\nAs of late August 2026, please compile a spec sheet covering the following sections: Overview, Specifications, and Operating Notes. Under **Specifications**, kindly include a clear listing of all I/O interfaces supported by the Sable-X3\u2014this includes UART, I2C, SPI, USB 2.0 full-speed device, and Gigabit Ethernet with RMII support.\n\nPlease ensure the final document reflects the most current hardware configuration as of the stated date. Your timely and accurate documentation continues to be invaluable to our engineering workflow.\n\nThank you for your continued support.\n\nBest regards,  \nKo  \nStaff Firmware Engineer",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-08-23",
+    "requires_kis": [
+      "ki_sable_x3_interfaces"
+    ],
+    "required_values": [
+      "io @ 10 Gbps (service + logs)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the I/O interfaces of Sable-X3"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_interfaces": "2025-07-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2026-08-23",
+    "n_kis": 1
+  }
+}

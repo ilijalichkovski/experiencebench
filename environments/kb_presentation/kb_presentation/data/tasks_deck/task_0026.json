@@ -1,0 +1,63 @@
+{
+  "task_name": "task_0026",
+  "instruction": "Hey team \u2014 need a deck pulled together for the support org by mid January 2025, so we\u2019re aligned on current product specs before the next rollout cycle. Make sure it covers: the field of view for Tessera V3, including active range and edge cases we\u2019ve seen in the wild; the full payload capacity and transmission behavior of Sable-X2 under variable load; a clear breakdown of Drift-4\u2019s configuration parameters \u2014 especially default settings, reset behavior, and which flags are mutable post-deploy; and don\u2019t skip Lumen L2\u2019s fov specs, particularly how ambient light conditions affect effective coverage. Keep it on-brand, no fluff \u2014 they need actionable clarity, not marketing speak. Let me know if any data gaps come up.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-01-15",
+    "requires_kis": [
+      "ki_tessera_v3_fov_deg",
+      "ki_sable_x2_payload_kg",
+      "ki_drift4_config",
+      "ki_lumen_l2_fov_deg"
+    ],
+    "required_values": [
+      120,
+      4.0,
+      2,
+      90,
+      "info",
+      1.3,
+      360
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V3 fov",
+      "Sable-X2 payload",
+      "the configuration parameters and defaults of Drift-4",
+      "Lumen L2 fov"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v3_fov_deg": "2025-01-15",
+      "ki_sable_x2_payload_kg": "2024-11-25",
+      "ki_drift4_config": "2024-09-22",
+      "ki_lumen_l2_fov_deg": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2025-01-15",
+    "n_kis": 4
+  }
+}

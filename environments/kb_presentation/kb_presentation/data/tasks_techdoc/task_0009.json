@@ -1,0 +1,70 @@
+{
+  "task_name": "task_0009",
+  "instruction": "Hey Idris,  \n\nThanks for flagging the need for better fault code clarity\u2014this\u2019ll be a huge help for support and field teams. Could you please put together a quick fault code reference doc and save it as `/app/DOC.md`? Let\u2019s aim for mid November 2024 specs to keep it current.\n\nJust needs three sections:  \n- **Summary**: Briefly cover Drift-4's operating modes, I/O interfaces, warranty period (in months), and top speed.  \n- **Fault Codes**: List each code with a clear description.  \n- **Recommended Actions**: Pair each fault with the right troubleshooting or escalation steps.  \n\nThis\u2019ll make a big difference\u2014really appreciate you owning it.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2024-11-16",
+    "requires_kis": [
+      "ki_drift4_modes",
+      "ki_drift4_interfaces",
+      "ki_drift4_warranty_months",
+      "ki_drift4_top_speed_ms"
+    ],
+    "required_values": [
+      "Continuous loop of a defined waypoint set",
+      "Follows a tagged operator at a fixed standoff",
+      "Autonomously returns to the nearest free dock",
+      "net @ n/a (camera stream)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ 10 Gbps (service + logs)",
+      12,
+      1.5
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Drift-4",
+      "the I/O interfaces of Drift-4",
+      "Drift-4 warranty months",
+      "Drift-4 top speed"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_modes": "2024-09-22",
+      "ki_drift4_interfaces": "2024-09-22",
+      "ki_drift4_warranty_months": "2024-09-15",
+      "ki_drift4_top_speed_ms": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2024-11-16",
+    "n_kis": 4
+  }
+}

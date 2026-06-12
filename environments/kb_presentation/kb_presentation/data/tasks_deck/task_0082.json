@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0082",
+  "instruction": "Subject: Urgent Request: Slide Deck Needed by EOD \u2013 Sable-X2 Payload Reliability Data as of 2025-07-19  \n\nHi Team,  \n\nI need your immediate support on something time-sensitive \u2014 we\u2019re finalizing a critical reliability review with execs early Monday, and I\u2019m being asked to present field performance data specific to the Sable-X2 payload as of today, 2025-07-19.  \n\nI need a comprehensive slide deck pulled together by end of day, tailored for our field-reliability engineers. This isn\u2019t a high-level overview \u2014 it needs technical depth and real-time accuracy. The deck must cover all known field behaviors and failure modes observed in the Sable-X2 payload to date, including environmental stress responses, anomalous telemetry patterns, and any corrective actions taken during deployment cycles.  \n\nThis is urgent because we\u2019re seeing inconsistencies across reports, and we need one canonical, up-to-date source grounded in the latest field data. Please ensure all metrics reflect observations and logs current as of 2025-07-19 \u2014 no older snapshots.  \n\nI know this is short notice, but your expertise is essential to getting this right. Let\u2019s make sure we\u2019re presenting a clear, accurate picture of how the Sable-X2 payload is holding up in real-world conditions.  \n\nThanks for moving quickly on this.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-07-19",
+    "requires_kis": [
+      "ki_sable_x2_payload_kg"
+    ],
+    "required_values": [
+      4.0
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_payload_kg": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2025-07-19",
+    "n_kis": 1
+  }
+}

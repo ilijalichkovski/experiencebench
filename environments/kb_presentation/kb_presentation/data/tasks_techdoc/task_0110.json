@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0110",
+  "instruction": "Hey Priya! When you get a sec, could you please draft up an internal integration guide in Markdown and drop it at /app/DOC.md? Let\u2019s keep it current as of September 27, 2025.\n\nJust needs four sections: Overview, Prerequisites, Configuration, and Troubleshooting. \n\nA couple of key details to weave in: the Drift-8 AMR\u2019s list price should be mentioned, plus the frame rate specs for the Tessera V3. Nothing too fancy\u2014just clear and useful for the team. Thanks!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-09-27",
+    "requires_kis": [
+      "ki_drift8_list_price_usd",
+      "ki_tessera_v3_frame_rate_fps"
+    ],
+    "required_values": [
+      41900,
+      60
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR list price",
+      "Tessera V3 frame rate"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_list_price_usd": "2025-09-22",
+      "ki_tessera_v3_frame_rate_fps": "2025-01-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2025-09-27",
+    "n_kis": 2
+  }
+}

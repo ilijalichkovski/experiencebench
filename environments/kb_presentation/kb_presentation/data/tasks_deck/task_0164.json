@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0164",
+  "instruction": "[Transcribed verbal ask]  \nHey, could you please put together a slide deck for the product team? Let\u2019s use February 14, 2026, as the as-of date so we\u2019re all aligned on current figures. I need it to cover the Tessera V4 list price\u2014just the official number, nothing estimated. Also, include the configuration parameters for Drift-6 and make sure to specify the default settings for each, so there\u2019s no ambiguity in how it\u2019s currently deployed out of the box. Keep it clear and concise, but make sure both topics are fully addressed.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-02-14",
+    "requires_kis": [
+      "ki_tessera_v4_list_price_usd",
+      "ki_drift6_config"
+    ],
+    "required_values": [
+      1650,
+      1.0,
+      "warn",
+      100
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 list price",
+      "the configuration parameters and defaults of Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_list_price_usd": "2026-02-14",
+      "ki_drift6_config": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "neutral",
+    "verb": "medium",
+    "as_of": "2026-02-14",
+    "n_kis": 2
+  }
+}

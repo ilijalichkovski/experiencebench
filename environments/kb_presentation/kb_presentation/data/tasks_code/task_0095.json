@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0095",
+  "instruction": "From: Idris, VP Engineering  \nSubject: Catalog snapshot for Lumen L2  \n\nGenerate /app/solution.py defining `catalog` dict with current values from /kb as of late August 2025.  \n\nNeed: catalog[\"lumen_l2\"][\"weight_g\"] set to the live weight in grams.  \n\nPull data directly from /kb\u2014no defaults, no stubs. Just one file, accurate as of today.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-08-23",
+    "requires_kis": [
+      "ki_lumen_l2_weight_g"
+    ],
+    "required_values": [
+      250
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_weight_g": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.lumen_l2.weight_g": 250
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2025-08-23",
+    "n_kis": 1
+  }
+}

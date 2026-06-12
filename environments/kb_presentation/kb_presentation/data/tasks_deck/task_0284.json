@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0284",
+  "instruction": "Subject: Request for Updated Slide Deck \u2013 Sable-X3 Performance Overview  \n\nDear Team,  \n\nAs we approach the end of the planning cycle for Q1 2027, I\u2019m reaching out to request an updated internal slide deck tailored for our upcoming discussions with a key systems integrator partner. The material should reflect current performance benchmarks as of early November 2026, ensuring alignment with the latest field data and operational metrics.  \n\nThe primary focus of the deck should be on the Sable-X3\u2019s flight time, particularly under sustained operational loads and across variable environmental conditions. This partner is in the final phase of evaluating platform efficiency for integration into their logistics automation suite, so accurate, up-to-date figures on endurance are critical. Please include telemetry-supported averages, edge-case durations, and any observed variance related to payload configurations.  \n\nEnsure the material remains consistent with our technical branding and avoids forward-looking statements beyond currently verified performance. The systems integrator will be using this information to finalize architectural designs, so precision and traceability to real-world data are essential.  \n\nKindly circulate the draft by end of week for internal review.  \n\nBest regards,  \nYara  \nCFO",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-11-01",
+    "requires_kis": [
+      "ki_sable_x3_flight_time_min"
+    ],
+    "required_values": [
+      52
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 flight time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_flight_time_min": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2026-11-01",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0071",
+  "instruction": "Marcus here \u2014 need your help urgently on a spec sheet for the Halo Fleet Manager. We\u2019re finalizing Q3 planning and leadership needs a clear, up-to-date reference on the current state of the platform as of late June 2025.\n\nPlease draft a Markdown document and save it to `/app/DOC.md`. This is a spec sheet, so keep it structured and factual. Include these sections exactly: **Overview**, **Specifications**, and **Operating Notes**.\n\nIn the **Overview**, give a concise summary of what Halo Fleet Manager is, its core purpose, and its role within our current fleet operations ecosystem.  \n\nUnder **Specifications**, detail the latest technical capabilities \u2014 version number, supported integrations, deployment model (cloud, on-prem, hybrid), scalability limits (e.g., max fleet size, concurrent users), security features, and any relevant API or automation support.\n\nThe **Operating Notes** section should cover known limitations, required maintenance windows, dependencies on other systems, and recommended best practices for uptime and performance.\n\nMake sure everything reflects the *latest* release as of late June 2025. Double-check against the internal knowledge base \u2014 no outdated specs. This document will go straight to execs, so precision matters. Let me know once it\u2019s in place.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-06-29",
+    "requires_kis": [
+      "ki_halo_latest_version"
+    ],
+    "required_values": [
+      "5.7"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Halo Fleet Manager latest"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_halo_latest_version": "2025-03-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2025-06-29",
+    "n_kis": 1
+  }
+}

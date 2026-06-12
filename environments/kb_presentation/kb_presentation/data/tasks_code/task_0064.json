@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0064",
+  "instruction": "Meeting-prep note: need a Python file at /app/solution.py that defines a dict called `catalog`, capturing current product specs from /kb as of June 4, 2025. Specifically, make sure it includes catalog[\"dock_d1\"][\"charge_power_kw\"] for the Orveon Dock D1's charge power and catalog[\"drift4\"][\"runtime_h\"] for the Drift-4 runtime. Include assert statements next to each entry that document the actual values currently in /kb\u2014this will serve as a regression-safe snapshot for Friday\u2019s cross-team alignment. Just the file, no extras.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-06-04",
+    "requires_kis": [
+      "ki_dock_d1_charge_power_kw",
+      "ki_drift4_runtime_h"
+    ],
+    "required_values": [
+      6.7,
+      6.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Orveon Dock D1 charge power",
+      "Drift-4 runtime"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_dock_d1_charge_power_kw": "2025-04-18",
+      "ki_drift4_runtime_h": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.dock_d1.charge_power_kw": 6.7,
+      "catalog.drift4.runtime_h": 6.3
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "brisk",
+    "verb": "medium",
+    "as_of": "2025-06-04",
+    "n_kis": 2
+  }
+}

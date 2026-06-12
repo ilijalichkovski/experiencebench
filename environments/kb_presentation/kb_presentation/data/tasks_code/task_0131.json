@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0131",
+  "instruction": "Handing off to engineering \u2014 need this urgently for tomorrow\u2019s audit review.  \n\nPlease create `/app/solution.py` that defines a dictionary `catalog` where `catalog[\"halo\"][\"max_fleet_size\"]` holds the current max fleet size value for Halo Fleet Manager, as recorded in `/kb` as of 2025-11-21. This must reflect the live state from the knowledge base \u2014 no defaults, no guesses.  \n\nAlso include `assert` statements in the file that explicitly verify the value of each field against what\u2019s documented in `/kb`, so we can treat this as a frozen snapshot for compliance.  \n\nDo not proceed with any assumptions \u2014 pull the exact current values from `/kb` as of 2025-11-21. This file will serve as our official configuration ledger for the Halo integration audit.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-11-21",
+    "requires_kis": [
+      "ki_halo_max_fleet_size"
+    ],
+    "required_values": [
+      100
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Halo Fleet Manager max fleet size"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_halo_max_fleet_size": "2025-03-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.halo.max_fleet_size": 100
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2025-11-21",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0112",
+  "instruction": "hey team, need a solid deck ready by tomorrow morning for a systems integrator we\u2019re briefing early next week \u2014 make sure it\u2019s current as of early October 2025, nothing outdated. we\u2019re walking them through integration pathways, so it needs to be thorough but sharp. include deep coverage of the Lumen L3 fov \u2014 they\u2019re particularly interested in how the field of view plays into spatial alignment and edge sensing in mixed environments. also, absolutely must have a dedicated section on Drift-6 runtime behavior \u2014 how it handles session persistence, handoff latency, and background resource throttling. don\u2019t just gloss over it; they\u2019ll drill in. deck should reflect actual field behavior, not just specs. make sure it\u2019s on-brand and ops-ready \u2014 they\u2019re evaluating for a multimodal rollout.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-10-02",
+    "requires_kis": [
+      "ki_lumen_l3_fov_deg",
+      "ki_drift6_runtime_h"
+    ],
+    "required_values": [
+      180,
+      6.62
+    ],
+    "forbidden_values": [
+      7.2
+    ],
+    "required_topics": [
+      "Lumen L3 fov",
+      "Drift-6 runtime"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_fov_deg": "2025-08-05",
+      "ki_drift6_runtime_h": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2025-10-02",
+    "n_kis": 2
+  }
+}

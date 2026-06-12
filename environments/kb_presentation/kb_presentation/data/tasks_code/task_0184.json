@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0184",
+  "instruction": "To: Engineering Team  \nFrom: Ko, Staff Firmware Engineer  \nDate: 2026-04-05  \nSubject: Request for Solution Catalog Snapshot  \n\nPlease prepare a Python file at /app/solution.py that defines a dictionary named `catalog`, capturing current hardware specs from /kb as of today (2026-04-05).  \n\nInclude the following entries:  \n- `catalog[\"cortex6\"][\"supported_models\"]` \u2014 list of models currently supported by Cortex 6 Edge  \n- `catalog[\"tessera_v4\"][\"power_w\"]` \u2014 power draw in watts for Tessera V4  \n- `catalog[\"drift4\"][\"charge_time_h\"]` \u2014 charge time in hours for Drift-4  \n\nPopulate values directly from /kb; no defaults or placeholders.  \nThis will serve as a reference snapshot for today\u2019s integration validation.  \n\nThanks!  \n\u2014 Ko",
+  "info": {
+    "family": "code",
+    "as_of": "2026-04-05",
+    "requires_kis": [
+      "ki_cortex6_supported_models",
+      "ki_tessera_v4_power_w",
+      "ki_drift4_charge_time_h"
+    ],
+    "required_values": [
+      "Drift + Sable",
+      5.3,
+      2.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex 6 Edge supported models",
+      "Tessera V4 power",
+      "Drift-4 charge time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_supported_models": "2026-04-01",
+      "ki_tessera_v4_power_w": "2026-02-14",
+      "ki_drift4_charge_time_h": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.cortex6.supported_models": "Drift + Sable",
+      "catalog.tessera_v4.power_w": 5.3,
+      "catalog.drift4.charge_time_h": 2.4
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2026-04-05",
+    "n_kis": 3
+  }
+}

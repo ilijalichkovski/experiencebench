@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0014",
+  "instruction": "To: Technical Documentation Team  \nFrom: Reggie, Operations Lead  \nDate: November 26, 2024  \nSubject: Request for Release Note Documentation \u2013 Lumen L2 and Drift-4 Updates  \n\nDear Team,\n\nI hope this message finds you well. I am writing to formally request the preparation of a comprehensive release note in Markdown format, to be saved at `/app/DOC.md`, reflecting the latest system and performance updates as of late November 2024. Your continued dedication to clear, accurate, and timely documentation continues to be an invaluable asset to our operations, and I sincerely appreciate your efforts.\n\nThis release note should capture key updates related to two of our core systems: the Lumen L2 model and the Drift-4 platform. Specifically, please include the following sections in the document: **Summary**, **Changes**, **Affected Models**, and **Upgrade Notes**.\n\nUnder **Summary**, kindly provide an overview highlighting that the primary updates involve refinements to the Lumen L2\u2019s positional accuracy\u2014now specified in millimeters\u2014and performance enhancements to the Drift-4\u2019s top speed.  \n\nIn the **Changes** section, please detail that the Lumen L2 now demonstrates improved accuracy measured in millimeters, reflecting tighter calibration and enhanced sensor fusion. Additionally, the Drift-4 has undergone propulsion and aerodynamic tuning, resulting in a measurable increase in its maximum operational top speed.\n\nThe **Affected Models** section should explicitly list both the Lumen L2 and the Drift-4 as systems impacted by these updates, noting that both hardware and embedded firmware revisions are involved.\n\nFinally, in **Upgrade Notes**, include guidance for operations and maintenance teams regarding firmware compatibility, recommended calibration procedures for the Lumen L2\u2019s accuracy improvements, and any deployment considerations related to the increased performance envelope of the Drift-4.\n\nPlease ensure all content is grounded in the current internal knowledge base and reflects the status of systems as of late November 2024. Your attention to detail and consistency in documentation continues to set a high standard across departments.\n\nThank you again for your professionalism and support in this effort.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2024-11-26",
+    "requires_kis": [
+      "ki_lumen_l2_accuracy_mm",
+      "ki_drift4_top_speed_ms"
+    ],
+    "required_values": [
+      28,
+      1.5
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 accuracy mm",
+      "Drift-4 top speed"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_accuracy_mm": "2024-10-20",
+      "ki_drift4_top_speed_ms": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2024-11-26",
+    "n_kis": 2
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "task_name": "task_0017",
+  "instruction": "Hey team \u2014 per our planning sync today, can you draft the release notes for the upcoming firmware update? Need it in Markdown format and saved to /app/DOC.md by EOD tomorrow. As of December 16, 2024, please cover the following:\n\nWe need four clear sections:  \n**Summary** \u2014 give a high-level view of what this release includes  \n**Changes** \u2014 list all functional and performance updates, making sure to include the new Lumen L2 power optimization features and updates to the I/O interfaces on the Drift-4 unit  \n**Affected Models** \u2014 explicitly call out which models are impacted; that\u2019ll include any device running the legacy power module and Drift-4 variants with the Gen2 I/O stack  \n**Upgrade Notes** \u2014 provide guidance for deployment, especially around firmware compatibility for the updated I/O behavior on Drift-4 and the new power profile activation steps for Lumen L2  \n\nDouble-check all details against the latest spec docs from the hardware team. Keep the tone technical but accessible for internal ops and support. Let me know if anything\u2019s missing.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2024-12-16",
+    "requires_kis": [
+      "ki_lumen_l2_power_w",
+      "ki_drift4_interfaces"
+    ],
+    "required_values": [
+      8,
+      "net @ n/a (camera stream)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ 10 Gbps (service + logs)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 power",
+      "the I/O interfaces of Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_power_w": "2024-10-20",
+      "ki_drift4_interfaces": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2024-12-16",
+    "n_kis": 2
+  }
+}

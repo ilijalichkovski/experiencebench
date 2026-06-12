@@ -1,0 +1,61 @@
+{
+  "task_name": "task_0144",
+  "instruction": "Hey, Priya mentioned this during our sync earlier\u2014can you please draft an integration guide for the Drift-8 AMR and Sable-X3 hardware? Just needs to be a clear Markdown doc saved to `/app/DOC.md`. Do this as of late December 2025, so we\u2019re reflecting the latest specs.\n\nMake sure it\u2019s structured with these sections: Overview, Prerequisites, Configuration, and Troubleshooting. \n\nIn the Overview, include the Drift-8 AMR\u2019s IP rating\u2014we\u2019re using the one rated IP54 for indoor industrial environments. Then in Prerequisites, list out all the I/O interfaces on the Sable-X3: that\u2019s the dual Gigabit Ethernet ports with PoE+, four digital input channels, two relay outputs, USB 3.0, and the CAN 2.0B interface. \n\nRest of the sections should build logically from there\u2014what you need before setup, how to actually configure the integration, and common issues folks might hit with suggested fixes. Keep it practical, not a manual. Thanks!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-12-31",
+    "requires_kis": [
+      "ki_drift8_ip_rating",
+      "ki_sable_x3_interfaces"
+    ],
+    "required_values": [
+      "IP66",
+      "io @ 10 Gbps (service + logs)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR ip rating",
+      "the I/O interfaces of Sable-X3"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_ip_rating": "2025-09-22",
+      "ki_sable_x3_interfaces": "2025-07-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2025-12-31",
+    "n_kis": 2
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "task_name": "task_0162",
+  "instruction": "MEMORANDUM\n\nTO: Enterprise Customer Leadership Team  \nFROM: Owen, Field Reliability Lead  \nDATE: February 9, 2026  \nSUBJECT: Request for Custom Slide Deck \u2013 Product Configuration, Warranty, and Fault Diagnostics Overview  \n\nDear Valued Partner,\n\nIn support of our ongoing collaboration and your upcoming technical review, I request a formal slide deck tailored for your enterprise leadership and engineering stakeholders. The presentation should reflect current product specifications and support data as of February 9, 2026.\n\nThe deck must include the following coverage areas:\n\n- A clear statement of the standard warranty period for the Sable-X2 system, including any region-specific applicability.\n- A detailed explanation of the configuration parameters and default settings associated with the Drift-4 navigation module, ensuring clarity for integration planning.\n- An overview of the Sable-X3 camera subsystem, focusing on its role in environmental sensing and operational reliability.\n- A comprehensive reference section outlining the fault codes specific to the Drift-8 Autonomous Mobile Robot (AMR), along with their corresponding diagnostic meanings to facilitate rapid troubleshooting.\n\nPlease ensure the material reflects our latest technical documentation and maintains alignment with corporate branding standards. This deck will be instrumental in reinforcing confidence around field support readiness and long-term system performance.\n\nKindly provide the finalized deliverable by close of business Friday to accommodate internal alignment ahead of our joint review.\n\nRespectfully,  \nOwen  \nField Reliability Lead",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-02-09",
+    "requires_kis": [
+      "ki_sable_x2_warranty_months",
+      "ki_drift4_config",
+      "ki_sable_x3_camera_mp",
+      "ki_drift8_faultcodes"
+    ],
+    "required_values": [
+      24,
+      2,
+      90,
+      "info",
+      1.3,
+      48,
+      "Fleet link lost > 5 s",
+      "Firmware older than required",
+      "IMU heading drift over threshold",
+      "LiDAR returns lost > 200 ms",
+      "Battery below safe reserve",
+      "Primary sensor occluded"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 warranty months",
+      "the configuration parameters and defaults of Drift-4",
+      "Sable-X3 camera",
+      "the fault codes and meanings for Drift-8 AMR"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_warranty_months": "2024-11-25",
+      "ki_drift4_config": "2024-09-22",
+      "ki_sable_x3_camera_mp": "2025-06-12",
+      "ki_drift8_faultcodes": "2025-09-27"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-02-09",
+    "n_kis": 4
+  }
+}

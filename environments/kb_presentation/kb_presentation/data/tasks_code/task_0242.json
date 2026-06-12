@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0242",
+  "instruction": "Hey, could you whip up a quick /app/solution.py for me?  \n\nWe need a `catalog` dict with current values from /kb as of mid August 2026.  \n\nJust two entries:  \n- `catalog[\"sable_x4\"][\"warranty_months\"]` \u2192 Sable-X4 warranty in months  \n- `catalog[\"drift8\"][\"max_grade_pct\"]` \u2192 Drift-8 AMR max grade percentage  \n\nPull directly from /kb\u2014no guessing.  \n\nThanks\u2014really appreciate it!",
+  "info": {
+    "family": "code",
+    "as_of": "2026-08-13",
+    "requires_kis": [
+      "ki_sable_x4_warranty_months",
+      "ki_drift8_max_grade_pct"
+    ],
+    "required_values": [
+      12,
+      15
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 warranty months",
+      "Drift-8 AMR max grade"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_warranty_months": "2026-07-09",
+      "ki_drift8_max_grade_pct": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x4.warranty_months": 12,
+      "catalog.drift8.max_grade_pct": 15
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "appreciative",
+    "verb": "terse",
+    "as_of": "2026-08-13",
+    "n_kis": 2
+  }
+}

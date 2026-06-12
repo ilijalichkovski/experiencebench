@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0272",
+  "instruction": "Hey Owen \u2014 big thanks for all the work you've been putting in lately to stabilize the field deployments. Your insights on Sable-X2 have been gold.  \n\nQuick ask: Could you please put together a concise integration guide for internal use? We\u2019re rolling out a few more units in early October 2026, and having a clear reference will help the reliability and field teams stay aligned.  \n\nIf you could draft a Markdown doc and drop it at `/app/DOC.md`, that\u2019d be perfect. Please include these sections:  \n\n**Overview** \u2013 cover the purpose of the guide and the role of Sable-X2 in current field configurations.  \n**Prerequisites** \u2013 list what teams need in place before integration (hardware, software, access).  \n**Configuration** \u2013 step-by-step setup, with emphasis on the Sable-X2 control range as defined in the latest specs.  \n**Troubleshooting** \u2013 common field issues and known fixes, especially those tied to control range deviations.  \n\nReally appreciate you owning this \u2014 your on-the-ground experience is exactly what\u2019ll make this doc land right.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-10-07",
+    "requires_kis": [
+      "ki_sable_x2_control_range_km"
+    ],
+    "required_values": [
+      4.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 control range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_control_range_km": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2026-10-07",
+    "n_kis": 1
+  }
+}

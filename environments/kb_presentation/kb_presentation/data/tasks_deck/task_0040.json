@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0040",
+  "instruction": "Handed off to Sales Leadership as of late February 2025, the technical enablement deck for regional sales teams includes updated guidance on post-deployment support terms, with specific emphasis on the extended warranty period now in effect for Drift-4 units\u2014reflecting the latest service policy revision. All customer-facing materials should reference the increased warranty coverage duration, which has been formally adjusted to align with field performance data and long-term reliability metrics. Please ensure all client discussions and proposals reflect the current warranty terms as finalized in Q1 2025.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-02-24",
+    "requires_kis": [
+      "ki_drift4_warranty_months"
+    ],
+    "required_values": [
+      12
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_warranty_months": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "formal",
+    "verb": "verbose",
+    "as_of": "2025-02-24",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "task_name": "task_0217",
+  "instruction": "Hey team, hope everyone's having a solid week so far! I'm prepping for this Thursday's product alignment meeting with Jordan and the engineering leads, and I'd love to walk in with a clear, up-to-date release note that we can use to align on the latest hardware tweaks. Could we get a Markdown release note drafted and saved to `/app/DOC/DOC.md` by end of day Wednesday? That way I\u2019ve got time to digest it before the meeting.\n\nThe goal is to have a shared, internal reference that reflects our current specs as of **2026-06-24**\u2014nothing feels worse than quoting outdated numbers in front of engineering, right? \ud83d\ude05\n\nHere\u2019s what I\u2019d like to see covered\u2014please make sure the doc includes these sections with the following details:\n\n**Summary**  \nJust a quick overview of what\u2019s changed recently across the Sable and Drift lines\u2014nothing too flashy, just enough to frame the updates.\n\n**Changes**  \nNeed to call out two things here: the updated control range for the Sable-X3, and the improved turning radius for the Drift-8 AMR. Also include the Drift-4\u2019s updated charge time\u2014this one\u2019s been a big selling point lately.\n\n**Affected Models**  \nList Sable-X3 and Drift-8 for the control and turning updates, and Drift-4 for the charge time. Let\u2019s keep it clean and model-specific.\n\n**Upgrade Notes**  \nThis section should spell out the configuration parameters and default settings for the Sable-X3. I\u2019ve had a few reps ask about this, and we\u2019re giving mixed answers\u2014let\u2019s lock it down.\n\nIf we can get this together soon, it\u2019ll really help keep Sales and Engineering in sync. Let me know if anything here needs clarification!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-06-24",
+    "requires_kis": [
+      "ki_sable_x3_control_range_km",
+      "ki_drift8_turning_radius_m",
+      "ki_sable_x3_config",
+      "ki_drift4_charge_time_h"
+    ],
+    "required_values": [
+      11.8,
+      1.31,
+      90,
+      16,
+      0.6,
+      2.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 control range",
+      "Drift-8 AMR turning radius",
+      "the configuration parameters and defaults of Sable-X3",
+      "Drift-4 charge time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_control_range_km": "2025-06-12",
+      "ki_drift8_turning_radius_m": "2025-09-22",
+      "ki_sable_x3_config": "2025-07-01",
+      "ki_drift4_charge_time_h": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2026-06-24",
+    "n_kis": 4
+  }
+}

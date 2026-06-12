@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0094",
+  "instruction": "Handing off to you for the board deck\u2014please pull in the latest data as of 2025-08-18. Key points to cover: Sable-X3\u2019s operating modes and Drift-4\u2019s turning radius. Keep it crisp and on-brand. Thanks!",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-08-18",
+    "requires_kis": [
+      "ki_sable_x3_modes",
+      "ki_drift4_turning_radius_m"
+    ],
+    "required_values": [
+      "Continuous loop of a defined waypoint set",
+      "Follows a tagged operator at a fixed standoff",
+      "Executes a stored pick-and-place route",
+      "Autonomously returns to the nearest free dock",
+      0.58
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Sable-X3",
+      "Drift-4 turning radius"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_modes": "2025-07-01",
+      "ki_drift4_turning_radius_m": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2025-08-18",
+    "n_kis": 2
+  }
+}

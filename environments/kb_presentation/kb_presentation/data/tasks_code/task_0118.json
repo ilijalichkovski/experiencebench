@@ -1,0 +1,67 @@
+{
+  "task_name": "task_0118",
+  "instruction": "Task: Create Python Catalog Module with Verified Assertions  \nFrom: Ravi, RevOps  \nPriority: Normal  \nComponent: Integration  \nLabels: catalog, revops, kb-sync  \n\nHey team,\n\nHope you're doing well! I'm reaching out to request a small but critical utility to help lock down our current hardware specs for regression tracking and configuration auditing. As we've discussed in the recent cross-team sync, having a reliable, versioned snapshot of key platform parameters greatly improves downstream consistency \u2014 especially as we approach the next integration milestone.\n\nCould you please write a Python file at `/app/solution.py` that defines a dictionary called `catalog`? This should represent a point-in-time view of selected device specifications **as of late October 2025**, pulled directly from the knowledge base at `/kb`.\n\nSpecifically, the script should populate:\n- `catalog[\"drift8\"][\"runtime_h\"]` \u2013 this corresponds to the **Drift-8 AMR runtime** in hours under standard duty cycle\n- `catalog[\"drift8\"][\"weight_kg\"]` \u2013 the **Drift-8 AMR weight** in kilograms\n- `catalog[\"lumen_l2\"][\"accuracy_mm\"]` \u2013 the **Lumen L2 accuracy** expressed in millimeters\n- `catalog[\"lumen_l3\"][\"range_m\"]` \u2013 the **Lumen L3 sensing range** in meters\n\nImportantly, all values must be read directly from `/kb` \u2014 no defaults or hard-coded assumptions. To aid traceability and prevent subtle regressions, please include `assert` statements in the file that document the expected value of each entry at this point in time.\n\nFor example:\n```python\nassert catalog[\"drift8\"][\"runtime_h\"] == 11.4, \"Drift-8 runtime must match KB spec from late October 2025\"\n```\n...and so on for each of the four entries.\n\nThis will serve as a lightweight, executable spec snapshot and will be used in CI validation going forward. Really appreciate your help building this guardrail \u2014 it's going to make audits so much smoother.\n\nThanks so much for your support!",
+  "info": {
+    "family": "code",
+    "as_of": "2025-10-22",
+    "requires_kis": [
+      "ki_drift8_runtime_h",
+      "ki_drift8_weight_kg",
+      "ki_lumen_l2_accuracy_mm",
+      "ki_lumen_l3_range_m"
+    ],
+    "required_values": [
+      6.7,
+      215,
+      28,
+      95
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR runtime",
+      "Drift-8 AMR weight",
+      "Lumen L2 accuracy mm",
+      "Lumen L3 range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_runtime_h": "2025-09-22",
+      "ki_drift8_weight_kg": "2025-09-22",
+      "ki_lumen_l2_accuracy_mm": "2024-10-20",
+      "ki_lumen_l3_range_m": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift8.runtime_h": 6.7,
+      "catalog.drift8.weight_kg": 215,
+      "catalog.lumen_l2.accuracy_mm": 28,
+      "catalog.lumen_l3.range_m": 95
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2025-10-22",
+    "n_kis": 4
+  }
+}

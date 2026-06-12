@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0038",
+  "instruction": "[URGENT: Sales Enablement] Slide Deck Request for Regional Sales \u2013 Mid February 2025 Update  \n\nFROM: Mei, Chief Revenue Officer  \nPRIORITY: High  \nDUE: EOD Thursday  \n\nWe need an updated, on-brand slide deck for the regional sales team ahead of next week\u2019s field kickoffs. Deck must reflect current data as of mid February 2025.  \n\nCritical to include clear, customer-ready messaging around the Sable-X2\u2019s IP rating\u2014sales is seeing increased technical inquiries and needs confident talking points. This feature is a key differentiator in rugged deployment environments and must be highlighted effectively.  \n\nEnsure all content aligns with latest branding and technical specs from the KB. No placeholders. Deliver final version to the shared enablement folder and notify channel leads.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-02-19",
+    "requires_kis": [
+      "ki_sable_x2_ip_rating"
+    ],
+    "required_values": [
+      "IP54"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_ip_rating": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2025-02-19",
+    "n_kis": 1
+  }
+}

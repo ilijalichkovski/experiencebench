@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0146",
+  "instruction": "Hi there \u2014 hope you're having a great start to the week! \ud83d\ude0a\n\nI'm reaching out because we're finalizing some key updates for our internal release comms, and I'd love for you to draft a clear, concise release note to document a couple of important product changes as of **2026-0 Remarks: 05**. Could you please put together a Markdown document and save it to `/app/DOC.md` when you're done?\n\nThe note should include the following sections: **Summary**, **Changes**, **Affected Models**, and **Upgrade Notes** \u2014 nothing too flashy, just straightforward and accurate.\n\nFor the **Summary**, let\u2019s kick things off with a high-level view highlighting the updates to our latest AMR models \u2014 nothing confidential, just what\u2019s relevant for internal teams who need to stay aligned.\n\nUnder **Changes**, please include two key details: first, that the **Drift-6** now has an updated top speed (per the latest verified data); and second, a clear note about the **operating modes available on the Drift-8 AMR** \u2014 this has been a frequent point of confusion in support, so clarity is key.\n\nThe **Affected Models** section should list both the **Drift-6** and **Drift-8** since the updates apply to those specifically.\n\nThen in **Upgrade Notes**, just a quick heads-up for field teams \u2014 no breaking changes, but awareness of performance and mode behavior is recommended when deploying or servicing these units post-upgrade.\n\nThanks so much \u2014 this\u2019ll really help keep sales, support, and operations on the same page. Let me know if you need a second look at the KB entries!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-01-05",
+    "requires_kis": [
+      "ki_drift6_top_speed_ms",
+      "ki_drift8_modes"
+    ],
+    "required_values": [
+      1.4,
+      "Continuous loop of a defined waypoint set",
+      "Autonomously returns to the nearest free dock",
+      "Direct teleoperation via the Halo console",
+      "Follows a tagged operator at a fixed standoff"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 top speed",
+      "the operating modes of Drift-8 AMR"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_top_speed_ms": "2025-02-10",
+      "ki_drift8_modes": "2025-09-27"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2026-01-05",
+    "n_kis": 2
+  }
+}

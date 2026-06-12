@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0004",
+  "instruction": "Hi team,  \n\nI hope you\u2019re all doing well. As we approach Q4, I\u2019m reaching out to request a comprehensive internal slide deck tailored for the integrations team\u2019s review and reference. The purpose of this deck is to ensure alignment across technical stakeholders regarding our current platform capabilities, particularly as they relate to AI model integration and support.  \n\nSpecifically, I\u2019d like the deck to include up-to-date information\u2014current as of November 6, 2024\u2014on the Cortex OS supported models. This should cover the full scope of AI models officially supported within the Cortex OS ecosystem at this time, including any versioning details, compatibility requirements, and integration considerations that are relevant for your team\u2019s ongoing development and maintenance efforts.  \n\nPlease ensure the final presentation reflects current documentation and internal specifications. Given the technical nature of the audience, depth and accuracy are critical.  \n\nOnce the draft is ready, I\u2019ll coordinate a review session with key stakeholders. Appreciate your support in getting this prioritized.  \n\nBest regards,  \nLena",
+  "info": {
+    "family": "deck",
+    "as_of": "2024-11-06",
+    "requires_kis": [
+      "ki_cortex_supported_models"
+    ],
+    "required_values": [
+      "Drift + Sable"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex OS supported models"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex_supported_models": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "formal",
+    "verb": "verbose",
+    "as_of": "2024-11-06",
+    "n_kis": 1
+  }
+}

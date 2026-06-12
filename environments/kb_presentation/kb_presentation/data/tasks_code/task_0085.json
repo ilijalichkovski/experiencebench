@@ -1,0 +1,71 @@
+{
+  "task_name": "task_0085",
+  "instruction": "hey, can you whip up a /app/solution.py for the ci catalog snapshot as of late july 2025? need a dict `catalog` with current values from /kb \u2014 specifically:  \n- catalog[\"sable_x3\"][\"iface_USB-C\"] (sable-x3 usb-c interface)  \n- catalog[\"sable_x3\"][\"iface_EtherCAT\"] (sable-x3 ethercat interface)  \n- catalog[\"sable_x3\"][\"iface_GPIO-8\"] (sable-x3 gpio-8 interface)  \n- catalog[\"sable_x3\"][\"max_wind_ms\"] (sable-x3 max wind speed)  \n- catalog[\"dock_d1\"][\"list_price_usd\"] (orveon dock d1 list price)  \n- catalog[\"drift6\"][\"battery_kwh\"] (drift-6 battery capacity)  \n\njust pull exactly what\u2019s in /kb, no guesswork. thx!",
+  "info": {
+    "family": "code",
+    "as_of": "2025-07-29",
+    "requires_kis": [
+      "ki_sable_x3_interfaces",
+      "ki_sable_x3_max_wind_ms",
+      "ki_dock_d1_list_price_usd",
+      "ki_drift6_battery_kwh"
+    ],
+    "required_values": [
+      "io @ 10 Gbps (service + logs)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)",
+      10.1,
+      9350,
+      2.1
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the I/O interfaces of Sable-X3",
+      "Sable-X3 max wind",
+      "Orveon Dock D1 list price",
+      "Drift-6 battery"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_interfaces": "2025-07-01",
+      "ki_sable_x3_max_wind_ms": "2025-06-12",
+      "ki_dock_d1_list_price_usd": "2025-04-18",
+      "ki_drift6_battery_kwh": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x3.iface_USB-C": "io @ 10 Gbps (service + logs)",
+      "catalog.sable_x3.iface_EtherCAT": "bus @ 100 Mbps (high-rate telemetry)",
+      "catalog.sable_x3.iface_GPIO-8": "io @ n/a (aux peripherals)",
+      "catalog.sable_x3.max_wind_ms": 10.1,
+      "catalog.dock_d1.list_price_usd": 9350,
+      "catalog.drift6.battery_kwh": 2.1
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2025-07-29",
+    "n_kis": 4
+  }
+}

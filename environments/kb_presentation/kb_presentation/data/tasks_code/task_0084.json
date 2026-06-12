@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0084",
+  "instruction": "Jira Ticket: [FIRMWARE-1278]  \nTitle: Populate Solution Module with Current Dock D1 Charge Power Specification  \nReporter: Ko, Staff Firmware Engineer  \nPriority: High  \nLabels: firmware-config, regression-test, catalog-update  \n\nAction required: Create `/app/solution.py` defining a dictionary `catalog` that reflects the current state of specified hardware parameters as of **2025-07-29**, sourcing all values exclusively from `/kb`.  \n\nSpecifically, implement `catalog` such that:  \n- `catalog[\"dock_d1\"][\"charge_power_kw\"]` contains the current value for Orveon Dock D1 charge power (in kW) as recorded in `/kb` on the as-of date.\n\nThe file must also include `assert` statements immediately following the `catalog` definition that document and verify each expected value. For example:  \n```python\nassert catalog[\"dock_d1\"][\"charge_power_kw\"] == <kb_value>, \"dock_d1 charge_power_kw changed per /kb on 2025-07-29\"\n```\n\nDo not hardcode values manually \u2014 all data must be from `/kb` as of **2025-07-29**. This module will serve as a regression baseline and must reflect the authoritative spec snapshot on that date.\n\nDeliver `/app/solution.py` with clean syntax, no external dependencies outside stdlib, and comments only where necessary for clarity. Ensure the script is import-safe (i.e., assertions execute on load).",
+  "info": {
+    "family": "code",
+    "as_of": "2025-07-29",
+    "requires_kis": [
+      "ki_dock_d1_charge_power_kw"
+    ],
+    "required_values": [
+      6.7
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Orveon Dock D1 charge power"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_dock_d1_charge_power_kw": "2025-04-18"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.dock_d1.charge_power_kw": 6.7
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2025-07-29",
+    "n_kis": 1
+  }
+}

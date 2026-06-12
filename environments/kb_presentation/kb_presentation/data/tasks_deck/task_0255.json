@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0255",
+  "instruction": "[KEY: SUPP-8874]  \n[SUMMARY: Request for Updated Internal Slide Deck \u2013 Sable-X2 Warranty Details for Support Organization]  \n[REPORTER: Mei, Chief Revenue Officer]  \n[PROJECT: Customer Support Enablement]  \n[DATE AS OF: 2026-09-12]  \n\nA comprehensive internal slide deck is required for distribution to the support organization, to be developed in alignment with current product and policy specifications as of 2026-09-12. This deck must include, at minimum, detailed coverage of the warranty duration specifics for the Sable-X2 model, ensuring clarity on the authorized service period, conditions for extension, and protocol for handling out-of-warranty cases. The material should reflect the most up-to-date internal guidelines and be formatted for ease of reference during customer engagements. Please ensure all content is validated against the latest product documentation and approved policy frameworks prior to finalization.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-09-12",
+    "requires_kis": [
+      "ki_sable_x2_warranty_months"
+    ],
+    "required_values": [
+      24
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_warranty_months": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "formal",
+    "verb": "verbose",
+    "as_of": "2026-09-12",
+    "n_kis": 1
+  }
+}

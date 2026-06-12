@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0220",
+  "instruction": "Please prep a fault code reference document for our upcoming leadership sync\u2014need it in Markdown and saved to /app/DOC.md by EOD. Use early July 2026 as the as-of date to reflect current specs.\n\nThe doc should have three sections: Summary, Fault Codes, and Recommended Actions. Under Summary, include a brief overview of the Lumen L3 system and note its current list price per the internal KB. The Fault Codes section should detail each code we\u2019ve documented in the field, organized by severity. Finally, Recommended Actions should outline standard troubleshooting and escalation paths for engineers. Keep the tone factual and aligned with our internal technical standards.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-07-04",
+    "requires_kis": [
+      "ki_lumen_l3_list_price_usd"
+    ],
+    "required_values": [
+      7095
+    ],
+    "forbidden_values": [
+      6450
+    ],
+    "required_topics": [
+      "Lumen L3 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_list_price_usd": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "neutral",
+    "verb": "medium",
+    "as_of": "2026-07-04",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0209",
+  "instruction": "IDRIS-422: Write Drift-6 Integration Guide (Markdown)  \nFrom: Idris, VP Engineering  \nPriority: High  \nAs-of Date: early June 2026  \n\nCreate a Markdown integration guide for internal use, saved to `/app/DOC.md`. Use a clear, technical tone appropriate for engineering teams. Ensure the following sections are included as headings:  \n\n- **Overview** \u2013 Describe Drift-6 and its role in current infrastructure. Cover both operating modes: passive monitoring and active enforcement.  \n- **Prerequisites** \u2013 List required access levels, network permissions, and dependent services that must be in place before integration.  \n- **Configuration** \u2013 Provide step-by-step setup instructions, including config file settings and service registration.  \n- **Troubleshooting** \u2013 Document common failure points, relevant logs, and known issues with resolution steps.  \n\nMake sure all details reflect Drift-6\u2019s current capabilities and interfaces as of early June 2026. Do not include deprecated fields or legacy modes.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-06-04",
+    "requires_kis": [
+      "ki_drift6_modes"
+    ],
+    "required_values": [
+      "Autonomously returns to the nearest free dock",
+      "Executes a stored pick-and-place route",
+      "Follows a tagged operator at a fixed standoff"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_modes": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "brisk",
+    "verb": "medium",
+    "as_of": "2026-06-04",
+    "n_kis": 1
+  }
+}

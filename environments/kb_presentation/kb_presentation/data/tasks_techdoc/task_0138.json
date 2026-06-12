@@ -1,0 +1,61 @@
+{
+  "task_name": "task_0138",
+  "instruction": "Nina: Please prepare the release notes for the mid-December 2025 update. Document must be in Markdown and saved to /app/DOC.md. Include the following sections: Summary, Changes, Affected Models, and Upgrade Notes. Ensure the Summary covers Drift-6's new top speed and the I/O interfaces of the Sable-X3. Be thorough but concise.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-12-16",
+    "requires_kis": [
+      "ki_drift6_top_speed_ms",
+      "ki_sable_x3_interfaces"
+    ],
+    "required_values": [
+      1.4,
+      "io @ 10 Gbps (service + logs)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 top speed",
+      "the I/O interfaces of Sable-X3"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_top_speed_ms": "2025-02-10",
+      "ki_sable_x3_interfaces": "2025-07-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "formal",
+    "verb": "terse",
+    "as_of": "2025-12-16",
+    "n_kis": 2
+  }
+}

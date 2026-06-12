@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0128",
+  "instruction": "Memo: Hey, could you please set up a Python file at /app/solution.py that defines a dict called `catalog` with the current specs from /kb as of 2025-11-16? Need it for a quick reference snapshot. Specifically:\n\n- catalog[\"drift8\"][\"payload_kg\"] for the Drift-8 AMR\u2019s payload capacity  \n- catalog[\"drift8\"][\"weight_kg\"] for its total weight  \n- catalog[\"lumen_l2\"][\"fov_deg\"] for the Lumen L2\u2019s field of view  \n\nJust pull the live values from /kb\u2014no guessing or defaults. Thanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2025-11-16",
+    "requires_kis": [
+      "ki_drift8_payload_kg",
+      "ki_drift8_weight_kg",
+      "ki_lumen_l2_fov_deg"
+    ],
+    "required_values": [
+      44,
+      215,
+      360
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR payload",
+      "Drift-8 AMR weight",
+      "Lumen L2 fov"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_payload_kg": "2025-09-22",
+      "ki_drift8_weight_kg": "2025-09-22",
+      "ki_lumen_l2_fov_deg": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift8.payload_kg": 44,
+      "catalog.drift8.weight_kg": 215,
+      "catalog.lumen_l2.fov_deg": 360
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "casual",
+    "verb": "terse",
+    "as_of": "2025-11-16",
+    "n_kis": 3
+  }
+}

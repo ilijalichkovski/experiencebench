@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0095",
+  "instruction": "Idris here \u2014 draft an integration guide in Markdown and save it to /app/DOC.md by EOD.  \n\nUse the following sections: Overview, Prerequisites, Configuration, Troubleshooting.  \n\nAs of late August 2025, include clear details on Lumen L2 weight \u2014 ensure it's documented under the relevant section.  \n\nKeep it concise and accurate. No fluff.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-08-23",
+    "requires_kis": [
+      "ki_lumen_l2_weight_g"
+    ],
+    "required_values": [
+      250
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_weight_g": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2025-08-23",
+    "n_kis": 1
+  }
+}

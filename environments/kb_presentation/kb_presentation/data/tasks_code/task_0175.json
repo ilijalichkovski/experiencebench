@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0175",
+  "instruction": "Hey Reggie here\u2014hope your week\u2019s off to a solid start! \ud83d\ude0a\n\nJust a quick ask when you\u2019ve got a sec: could you please whip up a little Python file at `/app/solution.py` that captures a snapshot of a few key runtime values from the knowledge base as of mid March 2026? This is super helpful for aligning a few internal checks and keeping our CI fixtures up to date.\n\nSpecifically, I\u2019d love a dict called `catalog` where `catalog[\"drift8\"][\"runtime_h\"]` holds the current runtime (in hours) for the Drift-8 AMR, pulled straight from `/kb`. No guesswork\u2014just the live value as it stands in mid March 2026.\n\nAnd if you don\u2019t mind the extra clarity, could you add `assert` statements right below each assignment to document the actual observed value? That way, anyone reviewing the file later can instantly see what we expect vs. what\u2019s out there.\n\nThanks so much\u2014this kind of small, precise work makes a huge difference on our end, and I truly appreciate how consistently you deliver! \ud83d\ude4c",
+  "info": {
+    "family": "code",
+    "as_of": "2026-03-16",
+    "requires_kis": [
+      "ki_drift8_runtime_h"
+    ],
+    "required_values": [
+      6.03
+    ],
+    "forbidden_values": [
+      6.7
+    ],
+    "required_topics": [
+      "Drift-8 AMR runtime"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_runtime_h": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift8.runtime_h": 6.03
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2026-03-16",
+    "n_kis": 1
+  }
+}

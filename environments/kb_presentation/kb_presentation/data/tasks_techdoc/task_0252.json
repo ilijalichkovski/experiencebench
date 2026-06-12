@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0252",
+  "instruction": "Hey Reggie,  \n\nJust a heads-up\u2014we\u2019ve got that cross-team reliability review coming up next week, and I want to make sure we\u2019re squared away on the Sable-X2 fault diagnostics. Would you mind putting together a quick internal fault code reference doc ahead of it? We can use it to align the field and support teams, and honestly, it\u2019d be great to have something we can point folks to consistently.\n\nIf you could draft up a Markdown file and drop it at `/app/DOC.md`, that\u2019d be perfect. Let\u2019s treat this as a living internal reference, current as of September 7, 2026.\n\nJust needs three sections:  \n- **Summary** \u2013 a quick overview of the Sable-X2\u2019s operational limits, especially around environmental thresholds. Key thing to call out: the max wind tolerance before fault triggers (pull that from the latest stability model).  \n- **Fault Codes** \u2013 list out the active fault codes related to environmental or mechanical strain, particularly those tied to high-wind scenarios.  \n- **Recommended Actions** \u2013 for each relevant fault, summarize the standard troubleshooting and field response steps we advise.\n\nNothing too fancy\u2014just clear, actionable, and accurate as of this week. Appreciate you owning this, Reg. Let me know if you hit any snags pulling the current thresholds from the /kb.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-09-07",
+    "requires_kis": [
+      "ki_sable_x2_max_wind_ms"
+    ],
+    "required_values": [
+      12.6
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 max wind"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_max_wind_ms": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2026-09-07",
+    "n_kis": 1
+  }
+}

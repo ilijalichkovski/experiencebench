@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0112",
+  "instruction": "hey, can you kick over a quick python file for me? need a snapshot of the current hardware specs in a structured format for a regression check\u2014nothing fancy, just a one-off.\n\ngo ahead and drop a file at `/app/solution.py` that defines a dict called `catalog`. as of early October 2025, pull the *current* values from `/kb` and set:\n\n- `catalog[\"lumen_l3\"][\"fov_deg\"]` to the Lumen L3\u2019s current field of view in degrees  \n- `catalog[\"drift6\"][\"runtime_h\"]` to the Drift-6\u2019s latest runtime in hours\n\ndon\u2019t invent anything\u2014just what\u2019s live in `/kb` right now. no defaults, no guesswork. we\u2019re locking this down for a CI catalog pass and need traceability.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-10-02",
+    "requires_kis": [
+      "ki_lumen_l3_fov_deg",
+      "ki_drift6_runtime_h"
+    ],
+    "required_values": [
+      180,
+      6.62
+    ],
+    "forbidden_values": [
+      7.2
+    ],
+    "required_topics": [
+      "Lumen L3 fov",
+      "Drift-6 runtime"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_fov_deg": "2025-08-05",
+      "ki_drift6_runtime_h": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.lumen_l3.fov_deg": 180,
+      "catalog.drift6.runtime_h": 6.62
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2025-10-02",
+    "n_kis": 2
+  }
+}

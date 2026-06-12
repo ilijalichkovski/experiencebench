@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0177",
+  "instruction": "[INTERNAL JIRA TICKET]  \n**Project:** Corporate Communications  \n**Issue Type:** Content Request  \n**Reporter:** Bea, Technical Writer  \n**Priority:** High  \n**Due Date:** 2026-03-20  \n\n**Subject:** Request for Board-Facing Slide Deck \u2013 Lumen L3 Weight Metrics (As of Mid March 2026)  \n\nPlease prepare a concise, board-appropriate slide deck summarizing the current state of the Lumen L3 product, with a focused section on its verified device weight as of mid March 2026. The deck must reflect up-to-date engineering specifications and remain aligned with executive messaging standards.  \n\nSpecific coverage must include:  \n- The confirmed weight of the Lumen L3 unit, based on final production model measurements available as of mid March 2026, ensuring alignment with manufacturing data from the latest build cycle.  \n\nThe deck should maintain a professional, data-driven tone suitable for board review, with clear visuals and minimal technical jargon. Please deliver draft slides by 2026-03-18 for technical validation and final review.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-03-16",
+    "requires_kis": [
+      "ki_lumen_l3_weight_g"
+    ],
+    "required_values": [
+      450
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_weight_g": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-03-16",
+    "n_kis": 1
+  }
+}

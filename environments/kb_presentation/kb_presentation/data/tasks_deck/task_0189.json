@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0189",
+  "instruction": "Hi there,\n\nJust wanted to pass along a quick note of appreciation for the strong collaboration lately\u2014your team\u2019s proactive approach has made a real difference in keeping these deployments on track. As we head into early April 2026, I\u2019m putting together a consolidated slide deck for our systems integrator partners, and I\u2019d like to include your site as a reference case.\n\nWhen you get a moment, could you please share any updates or field observations that could inform the deck? Specifically, it\u2019d be great to confirm the observed max grade performance for Drift-6 under real-world conditions, along with the latest footprint data in square meters for the Orveon Dock D1 installation. These details will help ensure the materials reflect current site-level realities and stay accurate for future planning.\n\nThanks again for your partnership and attention to detail\u2014consistency like yours sets the standard.\n\nBest regards,  \nOwen",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-04-10",
+    "requires_kis": [
+      "ki_drift6_max_grade_pct",
+      "ki_dock_d1_footprint_m2"
+    ],
+    "required_values": [
+      12,
+      0.83
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 max grade",
+      "Orveon Dock D1 footprint m2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_max_grade_pct": "2025-02-10",
+      "ki_dock_d1_footprint_m2": "2025-04-18"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2026-04-10",
+    "n_kis": 2
+  }
+}

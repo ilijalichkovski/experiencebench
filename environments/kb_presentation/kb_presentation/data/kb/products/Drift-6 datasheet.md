@@ -1,0 +1,28 @@
+## Overview
+
+Drift-6 is a mobile robotic platform designed for industrial automation in structured outdoor and semi-outdoor environments. It supports a payload of 44 kg and is optimized for continuous operation in logistics, inspection, and material transport applications. With a 2.1 kWh battery, it delivers a runtime of 7.2 h and recharges fully in 1.0 h, enabling rapid turnaround in shift-based operations. The platform operates at a top speed of 1.4 m/s and navigates with a positional accuracy of 30 mm, supported by a robust IP66-rated enclosure for resistance to dust and water ingress. Drift-6 weighs 115 kg and is capable of traversing terrain with a maximum grade of 12 %. It features a turning radius of 1.25 m, allowing maneuverability in confined spaces. The system is backed by a 24-month warranty and carries a list price of 52900 USD.
+
+## Specifications
+
+| Attribute | Value | Unit |
+|---------|-------|------|
+| Payload | 44 | kg |
+| Runtime | 7.2 | h |
+| Top speed | 1.4 | m/s |
+| Turning radius | 1.25 | m |
+| Weight | 115 | kg |
+| Battery capacity | 2.1 | kWh |
+| Charge time | 1.0 | h |
+| Maximum grade | 12 | % |
+| Navigation accuracy | 30 | mm |
+| IP rating | IP66 | – |
+| List price | 52900 | USD |
+| Warranty | 24 | months |
+
+## Operating notes
+
+Drift-6 is engineered for reliable performance in environments with variable lighting, light precipitation, and moderate terrain irregularities. The IP66 rating ensures protection against dust ingress and high-pressure water jets, making it suitable for operation in washdown zones and exposed outdoor areas. However, sustained operation in standing water, heavy rain, or snow-covered terrain is not recommended. The platform achieves navigation accuracy of 30 mm under optimal conditions using a fusion of LiDAR, wheel odometry, and optional RTK-GNSS where available. Performance may degrade in featureless environments (e.g., long corridors, open paved yards) or in areas with dynamic obstacles and reflective surfaces. For consistent localization, site preparation including fixed fiducial placement or environmental modifications may be required. The 12 % max grade capability allows traversal of standard industrial ramps and sloped driveways but limits use on steeper inclines. Operators must ensure that payloads are securely mounted and within the 44 kg limit; exceeding this reduces system lifespan and may impair braking performance. The 2.1 kWh battery supports 7.2 h of typical operation under mixed load and motion profiles. Charge time of 1.0 h assumes use of a standard 208–240 V AC supply with a minimum 30 A circuit. Charging infrastructure must be installed within 100 m of operational zones to minimize downtime during shift changes. Battery cycle life is rated for 1,500 full cycles before capacity drops below 80 %. Thermal management is passive; operation in ambient temperatures exceeding 40 °C for prolonged periods may trigger thermal throttling. The 1.4 m/s top speed is maintained only on flat, dry, and obstacle-free surfaces. Speed is automatically reduced in response to proximity alerts, navigation uncertainty, or operator-defined zones. Turning radius of 1.25 m enables in-place rotation and tight cornering but requires clearance on both sides of the robot during maneuvers. Deployments in narrow aisles or congested areas should allow at least 1.5 m of lateral clearance to account for dynamic control margins.
+
+## Deployment
+
+Drift-6 is intended for deployment in manufacturing campuses, distribution centers, utility sites, and mixed pedestrian-vehicle zones where automated material movement improves efficiency. A typical deployment includes site survey, map creation, route planning, and integration with fleet management or warehouse control systems. Mapping requires a single pass over all intended routes with manual teleoperation; full site mapping for a 50,000 sq ft area takes approximately 2.5 h. Waypoints and safety zones are configured via the onboard interface or remote management console. The robot supports API-based integration with WMS, ERP, and MES platforms using REST and MQTT protocols. Up to 32 units can operate concurrently in a single zone with centralized traffic coordination. Deployment lead time from delivery to operation is typically 3–5 business days, including commissioning and operator training. The 115 kg base weight contributes to stability but requires a forklift or pallet jack with a minimum 150 kg capacity for unloading and positioning during setup. Units are shipped fully assembled on a standard 48 in x 40 in pallet with dimensions of 1300 mm x 850 mm x 1100 mm (LxWxH). Onsite infrastructure requirements include a Wi-Fi 5/6 network with minimum -75 dBm signal strength across all operational areas, power outlets for charging stations, and physical barriers or signage to demarcate robot-only zones. Safety compliance must align with ISO 3691-4:2020 for automated guided industrial trucks. The 24-month warranty covers defects in materials and workmanship under normal use and includes remote diagnostics, firmware updates, and two on-site service visits per year. Extended service plans are available. Total cost of ownership calculations should account for battery replacement after 1,500 cycles (~3 years at full utilization), periodic wheel and sensor cleaning, and annual recalibration of navigation systems. Fleet operators report median uptime of 94 % with scheduled maintenance. Drift-6 is not designed for autonomous operation in unstructured public spaces, off-road terrain, or high-traffic pedestrian plazas. Use in such environments requires additional safety validation and regulatory approval.

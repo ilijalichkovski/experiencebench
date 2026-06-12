@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0043",
+  "instruction": "hey team \u2014 can you please put together a quick slide deck for the regional sales crew by end of week? make sure it\u2019s updated with the latest as of March 16, 2025. \n\none thing i\u2019d like highlighted: the sable-x2\u2019s max wind performance. we\u2019ve been getting a lot of questions about how it holds up in tougher conditions, so let\u2019s make that stand out. keep it clean and sales-friendly \u2014 they need to feel confident pitching it. thanks!",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-03-16",
+    "requires_kis": [
+      "ki_sable_x2_max_wind_ms"
+    ],
+    "required_values": [
+      12.6
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 max wind"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_max_wind_ms": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2025-03-16",
+    "n_kis": 1
+  }
+}

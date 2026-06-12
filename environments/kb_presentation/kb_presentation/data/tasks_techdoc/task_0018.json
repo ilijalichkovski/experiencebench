@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0018",
+  "instruction": "Please prepare a comprehensive integration guide in Markdown format, to be saved at /app/DOC.md, by close of business tomorrow. This document is intended for internal technical teams and must adhere to a clear, professional structure with the following sections: Overview, Prerequisites, Configuration, and Troubleshooting. The guide should reflect the latest specifications as of 2024-12-16, ensuring alignment with current system standards per our internal knowledge base.\n\nUnder Overview, include a concise introduction to the integration process, emphasizing its purpose and scope. The Prerequisites section must specify all required conditions and components for a successful integration, including the fact that the Sable-X2 unit has a verified weight of 2.3 kg and that the Drift-4 module carries an IP67 rating for dust and water resistance. The Configuration section should outline step-by-step setup procedures, referencing these specifications where relevant to ensure proper handling and environmental compliance. Finally, the Troubleshooting section must address common integration issues, with particular attention to environmental deployment concerns related to the Drift-4's IP rating and load considerations tied to the Sable-X2's weight.\n\nEnsure all information is presented accurately and strictly derived from the internal knowledge base. This document will serve as a reference for cross-functional teams, so precision and completeness are paramount.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2024-12-16",
+    "requires_kis": [
+      "ki_sable_x2_weight_g",
+      "ki_drift4_ip_rating"
+    ],
+    "required_values": [
+      2150,
+      "IP66"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 weight",
+      "Drift-4 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_weight_g": "2024-11-25",
+      "ki_drift4_ip_rating": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "formal",
+    "verb": "verbose",
+    "as_of": "2024-12-16",
+    "n_kis": 2
+  }
+}

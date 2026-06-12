@@ -1,0 +1,50 @@
+{
+  "task_name": "task_0220",
+  "instruction": "Meeting-prep note for integrations team sync \u2014 early July 2026\n\nPlease prepare a slide deck outlining the current Lumen L3 list pricing as of early July 2026. We need clarity on the official list price for Lumen L3 to align integration scoping with current product tier benchmarks. Ensure the data reflects the most up-to-date figures available in the pricing repository.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-07-04",
+    "requires_kis": [
+      "ki_lumen_l3_list_price_usd"
+    ],
+    "required_values": [
+      7095
+    ],
+    "forbidden_values": [
+      6450
+    ],
+    "required_topics": [
+      "Lumen L3 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_list_price_usd": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "neutral",
+    "verb": "medium",
+    "as_of": "2026-07-04",
+    "n_kis": 1
+  }
+}

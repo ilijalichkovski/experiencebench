@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0184",
+  "instruction": "To: Technical Writing Team  \nFrom: Ko, Staff Firmware Engineer  \nDate: 2025-03-14  \nSubject: Request for Spec Sheet Documentation \u2013 Cortex 6 Edge Platform  \n\nPer internal knowledge base as of 2026-04-05, please prepare a Markdown specification sheet for the Cortex 6 Edge platform and save it to `/app/DOC.md`.  \n\nThe document should include the following sections:  \n**Overview** \u2013 Cover supported models in the Cortex 6 Edge line.  \n**Specifications** \u2013 Detail power requirements per Tessera V4 standards and specify Drift-4 charge time.  \n**Operating Notes** \u2013 Include practical guidance related to the above systems and components.  \n\nKindly ensure all information reflects current validated data. Appreciate your prompt attention to this.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-04-05",
+    "requires_kis": [
+      "ki_cortex6_supported_models",
+      "ki_tessera_v4_power_w",
+      "ki_drift4_charge_time_h"
+    ],
+    "required_values": [
+      "Drift + Sable",
+      5.3,
+      2.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex 6 Edge supported models",
+      "Tessera V4 power",
+      "Drift-4 charge time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_supported_models": "2026-04-01",
+      "ki_tessera_v4_power_w": "2026-02-14",
+      "ki_drift4_charge_time_h": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2026-04-05",
+    "n_kis": 3
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "task_name": "task_0214",
+  "instruction": "Hey, it's Dana \u2014 I need a slide deck ready yesterday for warehouse-ops buyers. As of mid June 2026, make sure it clearly shows the Halo Fleet Manager seat pricing\u2014no guesswork, they\u2019re demanding exact figures at this point. We\u2019ve got deals stalling in pilot phase and buyers are asking for justification on spend. This deck has to land with precision\u2014get the pricing front and center, clean and unambiguous, so we can close before quarter close. Move fast.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-06-14",
+    "requires_kis": [
+      "ki_halo_seat_price_usd"
+    ],
+    "required_values": [
+      243
+    ],
+    "forbidden_values": [
+      270
+    ],
+    "required_topics": [
+      "Halo Fleet Manager seat price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_halo_seat_price_usd": "2025-03-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2026-06-14",
+    "n_kis": 1
+  }
+}

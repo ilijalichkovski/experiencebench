@@ -1,0 +1,66 @@
+{
+  "task_name": "task_0285",
+  "instruction": "To: Integrations Team  \nFrom: Sol, CEO  \nDate: As of early November 2026  \n\nI hope this message finds you well and working efficiently as we approach the final stretch of the year. I\u2019d like to formally request a comprehensive slide deck tailored specifically for your team, as we continue aligning our integration efforts across the latest platform deployments. Your deep technical engagement is vital, and I appreciate the precision you consistently bring to these initiatives.\n\nIn preparation for upcoming cross-functional reviews, I\u2019d like the deck to center on key system specifications pertinent to our current rollout phase. Specifically, I\u2019d appreciate thorough coverage of the configuration parameters and default settings associated with Drift-6 \u2014 including any regional or environment-based variances that may affect deployment consistency. Closely related, and equally important, is a clear articulation of Drift-6\u2019s turning radius under standard operating conditions, as this continues to influence site planning and pathway design in customer environments.\n\nAdditionally, I would like the presentation to address the full operational scope of the Lumen L2 range, particularly as it pertains to compatibility thresholds and signal envelope performance across varied integration scenarios. This will help ensure uniformity in how we approach edge connectivity and throughput expectations.\n\nLastly, please include a dedicated section outlining the configuration framework and factory defaults for Sable-X3, with attention to modifiable fields and their interdependencies. Clarity here will support smoother onboarding and reduce configuration drift in field deployments.\n\nI trust you\u2019ll shape this into a clear, technically grounded resource. Given your team\u2019s expertise, I\u2019m confident the resulting deck will not only inform but also elevate our collective execution. Please let me know if any clarifications are needed ahead of drafting.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-11-01",
+    "requires_kis": [
+      "ki_drift6_config",
+      "ki_lumen_l2_range_m",
+      "ki_sable_x3_config",
+      "ki_drift6_turning_radius_m"
+    ],
+    "required_values": [
+      1.0,
+      "warn",
+      100,
+      148,
+      90,
+      16,
+      0.6,
+      1.25
+    ],
+    "forbidden_values": [
+      135
+    ],
+    "required_topics": [
+      "the configuration parameters and defaults of Drift-6",
+      "Lumen L2 range",
+      "the configuration parameters and defaults of Sable-X3",
+      "Drift-6 turning radius"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_config": "2025-03-22",
+      "ki_lumen_l2_range_m": "2024-10-20",
+      "ki_sable_x3_config": "2025-07-01",
+      "ki_drift6_turning_radius_m": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2026-11-01",
+    "n_kis": 4
+  }
+}

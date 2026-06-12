@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0100",
+  "instruction": "Sol needs a spec sheet drafted for the Drift-4 payload by end of day. Make it a Markdown file saved to /app/DOC.md, using today\u2019s date\u2014September 2, 2025.  \n\nIt needs three sections: Overview, Specifications, and Operating Notes. The Overview should introduce the Drift-4 payload and its purpose. In Specifications, list the core technical attributes and performance metrics. The Operating Notes section must include handling precautions, deployment conditions, and any known limitations.  \n\nMake sure all details are aligned with current internal records\u2014no assumptions. Keep the tone factual and concise.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-09-02",
+    "requires_kis": [
+      "ki_drift4_payload_kg"
+    ],
+    "required_values": [
+      48
+    ],
+    "forbidden_values": [
+      54
+    ],
+    "required_topics": [
+      "Drift-4 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_payload_kg": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "neutral",
+    "verb": "medium",
+    "as_of": "2025-09-02",
+    "n_kis": 1
+  }
+}

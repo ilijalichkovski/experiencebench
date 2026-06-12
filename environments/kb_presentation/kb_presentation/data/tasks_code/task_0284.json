@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0284",
+  "instruction": "Subject: Request for Python Catalog File \u2013 Sable-X3 Flight Time Data as of Early November 2026  \n\nHi,  \n\nI'm reaching out to request a small Python file to be placed at `/app/solution.py` that captures a snapshot of current operational specs from the knowledge base. We need this as part of an internal audit review and cross-system validation, so accuracy and timeliness are important.  \n\nCould you please create a Python module that defines a dictionary named `catalog`? This should reflect the **current state as of early November 2026**, with all values sourced directly from `/kb`\u2014no defaults or fallbacks, just live values at that point in time.  \n\nSpecifically, I need the following entry included:  \n- `catalog[\"sable_x3\"][\"flight_time_min\"]` \u2014 this corresponds to the Sable-X3 drone\u2019s current flight time in minutes as recorded in the knowledge base  \n\nPlease ensure the file sets up the dictionary structure accordingly, so that accessing the above key yields the correct, up-to-date value. The goal is for this script to serve as a stable reference point for flight performance data during the audit window.  \n\nOnce the file is in place, let me know so we can lock the path for version tracking.  \n\nThanks,  \nYara  \nCFO",
+  "info": {
+    "family": "code",
+    "as_of": "2026-11-01",
+    "requires_kis": [
+      "ki_sable_x3_flight_time_min"
+    ],
+    "required_values": [
+      52
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 flight time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_flight_time_min": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x3.flight_time_min": 52
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2026-11-01",
+    "n_kis": 1
+  }
+}

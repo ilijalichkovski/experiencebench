@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0197",
+  "instruction": "Hey Reggie here \u2014 huge thanks in advance for squeezing this in! I know you're swamped, but could you whip up a little Python file at `/app/solution.py` when you get a sec? Nothing fancy, just a quick catalog snapshot we can use for regression checks in CI.\n\nWhenever you\u2019ve got a moment, drop a script that defines a dict called `catalog` with **current** values pulled straight from `/kb` \u2014 as of early May 2026, please. All I need is this one key:\n\n- `catalog[\"halo\"][\"max_fleet_size\"]` \u2014 that\u2019s the maximum fleet size set in the Halo Fleet Manager\n\nCould you also slap in some `assert` statements right below the dict to lock in each value? Just so we\u2019ve got a documented fixture of what was live at that point. Super helpful for replaying state later.\n\nAgain, really appreciate you doing this \u2014 keeps the ops side so much more predictable. Just having this little script makes a ton of downstream stuff way easier to test and trace.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-05-10",
+    "requires_kis": [
+      "ki_halo_max_fleet_size"
+    ],
+    "required_values": [
+      100
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Halo Fleet Manager max fleet size"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_halo_max_fleet_size": "2025-03-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.halo.max_fleet_size": 100
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2026-05-10",
+    "n_kis": 1
+  }
+}

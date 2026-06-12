@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0158",
+  "instruction": "To: Technical Writing Team  \nFrom: Idris, VP Engineering  \nDate: February 5, 2026  \nSubject: Request for Preparation of Drift-4 Battery Specification Sheet  \n\nDear Team,\n\nI\u2019m writing to request your support in preparing a formal spec sheet for the Drift-4 battery, which we are finalizing for integration in early February 2026. Your attention to detail and clarity in technical communication continues to be a critical asset across engineering initiatives, and I truly appreciate the precision you bring to these deliverables.\n\nPlease produce a Markdown-formatted specification sheet and save it to `/app/DOC.md`. This document should serve as an internal reference and must include the following sections:  \n\n**Overview** \u2013 Provide a concise introduction to the Drift-4 battery, including its intended application within our current product stack and key design objectives as of early February 2026.  \n\n**Specifications** \u2013 Detail the technical parameters of the Drift-4 battery, including capacity, voltage, charge cycles, thermal characteristics, and physical dimensions, based on the latest validated data from the knowledge base.  \n\n**Operating Notes** \u2013 Summarize critical handling, storage, and operational guidelines, including environmental limits, safety considerations, and integration prerequisites necessary for field deployment.  \n\nThis document will inform downstream design decisions, procurement planning, and safety reviews, so accuracy and completeness are essential. Please ensure all information reflects the current state of the Drift-4 as of early February 2026.\n\nThank you for your continued excellence in making complex technical information accessible and reliable. I look forward to reviewing the completed sheet.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-02-04",
+    "requires_kis": [
+      "ki_drift4_battery_kwh"
+    ],
+    "required_values": [
+      1.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 battery"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_battery_kwh": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2026-02-04",
+    "n_kis": 1
+  }
+}

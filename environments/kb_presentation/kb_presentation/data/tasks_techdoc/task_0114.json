@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0114",
+  "instruction": "Hey team, could you please draft the release notes for our latest update? We need a Markdown document saved to /app/DOC.md, reflecting the current state as of October 17, 2025. This should be a standard release note format but detailed enough to cover both the runtime changes and model-level impacts.\n\nPlease make sure it includes the following sections: Summary, Changes, Affected Models, and Upgrade Notes \u2014 all as top-level headings. Under Summary, give a concise overview of the release\u2019s purpose. In Changes, document the introduction of the Drift-8 AMR runtime and any modifications or enhancements related to the I/O interfaces of Drift-6. The Affected Models section should explicitly list Drift-8 and Drift-6, with a brief note on how each is impacted. Then in Upgrade Notes, clarify what developers or operators need to know when moving to this version \u2014 especially around runtime compatibility and interface expectations for Drift-6 I/O.\n\nLet me know if anything\u2019s missing, but this should align with the current specs in the internal knowledge base. Thanks!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-10-17",
+    "requires_kis": [
+      "ki_drift8_runtime_h",
+      "ki_drift6_interfaces"
+    ],
+    "required_values": [
+      6.7,
+      "net @ n/a (camera stream)",
+      "bus @ 1 Mbps (drive + safety)",
+      "net @ n/a (fleet events)",
+      "io @ 10 Gbps (service + logs)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR runtime",
+      "the I/O interfaces of Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_runtime_h": "2025-09-22",
+      "ki_drift6_interfaces": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2025-10-17",
+    "n_kis": 2
+  }
+}

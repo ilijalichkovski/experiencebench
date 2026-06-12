@@ -1,0 +1,60 @@
+{
+  "task_name": "task_0203",
+  "instruction": "Lena here \u2014 prep for the hardware sync tomorrow. Please create a spec sheet in Markdown and save it to /app/DOC.md by EOD today. Use as-of date 2026-05-25 so we\u2019re aligned on current specs.\n\nDocument needs three sections: Overview, Specifications, Operating Notes.\n\nIn Specifications, include the OTA update size for Cortex 6 Edge and the payload capacity for Sable-X3. The Overview should set context for both systems, and Operating Notes must highlight any deployment constraints tied to those two specs.\n\nKeep it tight \u2014 this\u2019ll go straight into the sprint review deck.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-05-25",
+    "requires_kis": [
+      "ki_cortex6_ota_size_mb",
+      "ki_sable_x3_payload_kg"
+    ],
+    "required_values": [
+      320,
+      2.38
+    ],
+    "forbidden_values": [
+      2.2
+    ],
+    "required_topics": [
+      "Cortex 6 Edge ota size",
+      "Sable-X3 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_ota_size_mb": "2026-04-01",
+      "ki_sable_x3_payload_kg": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "brisk",
+    "verb": "medium",
+    "as_of": "2026-05-25",
+    "n_kis": 2
+  }
+}

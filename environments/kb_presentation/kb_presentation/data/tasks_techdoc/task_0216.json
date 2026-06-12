@@ -1,0 +1,66 @@
+{
+  "task_name": "task_0216",
+  "instruction": "Hey, could you please put together a fault code reference doc for me? I\u2019d really appreciate it\u2014this one\u2019s for internal use, so just a clear Markdown file saved to /app/DOC.md. Let\u2019s target mid June 2026 specs since that\u2019s our current rollout window.\n\nI need three main sections: Summary, Fault Codes, and Recommended Actions. Under Summary, make sure we cover Tessera V4 latency, Sable-X2 control range, Sable-X3 max speed, and Tessera V3 frame rate\u2014those are the key performance markers our field teams are troubleshooting against. Then list out the active fault codes under their own section, and follow up with actionable steps in Recommended Actions. \n\nThis is going to help the support crews respond faster, so thank you\u2014your docs always make a difference.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-06-19",
+    "requires_kis": [
+      "ki_tessera_v4_latency_ms",
+      "ki_sable_x2_control_range_km",
+      "ki_sable_x3_max_speed_ms",
+      "ki_tessera_v3_frame_rate_fps"
+    ],
+    "required_values": [
+      16,
+      4.3,
+      20.4,
+      60
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 latency",
+      "Sable-X2 control range",
+      "Sable-X3 max speed",
+      "Tessera V3 frame rate"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_latency_ms": "2026-02-14",
+      "ki_sable_x2_control_range_km": "2024-11-25",
+      "ki_sable_x3_max_speed_ms": "2025-06-12",
+      "ki_tessera_v3_frame_rate_fps": "2025-01-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2026-06-19",
+    "n_kis": 4
+  }
+}

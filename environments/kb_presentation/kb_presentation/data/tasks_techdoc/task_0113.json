@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0113",
+  "instruction": "[REQ-8214]  \nTYPE: Documentation  \nPRIORITY: High  \nREPORTER: Dana, VP of Sales  \nASSIGNEE: Technical Writing Team  \nCREATED: October 17, 2025  \n\nSubject: Generate Release Notes for Halo Fleet Manager API Rate Limit Update  \n\nPer our Q3 platform update cycle as of October 17, 2025, draft and save a Markdown release note to `/app/DOC.md` announcing the changes to the Halo Fleet Manager API rate limits. This document must reflect current specifications per the internal knowledge base and be structured with the following exact headings:  \n\n- Summary  \n- Changes  \n- Affected Models  \n- Upgrade Notes  \n\nUnder Summary, clearly state the purpose of this release, including that the update introduces revised API rate limits to improve system stability and fair usage across the Halo Fleet Manager platform.  \n\nIn Changes, detail the adjustment to the rate limiting policy\u2014specifically that authenticated API endpoints now enforce a stricter per-minute threshold based on role and request type. Include that default limits have been adjusted and exceptions can be requested via support.  \n\nAffected Models must list all Halo vehicle models currently in service that interact with Fleet Manager via API\u2014this includes Halo H2, Halo H5, Halo X9, and Halo CityBus Pro\u2014indicating that any connected feature relying on API calls may be impacted if thresholds are exceeded.  \n\nUpgrade Notes should instruct fleet operators and integrators to review their polling intervals, implement exponential backoff strategies, and monitor for 429 responses. Advise contacting technical support for sustained high-volume use cases requiring higher quotas.  \n\nComplete this by EOD Thursday. Document must be in clean, internal-facing Markdown and saved exactly to `/app/DOC.md`.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-10-17",
+    "requires_kis": [
+      "ki_halo_api_rate_limit"
+    ],
+    "required_values": [
+      600
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Halo Fleet Manager api rate limit"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_halo_api_rate_limit": "2025-03-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2025-10-17",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0104",
+  "instruction": "Hey Nina \u2014 per today's sync, could you please put together a fault code reference doc for the latest Drift-4 update? Need it in Markdown and saved to /app/DOC.md by EOD if possible. As of September 7, 2025, we\u2019re seeing a few edge cases tied to charging behavior that support teams are struggling to diagnose consistently.\n\nThe document should include the following sections:  \n**Summary** \u2013 give a concise overview of the Drift-4 charging system and how fault codes relate to charge time anomalies.  \n**Fault Codes** \u2013 list all relevant fault codes (with numeric and symbolic identifiers) known to impact or correlate with extended or interrupted charge cycles in Drift-4 units. Be sure to include root cause descriptions for each.  \n**Recommended Actions** \u2013 outline step-by-step guidance for field engineers and support staff to triage, log, and resolve each fault, especially where charge time is affected.\n\nMake sure every point reflects current firmware specs as of September 7, 2025 \u2014 avoid referencing legacy behaviors unless directly relevant. This\u2019ll go straight into the internal knowledge base, so clarity and completeness are key.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-09-07",
+    "requires_kis": [
+      "ki_drift4_charge_time_h"
+    ],
+    "required_values": [
+      2.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 charge time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_charge_time_h": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2025-09-07",
+    "n_kis": 1
+  }
+}

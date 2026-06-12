@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0286",
+  "instruction": "Hey, can you drop a quick Python file at /app/solution.py? Just need a dict called `catalog` with current values from /kb as of early November 2026. Specifically, include catalog[\"drift4\"][\"turning_radius_m\"] for the Drift-4\u2019s turning radius. No extras\u2014just that pair for now. Thanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2026-11-01",
+    "requires_kis": [
+      "ki_drift4_turning_radius_m"
+    ],
+    "required_values": [
+      0.58
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 turning radius"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_turning_radius_m": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift4.turning_radius_m": 0.58
+    }
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2026-11-01",
+    "n_kis": 1
+  }
+}

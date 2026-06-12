@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0201",
+  "instruction": "hey team \u2013 can you drop a quick python file at /app/solution.py that defines a dict called `catalog`? need it to reflect the *current* state from /kb as of mid May 2026, nothing stale. specifically, we need the live values for:\n\n- `catalog[\"cortex6\"][\"min_ram_mb\"]` \u2014 that\u2019s the minimum RAM required for Cortex 6 Edge  \n- `catalog[\"cortex6\"][\"ota_size_mb\"]` \u2014 OTA package size for Cortex 6 Edge  \n- `catalog[\"lumen_l2\"][\"fov_deg\"]` \u2014 horizontal FOV in degrees for the Lumen L2  \n\nthis is for a CI catalog snapshot, so make sure the values are pulled straight from /kb and not hardcoded from memory or old specs. no defaults, no guesses \u2014 if it\u2019s not in /kb, flag it. let\u2019s keep this tight and accurate.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-05-15",
+    "requires_kis": [
+      "ki_cortex6_min_ram_mb",
+      "ki_cortex6_ota_size_mb",
+      "ki_lumen_l2_fov_deg"
+    ],
+    "required_values": [
+      1024,
+      320,
+      360
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex 6 Edge min ram",
+      "Cortex 6 Edge ota size",
+      "Lumen L2 fov"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_min_ram_mb": "2026-04-01",
+      "ki_cortex6_ota_size_mb": "2026-04-01",
+      "ki_lumen_l2_fov_deg": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.cortex6.min_ram_mb": 1024,
+      "catalog.cortex6.ota_size_mb": 320,
+      "catalog.lumen_l2.fov_deg": 360
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2026-05-15",
+    "n_kis": 3
+  }
+}

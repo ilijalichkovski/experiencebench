@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0264",
+  "instruction": "hey engineer \ud83d\udc4b owen here \u2014 field reliability lead. could you please whip up a little python file at `/app/solution.py` for me? nothing too wild, just need a `catalog` dict that captures the current state of a few key bits from the knowledge base as of **2026-09-27**.  \n\nspecifically, i need just one entry for now, but we\u2019ll probably expand later:  \n- `catalog[\"lumen_l3\"][\"power_w\"]` \u2013 this should hold the current power draw (in watts) for the Lumen L3 unit, pulled straight from `/kb`.  \n\nthe idea is that this becomes a lightweight, versioned snapshot of what we consider \"current\" for regression checks and CI catalog alignment. so whatever\u2019s live in `/kb` today (2026-09-27) is what should land here \u2014 no guesswork, no defaults, just the real value as it stands.  \n\nmake sure the structure lets us scale to more devices/attrs later, but for now, just wire up `lumen_l3` + `power_w`.  \n\nthanks \ud83d\udc99 drop it in `/app/solution.py` with a plain old `catalog = { ... }` at module level.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-09-27",
+    "requires_kis": [
+      "ki_lumen_l3_power_w"
+    ],
+    "required_values": [
+      11
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 power"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_power_w": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.lumen_l3.power_w": 11
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2026-09-27",
+    "n_kis": 1
+  }
+}

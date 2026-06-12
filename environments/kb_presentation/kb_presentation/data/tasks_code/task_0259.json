@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0259",
+  "instruction": "@engineer-team Please create a Python file at /app/solution.py that defines a dictionary named `catalog`, where `catalog[entity_id][attribute]` holds the current value as documented in /kb as of September 17, 2026. Specifically, the file must include the following entry:\n\n- `catalog[\"drift6\"][\"runtime_h\"]` \u2014 the current runtime value for Drift-6\n\nThe dictionary should reflect the exact, up-to-date value from the knowledge base; no placeholder or estimated values are acceptable. In addition, please include `assert` statements in the file that document and verify each of these values. This will serve as a regression-safe snapshot for our CI catalog. Let me know if the /kb access needs coordination.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-09-17",
+    "requires_kis": [
+      "ki_drift6_runtime_h"
+    ],
+    "required_values": [
+      6.62
+    ],
+    "forbidden_values": [
+      7.2
+    ],
+    "required_topics": [
+      "Drift-6 runtime"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_runtime_h": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift6.runtime_h": 6.62
+    }
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-09-17",
+    "n_kis": 1
+  }
+}

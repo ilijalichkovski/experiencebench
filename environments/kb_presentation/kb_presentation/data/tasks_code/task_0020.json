@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0020",
+  "instruction": "Subject: URGENT: Need Catalog Snapshot for Sable-X2 and Cortex OS by EOD \u2013 December 21, 2024 Data Required\n\nMarcus here \u2014 need your immediate help on something critical for the Q1 regression suite prep. We\u2019ve hit a snag in validation because the reference catalog we\u2019re using is outdated, and Finance just flagged discrepancies in the Sable-X2 pricing rollout. Can\u2019t move forward without a verified, point-in-time snapshot.\n\nPlease write a Python file at `/app/solution.py` that defines a dictionary named `catalog`, capturing the *current, authoritative values* exactly as of **December 21, 2024**, pulled directly from `/kb`. No defaults, no guesses \u2014 this needs to reflect what\u2019s live in the knowledge base *today*.\n\nWe specifically need the following entries included:\n\n- `catalog[\"sable_x2\"][\"max_speed_ms\"]` \u2014 this is the current maximum speed in meters per second for the Sable-X2 platform\n- `catalog[\"sable_x2\"][\"list_price_usd\"]` \u2014 the official list price in USD for the Sable-X2 as of the freeze date\n- `catalog[\"cortex\"][\"supported_models\"]` \u2014 the full list of hardware models officially supported by the current release of Cortex OS\n\nThis file will serve as the canonical catalog reference for this week\u2019s compliance audit and CI pipeline validation. Make sure all values come exclusively from `/kb` \u2014 no hardcoded stubs or placeholders. Precision matters; we\u2019re under a hard freeze and can\u2019t afford drift.\n\nLet me know if there are read issues with `/kb`, but otherwise treat this as top priority \u2014 needs to land before close of business.",
+  "info": {
+    "family": "code",
+    "as_of": "2024-12-21",
+    "requires_kis": [
+      "ki_sable_x2_max_speed_ms",
+      "ki_sable_x2_list_price_usd",
+      "ki_cortex_supported_models"
+    ],
+    "required_values": [
+      21.2,
+      10600,
+      "Drift + Sable"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 max speed",
+      "Sable-X2 list price",
+      "Cortex OS supported models"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_max_speed_ms": "2024-11-25",
+      "ki_sable_x2_list_price_usd": "2024-11-25",
+      "ki_cortex_supported_models": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x2.max_speed_ms": 21.2,
+      "catalog.sable_x2.list_price_usd": 10600,
+      "catalog.cortex.supported_models": "Drift + Sable"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2024-12-21",
+    "n_kis": 3
+  }
+}

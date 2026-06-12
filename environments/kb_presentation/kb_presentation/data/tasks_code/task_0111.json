@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0111",
+  "instruction": "Hi there\u2014\n\nCould you please generate a quick Python file at `/app/solution.py` that defines a `catalog` dict with current values from `/kb` as of 2025-10-02?\n\nWe just need two entries:\n- `catalog[\"drift8\"][\"nav_accuracy_mm\"]` for Drift-8 AMR nav accuracy in mm\n- `catalog[\"sable_x3\"][\"max_wind_ms\"]` for Sable-X3 max wind in m/s\n\nValues should reflect the live KB\u2014no defaults or guesses.\n\nThanks!  \nBea",
+  "info": {
+    "family": "code",
+    "as_of": "2025-10-02",
+    "requires_kis": [
+      "ki_drift8_nav_accuracy_mm",
+      "ki_sable_x3_max_wind_ms"
+    ],
+    "required_values": [
+      38,
+      10.1
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR nav accuracy mm",
+      "Sable-X3 max wind"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_nav_accuracy_mm": "2025-09-22",
+      "ki_sable_x3_max_wind_ms": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift8.nav_accuracy_mm": 38,
+      "catalog.sable_x3.max_wind_ms": 10.1
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2025-10-02",
+    "n_kis": 2
+  }
+}

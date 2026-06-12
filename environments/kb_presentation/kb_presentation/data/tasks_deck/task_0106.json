@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0106",
+  "instruction": "To: Systems Integrator  \nFrom: Priya, Engineering Manager  \nDate: 2025-09-17  \n\nSubject: Request for Internal Slide Deck \u2013 Lumen L3 and Drift-4 Specifications  \n\nPlease provide an internal slide deck for the referenced systems integrator, current as of 2025-09-17. The deck must include the following: the list price for the Lumen L3 system, its points-per-second processing performance, and the runtime specifications for Drift-4. Ensure all data reflects current official sources.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-09-17",
+    "requires_kis": [
+      "ki_lumen_l3_list_price_usd",
+      "ki_lumen_l3_points_per_sec",
+      "ki_drift4_runtime_h"
+    ],
+    "required_values": [
+      6450,
+      1200000,
+      6.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 list price",
+      "Lumen L3 points per sec",
+      "Drift-4 runtime"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_list_price_usd": "2025-08-05",
+      "ki_lumen_l3_points_per_sec": "2025-08-05",
+      "ki_drift4_runtime_h": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2025-09-17",
+    "n_kis": 3
+  }
+}

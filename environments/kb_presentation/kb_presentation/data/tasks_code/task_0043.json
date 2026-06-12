@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0043",
+  "instruction": "hey, can you whip up a quick python file at /app/solution.py for me? need a dict called `catalog` that reflects the *current* state from /kb as of **March 16, 2025**\u2014nothing inferred, just what's actually there.\n\nspecifically, include this entry:\n- `catalog[\"sable_x2\"][\"max_wind_ms\"]` \u2014 which should hold the current max wind speed for the Sable-X2\n\nand can you add `assert` statements right below each assignment that document the actual value from the kb? just so we have a clear snapshot of what\u2019s live in the system right now for regression tracking.\n\nthanks, appreciate it!",
+  "info": {
+    "family": "code",
+    "as_of": "2025-03-16",
+    "requires_kis": [
+      "ki_sable_x2_max_wind_ms"
+    ],
+    "required_values": [
+      12.6
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 max wind"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_max_wind_ms": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x2.max_wind_ms": 12.6
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2025-03-16",
+    "n_kis": 1
+  }
+}

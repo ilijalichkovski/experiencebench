@@ -1,0 +1,68 @@
+{
+  "task_name": "task_0081",
+  "instruction": "Handoff Note  \nFrom: Ko, Staff Firmware Engineer  \n\nPlease prepare a Python module at `/app/solution.py` as of mid July 2025, defining a dictionary named `catalog`. This dictionary must contain the current production values sourced exclusively from the `/kb` knowledge base.  \n\nSpecifically, include the following key-value pairs:  \n\n- `catalog[\"sable_x3\"][\"warranty_months\"]` \u2014 current warranty duration for the Sable-X3 model in months  \n- `catalog[\"sable_x3\"][\"flight_time_min\"]` \u2014 current maximum flight time in minutes for the Sable-X3  \n- `catalog[\"drift4\"][\"cfg_heartbeat_s\"]` \u2014 current heartbeat interval setting for Drift-4 in seconds  \n- `catalog[\"drift4\"][\"cfg_speed_cap_pct\"]` \u2014 current speed cap percentage configured for Drift-4  \n- `catalog[\"drift4\"][\"cfg_log_level\"]` \u2014 current log verbosity level setting on Drift-4  \n- `catalog[\"drift4\"][\"cfg_standoff_m\"]` \u2014 current minimum standoff distance in meters for Drift-4  \n\nEnsure all values are up to date as of mid July 2025 and reflect the latest committed state in `/kb`. Do not infer or hardcode defaults; the script must represent the canonical configuration state at that time. This file will serve as a reference snapshot for regression testing and catalog compliance validation.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-07-19",
+    "requires_kis": [
+      "ki_sable_x3_warranty_months",
+      "ki_sable_x3_flight_time_min",
+      "ki_drift4_config"
+    ],
+    "required_values": [
+      24,
+      52,
+      2,
+      90,
+      "info",
+      1.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 warranty months",
+      "Sable-X3 flight time",
+      "the configuration parameters and defaults of Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_warranty_months": "2025-06-12",
+      "ki_sable_x3_flight_time_min": "2025-06-12",
+      "ki_drift4_config": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x3.warranty_months": 24,
+      "catalog.sable_x3.flight_time_min": 52,
+      "catalog.drift4.cfg_heartbeat_s": 2,
+      "catalog.drift4.cfg_speed_cap_pct": 90,
+      "catalog.drift4.cfg_log_level": "info",
+      "catalog.drift4.cfg_standoff_m": 1.3
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2025-07-19",
+    "n_kis": 3
+  }
+}

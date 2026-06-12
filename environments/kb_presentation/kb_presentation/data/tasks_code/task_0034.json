@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0034",
+  "instruction": "Hey there \u2014 hope you're doing well. I'm reaching out because we need a small but important artifact generated for internal alignment ahead of the product review next week. Could you please write a Python file at `/app/solution.py` that defines a dictionary called `catalog`, where each key is an entity ID and each nested key is an attribute, mapping to the *current, as-of-record values* pulled directly from `/kb`? Please use the snapshot of data as of **February 9, 2025**, and make sure all values reflect exactly what's currently documented there \u2014 no defaults, no estimates.\n\nSpecifically, I need one entry included:\n- `catalog[\"lumen_l2\"][\"fov_deg\"]` should hold the current field-of-view (in degrees) for the Lumen L2 device, as officially recorded.\n\nIn addition, please include explicit `assert` statements in the file next to each assignment, documenting the actual value that was pulled, so we can audit it later if needed. This will serve as a regression-safe reference for the CI pipeline and also support our sales playbook validation.\n\nThanks for helping lock this down \u2014 it\u2019s a small script but will get used in a few downstream validations. Let me know if anything in `/kb` looks ambiguous.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-02-09",
+    "requires_kis": [
+      "ki_lumen_l2_fov_deg"
+    ],
+    "required_values": [
+      360
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 fov"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_fov_deg": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.lumen_l2.fov_deg": 360
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2025-02-09",
+    "n_kis": 1
+  }
+}

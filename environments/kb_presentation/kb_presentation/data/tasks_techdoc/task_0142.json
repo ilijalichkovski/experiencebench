@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0142",
+  "instruction": "@tech-writers-team, please prepare an internal integration guide in Markdown format and save it to /app/DOC.md by end of week. The document should be formal in tone and reflect current specifications as of December 21, 2025.  \n\nInclude the following sections:  \n- **Overview**  \n- **Prerequisites**  \n- **Configuration**  \n- **Troubleshooting**  \n\nEnsure the *Overview* section clearly states the list price for Tessera V3 as documented in the internal pricing repository. All other content should align with current integration standards and system requirements. Let me know if you need clarification.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-12-21",
+    "requires_kis": [
+      "ki_tessera_v3_list_price_usd"
+    ],
+    "required_values": [
+      3150
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V3 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v3_list_price_usd": "2025-01-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2025-12-21",
+    "n_kis": 1
+  }
+}

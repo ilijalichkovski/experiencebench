@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0243",
+  "instruction": "Per our convo earlier today (as of 2026-08-18), can you please prep a slide deck for the enterprise customer we\u2019re briefing next week? Need it concise but solid\u2014highlight the Sable-X4\u2019s payload capacity, how far out the control range runs on a full charge, and don\u2019t skip the IP rating spec for the older Sable-X3 since they asked about legacy durability. Keep it on-brand, no fluff. They want hard specs, not slogans.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-08-18",
+    "requires_kis": [
+      "ki_sable_x4_payload_kg",
+      "ki_sable_x4_control_range_km",
+      "ki_sable_x3_ip_rating"
+    ],
+    "required_values": [
+      3.6,
+      6.2,
+      "IP55"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 payload",
+      "Sable-X4 control range",
+      "Sable-X3 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_payload_kg": "2026-07-09",
+      "ki_sable_x4_control_range_km": "2026-07-09",
+      "ki_sable_x3_ip_rating": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2026-08-18",
+    "n_kis": 3
+  }
+}

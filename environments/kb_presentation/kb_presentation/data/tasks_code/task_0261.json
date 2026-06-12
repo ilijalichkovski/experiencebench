@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0261",
+  "instruction": "Hey team \u2014 could you please set up a small Python file at /app/solution.py for me? I need it to define a dictionary called `catalog` that captures the current known values from /kb as of 2026-09-22. This is mainly for audit and reference purposes, but we\u2019ll also use it in a few regression checks downstream.\n\nSpecifically, the file should include entries for:\n- `catalog[\"drift6\"][\"nav_accuracy_mm\"]`, which should hold the current navigation accuracy in millimeters for the Drift-6 model\n- `catalog[\"halo\"][\"seat_price_usd\"]`, which should reflect the present per-seat licensing cost in USD for Halo Fleet Manager\n\nPlease make sure the values are pulled directly from /kb as they stand today \u2014 no defaults or placeholders. Also, could you add `assert` statements right below each assignment to document the expected value? That way, anyone reviewing the file can quickly verify correctness at a glance.\n\nLet me know if you need access clarified or context on the source. This should be a lightweight snapshot, but it's important it reflects exactly what\u2019s live as of close-of-day 2026-09-22. Thanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2026-09-22",
+    "requires_kis": [
+      "ki_drift6_nav_accuracy_mm",
+      "ki_halo_seat_price_usd"
+    ],
+    "required_values": [
+      30,
+      243
+    ],
+    "forbidden_values": [
+      270
+    ],
+    "required_topics": [
+      "Drift-6 nav accuracy mm",
+      "Halo Fleet Manager seat price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_nav_accuracy_mm": "2025-02-10",
+      "ki_halo_seat_price_usd": "2025-03-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift6.nav_accuracy_mm": 30,
+      "catalog.halo.seat_price_usd": 243
+    }
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2026-09-22",
+    "n_kis": 2
+  }
+}

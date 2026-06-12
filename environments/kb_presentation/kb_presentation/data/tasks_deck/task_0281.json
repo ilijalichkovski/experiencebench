@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0281",
+  "instruction": "MEMORANDUM  \nFROM: Bea, Technical Writer  \nDATE: 2026-10-22  \nTO: Slide Development Team  \nSUBJECT: Urgent Request: Customer-Facing Slide Deck Required by EOD  \n\nPrepare a formal slide deck for prospective customers, to be finalized and delivered by end of day. Use current figures as of 2026-10-22.  \n\nThe deck must include:  \n- Drift-6 charge time under standard conditions  \n- Maximum graded surface performance of the Drift-8 AMR  \n\nDo not generalize; use only verified data from the internal knowledge base. Final output must reflect brand standards and technical accuracy. This is time-sensitive\u2014prioritize immediately.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-10-22",
+    "requires_kis": [
+      "ki_drift6_charge_time_h",
+      "ki_drift8_max_grade_pct"
+    ],
+    "required_values": [
+      1.0,
+      15
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 charge time",
+      "Drift-8 AMR max grade"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_charge_time_h": "2025-02-10",
+      "ki_drift8_max_grade_pct": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "urgent",
+    "verb": "terse",
+    "as_of": "2026-10-22",
+    "n_kis": 2
+  }
+}

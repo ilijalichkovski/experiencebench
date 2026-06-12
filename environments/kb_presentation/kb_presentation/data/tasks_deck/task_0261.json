@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0261",
+  "instruction": "Hey team \u2014 following up to request a slide deck for the exec staff review, current as of 2026-09-22. We need to ensure alignment on a few technical performance indicators, particularly around the Drift-6 navigation system\u2019s accuracy measured in millimeters. Please include up-to-date field data and testing benchmarks that reflect real-world deployment conditions. Let\u2019s make sure the deck is concise but sufficiently detailed for executive consumption, focusing clearly on the precision metrics we\u2019ve observed. Appreciate the support getting this pulled together.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-09-22",
+    "requires_kis": [
+      "ki_drift6_nav_accuracy_mm"
+    ],
+    "required_values": [
+      30
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 nav accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_nav_accuracy_mm": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2026-09-22",
+    "n_kis": 1
+  }
+}

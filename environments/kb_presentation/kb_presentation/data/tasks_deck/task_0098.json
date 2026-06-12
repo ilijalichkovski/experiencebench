@@ -1,0 +1,60 @@
+{
+  "task_name": "task_0098",
+  "instruction": "Hi team,  \n\nI\u2019d like you to prepare a slide deck for the support organization, please. The audience will need clear, accurate technical references to support customer-facing discussions, so ensure all content aligns with current specs and branding.  \n\nPlease include the following details, all as of August 23, 2025:  \n- Lumen L3's millimeter-level accuracy in real-world conditions  \n- The effective operational range of the Lumen L3 system  \n- Minimum RAM requirements for running Cortex OS  \n- The IP rating of the Sable-X3, particularly as it relates to deployment durability  \n\nMake sure the tone is professional and consistent with our technical documentation standards. This deck will serve as a reference, so precision is critical\u2014double-check all figures against the internal knowledge base.  \n\nLet me know if you need any clarifications.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-08-23",
+    "requires_kis": [
+      "ki_lumen_l3_accuracy_mm",
+      "ki_lumen_l3_range_m",
+      "ki_cortex_min_ram_mb",
+      "ki_sable_x3_ip_rating"
+    ],
+    "required_values": [
+      40,
+      95,
+      512,
+      "IP55"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 accuracy mm",
+      "Lumen L3 range",
+      "Cortex OS min ram",
+      "Sable-X3 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_accuracy_mm": "2025-08-05",
+      "ki_lumen_l3_range_m": "2025-08-05",
+      "ki_cortex_min_ram_mb": "2024-08-01",
+      "ki_sable_x3_ip_rating": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2025-08-23",
+    "n_kis": 4
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0011",
+  "instruction": "Hey Tom,  \n\nJust wanted to drop you a quick note\u2014really appreciate you spearheading the release comms lately; it doesn\u2019t go unnoticed. Could you please put together the release notes for the latest update? Let\u2019s get a Markdown doc ready and save it to `/app/DOC.md`.  \n\nSince we\u2019re wrapping up the week of November 21, 2024, let\u2019s make sure the notes reflect the current state using all the latest specs from the internal KB.  \n\nWhenever you\u2019ve got a moment, include these sections:  \n- **Summary** \u2013 a clear snapshot of what this release covers  \n- **Changes** \u2013 specifically highlighting the inclusion of the Drift-4 weight adjustments  \n- **Affected Models** \u2013 list any models impacted by the Drift-4 weight update  \n- **Upgrade Notes** \u2013 any guidance or considerations for teams moving to this version  \n\nThanks again for keeping us all aligned\u2014your docs always make a difference.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2024-11-21",
+    "requires_kis": [
+      "ki_drift4_weight_kg"
+    ],
+    "required_values": [
+      155
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_weight_kg": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2024-11-21",
+    "n_kis": 1
+  }
+}

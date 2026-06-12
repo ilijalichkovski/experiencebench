@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0080",
+  "instruction": "Hey \u2014 can you whip up a quick Python file at /app/solution.py for me? Just need a dict called `catalog` that holds the current values from /kb as of mid July 2025.  \n\nSpecifically, populate:\n- `catalog[\"sable_x3\"][\"list_price_usd\"]` with the current Sable-X3 list price  \n- `catalog[\"drift6\"][\"list_price_usd\"]` with the current Drift-6 list price  \n\nAlso drop in some `assert` statements right after to lock in those values as a snapshot \u2014 helps with regression later. No guesswork, just pull the live numbers from /kb.  \n\nThanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2025-07-14",
+    "requires_kis": [
+      "ki_sable_x3_list_price_usd",
+      "ki_drift6_list_price_usd"
+    ],
+    "required_values": [
+      13800,
+      52900
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 list price",
+      "Drift-6 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_list_price_usd": "2025-06-12",
+      "ki_drift6_list_price_usd": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x3.list_price_usd": 13800,
+      "catalog.drift6.list_price_usd": 52900
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2025-07-14",
+    "n_kis": 2
+  }
+}

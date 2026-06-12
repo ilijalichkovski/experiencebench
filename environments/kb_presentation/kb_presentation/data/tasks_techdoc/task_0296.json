@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0296",
+  "instruction": "Urgent: Need fault code reference doc by EOD for the 12/4 review.  \n\nCreate a Markdown file at /app/DOC.md (as of early December 2026) covering:  \n- Summary  \n- Fault Codes  \n- Recommended Actions  \n\nMust include:  \n- Sable-X3 flight time specs  \n- Drift-6 weight specs  \n\nNo fluff \u2014 execs are drilling in. Move fast.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-12-01",
+    "requires_kis": [
+      "ki_sable_x3_flight_time_min",
+      "ki_drift6_weight_kg"
+    ],
+    "required_values": [
+      52,
+      115
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 flight time",
+      "Drift-6 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_flight_time_min": "2025-06-12",
+      "ki_drift6_weight_kg": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "urgent",
+    "verb": "terse",
+    "as_of": "2026-12-01",
+    "n_kis": 2
+  }
+}

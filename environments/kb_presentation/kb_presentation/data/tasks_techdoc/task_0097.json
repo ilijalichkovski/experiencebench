@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0097",
+  "instruction": "Hey Priya \u2014 could you please draft a quick spec sheet by EOD? Need it in Markdown at /app/DOC.md.  \n\nJust cover Overview, Specifications, and Operating Notes. Specs should include the Drift-6 list price.  \n\nAs of August 23, 2025, please \u2014 appreciate it!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-08-23",
+    "requires_kis": [
+      "ki_drift6_list_price_usd"
+    ],
+    "required_values": [
+      52900
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_list_price_usd": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "appreciative",
+    "verb": "terse",
+    "as_of": "2025-08-23",
+    "n_kis": 1
+  }
+}

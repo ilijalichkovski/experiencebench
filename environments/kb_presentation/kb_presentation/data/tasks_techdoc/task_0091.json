@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0091",
+  "instruction": "Owen: Draft a fault code reference for the Sable-X3 camera and Drift-6 turning radius as of early August 2025. Save as Markdown to /app/DOC.md. Need three sections: Summary, Fault Codes, Recommended Actions. Cover both systems fully.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-08-08",
+    "requires_kis": [
+      "ki_sable_x3_camera_mp",
+      "ki_drift6_turning_radius_m"
+    ],
+    "required_values": [
+      48,
+      1.25
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 camera",
+      "Drift-6 turning radius"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_camera_mp": "2025-06-12",
+      "ki_drift6_turning_radius_m": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2025-08-08",
+    "n_kis": 2
+  }
+}

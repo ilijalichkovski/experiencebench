@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0128",
+  "instruction": "To: Product Team  \nFrom: Tom, Marketing Lead  \nDate: 2025-11-16  \n\nRequesting a slide deck with latest insights on Lumen L2's field of view performance\u2014please ensure it reflects current data as of today.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-11-16",
+    "requires_kis": [
+      "ki_lumen_l2_fov_deg"
+    ],
+    "required_values": [
+      360
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 fov"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_fov_deg": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "casual",
+    "verb": "terse",
+    "as_of": "2025-11-16",
+    "n_kis": 1
+  }
+}

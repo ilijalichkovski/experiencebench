@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0133",
+  "instruction": "Hey Tom,  \n\nCould you please put together the release note for the internal docs? Let\u2019s get it saved to `/app/DOC.md` as a Markdown file. We\u2019re finalizing things as of late November 2025, so please base it on the latest specs from that window.\n\nJust need four clear sections: **Summary**, **Changes**, **Affected Models**, and **Upgrade Notes**.  \n\nUnder **Summary**, include a quick overview of the key updates\u2014specifically the configuration parameters and default settings for Drift-8 AMR, plus details on the Sable-X2\u2019s updated control range.  \n\n**Changes** should call out any deviations or enhancements from the previous version, again highlighting those two items.  \n\nFor **Affected Models**, list any platforms or variants impacted\u2014Drift-8 AMR and anything using Sable-X2, if applicable.  \n\nThen in **Upgrade Notes**, give teams actionable guidance, especially around reconfiguring Drift-8 defaults and adjusting integrations to fit Sable-X2\u2019s new control boundaries.\n\nLet me know if anything\u2019s unclear\u2014but otherwise, just run with it. Thanks!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-11-26",
+    "requires_kis": [
+      "ki_drift8_config",
+      "ki_sable_x2_control_range_km"
+    ],
+    "required_values": [
+      "debug",
+      1.0,
+      2,
+      8,
+      4.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the configuration parameters and defaults of Drift-8 AMR",
+      "Sable-X2 control range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_config": "2025-09-27",
+      "ki_sable_x2_control_range_km": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2025-11-26",
+    "n_kis": 2
+  }
+}

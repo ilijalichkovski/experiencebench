@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0135",
+  "instruction": "[Task] Create internal slide deck for warehouse-ops buyers  \nReporter: Tom, Marketing Lead  \nPriority: Medium  \nDue: Before Dec 10, 2025  \nAs of date: early December 2025  \n\nRequesting a concise, on-brand slide deck tailored for warehouse operations buyers, to be used in upcoming vendor evaluation discussions. Appreciate the support on short notice\u2014this will play a key role in aligning procurement teams around our solution\u2019s value.\n\nDeck should clearly include, at a minimum:  \n- The current Sable-X2 list price, referenced as of early December 2025, to ensure alignment with active pricing discussions  \n\nPlease keep messaging practical and grounded in operational efficiency\u2014these buyers respond best to clear, factual data without fluff. Thanks for helping showcase our offering at its best.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-12-06",
+    "requires_kis": [
+      "ki_sable_x2_list_price_usd"
+    ],
+    "required_values": [
+      10600
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_list_price_usd": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2025-12-06",
+    "n_kis": 1
+  }
+}

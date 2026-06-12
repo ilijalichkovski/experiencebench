@@ -1,0 +1,61 @@
+{
+  "task_name": "task_0231",
+  "instruction": "Hey Owen,  \n\nCan you whip up a quick spec sheet for the Sable-X4 + Drift-4 combo by end of day? Just a simple Markdown file saved to `/app/DOC.md` \u2014 nothing fancy.  \n\nNeed it to cover:  \n**Overview** \u2013 brief intro to the Sable-X4 and Drift-4 setup  \n**Specifications** \u2013 include the IP rating for the Sable-X4 (per latest build docs) and all config params + defaults for Drift-4 (pull from v2.3 config schema)  \n**Operating Notes** \u2013 anything reliability-critical ops should know, like environmental limits or known quirks under load  \n\nAs-of date should be 2026-08-03 so we\u2019re aligned with current firmware and housing revisions.  \n\nThanks \u2014 this\u2019ll help tier-2 field teams big time.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-08-03",
+    "requires_kis": [
+      "ki_sable_x4_ip_rating",
+      "ki_drift4_config"
+    ],
+    "required_values": [
+      "IP55",
+      2,
+      90,
+      "info",
+      1.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 ip rating",
+      "the configuration parameters and defaults of Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_ip_rating": "2026-07-09",
+      "ki_drift4_config": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2026-08-03",
+    "n_kis": 2
+  }
+}

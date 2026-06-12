@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0258",
+  "instruction": "Meeting-prep note:  \nHey, can you spike a Python file at /app/solution.py that materializes a `catalog` dict with current hardware interface flags for the Sable-X2, as of mid September 2026? Pull the live values from /kb\u2014don\u2019t hardcode from memory. We need this as a regression anchor for the platform services sync tomorrow.\n\nSpecifically, include these three entries under `catalog[\"sable_x2\"]`:\n- `\"iface_EtherCAT\"` (whether Sable-X2 supports EtherCAT)\n- `\"iface_GPIO-8\"` (whether Sable-X2 supports 8-channel GPIO)\n- `\"iface_MQTT\"` (whether Sable-X2 supports MQTT interface)\n\nDefine each with an `assert` immediately after that confirms the value matches what\u2019s in /kb as of now. Keep it tight\u2014we\u2019ll fold it into the CI catalog snapshot once reviewed.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-09-17",
+    "requires_kis": [
+      "ki_sable_x2_interfaces"
+    ],
+    "required_values": [
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)",
+      "net @ n/a (fleet events)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the I/O interfaces of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_interfaces": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x2.iface_EtherCAT": "bus @ 100 Mbps (high-rate telemetry)",
+      "catalog.sable_x2.iface_GPIO-8": "io @ n/a (aux peripherals)",
+      "catalog.sable_x2.iface_MQTT": "net @ n/a (fleet events)"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "brisk",
+    "verb": "medium",
+    "as_of": "2026-09-17",
+    "n_kis": 1
+  }
+}

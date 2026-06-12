@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0234",
+  "instruction": "Hey team,\n\nJust a quick heads-up\u2014we\u2019re finalizing prep for the Q3 platform review meeting next week, and I need a release note drafted for the Sable-X2 update that rolled out internally last month. Can someone whip up a Markdown release note and save it to /app/DOC.md by EOD Thursday?\n\nPlease make sure it\u2019s dated as-of August 3, 2026, and includes these sections: **Summary**, **Changes**, **Affected Models**, and **Upgrade Notes**.\n\nIn the content, be sure to cover the operating modes of the Sable-X2\u2014per the kb, it supports both Active Adaptive and Passive Lockdown modes, and that\u2019s a key point stakeholders will want clarity on. Keep the tone professional but concise; this\u2019ll be shared with cross-functional leads.\n\nThanks!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-08-03",
+    "requires_kis": [
+      "ki_sable_x2_modes"
+    ],
+    "required_values": [
+      "Autonomously returns to the nearest free dock",
+      "Follows a tagged operator at a fixed standoff",
+      "Direct teleoperation via the Halo console"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_modes": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2026-08-03",
+    "n_kis": 1
+  }
+}

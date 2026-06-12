@@ -1,0 +1,69 @@
+{
+  "task_name": "task_0026",
+  "instruction": "Lena here \u2014 can you please draft a fault code reference doc by EOD? Need it in Markdown and saved to /app/DOC.md. We're finalizing the integration guide for the field team and this is blocking. As of mid January 2025 specs, so make sure you\u2019re pulling the latest.\n\nStructure it with these sections: Summary, Fault Codes, and Recommended Actions \u2014 all as headings. \n\nIn the Summary, cover the Tessera V3 field of view, Lumen L2 field of view, and the Sable-X2 payload specs. Also include the configuration parameters and default values for Drift-4 \u2014 that\u2019s critical for troubleshooting context.\n\nThen in Fault Codes, list every known code with clear descriptions. Match them exactly to the current firmware build. \n\nFinally, Recommended Actions should map each code to specific, actionable steps \u2014 think field remedies, resets, when to escalate, etc. No fluff.\n\nLet me know if you hit snags, but I\u2019d like it wrapped today.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-01-15",
+    "requires_kis": [
+      "ki_tessera_v3_fov_deg",
+      "ki_sable_x2_payload_kg",
+      "ki_drift4_config",
+      "ki_lumen_l2_fov_deg"
+    ],
+    "required_values": [
+      120,
+      4.0,
+      2,
+      90,
+      "info",
+      1.3,
+      360
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V3 fov",
+      "Sable-X2 payload",
+      "the configuration parameters and defaults of Drift-4",
+      "Lumen L2 fov"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v3_fov_deg": "2025-01-15",
+      "ki_sable_x2_payload_kg": "2024-11-25",
+      "ki_drift4_config": "2024-09-22",
+      "ki_lumen_l2_fov_deg": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2025-01-15",
+    "n_kis": 4
+  }
+}

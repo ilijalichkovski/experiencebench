@@ -1,0 +1,63 @@
+{
+  "task_name": "task_0021",
+  "instruction": "Owen \u2014 need a fault code reference for Sable-X2 and Lumen L2 power, as of late December 2024. Save it as Markdown in /app/DOC.md. Make sure it\u2019s clean and quick to scan:  \n- **Summary**  \n- **Fault Codes** (list codes + meanings)  \n- **Recommended Actions**  \nDon\u2019t overthink it \u2014 just the facts, up to date.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2024-12-31",
+    "requires_kis": [
+      "ki_sable_x2_faultcodes",
+      "ki_lumen_l2_power_w"
+    ],
+    "required_values": [
+      "Dock alignment out of tolerance",
+      "Vehicle outside geofence",
+      "Battery below safe reserve",
+      "Drive motor over temperature",
+      "Payload exceeds rated limit",
+      "Sustained wheel slip detected",
+      8
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the fault codes and meanings for Sable-X2",
+      "Lumen L2 power"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_faultcodes": "2024-12-30",
+      "ki_lumen_l2_power_w": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2024-12-31",
+    "n_kis": 2
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "task_name": "task_0262",
+  "instruction": "Marcus \u2014  \nPer our planning sync, please prepare a fault code reference document for internal use, formatted in Markdown and saved to `/app/DOC.md`. Use the following structure with exact headings: **Summary**, **Fault Codes**, **Recommended Actions**.  \n\nThis should reflect the latest system specs as of late September 2026.  \n\nUnder **Summary**, include:  \n- The operating modes of the Sable-X4  \n- The I/O interfaces available on the Sable-X4  \n- The weight of the Lumen L2 unit  \n\nThe **Fault Codes** section must list each code and its technical meaning.  \nThe **Recommended Actions** section should provide clear troubleshooting steps corresponding to those codes.  \n\nPlease ensure all data aligns strictly with current internal records from /kb. Let me know once it\u2019s staged for review.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-09-27",
+    "requires_kis": [
+      "ki_sable_x4_modes",
+      "ki_sable_x4_interfaces",
+      "ki_lumen_l2_weight_g"
+    ],
+    "required_values": [
+      "Direct teleoperation via the Halo console",
+      "Follows a tagged operator at a fixed standoff",
+      "Executes a stored pick-and-place route",
+      "bus @ 1 Mbps (drive + safety)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)",
+      "net @ n/a (fleet events)",
+      250
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Sable-X4",
+      "the I/O interfaces of Sable-X4",
+      "Lumen L2 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_modes": "2026-07-31",
+      "ki_sable_x4_interfaces": "2026-07-31",
+      "ki_lumen_l2_weight_g": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-09-27",
+    "n_kis": 3
+  }
+}

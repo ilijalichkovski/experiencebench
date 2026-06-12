@@ -1,0 +1,67 @@
+{
+  "task_name": "task_0098",
+  "instruction": "Mei:  \nHi, could you please prepare the release notes for our latest product updates? I need a Markdown document saved to /app/DOC.md with the following sections: Summary, Changes, Affected Models, and Upgrade Notes. Please ensure all content reflects specifications current as of August 23, 2025.\n\nUnder Summary, include a concise overview of the key updates. In the Changes section, detail the improved accuracy and extended range for the Lumen L3 model, the updated minimum RAM requirement for Cortex OS, and the IP rating now confirmed for the Sable-X3. The Affected Models section should list Lumen L3, Cortex OS platform, and Sable-X3 specifically. Finally, in Upgrade Notes, provide guidance related to the RAM requirement change and any deployment considerations for the Sable-X3\u2019s environmental rating. Let me know once it\u2019s complete.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-08-23",
+    "requires_kis": [
+      "ki_lumen_l3_accuracy_mm",
+      "ki_lumen_l3_range_m",
+      "ki_cortex_min_ram_mb",
+      "ki_sable_x3_ip_rating"
+    ],
+    "required_values": [
+      40,
+      95,
+      512,
+      "IP55"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 accuracy mm",
+      "Lumen L3 range",
+      "Cortex OS min ram",
+      "Sable-X3 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_accuracy_mm": "2025-08-05",
+      "ki_lumen_l3_range_m": "2025-08-05",
+      "ki_cortex_min_ram_mb": "2024-08-01",
+      "ki_sable_x3_ip_rating": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2025-08-23",
+    "n_kis": 4
+  }
+}

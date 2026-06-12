@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0244",
+  "instruction": "Hey team,\n\nCould you help me get a spec sheet drafted for the Drift-8 AMR? I\u2019ve been fielding a bunch of internal questions about its capabilities, and we don\u2019t have a single source of truth for the operational details. Let\u2019s fix that.\n\nPlease generate a Markdown spec sheet and drop it at `/app/DOC.md`. This is as of August 18, 2026, so make sure we\u2019re reflecting current firmware and config standards.\n\nWe need the following sections included:\n\n**Overview**  \nGive a concise intro to the Drift-8 \u2014 what it is, where it\u2019s typically deployed, and its primary purpose in our automation stack.\n\n**Specifications**  \nList key hardware and software specs: dimensions, payload capacity, battery life, connectivity options, sensor suite, and processing unit. Keep it factual and aligned with the latest build.\n\n**Operating Notes**  \nThis is critical \u2014 must include a clear breakdown of the operating modes available on the Drift-8 AMR. Teams keep confusing autonomous vs. guided vs. manual modes, so explain each one\u2019s use case, activation method, and any dependencies (like mapping or external triggers).\n\nLet me know if any of the data feels shaky \u2014 better to pause than publish something outdated. And if you see room to add a small FAQ or gotchas at the end (optional), go for it, but only after all required bits are covered.\n\nThanks!  \n\u2014Bea",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-08-18",
+    "requires_kis": [
+      "ki_drift8_modes"
+    ],
+    "required_values": [
+      "Continuous loop of a defined waypoint set",
+      "Autonomously returns to the nearest free dock",
+      "Direct teleoperation via the Halo console",
+      "Follows a tagged operator at a fixed standoff"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Drift-8 AMR"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_modes": "2025-09-27"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2026-08-18",
+    "n_kis": 1
+  }
+}

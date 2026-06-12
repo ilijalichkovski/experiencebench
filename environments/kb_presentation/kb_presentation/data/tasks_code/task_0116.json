@@ -1,0 +1,61 @@
+{
+  "task_name": "task_0116",
+  "instruction": "Meeting-prep note: for upcoming infra sync, we need a lightweight Python artifact to capture a point-in-time snapshot of certain hardware specs for audit and regression tracking. Please create /app/solution.py that defines a dictionary named `catalog`, where catalog[entity_id][attribute] holds the current value as of 2025-10-22 pulled exclusively from /kb\u2014no interpolation or defaults.\n\nThe script must include assert statements immediately after each assignment to formally document and verify the captured value at the time of snapshot. This will serve as a machine-readable spec fixture for CI validation in the next sprint.\n\nPopulate the catalog with the following entries:\n- catalog[\"drift8\"][\"iface_MQTT\"] \u2192 current interface spec for Drift-8 AMR's MQTT capability\n- catalog[\"drift8\"][\"iface_GPIO-8\"] \u2192 current interface spec for Drift-8 AMR's GPIO-8 capability\n- catalog[\"drift8\"][\"iface_USB-C\"] \u2192 current interface spec for Drift-8 AMR's USB-C capability\n- catalog[\"lumen_l2\"][\"power_w\"] \u2192 rated power draw in watts for Lumen L2\n\nEnsure all values are accurate as of 2025-10-22 and directly reflect the /kb state. This file will be referenced during compliance review, so precision is critical.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-10-22",
+    "requires_kis": [
+      "ki_drift8_interfaces",
+      "ki_lumen_l2_power_w"
+    ],
+    "required_values": [
+      "net @ n/a (fleet events)",
+      "io @ n/a (aux peripherals)",
+      "io @ 10 Gbps (service + logs)",
+      8
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the I/O interfaces of Drift-8 AMR",
+      "Lumen L2 power"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_interfaces": "2025-09-27",
+      "ki_lumen_l2_power_w": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift8.iface_MQTT": "net @ n/a (fleet events)",
+      "catalog.drift8.iface_GPIO-8": "io @ n/a (aux peripherals)",
+      "catalog.drift8.iface_USB-C": "io @ 10 Gbps (service + logs)",
+      "catalog.lumen_l2.power_w": 8
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2025-10-22",
+    "n_kis": 2
+  }
+}

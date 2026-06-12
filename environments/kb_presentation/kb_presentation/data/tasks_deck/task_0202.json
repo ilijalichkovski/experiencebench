@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0202",
+  "instruction": "Hey, can you pull together a slide deck for a systems integrator we're meeting next week? Urgent\u2014need it by end of day tomorrow. Make sure it's all current as of mid May 2026. Got to cover the latest on Cortex 6 Edge, including what\u2019s new in the most recent release. Also need the OTA update package size for that version\u2014field teams are asking. And don\u2019t forget to include the IP rating for the Sable-X2; integration partners keep needing that spec for deployment planning. Keep it tight but thorough\u2014they\u2019re technical, so no fluff.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-05-20",
+    "requires_kis": [
+      "ki_cortex6_latest_version",
+      "ki_cortex6_ota_size_mb",
+      "ki_sable_x2_ip_rating"
+    ],
+    "required_values": [
+      "6.4",
+      320,
+      "IP54"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex 6 Edge latest",
+      "Cortex 6 Edge ota size",
+      "Sable-X2 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_latest_version": "2026-04-01",
+      "ki_cortex6_ota_size_mb": "2026-04-01",
+      "ki_sable_x2_ip_rating": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2026-05-20",
+    "n_kis": 3
+  }
+}

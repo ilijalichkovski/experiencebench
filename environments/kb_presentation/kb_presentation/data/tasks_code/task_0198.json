@@ -1,0 +1,63 @@
+{
+  "task_name": "task_0198",
+  "instruction": "Marcus,  \nToss a quick Python stub into /app/solution.py \u2014 need a dict called `catalog` with current prod values from /kb as of May 10, 2026.  \n\nSpecifically:  \n- `catalog[\"cortex6\"][\"ota_size_mb\"]` for Cortex 6 Edge OTA size  \n- `catalog[\"drift4\"][\"cfg_heartbeat_s\"]`, `cfg_speed_cap_pct`, `cfg_log_level`, and `cfg_standoff_m` for Drift-4's config params  \n\nPull live from /kb, no guesswork. Just a snapshot for the pre-read.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-05-10",
+    "requires_kis": [
+      "ki_cortex6_ota_size_mb",
+      "ki_drift4_config"
+    ],
+    "required_values": [
+      320,
+      2,
+      90,
+      "info",
+      1.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex 6 Edge ota size",
+      "the configuration parameters and defaults of Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_ota_size_mb": "2026-04-01",
+      "ki_drift4_config": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.cortex6.ota_size_mb": 320,
+      "catalog.drift4.cfg_heartbeat_s": 2,
+      "catalog.drift4.cfg_speed_cap_pct": 90,
+      "catalog.drift4.cfg_log_level": "info",
+      "catalog.drift4.cfg_standoff_m": 1.3
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "casual",
+    "verb": "terse",
+    "as_of": "2026-05-10",
+    "n_kis": 2
+  }
+}

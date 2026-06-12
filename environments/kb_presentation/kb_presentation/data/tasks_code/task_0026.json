@@ -1,0 +1,73 @@
+{
+  "task_name": "task_0026",
+  "instruction": "Hey \u2014 need a quick turnaround on a Python file for /app/solution.py. Can you set up a `catalog` dict there that reflects the current known state of key hardware and config values as of mid January 2025? Pull everything from /kb \u2014 no guesswork, just canonical values.\n\nSpecifically, I need entries for:\n\n- Tessera V3\u2019s field of view (fov_deg)\n- Sable-X2\u2019s max payload in kg\n- Drift-4\u2019s config settings: heartbeat interval (cfg_heartbeat_s), speed cap percentage (cfg_speed_cap_pct), log level (cfg_log_level), and standoff distance in meters (cfg_standoff_m)\n- Lumen L2\u2019s field of view (fov_deg)\n\nDefine `catalog` so that `catalog[\"tessera_v3\"][\"fov_deg\"]`, etc., resolve correctly. Also drop in `assert` statements right after population to lock in each current value \u2014 treat it like a spec snapshot for regression safety. This\u2019ll be used downstream in CI checks and fixture setup, so accuracy from /kb is critical. No defaults, no stubs \u2014 if it\u2019s not in /kb, flag it.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-01-15",
+    "requires_kis": [
+      "ki_tessera_v3_fov_deg",
+      "ki_sable_x2_payload_kg",
+      "ki_drift4_config",
+      "ki_lumen_l2_fov_deg"
+    ],
+    "required_values": [
+      120,
+      4.0,
+      2,
+      90,
+      "info",
+      1.3,
+      360
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V3 fov",
+      "Sable-X2 payload",
+      "the configuration parameters and defaults of Drift-4",
+      "Lumen L2 fov"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v3_fov_deg": "2025-01-15",
+      "ki_sable_x2_payload_kg": "2024-11-25",
+      "ki_drift4_config": "2024-09-22",
+      "ki_lumen_l2_fov_deg": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.tessera_v3.fov_deg": 120,
+      "catalog.sable_x2.payload_kg": 4.0,
+      "catalog.drift4.cfg_heartbeat_s": 2,
+      "catalog.drift4.cfg_speed_cap_pct": 90,
+      "catalog.drift4.cfg_log_level": "info",
+      "catalog.drift4.cfg_standoff_m": 1.3,
+      "catalog.lumen_l2.fov_deg": 360
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2025-01-15",
+    "n_kis": 4
+  }
+}

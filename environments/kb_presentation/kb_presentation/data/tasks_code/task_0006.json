@@ -1,0 +1,66 @@
+{
+  "task_name": "task_0006",
+  "instruction": "Subject: Quick Catalog Snapshot for Drift-4 and Cortex \u2013 Needed for Regression Fixture  \n\nHey there,  \n\nHope you're doing well! I'm putting together a regression test setup and need a small Python file to pin down the current state of a few key specs from the knowledge base. Could you help me out?  \n\nWould you mind writing a file at `/app/solution.py` that defines a dictionary called `catalog`? The values should reflect what\u2019s currently in `/kb` as of **2024-11-06**\u2014nothing inferred, just the live specs.  \n\nSpecifically, I need these entries included:  \n- `catalog[\"drift4\"][\"nav_accuracy_mm\"]` \u2014 the current navigation accuracy in millimeters for the Drift-4 unit  \n- `catalog[\"drift4\"][\"iface_RTSP\"]` \u2014 whether RTSP interface is supported on Drift-4  \n- `catalog[\"drift4\"][\"iface_EtherCAT\"]` \u2014 same for EtherCAT support  \n- `catalog[\"drift4\"][\"iface_USB-C\"]` \u2014 and USB-C interface availability  \n- `catalog[\"cortex\"][\"min_ram_mb\"]` \u2014 minimum RAM in MB required for the Cortex OS  \n\nThis\u2019ll act as our golden reference for the CI pipeline this week, so pulling directly from `/kb` is key. No defaults or guesses\u2014just what\u2019s documented today.  \n\nThanks so much for helping solidify this snapshot! Let me know if anything looks off.  \n\nBest,  \nReggie",
+  "info": {
+    "family": "code",
+    "as_of": "2024-11-06",
+    "requires_kis": [
+      "ki_drift4_nav_accuracy_mm",
+      "ki_drift4_interfaces",
+      "ki_cortex_min_ram_mb"
+    ],
+    "required_values": [
+      10,
+      "net @ n/a (camera stream)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ 10 Gbps (service + logs)",
+      512
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 nav accuracy mm",
+      "the I/O interfaces of Drift-4",
+      "Cortex OS min ram"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_nav_accuracy_mm": "2024-09-15",
+      "ki_drift4_interfaces": "2024-09-22",
+      "ki_cortex_min_ram_mb": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift4.nav_accuracy_mm": 10,
+      "catalog.drift4.iface_RTSP": "net @ n/a (camera stream)",
+      "catalog.drift4.iface_EtherCAT": "bus @ 100 Mbps (high-rate telemetry)",
+      "catalog.drift4.iface_USB-C": "io @ 10 Gbps (service + logs)",
+      "catalog.cortex.min_ram_mb": 512
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2024-11-06",
+    "n_kis": 3
+  }
+}

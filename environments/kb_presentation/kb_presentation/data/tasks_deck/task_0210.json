@@ -1,0 +1,50 @@
+{
+  "task_name": "task_0210",
+  "instruction": "Subject: Deck Needed for Leadership \u2013 Pricing Update as of Early June 2026\n\nHi Team,\n\nNeed a concise slide deck for the leadership meeting on the Lumen L3 list price, current as of early June 2026. Make sure it clearly reflects the latest pricing structure and any shifts from prior periods. Keep the tone factual, the visuals clean\u2014this is for execs who want the substance fast.  \n\nDeck must go live by Thursday EOD. Let me know if any blockers.  \n\nMei",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-06-09",
+    "requires_kis": [
+      "ki_lumen_l3_list_price_usd"
+    ],
+    "required_values": [
+      7095
+    ],
+    "forbidden_values": [
+      6450
+    ],
+    "required_topics": [
+      "Lumen L3 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_list_price_usd": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "brisk",
+    "verb": "medium",
+    "as_of": "2026-06-09",
+    "n_kis": 1
+  }
+}

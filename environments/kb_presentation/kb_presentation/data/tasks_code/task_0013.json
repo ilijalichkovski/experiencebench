@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0013",
+  "instruction": "Hey there\u2014quick handoff from my side. I'm wrapping up the latest pass on the vehicle specs doc and need a small but precise data grab for versioning. Could you please spin up a Python file at `/app/solution.py` that defines a dictionary called `catalog`? The values should reflect the *current, as-of-late-November-2024* specs pulled directly from `/kb`\u2014nothing estimated or cached.\n\nSpecifically, I need exactly these two data points included in the dict:\n\n- `catalog[\"sable_x2\"][\"payload_kg\"]` \u2014 this should hold the live payload capacity in kilograms for the Sable-X2\n- `catalog[\"drift4\"][\"top_speed_ms\"]` \u2014 this should have the top speed in meters per second for the Drift-4\n\nThis\u2019ll act as a lightweight snapshot for the CI catalog pipeline, so accuracy matters\u2014just pull what\u2019s in `/kb` now, no overrides. Don\u2019t add anything extra; we\u2019ll be diffing this across builds. Thanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2024-11-26",
+    "requires_kis": [
+      "ki_sable_x2_payload_kg",
+      "ki_drift4_top_speed_ms"
+    ],
+    "required_values": [
+      4.0,
+      1.5
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 payload",
+      "Drift-4 top speed"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_payload_kg": "2024-11-25",
+      "ki_drift4_top_speed_ms": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x2.payload_kg": 4.0,
+      "catalog.drift4.top_speed_ms": 1.5
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2024-11-26",
+    "n_kis": 2
+  }
+}

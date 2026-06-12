@@ -1,0 +1,68 @@
+{
+  "task_name": "task_0238",
+  "instruction": "To: Technical Writing Team  \nFrom: Lena, Product Manager  \nDate: 2026-08-13  \nSubject: Request for Internal Fault Code Reference Documentation \u2013 Sable-X4 and Associated Systems\n\nPlease prepare a comprehensive fault code reference document in Markdown format for internal use, to be saved to /app/DOC.md. This document is intended to serve as a standardized reference for support, engineering, and field operations teams and must reflect the latest system specifications as of 2026-08-13.\n\nThe document must include the following sections, each as a dedicated heading:\n\n- **Summary**  \n  Provide a concise overview of the systems covered, including the Sable-X4 control range, its available operating modes, the maximum fleet size supported by Halo Fleet Manager, and the standard payload configuration of the Drift-8 AMR.\n\n- **Fault Codes**  \n  List and describe all known fault codes associated with the Sable-X4 platform. Ensure coverage includes the interpretation of each code, the subsystem or function it pertains to, and any known conditions that may trigger the fault. Also, include relevant operational context based on the Sable-X4 operating modes and interactions with the Drift-8 AMR when applicable.\n\n- **Recommended Actions**  \n  For each fault code, provide clear, actionable guidance for troubleshooting and resolution. Include escalation paths where necessary, and reference system limitations such as the Halo Fleet Manager\u2019s maximum fleet capacity and constraints imposed by the Sable-X4 control range or Drift-8 AMR payload specifications.\n\nThis document must be based exclusively on current internal knowledge and specifications. Do not include speculative or external information. Ensure all technical details align with the official product data as validated on 2026-08-13.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-08-13",
+    "requires_kis": [
+      "ki_sable_x4_control_range_km",
+      "ki_sable_x4_modes",
+      "ki_halo_max_fleet_size",
+      "ki_drift8_payload_kg"
+    ],
+    "required_values": [
+      6.2,
+      "Direct teleoperation via the Halo console",
+      "Follows a tagged operator at a fixed standoff",
+      "Executes a stored pick-and-place route",
+      100,
+      44
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 control range",
+      "the operating modes of Sable-X4",
+      "Halo Fleet Manager max fleet size",
+      "Drift-8 AMR payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_control_range_km": "2026-07-09",
+      "ki_sable_x4_modes": "2026-07-31",
+      "ki_halo_max_fleet_size": "2025-03-20",
+      "ki_drift8_payload_kg": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2026-08-13",
+    "n_kis": 4
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0271",
+  "instruction": "[Task] Create Drift-6 Integration Guide for Internal Use  \nReporter: Tom, Marketing Lead  \nPriority: Medium  \nDue: 2026-10-09  \n\nHey team, could we get a solid integration guide written up for Drift-6? We're starting to onboard more cross-functional folks who need to understand how it fits into our stack, and having a clear, internal-facing doc would really help avoid confusion.\n\nLet\u2019s have this saved as a Markdown file at `/app/DOC.md` \u2014 we\u2019ll link it from the internal wiki and keep it versioned with the rest of our core docs.\n\nThis guide should be written as of **2026-10-02**, so make sure it reflects the current specs and behaviors we\u2019re seeing in production right now.\n\nNeed the following sections included as headings:\n\n**Overview**  \nCover what Drift-6 is used for and \u2014 critically \u2014 detail its operating modes. There are multiple ways it can run depending on environment and use case, so we need that spelled out clearly so people know what mode applies to their setup.\n\n**Prerequisites**  \nList everything a team needs before attempting integration: required access, dependencies, supported environments, any account-level settings that must be in place, etc.\n\n**Configuration**  \nStep-by-step instructions for connecting and setting up Drift-6. Include config file examples, environment variables, and any CLI commands needed. Make it actionable.\n\n**Troubleshooting**  \nCommon errors and gotchas during integration, along with known fixes or workarounds. If there are specific logs to check or status endpoints to hit, call those out.\n\nLet me know if you need clarification \u2014 but the main thing is making sure the operating modes are well-explained in the Overview. That\u2019s been a frequent point of confusion lately.\n\nThanks!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-10-02",
+    "requires_kis": [
+      "ki_drift6_modes"
+    ],
+    "required_values": [
+      "Autonomously returns to the nearest free dock",
+      "Executes a stored pick-and-place route",
+      "Follows a tagged operator at a fixed standoff"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_modes": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2026-10-02",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0299",
+  "instruction": "Hey Ko, could you whip up a quick Python file at /app/solution.py for the CI catalog snapshot we need? We're locking in the current hardware specs as of 2026-12-06, so we want it to define a dict called `catalog` where `catalog[\"sable_x2\"][\"ip_rating\"]` holds the current IP rating for the Sable-X2 from /kb.\n\nAlso, just to keep things transparent, can you include assert statements that document the actual values\u2014kind of like a self-checking fixture. This\u2019ll help us catch drift later. For now, only include `catalog[\"sable_x2\"][\"ip_rating\"]`\u2014we\u2019ll expand later if needed. Thanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2026-12-06",
+    "requires_kis": [
+      "ki_sable_x2_ip_rating"
+    ],
+    "required_values": [
+      "IP54"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_ip_rating": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x2.ip_rating": "IP54"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2026-12-06",
+    "n_kis": 1
+  }
+}

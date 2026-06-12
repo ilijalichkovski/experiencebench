@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0218",
+  "instruction": "Hey, could you help me whip up a quick Python file for the docs team? I need a snapshot of some current interface specs as of June 24, 2026, pulled straight from /kb.\n\nMind creating `/app/solution.py` that defines a dict called `catalog`? We just need entries for the Sable-X2 model \u2014 specifically its supported interfaces: `iface_EtherCAT`, `iface_GPIO-8`, and `iface_MQTT`.\n\nSo, `catalog[\"sable_x2\"][\"iface_EtherCAT\"]`, `catalog[\"sable_x2\"][\"iface_GPIO-8\"]`, and `catalog[\"sable_x2\"][\"iface_MQTT\"]` should each hold the current boolean flag value from the knowledge base.\n\nAlso, could you add `assert` statements for each one? Just to lock in the current state as documentation \u2014 nothing fancy, just that the values match what\u2019s live in /kb today.\n\nNo need to overcomplicate it \u2014 think of it like a CI catalog fixture. This\u2019ll help me pin the examples to real, current data. Thanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2026-06-24",
+    "requires_kis": [
+      "ki_sable_x2_interfaces"
+    ],
+    "required_values": [
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)",
+      "net @ n/a (fleet events)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the I/O interfaces of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_interfaces": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x2.iface_EtherCAT": "bus @ 100 Mbps (high-rate telemetry)",
+      "catalog.sable_x2.iface_GPIO-8": "io @ n/a (aux peripherals)",
+      "catalog.sable_x2.iface_MQTT": "net @ n/a (fleet events)"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2026-06-24",
+    "n_kis": 1
+  }
+}

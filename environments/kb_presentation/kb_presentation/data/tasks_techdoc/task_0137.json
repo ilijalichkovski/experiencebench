@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0137",
+  "instruction": "hey marcus here \u2014 just a quick voice note to follow up on the release stuff. could you please put together the release notes for the Lumen L3 update? we\u2019re finalizing everything as of today, so lock in the as-of date as 2025-12-16. we need this saved as a markdown file to /app/DOC.md, cool?\n\njust keep it internal but clear \u2014 i need a Summary, Changes, Affected Models, and Upgrade Notes, all as proper headings. under Summary, mention the overall improvement in accuracy for the Lumen L3 \u2014 i know we\u2019ve got the new calibration tweaks in, so call out the mm-level accuracy boost. then in Changes, just summarize what was updated in this release \u2014 primarily that same accuracy enhancement. make sure Affected Models lists the Lumen L3 by name. and for Upgrade Notes, remind teams to revalidate calibration baselines post-deploy since the mm precision could impact downstream processing.\n\nthat\u2019s it \u2014 nothing fancy, just make sure all those sections are there and all the accuracy points are covered. thanks!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-12-16",
+    "requires_kis": [
+      "ki_lumen_l3_accuracy_mm"
+    ],
+    "required_values": [
+      40
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_accuracy_mm": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2025-12-16",
+    "n_kis": 1
+  }
+}

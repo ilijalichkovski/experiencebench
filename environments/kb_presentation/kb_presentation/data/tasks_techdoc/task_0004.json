@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0004",
+  "instruction": "Hey there \u2014 hope you're doing well. I'm reaching out to formally request a new internal technical document to be created and saved to `/app/DOC.md`. As we\u2019re preparing for the upcoming Q4 product audit and support updates, we need a comprehensive fault code reference document to align engineering, support, and field teams.\n\nPlease prepare a Markdown document titled \"Cortex OS Fault Code Reference,\" current as of November 6, 2024. This should serve as the definitive internal guide for interpreting and responding to system alerts across supported hardware.\n\nThe document must include the following sections exactly as titled:\n\n**Summary**  \nProvide an overview of Cortex OS fault code handling, including which device models are officially supported under this release. This should reflect only the models currently validated and in active support as of the stated date.\n\n**Fault Codes**  \nDetail all defined fault codes available in Cortex OS as of November 6, 2024, with each code listed in alphanumeric order. Include the full code identifier, human-readable label, severity level, and brief technical description. Ensure coverage includes codes related to hardware diagnostics, firmware mismatches, connectivity failures, and boot sequence errors.\n\n**Recommended Actions**  \nFor each fault code or code category, list the prescribed resolution steps. Include troubleshooting workflows, escalation paths, known workarounds, and any automated recovery options available through Cortex OS.\n\nPlease ensure all information reflects the current state of Cortex OS on November 6, 2024, and pull exclusively from verified internal sources. This document will be referenced directly by support teams and integrated into knowledge base materials, so accuracy and clarity are critical.\n\nOnce complete, please save the final Markdown file to `/app/DOC.md`. Let me know if you need access to the latest build specs or fault registry. Thanks for your attention to this high-priority request.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2024-11-06",
+    "requires_kis": [
+      "ki_cortex_supported_models"
+    ],
+    "required_values": [
+      "Drift + Sable"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex OS supported models"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex_supported_models": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "formal",
+    "verb": "verbose",
+    "as_of": "2024-11-06",
+    "n_kis": 1
+  }
+}

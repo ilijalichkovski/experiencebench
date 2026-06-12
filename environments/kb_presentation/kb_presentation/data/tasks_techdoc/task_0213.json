@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0213",
+  "instruction": "Hey, can you put together an integration guide for the Drift-4 and Lumen L3? Just need a Markdown file saved to /app/DOC.md by EOD if possible. Use the as-of date 2026-06-14 so we\u2019re current.\n\nNeed it to cover:  \n- **Overview** \u2013 brief intro to the integration  \n- **Prerequisites** \u2013 including the Drift-4\u2019s IP rating and the Lumen L3\u2019s supported range  \n- **Configuration** \u2013 step-by-step setup guidance  \n- **Troubleshooting** \u2013 common hiccups and how to fix them  \n\nThanks! Let me know if you need anything from support.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-06-14",
+    "requires_kis": [
+      "ki_drift4_ip_rating",
+      "ki_lumen_l3_range_m"
+    ],
+    "required_values": [
+      "IP66",
+      95
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 ip rating",
+      "Lumen L3 range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_ip_rating": "2024-09-15",
+      "ki_lumen_l3_range_m": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2026-06-14",
+    "n_kis": 2
+  }
+}

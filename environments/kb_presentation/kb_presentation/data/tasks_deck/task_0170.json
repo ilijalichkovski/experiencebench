@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0170",
+  "instruction": "Sticky note from Ravi (RevOps):  \nRegional sales deck\u2014update figures as of 2026-03-01. Must include current Halo Fleet Manager max fleet size. Move fast.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-03-01",
+    "requires_kis": [
+      "ki_halo_max_fleet_size"
+    ],
+    "required_values": [
+      100
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Halo Fleet Manager max fleet size"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_halo_max_fleet_size": "2025-03-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2026-03-01",
+    "n_kis": 1
+  }
+}

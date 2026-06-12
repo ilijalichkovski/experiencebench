@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0287",
+  "instruction": "Meeting with Tier 1 systems integrator, November 6, 2026 \u2014 need a concise deck tailored to their operational scale and deployment focus. Make sure it includes current figures as of that date. Must cover: the listed pricing for Sable-X2 units to support their quoting workflow, and the exact weight of the Lumen L3 model for logistics and install planning. Keep it clean, no fluff \u2014 they\u2019re technical, time-pressed, and will drill on specs. Emphasize ease of integration and compatibility with existing infra, but only where relevant. Deck should reflect our standard branding and current product nomenclature.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-11-06",
+    "requires_kis": [
+      "ki_sable_x2_list_price_usd",
+      "ki_lumen_l3_weight_g"
+    ],
+    "required_values": [
+      10600,
+      450
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 list price",
+      "Lumen L3 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_list_price_usd": "2024-11-25",
+      "ki_lumen_l3_weight_g": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "brisk",
+    "verb": "medium",
+    "as_of": "2026-11-06",
+    "n_kis": 2
+  }
+}

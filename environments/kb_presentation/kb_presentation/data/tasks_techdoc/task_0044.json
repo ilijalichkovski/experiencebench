@@ -1,0 +1,63 @@
+{
+  "task_name": "task_0044",
+  "instruction": "Hey team,\n\nCan we get a release note drafted for the latest internal update? This one\u2019s for the hardware team\u2019s recent changes\u2014just need it documented in Markdown and saved to `/app/DOC.md` so we can cross-reference it easily.\n\nAs of mid March 2025, we\u2019ve got a few key updates rolling out that Sales needs to be aligned on. I\u2019d like a clear, internal-facing release note that covers the following sections:\n\n**Summary** \u2013 Give a high-level overview of what\u2019s new or changed across the board. Keep it concise but informative.\n\n**Changes** \u2013 Specifically, call out the introduction of the Drift-6 runtime improvement. Also include the updated warranty duration now offered on the Drift-6. And don\u2019t forget to mention the charge time optimization now in place for the Drift-4.\n\n**Affected Models** \u2013 List which models are impacted. That\u2019s the Drift-6 (for runtime and warranty) and the Drift-4 (for charge time). Make it obvious so folks don\u2019t miss it.\n\n**Upgrade Notes** \u2013 Any guidance or considerations for customers moving to these updated specs? If there\u2019s nothing blocking, just say it\u2019s a seamless update with no action required.\n\nLet\u2019s keep the tone technical but readable\u2014no marketing fluff. This is for internal use, so accuracy over flash.\n\nThanks!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-03-16",
+    "requires_kis": [
+      "ki_drift6_runtime_h",
+      "ki_drift6_warranty_months",
+      "ki_drift4_charge_time_h"
+    ],
+    "required_values": [
+      7.2,
+      24,
+      2.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 runtime",
+      "Drift-6 warranty months",
+      "Drift-4 charge time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_runtime_h": "2025-02-10",
+      "ki_drift6_warranty_months": "2025-02-10",
+      "ki_drift4_charge_time_h": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2025-03-16",
+    "n_kis": 3
+  }
+}

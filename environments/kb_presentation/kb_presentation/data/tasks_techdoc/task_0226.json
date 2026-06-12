@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0226",
+  "instruction": "Ravi, RevOps:  \nPlease create an integration guide in Markdown and save it to /app/DOC.md, effective as of 2026-07-24. The guide must include the following sections: Overview, Prerequisites, Configuration, and Troubleshooting. Ensure the Overview covers the operating modes of Drift-6. Keep it precise and aligned with current specs.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-07-24",
+    "requires_kis": [
+      "ki_drift6_modes"
+    ],
+    "required_values": [
+      "Autonomously returns to the nearest free dock",
+      "Executes a stored pick-and-place route",
+      "Follows a tagged operator at a fixed standoff"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_modes": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "formal",
+    "verb": "terse",
+    "as_of": "2026-07-24",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "task_name": "task_0289",
+  "instruction": "hey team, need a slide deck ready by tomorrow morning for the warehouse-ops buyers \u2014 this is urgent. make sure it's updated with the latest through early November 2026. must cover the Drift-4 fault codes and what each one means, plus a clear breakdown of the operating modes for Drift-6. keep it practical and on-brand, they\u2019re looking for actionable clarity.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-11-06",
+    "requires_kis": [
+      "ki_drift4_faultcodes",
+      "ki_drift6_modes"
+    ],
+    "required_values": [
+      "Fleet link lost > 5 s",
+      "Emergency stop engaged",
+      "Firmware older than required",
+      "LiDAR returns lost > 200 ms",
+      "Drive motor over temperature",
+      "Primary sensor occluded",
+      "Sustained wheel slip detected",
+      "Autonomously returns to the nearest free dock",
+      "Executes a stored pick-and-place route",
+      "Follows a tagged operator at a fixed standoff"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the fault codes and meanings for Drift-4",
+      "the operating modes of Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_faultcodes": "2024-09-22",
+      "ki_drift6_modes": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2026-11-06",
+    "n_kis": 2
+  }
+}

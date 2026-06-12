@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0035",
+  "instruction": "To: Prospective Customers  \nFrom: Owen, Field Reliability Lead  \nDate: February 9, 2025  \n\nSubject: Sable-X2 Field Reliability Overview  \n\nDear Partner,  \n\nThank you for your interest in our Sable-X2 platform. Attached is a concise slide deck reflecting current field performance data as of February 9, 2025. It includes details on the extended warranty coverage term for the Sable-X2, designed to support long-term operational confidence.  \n\nYour partnership is valued, and we appreciate the opportunity to share our commitment to reliability.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-02-09",
+    "requires_kis": [
+      "ki_sable_x2_warranty_months"
+    ],
+    "required_values": [
+      24
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_warranty_months": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "appreciative",
+    "verb": "terse",
+    "as_of": "2025-02-09",
+    "n_kis": 1
+  }
+}

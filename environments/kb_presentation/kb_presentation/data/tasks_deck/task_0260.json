@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0260",
+  "instruction": "Hey team,  \n\nJust wanted to pass along a quick thank you for all the collaboration lately\u2014your support has been instrumental in keeping our integration roadmap moving smoothly.  \n\nI\u2019m handing off a slide deck for your review, current as of 2026-09-22, that covers a key mechanical update we need to account for in upcoming interface planning. Specifically, it details the revised turning radius for Drift-4, which has been optimized to allow tighter maneuverability in constrained environments. This change impacts how we map spatial clearance and navigation protocols, so please make sure it\u2019s reflected in your alignment checks and integration specs.  \n\nAppreciate your attention to detail here\u2014this level of coordination is what keeps our deployments reliable. Let me know if you have any questions as you dive in.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-09-22",
+    "requires_kis": [
+      "ki_drift4_turning_radius_m"
+    ],
+    "required_values": [
+      0.58
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 turning radius"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_turning_radius_m": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2026-09-22",
+    "n_kis": 1
+  }
+}

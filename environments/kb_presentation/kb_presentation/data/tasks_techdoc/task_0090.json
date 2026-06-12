@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0090",
+  "instruction": "Subject: URGENT: Need Fault Code Reference Document by EOD \u2014 Critical for Customer Support Escalations\n\nHi,\n\nWe\u2019ve got a growing number of support tickets coming in blind because we lack standardized guidance on interpreting fault codes\u2014especially across the Sable-X series. This is causing delays, inconsistent troubleshooting, and now we\u2019re seeing repeat warranty claims that should\u2019ve been preventable. I need you to create a clear, internal-facing fault code reference document **immediately**.\n\nPlease draft a Markdown file and save it to `/app/DOC.md` by end of day. This will go straight into our troubleshooting playbook, so accuracy is critical. Use **early August 2025** as the as-of date to reflect current firmware and warranty terms.\n\nThe document **must** include the following sections with these exact headings:\n\n- **Summary**  \n  Include a brief overview of the purpose of this reference guide. Be sure to state that the Sable-X3 comes with a 24-month warranty and that the Sable-X2 has a maximum payload capacity of 8.2 kg\u2014these specs are essential context for diagnosing hardware faults and determining warranty eligibility.\n\n- **Fault Codes**  \n  List all known fault codes for Sable-X2 and Sable-X3 units as of early August 2025. Each code must be clearly defined, including its trigger condition and severity level (e.g., warning vs. critical). Ensure the list reflects the latest firmware version currently in deployment.\n\n- **Recommended Actions**  \n  For each fault code, provide standardized internal guidance on next steps\u2014whether that\u2019s user reset procedures, sensor recalibration, firmware update requirements, or escalation to Tier 2 support. Actions must align with current RevOps protocols.\n\nThis is a high-priority item\u2014leadership is now tracking repeat failure rates, and we can\u2019t afford more misdiagnoses. Please treat this as urgent and ensure the file is saved exactly where specified.\n\nThanks,  \nRavi  \nRevOps",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-08-03",
+    "requires_kis": [
+      "ki_sable_x3_warranty_months",
+      "ki_sable_x2_payload_kg"
+    ],
+    "required_values": [
+      24,
+      4.0
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 warranty months",
+      "Sable-X2 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_warranty_months": "2025-06-12",
+      "ki_sable_x2_payload_kg": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2025-08-03",
+    "n_kis": 2
+  }
+}

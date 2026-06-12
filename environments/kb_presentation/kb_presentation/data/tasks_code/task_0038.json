@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0038",
+  "instruction": "**[JIRA TICKET]**\n\n**Title:** Urgent: Generate Solution Catalog Snapshot with Asserts for Sable-X2 IP Rating \u2014 Mid Feb 2025\n\n**Priority:** High  \n**Reporter:** Mei, Chief Revenue Officer  \n**Created:** 2025-02-15  \n**Labels:** revenue-integrity, product-data, python, ci-catalog\n\nWe need an immediate snapshot of critical hardware specs in code form to lock in our Q1 compliance claims. By EOD, provide a Python file at `/app/solution.py` that defines a dictionary called `catalog`, where `catalog[entity_id][attribute]` reflects the **current, authoritative value** from `/kb` as of **mid February 2025**.\n\nThis file will serve as a regression-safe fixture for customer contracts and must include `assert` statements verifying each assigned value. Do **not** hardcode or infer \u2014 pull only from `/kb`.\n\nSpecifically, include this entry (and only this for now):\n\n- `catalog[\"sable_x2\"][\"ip_rating\"]` \u2014 the current IP rating for the Sable-X2 device\n\nEnsure the script validates correctness with an assert, e.g.,  \n`assert catalog[\"sable_x2\"][\"ip_rating\"] == \"<value_from_kb>\", \"Sable-X2 IP rating mismatch\"`.\n\nThis is time-sensitive for legal review of APAC distributor agreements. Confirm once complete.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-02-19",
+    "requires_kis": [
+      "ki_sable_x2_ip_rating"
+    ],
+    "required_values": [
+      "IP54"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_ip_rating": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x2.ip_rating": "IP54"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2025-02-19",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "task_name": "task_0253",
+  "instruction": "To: Engineering  \nFrom: Yara, CFO  \nDate: September 7, 2026  \nSubject: Snapshot Request for Sable Product Fault Codes and Pricing  \n\nHey\u2014can you whip up a Python file at `/app/solution.py` that defines a dict called `catalog` with the current values from `/kb` as of today?  \n\nSpecifically, I need the following entries:  \n- `catalog[\"sable_x4\"][\"fault_E700\"]` (Sable-X4 fault E700)  \n- `catalog[\"sable_x4\"][\"fault_E401\"]` (Sable-X4 fault E401)  \n- `catalog[\"sable_x4\"][\"fault_E202\"]` (Sable-X4 fault E202)  \n- `catalog[\"sable_x4\"][\"fault_E403\"]` (Sable-X4 fault E403)  \n- `catalog[\"sable_x4\"][\"fault_E104\"]` (Sable-X4 fault E104)  \n- `catalog[\"sable_x4\"][\"fault_E405\"]` (Sable-X4 fault E405)  \n- `catalog[\"sable_x4\"][\"fault_E406\"]` (Sable-X4 fault E406)  \n- `catalog[\"sable_x4\"][\"fault_E307\"]` (Sable-X4 fault E307)  \n- `catalog[\"sable_x4\"][\"fault_E108\"]` (Sable-X4 fault E108)  \n- `catalog[\"sable_x2\"][\"list_price_usd\"]` (Sable-X2 list price)  \n\nMake sure each value is pulled straight from `/kb`\u2014no guessing. Also add `assert` statements next to each to lock in the current value for traceability.  \n\nThanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2026-09-07",
+    "requires_kis": [
+      "ki_sable_x4_faultcodes",
+      "ki_sable_x2_list_price_usd"
+    ],
+    "required_values": [
+      "Dock alignment out of tolerance",
+      "Emergency stop engaged",
+      "Firmware older than required",
+      "Vehicle outside geofence",
+      "IMU heading drift over threshold",
+      "LiDAR returns lost > 200 ms",
+      "Drive motor over temperature",
+      "Payload exceeds rated limit",
+      "Primary sensor occluded",
+      10600
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the fault codes and meanings for Sable-X4",
+      "Sable-X2 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_faultcodes": "2026-07-31",
+      "ki_sable_x2_list_price_usd": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x4.fault_E700": "Dock alignment out of tolerance",
+      "catalog.sable_x4.fault_E401": "Emergency stop engaged",
+      "catalog.sable_x4.fault_E202": "Firmware older than required",
+      "catalog.sable_x4.fault_E403": "Vehicle outside geofence",
+      "catalog.sable_x4.fault_E104": "IMU heading drift over threshold",
+      "catalog.sable_x4.fault_E405": "LiDAR returns lost > 200 ms",
+      "catalog.sable_x4.fault_E406": "Drive motor over temperature",
+      "catalog.sable_x4.fault_E307": "Payload exceeds rated limit",
+      "catalog.sable_x4.fault_E108": "Primary sensor occluded",
+      "catalog.sable_x2.list_price_usd": 10600
+    }
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "casual",
+    "verb": "terse",
+    "as_of": "2026-09-07",
+    "n_kis": 2
+  }
+}

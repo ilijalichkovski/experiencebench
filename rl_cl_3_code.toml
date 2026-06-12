@@ -1,0 +1,41 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# CONTINUAL-LEARNING PHASE 3 / 3 — CODE family (Python constants/test modules that EMBED recalled
+# fact-values; scored by executing solution.py in-sandbox + checking expected_bindings vs ground truth).
+# RESUMES from phase 2's final checkpoint. Set `model` to phase 2's output checkpoint before launching.
+# See rl_cl_1_deck.toml for the budget note.
+# ─────────────────────────────────────────────────────────────────────────────
+name = "kb-cl--qwen3.5-4b--p3-code"
+model = "Qwen/Qwen3.5-4B"          # <-- REPLACE with phase-2 final checkpoint for true CL resume
+loss = "rl"
+max_steps = 25
+
+batch_size = 64
+rollouts_per_example = 8
+learning_rate = 1e-5
+
+[sampling]
+max_tokens = 12000
+temperature = 0.6
+enable_thinking = false
+
+[[env]]
+id = "ilijalichkovski/kb-presentation"
+
+[env.taskset]
+families = ["code"]                # <-- curriculum phase filter: code only
+
+[eval]
+interval = 10
+num_examples = 32
+rollouts_per_example = 2
+eval_base_model = true
+
+[[eval.env]]
+id = "ilijalichkovski/kb-presentation"
+
+[eval.env.taskset]
+# Eval all three to measure end-of-curriculum retention across the full sequence.
+families = ["code", "techdoc", "deck"]
+
+[buffer]
+online_difficulty_filtering = false

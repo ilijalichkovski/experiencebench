@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0166",
+  "instruction": "Hey, could you whip up a quick Python file at /app/solution.py for me? Just need a dict called `catalog` with current values from /kb as of mid February 2026.  \n\nSpecifically:  \n- `catalog[\"drift4\"][\"ip_rating\"]` \u2192 (grab the live ip rating for Drift-4)  \n\nThanks! \ud83d\ude4c",
+  "info": {
+    "family": "code",
+    "as_of": "2026-02-19",
+    "requires_kis": [
+      "ki_drift4_ip_rating"
+    ],
+    "required_values": [
+      "IP66"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_ip_rating": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift4.ip_rating": "IP66"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2026-02-19",
+    "n_kis": 1
+  }
+}

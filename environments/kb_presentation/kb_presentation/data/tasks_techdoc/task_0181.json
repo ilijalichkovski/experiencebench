@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0181",
+  "instruction": "Hey Dana, could you please draft the release notes for the latest platform update and save it as a Markdown file to /app/DOC.md? Let\u2019s lock it as of March 21, 2026, so we\u2019re aligned on current specs.  \n\nWe need the following sections:  \n- **Summary**  \n- **Changes**  \n- **Affected Models**  \n- **Upgrade Notes**  \n\nMake sure to include details on the Drift-6 weight adjustment \u2014 that\u2019s a key change we\u2019ll need to communicate internally. Keep the tone neutral and factual, and just pull all info from the internal kb. Thanks!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-03-21",
+    "requires_kis": [
+      "ki_drift6_weight_kg"
+    ],
+    "required_values": [
+      115
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_weight_kg": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "neutral",
+    "verb": "medium",
+    "as_of": "2026-03-21",
+    "n_kis": 1
+  }
+}

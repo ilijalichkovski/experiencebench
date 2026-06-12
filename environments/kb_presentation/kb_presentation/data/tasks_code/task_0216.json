@@ -1,0 +1,67 @@
+{
+  "task_name": "task_0216",
+  "instruction": "Mei: Hey, I really appreciate you jumping on this so quickly. I\u2019m pulling together a revenue ops snapshot for mid June 2026, and I need a small but critical piece to lock down the product assumptions we\u2019re using in forecasting. Could you please write a Python file at `/app/solution.py` that defines a dictionary called `catalog`? This should capture the current, as-of mid June 2026 values straight from `/kb` \u2014 nothing guessed or outdated. \n\nSpecifically, I need it to include:  \n- `catalog[\"tessera_v4\"][\"latency_ms\"]` for Tessera V4\u2019s current latency,  \n- `catalog[\"sable_x2\"][\"control_range_km\"]` for Sable-X2\u2019s control range,  \n- `catalog[\"sable_x3\"][\"max_speed_ms\"]` for Sable-X3\u2019s top speed, and  \n- `catalog[\"tessera_v3\"][\"frame_rate_fps\"]` for Tessera V3\u2019s frame rate.  \n\nAlso, in the same file, could you add `assert` statements right after setting each value? Just to make sure the baseline is documented and locked in \u2014 think of it like a regression-safe spec fixture. Everything must reflect the live state of `/kb` as of now. Thanks so much \u2014 this\u2019ll give Finance a rock-solid reference for the Q3 model.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-06-19",
+    "requires_kis": [
+      "ki_tessera_v4_latency_ms",
+      "ki_sable_x2_control_range_km",
+      "ki_sable_x3_max_speed_ms",
+      "ki_tessera_v3_frame_rate_fps"
+    ],
+    "required_values": [
+      16,
+      4.3,
+      20.4,
+      60
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 latency",
+      "Sable-X2 control range",
+      "Sable-X3 max speed",
+      "Tessera V3 frame rate"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_latency_ms": "2026-02-14",
+      "ki_sable_x2_control_range_km": "2024-11-25",
+      "ki_sable_x3_max_speed_ms": "2025-06-12",
+      "ki_tessera_v3_frame_rate_fps": "2025-01-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.tessera_v4.latency_ms": 16,
+      "catalog.sable_x2.control_range_km": 4.3,
+      "catalog.sable_x3.max_speed_ms": 20.4,
+      "catalog.tessera_v3.frame_rate_fps": 60
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2026-06-19",
+    "n_kis": 4
+  }
+}

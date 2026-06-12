@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0157",
+  "instruction": "Marcus, need a slide deck for regional sales \u2014 as of Feb 4, 2026. Cover Tessera V3 field of view specs. Keep it tight.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-02-04",
+    "requires_kis": [
+      "ki_tessera_v3_fov_deg"
+    ],
+    "required_values": [
+      120
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V3 fov"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v3_fov_deg": "2025-01-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2026-02-04",
+    "n_kis": 1
+  }
+}

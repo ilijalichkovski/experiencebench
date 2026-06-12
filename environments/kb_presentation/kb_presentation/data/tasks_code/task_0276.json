@@ -1,0 +1,67 @@
+{
+  "task_name": "task_0276",
+  "instruction": "Handoff note from Ravi, RevOps:  \n\nPlease create a Python file at /app/solution.py that defines a dictionary named `catalog`, capturing the current production specs as of October 17, 2026. This will serve as a reference snapshot for our integration catalog\u2014values must be pulled directly from /kb, not hardcoded manually.\n\nThe file should include exactly the following entries:  \n- `catalog[\"drift8\"][\"weight_kg\"]` \u2013 current weight in kilograms for the Drift-8 AMR  \n- `catalog[\"lumen_l2\"][\"weight_g\"]` \u2013 current weight in grams for the Lumen L2  \n- `catalog[\"sable_x2\"][\"warranty_months\"]` \u2013 current warranty duration in months for the Sable-X2  \n- `catalog[\"sable_x3\"][\"camera_mp\"]` \u2013 current rear camera resolution in megapixels for the Sable-X3  \n\nEnsure all values reflect the state of /kb as of October 17, 2026. Do not infer or fabricate\u2014only include what's explicitly documented there. This will be used to validate downstream configs, so accuracy is critical.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-10-17",
+    "requires_kis": [
+      "ki_drift8_weight_kg",
+      "ki_lumen_l2_weight_g",
+      "ki_sable_x2_warranty_months",
+      "ki_sable_x3_camera_mp"
+    ],
+    "required_values": [
+      215,
+      250,
+      24,
+      48
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR weight",
+      "Lumen L2 weight",
+      "Sable-X2 warranty months",
+      "Sable-X3 camera"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_weight_kg": "2025-09-22",
+      "ki_lumen_l2_weight_g": "2024-10-20",
+      "ki_sable_x2_warranty_months": "2024-11-25",
+      "ki_sable_x3_camera_mp": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift8.weight_kg": 215,
+      "catalog.lumen_l2.weight_g": 250,
+      "catalog.sable_x2.warranty_months": 24,
+      "catalog.sable_x3.camera_mp": 48
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "neutral",
+    "verb": "medium",
+    "as_of": "2026-10-17",
+    "n_kis": 4
+  }
+}

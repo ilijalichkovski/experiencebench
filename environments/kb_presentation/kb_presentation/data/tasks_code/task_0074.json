@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0074",
+  "instruction": "This is Marcus, Chief of Staff. I need you to generate a Python file at /app/solution.py that defines a dictionary named `catalog`, which will serve as a point-in-time snapshot of specific system attributes pulled from the knowledge base. The values must reflect the current state as of early July 2025 and should be sourced exclusively from /kb\u2014do not extrapolate or estimate any values.\n\nSpecifically, the `catalog` dictionary must include exactly one entry under the key \"cortex\", which itself contains the attribute \"ota_size_mb\"\u2014this corresponds to the over-the-air update size in megabytes for the Cortex operating system. Ensure that `catalog[\"cortex\"][\"ota_size_mb\"]` is accurately populated based on the latest verified data in /kb as of the stated date.\n\nThe purpose of this file is to act as a reproducible configuration reference for downstream validation tasks, so correctness and strict adherence to the source are paramount. Please structure the script such that it statically encodes these values into the `catalog` dict without runtime dependencies beyond the specified path.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-07-04",
+    "requires_kis": [
+      "ki_cortex_ota_size_mb"
+    ],
+    "required_values": [
+      300
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex OS ota size"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex_ota_size_mb": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.cortex.ota_size_mb": 300
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "formal",
+    "verb": "verbose",
+    "as_of": "2025-07-04",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0265",
+  "instruction": "Handoff note from Sol, CEO:\n\nAs of late September 2026, generate `/app/solution.py` defining a dict `catalog` with current values from `/kb`. Include exactly:\n\n- `catalog[\"sable_x4\"][\"max_wind_ms\"]` \u2014 current maximum wind tolerance of the Sable-X4, per KB.\n\nAdd `assert` statements verifying each assigned value. Ensure all data is sourced solely from `/kb`. Deliver as a complete, executable Python module.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-09-27",
+    "requires_kis": [
+      "ki_sable_x4_max_wind_ms"
+    ],
+    "required_values": [
+      12.5
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 max wind"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_max_wind_ms": "2026-07-09"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x4.max_wind_ms": 12.5
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "formal",
+    "verb": "terse",
+    "as_of": "2026-09-27",
+    "n_kis": 1
+  }
+}

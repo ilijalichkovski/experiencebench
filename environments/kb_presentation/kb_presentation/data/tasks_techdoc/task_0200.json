@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0200",
+  "instruction": "Hey, can you put together a spec sheet for the Sable-X2? Just a Markdown file \u2014 drop it at /app/DOC.md. As of May 15, 2026, so make sure it reflects current specs. Needs three sections: Overview, Specifications, and Operating Notes. Oh, and be sure to list the current list price under Specifications. Keep it clean and factual \u2014 nothing fancy. Thanks.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-05-15",
+    "requires_kis": [
+      "ki_sable_x2_list_price_usd"
+    ],
+    "required_values": [
+      10600
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_list_price_usd": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "brisk",
+    "verb": "medium",
+    "as_of": "2026-05-15",
+    "n_kis": 1
+  }
+}

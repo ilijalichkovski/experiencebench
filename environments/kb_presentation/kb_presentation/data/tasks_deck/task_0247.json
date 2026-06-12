@@ -1,0 +1,50 @@
+{
+  "task_name": "task_0247",
+  "instruction": "MEMORANDUM\n\nFROM: Ko, Staff Firmware Engineer  \nTO: Executive Staff  \nDATE: September 1, 2026  \nSUBJECT: Request for Slide Deck on Sable-X3 I/O Interfaces \u2013 August 2026 Status  \n\nDear Executive Staff,\n\nI would like to express my appreciation for your continued support and engagement as we advance the development of the Sable-X3 platform. As we approach key integration milestones, I am preparing a comprehensive overview for your review and kindly request a slide deck tailored to the executive staff\u2019s strategic perspective.\n\nThe presentation should reflect the state of the system as of late August 2026 and focus specifically on the Sable-X3\u2019s I/O interfaces. A clear summary of the supported protocols, bandwidth capabilities, and physical connectivity options will be essential to convey the platform\u2019s versatility and performance positioning.\n\nThank you again for your leadership and for providing opportunities to share technical progress at this level. I believe this overview will greatly aid in aligning our strategic discussions with the current engineering trajectory.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-08-23",
+    "requires_kis": [
+      "ki_sable_x3_interfaces"
+    ],
+    "required_values": [
+      "io @ 10 Gbps (service + logs)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the I/O interfaces of Sable-X3"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_interfaces": "2025-07-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2026-08-23",
+    "n_kis": 1
+  }
+}

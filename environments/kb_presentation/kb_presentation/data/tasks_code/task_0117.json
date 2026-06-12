@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0117",
+  "instruction": "To: Engineering Team  \nFrom: Yara, CFO  \nDate: October 22, 2025  \nSubject: Request for Catalog Snapshot \u2013 Action Needed for /app/solution.py  \n\nHey team,\n\nHope you're all having a decent Tuesday despite the usual chaos. I know you're deep in the weeds with the integration pipelines, but I need a quick favor for finance\u2019s side \u2014 nothing fancy, just a static snapshot of certain product specs as they stand *right now*, October 22, 2025*, so we can lock in some compliance reporting and avoid last-minute scrambles later.\n\nCould you please generate a Python file at `/app/solution.py` that defines a dictionary called `catalog`? This should reflect the **current** values as they appear in `/kb` \u2014 nothing historical or projected. We need this to be treated like a point-in-time spec fixture, pulled exactly as-is from the knowledge base today.\n\nSpecifically, I need just **one** entry included for now:\n\n- `catalog[\"sable_x3\"][\"ip_rating\"]` \u2014 this should hold the current IP rating for the Sable-X3 model, as recorded in `/kb` today.\n\nMake sure the script pulls the live value from `/kb` directly \u2014 not defaults, not assumptions \u2014 just the true current state. We\u2019re using this as a reference baseline, so accuracy matters more than speed here.\n\nOnce that\u2019s in place, we can version it alongside the monthly close artifacts and forget about it until next quarter.\n\nThanks in advance \u2014 and let me know if this clashes with anything already in flight.\n\n\u2014 Yara",
+  "info": {
+    "family": "code",
+    "as_of": "2025-10-22",
+    "requires_kis": [
+      "ki_sable_x3_ip_rating"
+    ],
+    "required_values": [
+      "IP55"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_ip_rating": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x3.ip_rating": "IP55"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2025-10-22",
+    "n_kis": 1
+  }
+}

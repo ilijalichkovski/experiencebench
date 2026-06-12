@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0246",
+  "instruction": "Reggie here \u2014 hope you're having a solid start to the week!  \n\nI\u2019m handing off a quick request for an internal fault code reference doc that\u2019ll help streamline our support responses, especially for the newer team members. We\u2019ve been fielding more queries around the Sable-X4 and Lumen L2 lately, so having a centralized, clear reference will make a big difference.  \n\nCould you please draft a Markdown document and save it to `/app/DOC.md`? Let\u2019s get this built out with the following sections: **Summary**, **Fault Codes**, and **Recommended Actions**.  \n\nFor the **Summary**, please include a brief overview of the systems we're covering\u2014particularly the Sable-X4 and Lumen L2 models\u2014with context relevant to field diagnostics. Be sure to note the Sable-X4 list price as it stands and mention the Lumen L2\u2019s field of view (fov) specs, based on current data.\n\nUnder **Fault Codes**, we\u2019ll eventually expand this list, but for now, just lay the structure so it\u2019s ready for future entries\u2014no codes to document just yet, but we want it scalable.\n\nThen in **Recommended Actions**, we\u2019ll want step-by-step guidance tied to specific faults (again, placeholder structure for now), but we\u2019ll populate those in a follow-up.\n\nAs of August 18, 2026, the Sable-X4 list price is $24,750, and the Lumen L2 has a horizontal fov of 110 degrees with a vertical fov of 70 degrees\u2014please include those in the Summary.\n\nNothing too flashy\u2014just clear, accurate, and ready for use in our internal knowledge base. Thanks for knocking this out! Let me know if anything\u2019s missing.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-08-18",
+    "requires_kis": [
+      "ki_sable_x4_list_price_usd",
+      "ki_lumen_l2_fov_deg"
+    ],
+    "required_values": [
+      21800,
+      360
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 list price",
+      "Lumen L2 fov"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_list_price_usd": "2026-07-09",
+      "ki_lumen_l2_fov_deg": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2026-08-18",
+    "n_kis": 2
+  }
+}

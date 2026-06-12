@@ -1,0 +1,51 @@
+{
+  "task_name": "task_0163",
+  "instruction": "Hey Ravi, can you pull together a slide deck for a systems integrator we're onboarding\u2014make sure it's up to date as of February 9, 2026? Focus on the operating modes of the Drift-8 AMR, specifically how it handles autonomous navigation in dynamic environments, transitions between manual and auto modes, and its behavior during fleet coordination and obstacle avoidance scenarios. They need to understand the functional workflow in real-world deployment, so keep it practical, not theoretical. No fluff\u2014just the core mechanics they\u2019ll have to integrate with.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-02-09",
+    "requires_kis": [
+      "ki_drift8_modes"
+    ],
+    "required_values": [
+      "Continuous loop of a defined waypoint set",
+      "Autonomously returns to the nearest free dock",
+      "Direct teleoperation via the Halo console",
+      "Follows a tagged operator at a fixed standoff"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Drift-8 AMR"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_modes": "2025-09-27"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "brisk",
+    "verb": "medium",
+    "as_of": "2026-02-09",
+    "n_kis": 1
+  }
+}

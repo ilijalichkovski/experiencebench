@@ -1,0 +1,64 @@
+{
+  "task_name": "task_0009",
+  "instruction": "Hey team \u2014 big thanks for all the collaboration lately; it\u2019s made aligning engineering with sales goals way smoother. For the regional sales kickoff in mid November 2024, could you please pull together a slide deck highlighting Drift-4\u2019s key customer-facing features? Specifically, let\u2019s cover how the different operating modes work, the available I/O interfaces, the 24-month warranty period, and the top speed we\u2019re rated for. Just keep it clean and on-brand\u2014nothing too technical. Appreciate you!",
+  "info": {
+    "family": "deck",
+    "as_of": "2024-11-16",
+    "requires_kis": [
+      "ki_drift4_modes",
+      "ki_drift4_interfaces",
+      "ki_drift4_warranty_months",
+      "ki_drift4_top_speed_ms"
+    ],
+    "required_values": [
+      "Continuous loop of a defined waypoint set",
+      "Follows a tagged operator at a fixed standoff",
+      "Autonomously returns to the nearest free dock",
+      "net @ n/a (camera stream)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ 10 Gbps (service + logs)",
+      12,
+      1.5
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Drift-4",
+      "the I/O interfaces of Drift-4",
+      "Drift-4 warranty months",
+      "Drift-4 top speed"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_modes": "2024-09-22",
+      "ki_drift4_interfaces": "2024-09-22",
+      "ki_drift4_warranty_months": "2024-09-15",
+      "ki_drift4_top_speed_ms": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2024-11-16",
+    "n_kis": 4
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0067",
+  "instruction": "[Task] Create Sable Integration Guide  \n**Reporter:** Idris, VP Engineering  \n**Date:** June 14, 2025  \n**Priority:** High  \n**Status:** Open  \n\nPlease draft a Markdown integration guide (save to `/app/DOC.md`) covering the Sable devices. Use current specs as of today\u2019s date.\n\nNeed these sections:\n- **Overview**  \n- **Prerequisites**  \n- **Configuration**  \n- **Troubleshooting**  \n\nBe sure to include:\n- Sable-X3 has an IP68 rating  \n- Sable-X2 can operate in winds up to 60 km/h  \n\nKeep it clean and internal-ready. Thanks!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-06-14",
+    "requires_kis": [
+      "ki_sable_x3_ip_rating",
+      "ki_sable_x2_max_wind_ms"
+    ],
+    "required_values": [
+      "IP55",
+      12.6
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 ip rating",
+      "Sable-X2 max wind"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_ip_rating": "2025-06-12",
+      "ki_sable_x2_max_wind_ms": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2025-06-14",
+    "n_kis": 2
+  }
+}

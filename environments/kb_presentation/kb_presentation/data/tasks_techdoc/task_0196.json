@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0196",
+  "instruction": "Meeting-prep note: Please prepare a Markdown integration guide for internal use, saved to /app/DOC.md, to be ready by EOD Thursday. Given our upcoming customer onboarding session on 2026-05-05, the document must reflect current specifications as of that date. The guide must cover the Drift-8 AMR runtime integration process and serve as a reference for our implementation team. Include the following sections: Overview, Prerequisites, Configuration, and Troubleshooting. The Overview should introduce the purpose and scope of the integration with Drift-8 AMR runtime. Under Prerequisites, list required access permissions, compatible systems, and dependencies. The Configuration section must detail step-by-step setup instructions for connecting and initializing the runtime. The Troubleshooting section should address known issues and resolution steps specific to the Drift-8 AMR runtime. Ensure all content aligns strictly with verified data from our internal knowledge base.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-05-05",
+    "requires_kis": [
+      "ki_drift8_runtime_h"
+    ],
+    "required_values": [
+      6.03
+    ],
+    "forbidden_values": [
+      6.7
+    ],
+    "required_topics": [
+      "Drift-8 AMR runtime"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_runtime_h": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-05-05",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0208",
+  "instruction": "To: Technical Writing Team  \nFrom: Tom, Marketing Lead  \nDate: June 4, 2026  \nSubject: Request for Updated Cortex OS Spec Sheet  \n\nDear Team,\n\nI hope you're all doing well. I'm reaching out to request an updated internal spec sheet for the Cortex OS platform, which we\u2019ll use to align cross-functional teams ahead of the upcoming product review. Please prepare a Markdown document with the following sections: Overview, Specifications, and Operating Notes, and save it to `/app/DOC.md`.\n\nFor the **Overview**, please include a concise summary highlighting that this document reflects the latest Cortex OS release as of June 4, 2026. The **Specifications** section should clearly state the maximum supported grade for Drift-6 compatibility. Lastly, in **Operating Notes**, kindly offer brief guidance on operational best practices based on current system behavior.\n\nPlease ensure all details reflect the most up-to-date information available in our internal knowledge base as of today\u2019s date\u2014June 4, 2026. Let me know if you need any clarification. Appreciate your support on this.  \n\nBest regards,  \nTom",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-06-04",
+    "requires_kis": [
+      "ki_cortex_latest_version",
+      "ki_drift6_max_grade_pct"
+    ],
+    "required_values": [
+      "6.1",
+      12
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex OS latest",
+      "Drift-6 max grade"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex_latest_version": "2024-08-01",
+      "ki_drift6_max_grade_pct": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2026-06-04",
+    "n_kis": 2
+  }
+}

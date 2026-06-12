@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0117",
+  "instruction": "Dear Team,  \n\nI hope you're all doing well. I\u2019m reaching out to request a refreshed slide deck tailored for prospective customers, and I\u2019d appreciate it if we could have this ready by the end of the week. The as-of date for all data and specifications should be October 22, 2025, to ensure we\u2019re presenting the most current information.  \n\nWhen pulling this together, please make sure to include coverage of the Sable-X3\u2019s IP rating\u2014prospects are increasingly focused on durability and environmental resilience, so it\u2019s important we clearly communicate how the device performs in real-world conditions.  \n\nLet\u2019s keep the tone professional but accessible, and make sure the deck flows logically from intro to close. I trust you\u2019ll shape it to highlight what matters most to potential buyers.  \n\nThanks in advance for your attention to this.  \n\nBest regards,  \nYara",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-10-22",
+    "requires_kis": [
+      "ki_sable_x3_ip_rating"
+    ],
+    "required_values": [
+      "IP55"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_ip_rating": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2025-10-22",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0207",
+  "instruction": "Hey team \u2013 quick one: can we get a fresh slide deck ready for an enterprise customer meeting by end of week? Need it to reflect current info as of June 4, 2026. One key thing to highlight: Drift-8 AMRs now come with an extended warranty period\u2014make sure we\u2019re showing the latest months of coverage. Keep the tone pro but approachable, and double-check all specs are up to date. Thanks!",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-06-04",
+    "requires_kis": [
+      "ki_drift8_warranty_months"
+    ],
+    "required_values": [
+      12
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_warranty_months": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2026-06-04",
+    "n_kis": 1
+  }
+}

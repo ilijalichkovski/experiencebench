@@ -1,0 +1,81 @@
+{
+  "task_name": "task_0123",
+  "instruction": "Hey there! \ud83d\udc4b Hope you're having a great week so far! \n\nQuick ask from my side \u2014 I'm pulling together a snapshot of our current product specs for an internal audit and customer-facing documentation refresh, and I need a little engineering magic to make sure we\u2019re working from the most accurate, up-to-date values. Would you mind whipping up a small Python file at `/app/solution.py` that defines a dict called `catalog`? The goal is to have it reflect the *current* (as of **2025-11-06**) configuration and spec values as they exist in our knowledge base (`/kb`), so nothing guessed or hardcoded from memory \u2014 just a clean read from source of truth.\n\nSpecifically, we need the following entries included in the `catalog` dict:\n\n- `catalog[\"drift8\"][\"cfg_log_level\"]` \u2013 current log level setting for Drift-8 AMR  \n- `catalog[\"drift8\"][\"cfg_standoff_m\"]` \u2013 standoff distance in meters for Drift-8  \n- `catalog[\"drift8\"][\"cfg_heartbeat_s\"]` \u2013 heartbeat interval in seconds  \n- `catalog[\"drift8\"][\"cfg_max_tilt_deg\"]` \u2013 maximum allowable tilt in degrees  \n- `catalog[\"drift8\"][\"mode_patrol\"]` \u2013 whether patrol mode is enabled  \n- `catalog[\"drift8\"][\"mode_charge_seek\"]` \u2013 whether charge-seeking mode is active  \n- `catalog[\"drift8\"][\"mode_manual\"]` \u2013 status of manual control mode  \n- `catalog[\"drift8\"][\"mode_escort\"]` \u2013 status of escort mode  \n- `catalog[\"drift6\"][\"list_price_usd\"]` \u2013 current US list price for the Drift-6 model  \n- `catalog[\"sable_x2\"][\"camera_mp\"]` \u2013 camera resolution in megapixels for the Sable-X2  \n\nAll values should be pulled directly from `/kb` as they stand today \u2014 no defaults or assumptions. This\u2019ll help ensure alignment across sales, support, and engineering, especially as we head into the next sprint review.\n\nThanks a ton \u2014 really appreciate you helping bridge the gap! Let me know if anything\u2019s unclear. \ud83d\ude4c",
+  "info": {
+    "family": "code",
+    "as_of": "2025-11-06",
+    "requires_kis": [
+      "ki_drift8_config",
+      "ki_drift8_modes",
+      "ki_drift6_list_price_usd",
+      "ki_sable_x2_camera_mp"
+    ],
+    "required_values": [
+      "debug",
+      1.0,
+      2,
+      8,
+      "Continuous loop of a defined waypoint set",
+      "Autonomously returns to the nearest free dock",
+      "Direct teleoperation via the Halo console",
+      "Follows a tagged operator at a fixed standoff",
+      47610,
+      48
+    ],
+    "forbidden_values": [
+      52900
+    ],
+    "required_topics": [
+      "the configuration parameters and defaults of Drift-8 AMR",
+      "the operating modes of Drift-8 AMR",
+      "Drift-6 list price",
+      "Sable-X2 camera"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_config": "2025-09-27",
+      "ki_drift8_modes": "2025-09-27",
+      "ki_drift6_list_price_usd": "2025-02-10",
+      "ki_sable_x2_camera_mp": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift8.cfg_log_level": "debug",
+      "catalog.drift8.cfg_standoff_m": 1.0,
+      "catalog.drift8.cfg_heartbeat_s": 2,
+      "catalog.drift8.cfg_max_tilt_deg": 8,
+      "catalog.drift8.mode_patrol": "Continuous loop of a defined waypoint set",
+      "catalog.drift8.mode_charge_seek": "Autonomously returns to the nearest free dock",
+      "catalog.drift8.mode_manual": "Direct teleoperation via the Halo console",
+      "catalog.drift8.mode_escort": "Follows a tagged operator at a fixed standoff",
+      "catalog.drift6.list_price_usd": 47610,
+      "catalog.sable_x2.camera_mp": 48
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2025-11-06",
+    "n_kis": 4
+  }
+}

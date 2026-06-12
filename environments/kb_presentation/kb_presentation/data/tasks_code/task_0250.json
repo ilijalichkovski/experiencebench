@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0250",
+  "instruction": "To: Engineering  \nFrom: Ravi, RevOps  \nDate: September 1, 2026  \nSubject: Request for Solution Module with Current Runtime Data  \n\nPlease prepare a Python file at `/app/solution.py` as of late August 2026, containing a dictionary named `catalog` that maps entity IDs to their current attribute values sourced exclusively from `/kb`.  \n\nThe file must include the following entry:  \n- `catalog[\"drift6\"][\"runtime_h\"]` \u2014 current runtime value for Drift-6  \n\nFor each entry, include an `assert` statement that verifies the assigned value matches the documented value from `/kb` as of the stated date.  \n\nEnsure all data reflects the known state as of late August 2026. No values should be approximated or inferred.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-08-28",
+    "requires_kis": [
+      "ki_drift6_runtime_h"
+    ],
+    "required_values": [
+      6.62
+    ],
+    "forbidden_values": [
+      7.2
+    ],
+    "required_topics": [
+      "Drift-6 runtime"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_runtime_h": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift6.runtime_h": 6.62
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2026-08-28",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "task_name": "task_0241",
+  "instruction": "Priya, we need that integration guide drafted immediately and saved to /app/DOC.md\u2014this came up in the exec sync today and it\u2019s blocking the platform review next week. I know timelines are tight, but this has to be done by mid August 2026 to align with the current hardware specs.  \n\nPlease create a Markdown integration guide that covers the following sections clearly: **Overview**, **Prerequisites**, **Configuration**, and **Troubleshooting**\u2014those headings must all be present and in that exact order.  \n\nUnder **Overview**, include a concise explanation of the operating modes of Sable-X4\u2014we\u2019re seeing confusion in cross-team handoffs, so clarity here is non-negotiable. The **Prerequisites** section must detail all required setup steps, with emphasis on environmental dependencies that affect Drift-4.  \n\nFor **Configuration**, walk through setup procedures and make sure to explicitly list and describe the I/O interfaces available on Drift-4; this keeps coming up in integration testing failures. Finally, the **Troubleshooting** section needs common failure points and recovery steps, especially those tied to mode mismatches between Sable-X4 and peripheral handshake protocols.  \n\nThis document is critical path for the integration validation phase. No excuses\u2014get it into /app/DOC.md with all coverage points addressed.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-08-13",
+    "requires_kis": [
+      "ki_sable_x4_modes",
+      "ki_drift4_interfaces"
+    ],
+    "required_values": [
+      "Direct teleoperation via the Halo console",
+      "Follows a tagged operator at a fixed standoff",
+      "Executes a stored pick-and-place route",
+      "net @ n/a (camera stream)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ 10 Gbps (service + logs)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Sable-X4",
+      "the I/O interfaces of Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_modes": "2026-07-31",
+      "ki_drift4_interfaces": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2026-08-13",
+    "n_kis": 2
+  }
+}

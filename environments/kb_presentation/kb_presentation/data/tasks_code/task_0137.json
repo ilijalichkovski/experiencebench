@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0137",
+  "instruction": "Hey, so Marcus here\u2014just wanted to walk you through a quick thing we need set up. Can you please put together a Python file at `/app/solution.py`? Nothing too fancy, but here's the ask: we need a dictionary called `catalog` that captures the current state of certain specs as of today\u2014specifically, as of **2025-12-16**. This is basically a point-in-time snapshot for regression tracking and CI validation, so accuracy matters.\n\nThe file should define a `catalog` dict where `catalog[\"lumen_l3\"][\"accuracy_mm\"]` holds the current accuracy in millimeters for the Lumen L3 model\u2014pull that exact value from `/kb`, don\u2019t hardcode guesses. We\u2019re treating `/kb` as the source of truth.\n\nAlso, at the bottom of the file, can you add some `assert` statements that document what each expected value is? Just as a sanity check and living documentation\u2014nothing to execute in prod, but super helpful for audits.\n\nThat\u2019s the only entry right now: `lumen_l3`'s `accuracy_mm`. But make sure it\u2019s crystal clear in the code where that number came from and that it matches what\u2019s in the knowledge base today. Nothing more, nothing less\u2014just a clean, readable snapshot in code. Thanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2025-12-16",
+    "requires_kis": [
+      "ki_lumen_l3_accuracy_mm"
+    ],
+    "required_values": [
+      40
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_accuracy_mm": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.lumen_l3.accuracy_mm": 40
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2025-12-16",
+    "n_kis": 1
+  }
+}

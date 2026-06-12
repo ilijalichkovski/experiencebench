@@ -1,0 +1,80 @@
+{
+  "task_name": "task_0240",
+  "instruction": "Hey, just wanted to say I really appreciate all the work you've been putting in\u2014this next piece is key, and I know it\u2019s on a tight beat. Could you please write a Python file at `/app/solution.py` that defines a dictionary called `catalog`? We need it to reflect the *current* known values as of **2026-08-13**, pulled directly from `/kb`\u2014nothing estimated or hardcoded outside that source.\n\nSpecifically, I need entries for the Sable-X4 and Lumen L2 devices. For the Sable-X4, please include the current status of faults E700, E401, E202, E403, E104, E405, E406, E307, and E108. Also grab the current value for the Sable-X4 camera's MP setting, and for the Lumen L2, pull in its current range in meters. \n\nThat means setting:\n- `catalog[\"sable_x4\"][\"fault_E700\"]`\n- `catalog[\"sable_x4\"][\"fault_E401\"]`\n- `catalog[\"sable_x4\"][\"fault_E202\"]`\n- `catalog[\"sable_x4\"][\"fault_E403\"]`\n- `catalog[\"sable_x4\"][\"fault_E104\"]`\n- `catalog[\"sable_x4\"][\"fault_E405\"]`\n- `catalog[\"sable_x4\"][\"fault_E406\"]`\n- `catalog[\"sable_x4\"][\"fault_E307\"]`\n- `catalog[\"sable_x4\"][\"fault_E108\"]`\n- `catalog[\"sable_x4\"][\"camera_mp\"]`\n- `catalog[\"lumen_l2\"][\"range_m\"]`\n\nAll values should come straight from `/kb` as they stand today\u2014this is going into a regression baseline, so accuracy and freshness matter. Let me know if anything looks off. And seriously, thank you\u2014this helps lock in the integrity of the whole release.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-08-13",
+    "requires_kis": [
+      "ki_sable_x4_faultcodes",
+      "ki_sable_x4_camera_mp",
+      "ki_lumen_l2_range_m"
+    ],
+    "required_values": [
+      "Dock alignment out of tolerance",
+      "Emergency stop engaged",
+      "Firmware older than required",
+      "Vehicle outside geofence",
+      "IMU heading drift over threshold",
+      "LiDAR returns lost > 200 ms",
+      "Drive motor over temperature",
+      "Payload exceeds rated limit",
+      "Primary sensor occluded",
+      24,
+      148
+    ],
+    "forbidden_values": [
+      135
+    ],
+    "required_topics": [
+      "the fault codes and meanings for Sable-X4",
+      "Sable-X4 camera",
+      "Lumen L2 range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_faultcodes": "2026-07-31",
+      "ki_sable_x4_camera_mp": "2026-07-09",
+      "ki_lumen_l2_range_m": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x4.fault_E700": "Dock alignment out of tolerance",
+      "catalog.sable_x4.fault_E401": "Emergency stop engaged",
+      "catalog.sable_x4.fault_E202": "Firmware older than required",
+      "catalog.sable_x4.fault_E403": "Vehicle outside geofence",
+      "catalog.sable_x4.fault_E104": "IMU heading drift over threshold",
+      "catalog.sable_x4.fault_E405": "LiDAR returns lost > 200 ms",
+      "catalog.sable_x4.fault_E406": "Drive motor over temperature",
+      "catalog.sable_x4.fault_E307": "Payload exceeds rated limit",
+      "catalog.sable_x4.fault_E108": "Primary sensor occluded",
+      "catalog.sable_x4.camera_mp": 24,
+      "catalog.lumen_l2.range_m": 148
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2026-08-13",
+    "n_kis": 3
+  }
+}

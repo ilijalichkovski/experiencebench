@@ -1,0 +1,61 @@
+{
+  "task_name": "task_0275",
+  "instruction": "Hey there,\n\nHope you\u2019re doing well! I\u2019m putting together some prep notes ahead of next week\u2019s product sync and wanted to flag something we really need to get squared away beforehand. Could you please draft an integration guide for the Sable-X3 and Drift-4 combo? This\u2019ll be super helpful for both engineering and field ops as we onboard the next wave of deployments.\n\nI\u2019d like the doc to be in Markdown and saved directly to `/app/DOC.md`\u2014nothing too flashy, just clear and accurate. Given where we are in the release cycle, let\u2019s make sure everything reflects the mid October 2026 spec baseline.\n\nThe guide should have the following sections: **Overview**, **Prerequisites**, **Configuration**, and **Troubleshooting**\u2014all as level-2 headings. In the Overview, please include a concise note on the Sable-X3\u2019s weight (per the updated build sheets) and the Drift-4\u2019s supported payload capacity\u2014those numbers keep coming up in pre-deployment reviews, so having them clearly stated will save a lot of back-and-forth.\n\nLet me know if you need any inputs from the hardware team, but I think all the data is already in the internal KB. Just keep it factual and in line with the current branch state. Appreciate it!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-10-17",
+    "requires_kis": [
+      "ki_sable_x3_weight_g",
+      "ki_drift4_payload_kg"
+    ],
+    "required_values": [
+      1250,
+      48
+    ],
+    "forbidden_values": [
+      54
+    ],
+    "required_topics": [
+      "Sable-X3 weight",
+      "Drift-4 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_weight_g": "2025-06-12",
+      "ki_drift4_payload_kg": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2026-10-17",
+    "n_kis": 2
+  }
+}

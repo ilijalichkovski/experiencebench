@@ -1,0 +1,67 @@
+{
+  "task_name": "task_0019",
+  "instruction": "// Owen, Field Reliability \u2014 2024-12-16  \nNeed `/app/solution impelementation for CI catalog sync.  \n\nCreate `solution.py` defining `catalog` dict with current values **as of 2024-12-16** from `/kb`.  \n\nRequired entries:  \n- `catalog[\"sable_x2\"][\"payload_kg\"]` \u2192 Sable-X2 payload (kg)  \n- `catalog[\"lumen_l2\"][\"points_per_sec\"]` \u2192 Lumen L2 lidar rate  \n- `catalog[\"drift4\"][\"top_speed_ms\"]` \u2192 Drift-4 top speed (m/s)  \n- `catalog[\"drift4\"][\"warranty_months\"]` \u2192 Drift-4 warranty duration  \n\nInclude `assert` statements verifying each value.  \nPull from `/kb` only\u2014no defaults, no stubs.",
+  "info": {
+    "family": "code",
+    "as_of": "2024-12-16",
+    "requires_kis": [
+      "ki_sable_x2_payload_kg",
+      "ki_lumen_l2_points_per_sec",
+      "ki_drift4_top_speed_ms",
+      "ki_drift4_warranty_months"
+    ],
+    "required_values": [
+      4.0,
+      600000,
+      1.5,
+      12
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 payload",
+      "Lumen L2 points per sec",
+      "Drift-4 top speed",
+      "Drift-4 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_payload_kg": "2024-11-25",
+      "ki_lumen_l2_points_per_sec": "2024-10-20",
+      "ki_drift4_top_speed_ms": "2024-09-15",
+      "ki_drift4_warranty_months": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x2.payload_kg": 4.0,
+      "catalog.lumen_l2.points_per_sec": 600000,
+      "catalog.drift4.top_speed_ms": 1.5,
+      "catalog.drift4.warranty_months": 12
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2024-12-16",
+    "n_kis": 4
+  }
+}

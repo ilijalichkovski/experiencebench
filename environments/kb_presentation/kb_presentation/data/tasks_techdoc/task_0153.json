@@ -1,0 +1,65 @@
+{
+  "task_name": "task_0153",
+  "instruction": "Sol: Draft a spec sheet in Markdown, save it to /app/DOC.md. Use these headings: Overview, Specifications, Operating Notes. As of January 20, 2026, include the default config parameters for Drift-4, the field of view for Lumen L2, and the warranty period in months for Drift-6. All points must be covered. Keep it accurate to current internal data.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-01-20",
+    "requires_kis": [
+      "ki_drift4_config",
+      "ki_lumen_l2_fov_deg",
+      "ki_drift6_warranty_months"
+    ],
+    "required_values": [
+      2,
+      90,
+      "info",
+      1.3,
+      360,
+      24
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the configuration parameters and defaults of Drift-4",
+      "Lumen L2 fov",
+      "Drift-6 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_config": "2024-09-22",
+      "ki_lumen_l2_fov_deg": "2024-10-20",
+      "ki_drift6_warranty_months": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2026-01-20",
+    "n_kis": 3
+  }
+}

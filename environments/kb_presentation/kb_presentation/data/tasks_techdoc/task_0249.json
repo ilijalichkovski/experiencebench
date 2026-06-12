@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0249",
+  "instruction": "Subject: Doc request: Sable-X4 / Halo integration guide  \n\nYara here. Need an integration guide drafted by EOD tomorrow. Markdown, save to /app/DOC.md.  \n\nAs of 2026-08-28, cover:  \n- **Overview**: Include Sable-X4 flight time  \n- **Prerequisites**: State Halo Fleet Manager\u2019s max fleet size  \n- **Configuration**  \n- **Troubleshooting**  \n\nBe concise. Stick to the sections. No fluff.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-08-28",
+    "requires_kis": [
+      "ki_sable_x4_flight_time_min",
+      "ki_halo_max_fleet_size"
+    ],
+    "required_values": [
+      45,
+      100
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 flight time",
+      "Halo Fleet Manager max fleet size"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_flight_time_min": "2026-07-09",
+      "ki_halo_max_fleet_size": "2025-03-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2026-08-28",
+    "n_kis": 2
+  }
+}

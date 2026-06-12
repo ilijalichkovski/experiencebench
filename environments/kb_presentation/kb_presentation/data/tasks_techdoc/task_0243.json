@@ -1,0 +1,63 @@
+{
+  "task_name": "task_0243",
+  "instruction": "Hey Owen \u2014 per today\u2019s sync, please draft a quick integration guide for the Sable-X series devices, saved as Markdown to /app/DOC.md, using current specs as of 2026-08-18. Keep it internal-facing but clear for field teams.\n\nNeed the following sections:  \n**Overview** \u2013 cover the Sable-X4 payload specs and its control range, plus a line on backward compatibility with X3.  \n**Prerequisites** \u2013 list what\u2019s needed to deploy, including comms module and power requirements.  \n**Configuration** \u2013 step-by-step setup flow, emphasizing the X4\u2019s extended control range and tuning the payload interface.  \n**Troubleshooting** \u2013 common field issues, especially around environmental sealing; must mention the Sable-X3\u2019s IP rating here for reference during mixed deployments.\n\nDon\u2019t over-polish \u2014 just get the key specs in. We\u2019ll iterate.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-08-18",
+    "requires_kis": [
+      "ki_sable_x4_payload_kg",
+      "ki_sable_x4_control_range_km",
+      "ki_sable_x3_ip_rating"
+    ],
+    "required_values": [
+      3.6,
+      6.2,
+      "IP55"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 payload",
+      "Sable-X4 control range",
+      "Sable-X3 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_payload_kg": "2026-07-09",
+      "ki_sable_x4_control_range_km": "2026-07-09",
+      "ki_sable_x3_ip_rating": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2026-08-18",
+    "n_kis": 3
+  }
+}

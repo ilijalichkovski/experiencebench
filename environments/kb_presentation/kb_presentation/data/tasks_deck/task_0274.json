@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0274",
+  "instruction": "Subject: Deck for Exec Staff \u2013 Tessera V4 Power Status (Mid Oct 2026)\n\nNeed a slide deck for the exec staff covering Tessera V4 power performance and readiness as of mid October 2026. Focus on actuals vs. projections, thermal efficiency, and power draw under peak load. Keep it tight, technical enough for informed decisions, no fluff.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-10-12",
+    "requires_kis": [
+      "ki_tessera_v4_power_w"
+    ],
+    "required_values": [
+      5.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 power"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_power_w": "2026-02-14"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2026-10-12",
+    "n_kis": 1
+  }
+}

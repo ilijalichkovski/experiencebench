@@ -1,0 +1,73 @@
+{
+  "task_name": "task_0282",
+  "instruction": "Hey team,  \n\nHope you\u2019re all doing well! Just wanted to flag a quick item for next week\u2019s cross-functional sync \u2014 I\u2019m putting together a slide on product specs for the exec review, and it\u2019d be super helpful to have a reliable, up-to-date reference for some key platform capabilities.  \n\nCould you please write a Python file at `/app/solution.py` that defines a dict called `catalog`? This should reflect the **current live values as of October 22, 2026**, pulled directly from `/kb`. The idea is to make this a lightweight but trustworthy snapshot for reporting and alignment.\n\nSpecifically, please include entries for:\n\n- Drift-6\u2019s nav accuracy in millimeters  \n- All four operational modes for Drift-6: charge_seek, pick_path, escort, and max grade (%)  \n- Sable-X2\u2019s charge_seek, escort, and manual modes  \n\nIn the code, please use `assert` statements right after each assignment to document the expected value \u2014 just so we have traceability and can catch regressions early.\n\nSo in the file, we\u2019ll end up with something like:\n\n```python\ncatalog[\"drift6\"][\"nav_accuracy_mm\"] = ...\nassert catalog[\"drift6\"][\"nav_accuracy_mm\"] == ...\n```\n\n\u2026for each of the listed attributes. This\u2019ll help keep us honest and make the script useful beyond just this one deck.\n\nThanks in advance \u2014 this\u2019ll make a big difference in getting leadership up to speed with confidence!",
+  "info": {
+    "family": "code",
+    "as_of": "2026-10-22",
+    "requires_kis": [
+      "ki_drift6_nav_accuracy_mm",
+      "ki_drift6_modes",
+      "ki_drift6_max_grade_pct",
+      "ki_sable_x2_modes"
+    ],
+    "required_values": [
+      30,
+      "Autonomously returns to the nearest free dock",
+      "Executes a stored pick-and-place route",
+      "Follows a tagged operator at a fixed standoff",
+      12,
+      "Direct teleoperation via the Halo console"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 nav accuracy mm",
+      "the operating modes of Drift-6",
+      "Drift-6 max grade",
+      "the operating modes of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_nav_accuracy_mm": "2025-02-10",
+      "ki_drift6_modes": "2025-03-22",
+      "ki_drift6_max_grade_pct": "2025-02-10",
+      "ki_sable_x2_modes": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift6.nav_accuracy_mm": 30,
+      "catalog.drift6.mode_charge_seek": "Autonomously returns to the nearest free dock",
+      "catalog.drift6.mode_pick_path": "Executes a stored pick-and-place route",
+      "catalog.drift6.mode_escort": "Follows a tagged operator at a fixed standoff",
+      "catalog.drift6.max_grade_pct": 12,
+      "catalog.sable_x2.mode_charge_seek": "Autonomously returns to the nearest free dock",
+      "catalog.sable_x2.mode_escort": "Follows a tagged operator at a fixed standoff",
+      "catalog.sable_x2.mode_manual": "Direct teleoperation via the Halo console"
+    }
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2026-10-22",
+    "n_kis": 4
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0065",
+  "instruction": "Handing off to engineering: please create `/app/solution.py` defining a dict `catalog` with current values from `/kb` as of 2025-06-09. Specifically:  \n- `catalog[\"dock_d1\"][\"bays\"]` \u2192 Orveon Dock D1 bays  \n- `catalog[\"dock_d1\"][\"list_price_usd\"]` \u2192 Orveon Dock D1 list price  \n- `catalog[\"sable_x2\"][\"camera_mp\"]` \u2192 Sable-X2 camera megapixels  \n\nSource strictly from `/kb`; no defaults or assumptions.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-06-09",
+    "requires_kis": [
+      "ki_dock_d1_bays",
+      "ki_dock_d1_list_price_usd",
+      "ki_sable_x2_camera_mp"
+    ],
+    "required_values": [
+      4,
+      9350,
+      48
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Orveon Dock D1 bays",
+      "Orveon Dock D1 list price",
+      "Sable-X2 camera"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_dock_d1_bays": "2025-04-18",
+      "ki_dock_d1_list_price_usd": "2025-04-18",
+      "ki_sable_x2_camera_mp": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.dock_d1.bays": 4,
+      "catalog.dock_d1.list_price_usd": 9350,
+      "catalog.sable_x2.camera_mp": 48
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2025-06-09",
+    "n_kis": 3
+  }
+}

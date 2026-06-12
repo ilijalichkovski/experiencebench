@@ -1,0 +1,63 @@
+{
+  "task_name": "task_0024",
+  "instruction": "Hey, can you put together a release note for our internal docs? Need it in Markdown format and saved to /app/DOC.md when you're done. As of January 10, 2025, we\u2019ve got a few key updates across some hardware specs that need to be formally documented.\n\nThe release note should have the following sections: Summary, Changes, Affected Models, and Upgrade Notes \u2014 all as headings. \n\nIn the Summary, briefly lay out that this release includes updated specifications for select drone models. Under Changes, call out that the Sable-X2 now has an extended warranty period \u2014 it's been increased to 24 months from the original 12. Also in Changes, note that the Sable-X2\u2019s maximum flight time has been improved to 42 minutes under standard operating conditions. And for the Drift-4, the max operational grade has been raised to 35% incline, up from 25%.\n\nThe Affected Models section should list Sable-X2 and Drift-4 explicitly, with a short description of each update per model. Then in Upgrade Notes, highlight that no firmware changes are required, but field teams should update their operational checklists to reflect the new performance expectations and warranty coverage when provisioning or servicing these units.\n\nLet me know if you need any clarification \u2014 otherwise, just ping me when it\u2019s ready to review.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-01-10",
+    "requires_kis": [
+      "ki_sable_x2_warranty_months",
+      "ki_sable_x2_flight_time_min",
+      "ki_drift4_max_grade_pct"
+    ],
+    "required_values": [
+      24,
+      52,
+      9
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 warranty months",
+      "Sable-X2 flight time",
+      "Drift-4 max grade"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_warranty_months": "2024-11-25",
+      "ki_sable_x2_flight_time_min": "2024-11-25",
+      "ki_drift4_max_grade_pct": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2025-01-10",
+    "n_kis": 3
+  }
+}

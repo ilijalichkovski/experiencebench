@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0199",
+  "instruction": "Sol: \"Hey, pull together a deck for the regional sales team \u2014 need it by end of day. Use the numbers and specs as of May 10, 2026. Make sure it clearly breaks down how Sable-X2 operates in both active and standby modes. Same for Drift-6 \u2014 cover its dual-mode functionality, especially the low-power tracking state. And I need the Orveon Dock D1\u2019s footprint in square meters front and center \u2014 keep it visual, they\u2019ve got to understand space requirements on the floor. This is for field readiness, so no fluff. Move quick.\"",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-05-10",
+    "requires_kis": [
+      "ki_sable_x2_modes",
+      "ki_drift6_modes",
+      "ki_dock_d1_footprint_m2"
+    ],
+    "required_values": [
+      "Autonomously returns to the nearest free dock",
+      "Follows a tagged operator at a fixed standoff",
+      "Direct teleoperation via the Halo console",
+      "Executes a stored pick-and-place route",
+      0.83
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Sable-X2",
+      "the operating modes of Drift-6",
+      "Orveon Dock D1 footprint m2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_modes": "2024-12-30",
+      "ki_drift6_modes": "2025-03-22",
+      "ki_dock_d1_footprint_m2": "2025-04-18"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "brisk",
+    "verb": "medium",
+    "as_of": "2026-05-10",
+    "n_kis": 3
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0264",
+  "instruction": "hey owen, can you toss together a release note for me real quick? need it in markdown and saved to /app/DOC.md when you\u2019re done. as of 2026-09-27 specs, please.\n\njust keep it internal-facing but clean \u2014 we\u2019re using it to track what went out this week. needs four sections: **Summary**, **Changes**, **Affected Models**, and **Upgrade Notes**.\n\nunder **Summary**, just a quick pulse on the overall update \u2014 nothing fancy. then in **Changes**, make sure to cover the tweak to Lumen L3 power delivery, since that\u2019s the main thing going out. be specific about what changed in the firmware behavior or thresholds, whatever\u2019s current.\n\nlist all devices currently impacted under **Affected Models** \u2014 definitely the Lumen L3, but double-check the kb to see if any other SKUs got pulled in this round. and for **Upgrade Notes**, throw in any quirks teams should watch for during rollout, especially anything field-adjacent like reboot behavior or power handshake delays on the L3.\n\nthanks \u2014 no need to overthink it, just want something we can point support and QA to.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-09-27",
+    "requires_kis": [
+      "ki_lumen_l3_power_w"
+    ],
+    "required_values": [
+      11
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 power"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_power_w": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2026-09-27",
+    "n_kis": 1
+  }
+}

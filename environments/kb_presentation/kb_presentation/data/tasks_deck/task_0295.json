@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0295",
+  "instruction": "To: Prospective Customers  \nFrom: Dana, VP of Sales  \nDate: November 26, 2026  \n\nSubject: Cortex OS OTA Size \u2013 Current Release Information  \n\nDear Partner,  \n\nThank you for your continued interest in our platform. Attached is a concise slide deck reflecting up-to-date details as of November 26, 2026, including an overview of Cortex OS OTA package size, designed to support your evaluation and deployment planning.  \n\nWe appreciate your engagement and trust in our solutions.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-11-26",
+    "requires_kis": [
+      "ki_cortex_ota_size_mb"
+    ],
+    "required_values": [
+      300
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex OS ota size"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex_ota_size_mb": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "appreciative",
+    "verb": "terse",
+    "as_of": "2026-11-26",
+    "n_kis": 1
+  }
+}

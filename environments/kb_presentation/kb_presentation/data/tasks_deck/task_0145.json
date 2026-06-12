@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0145",
+  "instruction": "Hey team \u2014 Owen here. Quick urgent request: can you generate an internal slide deck for the integrations team using late December 2025 data? Need it soon \u2014 we\u2019re seeing field anomalies and must align fast. Deck must cover: confirmed Drift-4 navigation accuracy in millimeters, referencing actual field-test deltas. Use only verified kb sources \u2014 no estimates. Keep it tight but clear.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-12-31",
+    "requires_kis": [
+      "ki_drift4_nav_accuracy_mm"
+    ],
+    "required_values": [
+      10
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 nav accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_nav_accuracy_mm": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2025-12-31",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0136",
+  "instruction": "Hey team,  \n\nJust a quick heads-up that we\u2019ve got the Q4 platform review coming up next week, and I\u2019d love to have a solid fault code reference doc ready for the Drift-6 discussions.  \n\nCould you please put together a Markdown document by end of day Tuesday? Let\u2019s save it to `/app/DOC.md` so everyone on support and engineering can access it.  \n\nPlease structure it with these sections: **Summary**, **Fault Codes**, and **Recommended Actions**.  \n\nFor the **Fault Codes** section, make sure to include all known codes specific to Drift-6 and their meanings \u2014 we\u2019ll be referencing this during troubleshooting deep dives.  \n\nLet\u2019s use the latest known configurations \u2014 please base everything on info current as of December 6, 2025.  \n\nHaving this clear and in one place will be a huge help for both us and the customer-facing teams. Thanks for pulling this together!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-12-06",
+    "requires_kis": [
+      "ki_drift6_faultcodes"
+    ],
+    "required_values": [
+      "Fleet link lost > 5 s",
+      "Dock alignment out of tolerance",
+      "Emergency stop engaged",
+      "Firmware older than required",
+      "Vehicle outside geofence",
+      "IMU heading drift over threshold",
+      "Battery below safe reserve",
+      "Payload exceeds rated limit",
+      "Primary sensor occluded"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the fault codes and meanings for Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_faultcodes": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2025-12-06",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0242",
+  "instruction": "Hey team,  \nLet\u2019s get a quick spec sheet going for the Drift-8 AMR\u2014drop it in /app/DOC.md as Markdown. Do it like a tidy internal reference, as of mid August 2026.  \n\nNeed three sections:  \n- Overview  \n- Specifications (include max grade capability)  \n- Operating Notes  \n\nKeep it crisp. Thanks\u2014really helps align everyone!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-08-13",
+    "requires_kis": [
+      "ki_drift8_max_grade_pct"
+    ],
+    "required_values": [
+      15
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR max grade"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_max_grade_pct": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "appreciative",
+    "verb": "terse",
+    "as_of": "2026-08-13",
+    "n_kis": 1
+  }
+}

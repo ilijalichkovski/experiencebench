@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0191",
+  "instruction": "Hey, hope you're doing well! I really appreciate you jumping in on this \u2014 it\u2019s a big help. Could you please write a quick Python script at `/app/solution.py` that defines a `catalog` dict with the *current* values pulled from `/kb`, as of 2026-04-25? We need this for a consistent snapshot in our CI pipeline.\n\nSpecifically, just include:  \n- `catalog[\"cortex\"][\"latest_version\"]` \u2014 the latest version of Cortex OS, straight from the KB.\n\nMake sure all values are read directly from `/kb` so we know it\u2019s accurate and up to date. Nothing guessed or hardcoded outside of that. Thanks again \u2014 this kind of thing makes a real difference in keeping our tooling in sync.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-04-25",
+    "requires_kis": [
+      "ki_cortex_latest_version"
+    ],
+    "required_values": [
+      "6.1"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex OS latest"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex_latest_version": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.cortex.latest_version": "6.1"
+    }
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2026-04-25",
+    "n_kis": 1
+  }
+}

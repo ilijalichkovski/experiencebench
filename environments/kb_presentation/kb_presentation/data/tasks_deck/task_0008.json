@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0008",
+  "instruction": "yo, need a deck for a systems integrator \u2014 as of nov 11, 2024  \nmake sure it covers the lumen l2 field of view and cortex os minimum ram reqs  \nthanks",
+  "info": {
+    "family": "deck",
+    "as_of": "2024-11-11",
+    "requires_kis": [
+      "ki_lumen_l2_fov_deg",
+      "ki_cortex_min_ram_mb"
+    ],
+    "required_values": [
+      360,
+      512
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 fov",
+      "Cortex OS min ram"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_fov_deg": "2024-10-20",
+      "ki_cortex_min_ram_mb": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "casual",
+    "verb": "terse",
+    "as_of": "2024-11-11",
+    "n_kis": 2
+  }
+}

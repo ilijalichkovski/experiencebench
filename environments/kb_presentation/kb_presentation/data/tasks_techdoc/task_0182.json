@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0182",
+  "instruction": "[ISSUE] Create integration guide for Tessera V4 and Drift-8 AMR systems  \n**Reporter:** Ko, Staff Firmware Engineer  \n**Date:** 2026-03-26  \n**Component:** Documentation  \n**Priority:** Medium  \n\nPlease prepare an integration guide in Markdown format to be saved at `/app/DOC.md` to support internal cross-team integration efforts between the Tessera V4 and Drift-8 AMR systems. The document should be structured with the following headings and include all specified technical coverage points, based on current system specifications as of 2026-03-26:\n\n- **Overview**  \n  Describe the integration context between Tessera V4 and Drift-8 AMR, including the role of Tessera's frame rate in processing and synchronization with AMR operations.\n\n- **Prerequisites**  \n  List required hardware, firmware versions, network configurations, and access permissions needed before integration begins.\n\n- **Configuration**  \n  Detail setup steps for aligning Tessera V4's frame rate with Drift-8's payload interface. Include configuration specifics for the Drift-8 AMR payload delivery mechanism and any timing-critical parameters.\n\n- **Troubleshooting**  \n  Provide common failure points and diagnostics related to frame rate desynchronization and payload transmission issues between the two systems.\n\nEnsure all content reflects current platform specs as of 2026-03-26. This document will be used by firmware and integration teams, so clarity and technical accuracy are essential.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-03-26",
+    "requires_kis": [
+      "ki_tessera_v4_frame_rate_fps",
+      "ki_drift8_payload_kg"
+    ],
+    "required_values": [
+      30,
+      44
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 frame rate",
+      "Drift-8 AMR payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_frame_rate_fps": "2026-02-14",
+      "ki_drift8_payload_kg": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "neutral",
+    "verb": "medium",
+    "as_of": "2026-03-26",
+    "n_kis": 2
+  }
+}

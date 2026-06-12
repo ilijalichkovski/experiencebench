@@ -1,0 +1,51 @@
+{
+  "task_name": "task_0244",
+  "instruction": "[Task] Request for customer-facing slide deck on Drift-8 AMR operating modes  \nReporter: Bea, Technical Writer  \nCreated: August 18, 2026  \nAssignee: Content Design Team  \nPriority: Medium  \nLabels: slides, amr, drift-8, enterprise, customer-facing  \n\nHey team,\n\nCould we get a slick, enterprise-ready slide deck put together for external use? We\u2019ve got an on-site demo coming up with a major logistics provider, and they specifically asked for a deep dive into how the Drift-8 actually functions in real-world scenarios.\n\nThe big focus they want clarified is the operating modes \u2014 y\u2019know, the different ways the AMR behaves depending on environment, task type, safety zones, all that. They\u2019re not just looking for a bullet list; they want something that visually walks through mode transitions, maybe with use cases (like docking vs. navigation in dynamic areas vs. pause-and-wait in pedestrian-heavy paths). Since we\u2019re targeting an enterprise audience, we should keep it professional but not overly technical \u2014 more \u201chigh-level architecture meets operational clarity.\u201d\n\nPlease make sure the content reflects the latest firmware behavior as of August 18, 2026. No hypotheticals or deprecated modes. Stick to what\u2019s currently live and supported.  \n\nThis deck will be shared directly with customer ops leads and engineering liaisons, so branding has to be tight, no internal jargon floating around. Let me know if you need access to the updated mode flowcharts from the robotics team \u2014 I can help bridge that.  \n\nThanks!",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-08-18",
+    "requires_kis": [
+      "ki_drift8_modes"
+    ],
+    "required_values": [
+      "Continuous loop of a defined waypoint set",
+      "Autonomously returns to the nearest free dock",
+      "Direct teleoperation via the Halo console",
+      "Follows a tagged operator at a fixed standoff"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Drift-8 AMR"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_modes": "2025-09-27"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2026-08-18",
+    "n_kis": 1
+  }
+}

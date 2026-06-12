@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0243",
+  "instruction": "Hey Owen \u2014 per today\u2019s sync (2026-08-18), please drop a quick Python module at /app/solution.py that exposes a dict called `catalog` \u2014 we need it populated with current spec values pulled directly from /kb, no guesswork. Specifically, make sure it includes:\n\n- catalog[\"sable_x4\"][\"payload_kg\"] for the Sable-X4 payload capacity  \n- catalog[\"sable_x4\"][\"control_range_km\"] for the Sable-X4's control range in km  \n- catalog[\"sable_x3\"][\"ip_rating\"] for the Sable-X3's IP rating  \n\nThis is for a CI catalog snapshot, so accuracy matters \u2014 all values must reflect what\u2019s live in /kb as of now. Just a clean dict, no classes, no functions. Let me know if anything in /kb looks ambiguous.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-08-18",
+    "requires_kis": [
+      "ki_sable_x4_payload_kg",
+      "ki_sable_x4_control_range_km",
+      "ki_sable_x3_ip_rating"
+    ],
+    "required_values": [
+      3.6,
+      6.2,
+      "IP55"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 payload",
+      "Sable-X4 control range",
+      "Sable-X3 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_payload_kg": "2026-07-09",
+      "ki_sable_x4_control_range_km": "2026-07-09",
+      "ki_sable_x3_ip_rating": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x4.payload_kg": 3.6,
+      "catalog.sable_x4.control_range_km": 6.2,
+      "catalog.sable_x3.ip_rating": "IP55"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2026-08-18",
+    "n_kis": 3
+  }
+}

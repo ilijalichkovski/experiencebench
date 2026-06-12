@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0249",
+  "instruction": "From: Yara, CFO  \nSubject: Snapshot of spec values as of 2026-08-28  \n\nNeed a Python file at /app/solution.py defining a dict `catalog` with current values from /kb as of 2026-08-28.  \n\nInclude exactly:  \n- catalog[\"sable_x4\"][\"flight_time_min\"] (Sable-X4 flight time)  \n- catalog[\"halo\"][\"max_fleet_size\"] (Halo Fleet Manager max fleet size)  \n\nAdd assert statements verifying each value. Pull live data from /kb\u2014no hardcoding guesses.  \n\nDo it now.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-08-28",
+    "requires_kis": [
+      "ki_sable_x4_flight_time_min",
+      "ki_halo_max_fleet_size"
+    ],
+    "required_values": [
+      45,
+      100
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 flight time",
+      "Halo Fleet Manager max fleet size"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_flight_time_min": "2026-07-09",
+      "ki_halo_max_fleet_size": "2025-03-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x4.flight_time_min": 45,
+      "catalog.halo.max_fleet_size": 100
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2026-08-28",
+    "n_kis": 2
+  }
+}

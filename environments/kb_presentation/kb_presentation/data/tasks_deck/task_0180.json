@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0180",
+  "instruction": "Hey team \u2014 really appreciate the deep work you\u2019ve all been putting into field reliability lately; it\u2019s clear from the data trends we\u2019re finally getting ahead of some longstanding issues. I know it\u2019s been a heavy lift, and I just want to say how much I value your persistence and rigor.\n\nWith that in mind, I\u2019d love to put together a focused slide deck for our field-reliability engineers as a reference tool they can use in troubleshooting and deployment reviews. As of 2026-03-21, I\u2019d like the deck to cover two key areas: first, the full field-of-view behavior and calibration nuances of Tessera V4 \u2014 especially as it relates to edge-case environmental performance. Second, we need a clear breakdown of the operating modes in Drift-4, including mode transitions, power profiles, and what each mode expects from sensor input.\n\nBoth topics have come up repeatedly in post-deployment reviews, so having a single source that explains them in practical, field-applicable terms will help reduce confusion \u2014 and accelerate diagnosis. If you could pull that together with real telemetry examples and the latest calibration thresholds, that\u2019d make it even more actionable.\n\nThanks again for all you\u2019re doing \u2014 this kind of foundational clarity is exactly what helps the field teams succeed.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-03-21",
+    "requires_kis": [
+      "ki_tessera_v4_fov_deg",
+      "ki_drift4_modes"
+    ],
+    "required_values": [
+      70,
+      "Continuous loop of a defined waypoint set",
+      "Follows a tagged operator at a fixed standoff",
+      "Autonomously returns to the nearest free dock"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 fov",
+      "the operating modes of Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_fov_deg": "2026-02-14",
+      "ki_drift4_modes": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2026-03-21",
+    "n_kis": 2
+  }
+}

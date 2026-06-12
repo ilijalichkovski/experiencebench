@@ -1,0 +1,63 @@
+{
+  "task_name": "task_0202",
+  "instruction": "Hey Lena here\u2014need a release note drafted ASAP and saved to /app/DOC.md in Markdown format. This is urgent, so please prioritize it. We're finalizing the mid May 2026 release and need accurate, internal-facing notes ready by end of day.\n\nI need the document structured with these exact headings: Summary, Changes, Affected Models, and Upgrade Notes. Under Summary, include a concise overview of the release, focusing on Cortex 6 Edge\u2019s latest updates. In Changes, detail the key improvements\u2014specifically call out the reduced OTA package size for Cortex 6 Edge. For Affected Models, explicitly list Cortex 6 Edge and Sable-X2, noting that Sable-X2 now has an improved IP rating. Finally, in Upgrade Notes, highlight any critical guidance for deployment, especially around the smaller OTA footprint enabling faster over-the-air updates. Make sure all specs reflect the mid May 2026 baseline. Let me know if anything\u2019s missing.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-05-20",
+    "requires_kis": [
+      "ki_cortex6_latest_version",
+      "ki_cortex6_ota_size_mb",
+      "ki_sable_x2_ip_rating"
+    ],
+    "required_values": [
+      "6.4",
+      320,
+      "IP54"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex 6 Edge latest",
+      "Cortex 6 Edge ota size",
+      "Sable-X2 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_latest_version": "2026-04-01",
+      "ki_cortex6_ota_size_mb": "2026-04-01",
+      "ki_sable_x2_ip_rating": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2026-05-20",
+    "n_kis": 3
+  }
+}

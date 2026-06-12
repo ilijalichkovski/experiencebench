@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0024",
+  "instruction": "Hey team,  \n\nFor the upcoming sales kickoffs with prospective customers later this week, I need a comprehensive slide deck built out by end of day tomorrow. Please align it to our standard customer-facing narrative and ensure all data reflects the current state as of January 10, 2025.  \n\nThe audience will be enterprise fleet evaluators, so clarity on technical differentiators is key. Specifically, the deck must include coverage of the Sable-X2\u2019s extended warranty period\u2014prospects have been asking about long-term TCO support, so we need to highlight the confidence we back it with. Also, be sure to detail the Sable-X2\u2019s flight time performance under standard operating conditions; that\u2019s consistently a top-tier metric for decision-making in this segment.  \n\nAdditionally, we can\u2019t overlook terrain versatility\u2014the Drift-4\u2019s maximum traversable grade capability should be clearly illustrated with real-world context so they understand operational flexibility in rugged environments.  \n\nDouble-check all stats against the latest internal specs and positioning docs. This needs to feel cohesive, on-brand, and thoroughly vetted before it lands in front of these leads. Let me know if there are any gating issues in pulling this together.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-01-10",
+    "requires_kis": [
+      "ki_sable_x2_warranty_months",
+      "ki_sable_x2_flight_time_min",
+      "ki_drift4_max_grade_pct"
+    ],
+    "required_values": [
+      24,
+      52,
+      9
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 warranty months",
+      "Sable-X2 flight time",
+      "Drift-4 max grade"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_warranty_months": "2024-11-25",
+      "ki_sable_x2_flight_time_min": "2024-11-25",
+      "ki_drift4_max_grade_pct": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2025-01-10",
+    "n_kis": 3
+  }
+}

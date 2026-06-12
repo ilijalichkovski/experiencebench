@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0177",
+  "instruction": "[RESEARCH-2048] Capture Current Product Catalog Snapshot for Documentation Baseline\n\nPriority: Medium  \nReporter: Bea, Technical Writer  \nAssignee: Engineering Team  \nLabels: docs, data, regression  \n\nDescription:  \nPer documentation planning for the upcoming Q2 release cycle, we require a stable, version-controlled snapshot of key product specifications as of mid March 2026. This snapshot will serve as the authoritative reference for draft user guides, pricing sheets, and technical overviews.\n\nPlease generate a Python file at `/app/solution.py` that defines a dictionary named `catalog`. The dictionary must reflect the current, up-to-date values sourced exclusively from the knowledge base (`/kb`) as of mid March 2026. No estimated or placeholder values should be used.\n\nThe file must include the following entity-attribute pairs:\n\n- `catalog[\"tessera_v4\"][\"list_price_usd\"]` \u2013 the current list price in USD for the Tessera V4 model\n- `catalog[\"lumen_l3\"][\"weight_g\"]` \u2013 the current weight in grams for the Lumen L3 unit\n\nThese attributes are critical for maintaining accuracy across external-facing materials. The solution should retrieve live values from `/kb` and hardcode only the current state into the script to ensure reproducibility.\n\nOutcome: A committed file at `/app/solution.py` that, when imported, provides a static but accurate representation of the specified catalog data as of mid March 2026.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-03-16",
+    "requires_kis": [
+      "ki_tessera_v4_list_price_usd",
+      "ki_lumen_l3_weight_g"
+    ],
+    "required_values": [
+      1650,
+      450
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 list price",
+      "Lumen L3 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_list_price_usd": "2026-02-14",
+      "ki_lumen_l3_weight_g": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.tessera_v4.list_price_usd": 1650,
+      "catalog.lumen_l3.weight_g": 450
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-03-16",
+    "n_kis": 2
+  }
+}

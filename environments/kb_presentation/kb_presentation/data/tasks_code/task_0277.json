@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0277",
+  "instruction": "[URGENT] Update CI catalog snapshot with latest KB values as of 2026-10-17\n\nFrom: Ravi, RevOps  \nPriority: High  \nTicket: REV-8821\n\nNeed a Python file at /app/solution.py that defines a dict `catalog` with current values pulled from /kb as of 2026-10-17. Do not hardcode or guess\u2014source must be /kb.\n\nInclude exactly:\n- catalog[\"lumen_l2\"][\"range_m\"] \u2192 current range in meters for Lumen L2\n- catalog[\"sable_x3\"][\"list_price_usd\"] \u2192 current USD list price for Sable-X3\n\nThis is for regression validation in next sprint. Complete by EOD.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-10-17",
+    "requires_kis": [
+      "ki_lumen_l2_range_m",
+      "ki_sable_x3_list_price_usd"
+    ],
+    "required_values": [
+      148,
+      13800
+    ],
+    "forbidden_values": [
+      135
+    ],
+    "required_topics": [
+      "Lumen L2 range",
+      "Sable-X3 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_range_m": "2024-10-20",
+      "ki_sable_x3_list_price_usd": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.lumen_l2.range_m": 148,
+      "catalog.sable_x3.list_price_usd": 13800
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "urgent",
+    "verb": "terse",
+    "as_of": "2026-10-17",
+    "n_kis": 2
+  }
+}

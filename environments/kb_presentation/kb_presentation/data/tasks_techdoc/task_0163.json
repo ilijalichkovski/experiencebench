@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0163",
+  "instruction": "Hey Ravi here, RevOps. I need a spec sheet drafted up in Markdown, save it to /app/DOC.md. As of today\u2019s date\u20142026-02-09\u2014I need it to cover the Drift-8 AMR. Make sure it\u2019s clean and internal-use ready.  \n\nHit three sections: Overview, Specifications, and Operating Notes. In the Overview, just a tight summary of the unit. Under Specifications, list out the key technical specs\u2014things like dimensions, payload, battery, navigation sensors, all that. And under Operating Notes, I need a clear breakdown of the operating modes the Drift-8 supports\u2014so things like Autonomous Mode, Manual Override, Maintenance Idle, and any others per the current build.  \n\nDon\u2019t miss any modes\u2014we\u2019re aligning training docs off this, so accuracy is key. Get it done by EOD.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-02-09",
+    "requires_kis": [
+      "ki_drift8_modes"
+    ],
+    "required_values": [
+      "Continuous loop of a defined waypoint set",
+      "Autonomously returns to the nearest free dock",
+      "Direct teleoperation via the Halo console",
+      "Follows a tagged operator at a fixed standoff"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Drift-8 AMR"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_modes": "2025-09-27"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "brisk",
+    "verb": "medium",
+    "as_of": "2026-02-09",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0173",
+  "instruction": "Subject: URGENT: Snapshot of Current System Specs Needed for Compliance Audit \u2013 Due EOD\n\nFrom: Sol, CEO  \nTo: Engineering Team  \n\nHi Team,\n\nI need your immediate attention on this \u2014 we\u2019re in the final stretch of the Q1 infrastructure audit, and Legal has flagged that we\u2019re missing an authoritative, version-controlled snapshot of key system specs as of the official freeze date: **2026-03-11**.\n\nBy end of day, I need a Python file written to `/app/solution.py` that defines a dictionary called `catalog`. This should capture the *current, live values* pulled directly from `/kb` as of **2026-03-11** \u2014 no estimates, no defaults. This file will serve as our source of truth for the audit trail.\n\nSpecifically, the `catalog` dict must include the following entries, with values strictly read from `/kb`:\n\n- `catalog[\"tessera_v4\"][\"latency_ms\"]` \u2014 this is the observed end-to-end inference latency for the Tessera V4 model pipeline  \n- `catalog[\"drift8\"][\"turning_radius_m\"]` \u2014 the configured turning radius in meters for the Drift-8 AMR platform\n\nUnder no circumstances should values be hardcoded from memory or previous runs. You must pull the present values from `/kb` as they stand today.\n\nAdditionally, include explicit `assert` statements immediately after the `catalog` definition, one for each of the above values, confirming their current readings. This is critical for traceability \u2014 auditors need to see both the value and proof it matched the knowledge base at freeze time.\n\nThis file will be checked into the compliance artifacts repo as a regression fixture, so accuracy is non-negotiable. Let me know if you hit any blockers retrieving the data from `/kb`, but assume this takes precedence over lower-priority tasks.\n\nThanks \u2014 move fast on this one.  \nSol",
+  "info": {
+    "family": "code",
+    "as_of": "2026-03-11",
+    "requires_kis": [
+      "ki_tessera_v4_latency_ms",
+      "ki_drift8_turning_radius_m"
+    ],
+    "required_values": [
+      16,
+      1.31
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 latency",
+      "Drift-8 AMR turning radius"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_latency_ms": "2026-02-14",
+      "ki_drift8_turning_radius_m": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.tessera_v4.latency_ms": 16,
+      "catalog.drift8.turning_radius_m": 1.31
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2026-03-11",
+    "n_kis": 2
+  }
+}

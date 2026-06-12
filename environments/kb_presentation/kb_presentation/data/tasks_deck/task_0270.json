@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0270",
+  "instruction": "Hey\u2014could you please put together a slide deck for a systems integrator we\u2019re briefing on 2026-10-02? Need it to reflect current figures as of that date. Make sure to cover the Drift-6 runtime environment specs and deployment requirements, plus the official list pricing for Tessera V4. They\u2019ll be integrating against our stack, so accuracy on those two points is critical\u2014no placeholders. Keep it clean but detailed enough for technical handoff. Thanks.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-10-02",
+    "requires_kis": [
+      "ki_drift6_runtime_h",
+      "ki_tessera_v4_list_price_usd"
+    ],
+    "required_values": [
+      6.62,
+      1650
+    ],
+    "forbidden_values": [
+      7.2
+    ],
+    "required_topics": [
+      "Drift-6 runtime",
+      "Tessera V4 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_runtime_h": "2025-02-10",
+      "ki_tessera_v4_list_price_usd": "2026-02-14"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2026-10-02",
+    "n_kis": 2
+  }
+}

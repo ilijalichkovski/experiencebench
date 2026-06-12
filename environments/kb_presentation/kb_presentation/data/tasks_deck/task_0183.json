@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0183",
+  "instruction": "[ENG-887] Request: Sales Enablement Slide Deck for Regional Sales \u2013 As of 2026-03-31\n\nOwner: Content Team  \nPriority: Medium  \nDue: 2026-04-05\n\nCreate updated HTML slide deck for regional sales team using current data as of 2026-03-31. Deck must include coverage of Tessera V4 resolution capabilities and Drift-6 payload specifications. Ensure all technical details align with internal product documentation. Final output should be on-brand, concise, and formatted for internal web delivery.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-03-31",
+    "requires_kis": [
+      "ki_tessera_v4_resolution_mp",
+      "ki_drift6_payload_kg"
+    ],
+    "required_values": [
+      8,
+      44
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 resolution",
+      "Drift-6 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_resolution_mp": "2026-02-14",
+      "ki_drift6_payload_kg": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2026-03-31",
+    "n_kis": 2
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0168",
+  "instruction": "Hey, Owen here \u2014 listen, this is urgent, we need an integration guide written up ASAP and saved to /app/DOC.md in Markdown format, as of today\u2019s date, 2026-02-24. I need this document to cover the Drift-8 AMR\u2019s navigation accuracy down to the millimeter level \u2014 that\u2019s non-negotiable. Please structure it with the following sections: Overview, Prerequisites, Configuration, and Troubleshooting. The Overview should set the stage for how the Drift-8 integrates into our current deployment pipeline, emphasizing its nav accuracy in millimeters. Prerequisites must list all required hardware dependencies, network setup, and access permissions. Configuration needs step-by-step instructions for calibrating and validating nav performance, specifically calling out mm-level precision thresholds. And the Troubleshooting section has to include known issues affecting navigation accuracy and how to resolve them \u2014 especially anything that impacts mm consistency. This doc is critical for field teams, so get it accurate, clear, and saved exactly where I said.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-02-24",
+    "requires_kis": [
+      "ki_drift8_nav_accuracy_mm"
+    ],
+    "required_values": [
+      38
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR nav accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_nav_accuracy_mm": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2026-02-24",
+    "n_kis": 1
+  }
+}

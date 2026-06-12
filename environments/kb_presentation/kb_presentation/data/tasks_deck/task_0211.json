@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0211",
+  "instruction": "[URGENT][BLOCKER] \u2013 Slide Deck Required for Warehouse-OPS Buyers \u2013 Accuracy Data for Drift-8 AMR Nav System As of 2026-06-09\n\nFrom: Idris, VP Engineering  \nPriority: Critical  \nDue: Immediate  \nAffects: Buyer Engagement, Q3 Sales Cycle  \n\nWe need a finalized, brand-compliant internal HTML slide deck for the warehouse-ops buyers NO LATER THAN EOD. This is blocking executive reviews and downstream procurement evaluations.  \n\nThe deck **must** include current, verified data\u2014specifically as of 2026-06-09\u2014on the Drift-8 AMR\u2019s navigation accuracy measured in millimeters. This is a core technical differentiator and a hard evaluation point for our warehouse operations buyers. They are demanding precise, real-world performance figures before signing off on pilot expansions.  \n\nDo not estimate. Do not defer. Pull the exact nav accuracy mm benchmark from the latest field calibration logs in /kb. This figure must reflect post-field-update performance under mixed-lighting and high-traffic conditions\u2014exactly what the ops teams are running now.  \n\nNo fluff. No legacy benchmarks. No references to beta versions. Only current, on-brand technical data that speaks directly to deployment confidence. Buyers are comparing us to Tier-1 competitors\u2014every millimeter matters.  \n\nIf the data isn\u2019t stable, flag it immediately. But the deck must be ready for review by 17:00 today.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-06-09",
+    "requires_kis": [
+      "ki_drift8_nav_accuracy_mm"
+    ],
+    "required_values": [
+      38
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR nav accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_nav_accuracy_mm": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2026-06-09",
+    "n_kis": 1
+  }
+}

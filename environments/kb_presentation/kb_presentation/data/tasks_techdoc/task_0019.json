@@ -1,0 +1,66 @@
+{
+  "task_name": "task_0019",
+  "instruction": "@tech-writers \u2013 need a fault code reference doc by EOD, saved to /app/DOC.md. Use as-of date 2024-12-16.  \n\nDoc must include:  \n- **Summary** \u2013 covers Sable-X2 payload, Lumen L2 points per sec, Drift-4 top speed and warranty months  \n- **Fault Codes** \u2013 list and describe relevant codes  \n- **Recommended Actions** \u2013 steps for each code  \n\nKeep it internal, factual, Markdown only. Reach out if specs are unclear.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2024-12-16",
+    "requires_kis": [
+      "ki_sable_x2_payload_kg",
+      "ki_lumen_l2_points_per_sec",
+      "ki_drift4_top_speed_ms",
+      "ki_drift4_warranty_months"
+    ],
+    "required_values": [
+      4.0,
+      600000,
+      1.5,
+      12
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 payload",
+      "Lumen L2 points per sec",
+      "Drift-4 top speed",
+      "Drift-4 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_payload_kg": "2024-11-25",
+      "ki_lumen_l2_points_per_sec": "2024-10-20",
+      "ki_drift4_top_speed_ms": "2024-09-15",
+      "ki_drift4_warranty_months": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2024-12-16",
+    "n_kis": 4
+  }
+}

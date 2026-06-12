@@ -1,0 +1,64 @@
+{
+  "task_name": "task_0195",
+  "instruction": "Subject: Request for Creation of Fault Code Reference Documentation \u2013 Due by EOD 2026-05-05  \n\nDear Team,  \n\nI hope this message finds you well.  \n\nAs part of our ongoing efforts to strengthen field diagnostics and ensure consistent troubleshooting guidance across support teams, I am formally requesting the development of a comprehensive fault code reference document for internal use. This document is to be prepared in Markdown format and saved to the designated location: `/app/DOC.md`.  \n\nThe document must be current as of **2026-05-05**, reflecting the latest known specifications and configurations available through our internal knowledge base. It should focus specifically on the **Cortex 6 Edge latest** firmware release and provide detailed coverage of the **Sable-X3** hardware platform.  \n\nPlease ensure the following sections are included, each clearly designated with the corresponding heading:  \n\n- **Summary** \u2013 Provide an overview of the Cortex 6 Edge platform in its latest release state, with emphasis on diagnostic capabilities and the role of fault codes within the Sable-X3 system.  \n- **Fault Codes** \u2013 List all recognized fault codes specific to the Sable-X3, including their alphanumeric identifiers, full descriptions, and interpretations (i.e., what each code signifies from a system health or operational failure perspective).  \n- **Recommended Actions** \u2013 For each fault code documented, include the prescribed field response: diagnostic steps, potential remediations, and indications for escalation or hardware replacement.  \n\nIt is imperative that all information aligns strictly with verified data from our internal knowledge base (/kb) as of the stated as-of date. No assumptions or external references should be introduced.  \n\nPlease complete this document by end of day on **2026-05-05** to ensure integration into the upcoming field service pack update. Should you require clarification or access to specific subsystem details, do not hesitate to reach out.  \n\nThank you for your attention to this critical deliverable.  \n\nBest regards,  \nOwen  \nField Reliability Lead",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-05-05",
+    "requires_kis": [
+      "ki_cortex6_latest_version",
+      "ki_sable_x3_faultcodes"
+    ],
+    "required_values": [
+      "6.4",
+      "Fleet link lost > 5 s",
+      "Dock alignment out of tolerance",
+      "Firmware older than required",
+      "LiDAR returns lost > 200 ms",
+      "Battery below safe reserve",
+      "Payload exceeds rated limit",
+      "Primary sensor occluded"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex 6 Edge latest",
+      "the fault codes and meanings for Sable-X3"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_latest_version": "2026-04-01",
+      "ki_sable_x3_faultcodes": "2025-07-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "formal",
+    "verb": "verbose",
+    "as_of": "2026-05-05",
+    "n_kis": 2
+  }
+}

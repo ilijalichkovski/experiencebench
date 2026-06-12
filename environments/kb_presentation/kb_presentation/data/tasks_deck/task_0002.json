@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0002",
+  "instruction": "This is Sol, CEO\u2014recording a request for an internal slide deck intended for the product team. Please prepare comprehensive materials reflecting our current technical and strategic posture as of early November 2024. The deck should formally address, among other items, the minimum RAM requirement for Cortex OS, ensuring alignment with our latest system optimization benchmarks and device compatibility roadmap. This specification is a critical input for upcoming hardware partnerships and must be presented with technical precision and contextual clarity.",
+  "info": {
+    "family": "deck",
+    "as_of": "2024-11-01",
+    "requires_kis": [
+      "ki_cortex_min_ram_mb"
+    ],
+    "required_values": [
+      512
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex OS min ram"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex_min_ram_mb": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "formal",
+    "verb": "verbose",
+    "as_of": "2024-11-01",
+    "n_kis": 1
+  }
+}

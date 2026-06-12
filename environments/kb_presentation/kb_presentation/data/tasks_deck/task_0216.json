@@ -1,0 +1,60 @@
+{
+  "task_name": "task_0216",
+  "instruction": "Hey team, this is Mei \u2014 big thanks for pulling together such strong materials lately; it\u2019s really making a difference out there. I\u2019d like to get a customer-facing deck updated for mid June 2026, something polished we can use in live pitches with prospective customers. We need it to reflect the absolute latest specs across our key systems, so please make sure all figures are current as of mid June 2026. Specifically, I\u2019d like us to highlight the latency performance of Tessera V4 \u2014 that\u2019s been a major differentiator. Also include the control range for Sable-X2, since customers keep asking about precision at distance. Don\u2019t forget to feature the max speed of the Sable-X3 \u2014 that number jumped significantly this cycle and it\u2019s turning heads. And even though it\u2019s legacy, we still need the frame rate for Tessera V3 in there; some prospects are running older setups and want to compare. Let\u2019s keep the tone confident but approachable, and make sure every data point lands clearly. Appreciate the hard work \u2014 this deck\u2019s going to open doors.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-06-19",
+    "requires_kis": [
+      "ki_tessera_v4_latency_ms",
+      "ki_sable_x2_control_range_km",
+      "ki_sable_x3_max_speed_ms",
+      "ki_tessera_v3_frame_rate_fps"
+    ],
+    "required_values": [
+      16,
+      4.3,
+      20.4,
+      60
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 latency",
+      "Sable-X2 control range",
+      "Sable-X3 max speed",
+      "Tessera V3 frame rate"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_latency_ms": "2026-02-14",
+      "ki_sable_x2_control_range_km": "2024-11-25",
+      "ki_sable_x3_max_speed_ms": "2025-06-12",
+      "ki_tessera_v3_frame_rate_fps": "2025-01-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2026-06-19",
+    "n_kis": 4
+  }
+}

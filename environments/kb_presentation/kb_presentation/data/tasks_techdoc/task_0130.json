@@ -1,0 +1,61 @@
+{
+  "task_name": "task_0130",
+  "instruction": "Hey Lena dropped this by earlier \u2014 can you draft the release note for the new AMR firmware? Let\u2019s get it saved as Markdown to /app/DOC.md by EOD. Use today\u2019s date \u2014 2025-11-21 \u2014 as the as-of date so we\u2019re aligned with the latest build.  \n\nNeed the following sections included:  \n- **Summary** \u2014 give a quick overview of what this release covers  \n- **Changes** \u2014 highlight the key updates, specifically call out the increased max grade rating for the Drift-8 and the runtime improvements on the Drift-6  \n- **Affected Models** \u2014 list exactly which models are impacted (Drift-8 and Drift-6, right?)  \n- **Upgrade Notes** \u2014 any steps or considerations teams should know before rolling this out  \n\nMake sure the details reflect current specs from the internal KB \u2014 no assumptions. Just the facts, clean and clear.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-11-21",
+    "requires_kis": [
+      "ki_drift8_max_grade_pct",
+      "ki_drift6_runtime_h"
+    ],
+    "required_values": [
+      15,
+      6.62
+    ],
+    "forbidden_values": [
+      7.2
+    ],
+    "required_topics": [
+      "Drift-8 AMR max grade",
+      "Drift-6 runtime"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_max_grade_pct": "2025-09-22",
+      "ki_drift6_runtime_h": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2025-11-21",
+    "n_kis": 2
+  }
+}

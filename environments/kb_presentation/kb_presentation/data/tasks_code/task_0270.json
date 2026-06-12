@@ -1,0 +1,69 @@
+{
+  "task_name": "task_0270",
+  "instruction": "Hey, could you please set up a small Python file at /app/solution\u6e38\u620f\u526f\u672c.\u540c\u65f6, for each entry, add an assert statement that documents the expected current value as of 2026-10-02, pulled directly from /kb. Please make sure no values are hardcoded manually \u2014 they must reflect the current state in /kb as of that date. Here are the specific entries needed:\n\n- catalog[\"drift6\"][\"runtime_h\"] \u2192 Drift-6 runtime (hours)  \n- catalog[\"tessera_v4\"][\"list_price_usd\"] \u2192 Tessera V4 list price in USD  \n- catalog[\"drift8\"][\"turning_radius_m\"] \u2192 Drift-8 AMR turning radius in meters  \n- catalog[\"sable_x4\"][\"ip_rating\"] \u2192 Sable-X4 IP rating  \n\nThis will be used as a reference snapshot for regression checks, so accuracy and correct sourcing from /kb are key. Thanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2026-10-02",
+    "requires_kis": [
+      "ki_drift6_runtime_h",
+      "ki_tessera_v4_list_price_usd",
+      "ki_drift8_turning_radius_m",
+      "ki_sable_x4_ip_rating"
+    ],
+    "required_values": [
+      6.62,
+      1650,
+      1.31,
+      "IP55"
+    ],
+    "forbidden_values": [
+      7.2
+    ],
+    "required_topics": [
+      "Drift-6 runtime",
+      "Tessera V4 list price",
+      "Drift-8 AMR turning radius",
+      "Sable-X4 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_runtime_h": "2025-02-10",
+      "ki_tessera_v4_list_price_usd": "2026-02-14",
+      "ki_drift8_turning_radius_m": "2025-09-22",
+      "ki_sable_x4_ip_rating": "2026-07-09"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift6.runtime_h": 6.62,
+      "catalog.tessera_v4.list_price_usd": 1650,
+      "catalog.drift8.turning_radius_m": 1.31,
+      "catalog.sable_x4.ip_rating": "IP55"
+    }
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2026-10-02",
+    "n_kis": 4
+  }
+}

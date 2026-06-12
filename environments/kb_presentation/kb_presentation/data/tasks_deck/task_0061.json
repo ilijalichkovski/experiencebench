@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0061",
+  "instruction": "Subject: Request for Executive Briefing Deck \u2013 Pricing Overview as of 2025-05-25\n\nPer our upcoming review, please prepare a concise slide deck for the exec staff summarizing the current list pricing for Orveon Dock D1 and Sable-X2, based on figures effective as of 2025-05-25. Ensure official pricing is accurately reflected per internal records.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-05-25",
+    "requires_kis": [
+      "ki_dock_d1_list_price_usd",
+      "ki_sable_x2_list_price_usd"
+    ],
+    "required_values": [
+      9350,
+      10600
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Orveon Dock D1 list price",
+      "Sable-X2 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_dock_d1_list_price_usd": "2025-04-18",
+      "ki_sable_x2_list_price_usd": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "formal",
+    "verb": "terse",
+    "as_of": "2025-05-25",
+    "n_kis": 2
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0264",
+  "instruction": "hey team, can you please put together a slide deck for the board meeting coming up? it\u2019s for the 2026-09-27 board session so we want all the latest numbers and insights.  \n\nthe big focus should be on Lumen L3 power \u2014 they\u2019ll want to know where we\u2019re at with performance, field reliability, and any recurring or emerging issues from deployments. make sure it\u2019s concise but covers everything the board needs to see: current status, trends, and any open risks or mitigations we\u2019re tracking.  \n\nthis is high visibility, so let\u2019s keep it factual, clean, and on-brand. thanks!",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-09-27",
+    "requires_kis": [
+      "ki_lumen_l3_power_w"
+    ],
+    "required_values": [
+      11
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 power"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_power_w": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2026-09-27",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0150",
+  "instruction": "Subject: Request for Updated Technical Slide Deck for Support Organization  \n\nDear Team,  \n\nI\u2019m preparing an internal technical slide deck tailored for the support organization and would like to request your assistance in compiling the most current specifications as of mid January 2026. To ensure accuracy and consistency across teams, the deck must reflect up-to-date information from the internal knowledge base.  \n\nSpecifically, the presentation should include details on the following: the maximum top speed of the Drift-8 AMR, the operational frame rate of the Tessera V3 vision system, and the maximum rated payload capacity of the Sable-X3 mobile platform. These points are essential for equipping support personnel with precise technical references during customer engagements and troubleshooting scenarios.  \n\nPlease ensure all data is vetted and aligns with our latest verified documentation. The tone and branding should remain consistent with official technical communications.  \n\nThank you for your collaboration on this.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-01-15",
+    "requires_kis": [
+      "ki_drift8_top_speed_ms",
+      "ki_tessera_v3_frame_rate_fps",
+      "ki_sable_x3_payload_kg"
+    ],
+    "required_values": [
+      1.7,
+      60,
+      2.38
+    ],
+    "forbidden_values": [
+      2.2
+    ],
+    "required_topics": [
+      "Drift-8 AMR top speed",
+      "Tessera V3 frame rate",
+      "Sable-X3 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_top_speed_ms": "2025-09-22",
+      "ki_tessera_v3_frame_rate_fps": "2025-01-15",
+      "ki_sable_x3_payload_kg": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "email",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-01-15",
+    "n_kis": 3
+  }
+}

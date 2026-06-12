@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0209",
+  "instruction": "**[Jira Ticket: ENG-8842]  \nTitle:** Snapshot current Drift-6 mode parameters into catalog fixture for regression baseline  \n**Reporter:** Idris, VP Engineering  \n**Priority:** High  \n**Labels:** infrastructure, catalog, regression  \n\n**Description:**  \nGenerate a Python module at `/app/solution.py` that defines a `catalog` dict mapping entity IDs to their current attribute values, as of early June 2026. All values MUST be pulled directly from `/kb` \u2014 do not hardcode or guess. This file will serve as a CI catalog snapshot for mode logic regression testing.\n\nThe script must define:\n```python\ncatalog = {\n    \"drift6\": {\n        \"mode_charge_seek\": <current-value-from-kb>,\n        \"mode_pick_path\": <current-value-from-kb>,\n        \"mode_escort\": <current-value-from-kb>\n    }\n}\n```\n\nInclude explicit `assert` statements immediately after the dict definition to lock in the observed values for auditability. Example:\n```python\nassert catalog[\"drift6\"][\"mode_charge_seek\"] == \"seek_v2\", \"drift6.mode_charge_seek changed\"\n```\n\nEnsure all three Drift-6 mode parameters are included with accurate, up-to-date values from `/kb`:\n- `mode_charge_seek` (Drift-6 charge-seeking behavior)\n- `mode_pick_path` (Drift-6 path selection strategy)\n- `mode_escort` (Drift-6 escort engagement mode)\n\nThis is a point-in-time fixture. Accuracy as of early June 2026 is required.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-06-04",
+    "requires_kis": [
+      "ki_drift6_modes"
+    ],
+    "required_values": [
+      "Autonomously returns to the nearest free dock",
+      "Executes a stored pick-and-place route",
+      "Follows a tagged operator at a fixed standoff"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_modes": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift6.mode_charge_seek": "Autonomously returns to the nearest free dock",
+      "catalog.drift6.mode_pick_path": "Executes a stored pick-and-place route",
+      "catalog.drift6.mode_escort": "Follows a tagged operator at a fixed standoff"
+    }
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "brisk",
+    "verb": "medium",
+    "as_of": "2026-06-04",
+    "n_kis": 1
+  }
+}

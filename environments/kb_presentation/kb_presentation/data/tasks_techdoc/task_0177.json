@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0177",
+  "instruction": "**[JIRA] Create Lumen L3 Fault Code Reference Document**  \n**Project:** Internal Documentation  \n**Issue Type:** Task  \n**Reporter:** Bea, Technical Writer  \n**Priority:** Medium  \n**Due Date:** 2026-03-20  \n**Status:** Open  \n\n**Description:**  \nRequest to create a comprehensive fault code reference document for internal use, to be saved in Markdown format at `/app/DOC.md`. The document must reflect current specifications as of mid March 2026, based solely on internal knowledge base (`/kb`) data.  \n\nPlease include the following sections as headings:  \n- **Summary**  \n- **Fault Codes**  \n- **Recommended Actions**  \n\nThe **Summary** section must include the total weight specification for the Lumen L3 as stated in `/kb`. The **Fault Codes** section should list known fault codes applicable to the Lumen L3 platform as of mid March 2026. The **Recommended Actions** section must provide clear guidance corresponding to each fault code.  \n\nEnsure all technical details are accurately sourced from `/kb` \u2014 do not infer or fabricate any values. Use formal tone throughout the document.  \n\n**Deliverable:**  \nA complete Markdown document saved to `/app/DOC.md`, structured with the required headings and covering all specified points.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-03-16",
+    "requires_kis": [
+      "ki_lumen_l3_weight_g"
+    ],
+    "required_values": [
+      450
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_weight_g": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-03-16",
+    "n_kis": 1
+  }
+}

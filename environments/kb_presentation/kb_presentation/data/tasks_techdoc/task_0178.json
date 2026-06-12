@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0178",
+  "instruction": "[INTERNAL REQUEST]  \n**Project:** Product Documentation  \n**Issue Type:** Task  \n**Priority:** High  \n**Reporter:** Yara, CFO  \n**Due Date:** 2026-03-16  \n\n**Summary:**  \nPrepare a release note in Markdown format to document the latest warranty policy update, effective as of 2026-03-16. The document must be saved to `/app/DOC.md` and adhere to standard internal formatting guidelines.\n\n**Description:**  \nPlease draft a formal release note to communicate the updated warranty duration for the Drift-4 model. This document will be used internally for cross-team alignment and must reflect the most current policy as of 2026-03-16.\n\nThe release note must be authored in Markdown and saved to the designated path: `/app/DOC.md`. It must include the following sections exactly as named:\n\n- **Summary**  \n- **Changes**  \n- **Affected Models**  \n- **Upgrade Notes**\n\nThe content must clearly state that the Drift-4 model now comes with a 12-month warranty period. All other models remain unaffected. This change takes effect immediately as of the as-of date.\n\nEnsure clarity and consistency, avoiding any speculative or external references. This note may inform support, sales, and compliance teams, so accuracy is critical.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-03-16",
+    "requires_kis": [
+      "ki_drift4_warranty_months"
+    ],
+    "required_values": [
+      12
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_warranty_months": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-03-16",
+    "n_kis": 1
+  }
+}

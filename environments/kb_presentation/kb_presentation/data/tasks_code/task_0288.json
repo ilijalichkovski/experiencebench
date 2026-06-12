@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0288",
+  "instruction": "Meeting-prep note \u2014 urgent follow-up needed for Thursday's product alignment\n\nDana here \u2014 we need a quick turnaround on this. Ahead of the exec review this week, I need a reliable snapshot of key spec data as of 2026-11-06 pulled directly from /kb to align sales messaging. Please write a Python file at `/app/solution.py` that defines a dictionary called `catalog` with current values.\n\nSpecifically, include this entry:  \n- `catalog[\"drift4\"][\"charge_time_h\"]` \u2014 pull the current charge time in hours for the Drift-4 from /kb\n\nMake sure all values reflect the state of /kb as of 2026-11-06 \u2014 this will serve as our canonical reference point to avoid version drift. This file will act as a regression-safe fixture for our internal briefing docs.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-11-06",
+    "requires_kis": [
+      "ki_drift4_charge_time_h"
+    ],
+    "required_values": [
+      2.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 charge time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_charge_time_h": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift4.charge_time_h": 2.4
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2026-11-06",
+    "n_kis": 1
+  }
+}

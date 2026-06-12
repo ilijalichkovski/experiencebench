@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0088",
+  "instruction": "Hey team,  \n\nJust wanted to take a moment to express how much I appreciate the work everyone\u2019s been putting into these cross-functional alignments\u2014your diligence doesn\u2019t go unnoticed, and it\u2019s making a real difference as we head into key partner conversations. With that in mind, I\u2019d like to request a slide deck tailored for an upcoming meeting with a systems integrator, scheduled for next week.  \n\nThe deck should be ready with all data current as of July 29, 2025, so we ensure they\u2019re seeing the most up-to-date technical positioning. This integrator has been instrumental in deploying our solutions at scale, so it\u2019s critical we speak confidently and precisely to the hardware capabilities they\u2019ll be working with.  \n\nSpecifically, could we include strong coverage of the Sable-X3 control range\u2014highlighting its expanded modulation bandwidth and integration latency improvements over prior versions? That\u2019s become a real differentiator in dynamic environments, and they\u2019ve asked explicitly about performance headroom. Also, please detail the Drift-4 battery system\u2014its cycle longevity under repeated peak load and the thermal resilience advances are key selling points they\u2019ll want to validate for field deployments.  \n\nLet\u2019s make sure the tone remains technically grounded but accessible, with just enough depth to support their engineering teams during integration planning. These folks appreciate precision, so clarity on specs (without oversimplifying) will go a long way.  \n\nThanks again for all the effort behind the scenes\u2014this deck will set the stage for a productive session.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-07-29",
+    "requires_kis": [
+      "ki_sable_x3_control_range_km",
+      "ki_drift4_battery_kwh"
+    ],
+    "required_values": [
+      11.8,
+      1.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 control range",
+      "Drift-4 battery"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_control_range_km": "2025-06-12",
+      "ki_drift4_battery_kwh": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2025-07-29",
+    "n_kis": 2
+  }
+}

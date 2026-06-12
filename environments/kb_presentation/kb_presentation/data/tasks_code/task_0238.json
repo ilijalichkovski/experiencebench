@@ -1,0 +1,71 @@
+{
+  "task_name": "task_0238",
+  "instruction": "To: Engineering Team  \nFrom: Lena, Product Manager  \nDate: 2026-08-13  \nSubject: Request for Static Catalog Snapshot as of 2026-08-13  \n\nThis memo serves to formally request the creation of a Python module to capture a point-in-time snapshot of specific product configuration values as they are currently defined in the knowledge base (/kb) on the date of this request: 2026-08-13.  \n\nPlease produce a file located at `/app/solution.py` that defines a dictionary named `catalog`. This dictionary must reflect the current state of the specified product attributes as recorded in /kb, with no estimation, interpolation, or defaulting. The values must be directly sourced from /kb as of today\u2019s date to ensure alignment with the live configuration baseline.  \n\nThe `catalog` dictionary must include, at minimum, the following entity-attribute entries:\n\n- `catalog[\"sable_x4\"][\"control_range_km\"]` \u2013 the current control range in kilometers for the Sable-X4 model  \n- `catalog[\"sable_x4\"][\"mode_manual\"]` \u2013 the current enablement status of manual mode for the Sable-X4  \n- `catalog[\"sable_x4\"][\"mode_escort\"]` \u2013 the current enablement status of escort mode for the Sable-X4  \n- `catalog[\"sable_x4\"][\"mode_pick_path\"]` \u2013 the current enablement status of pick_path mode for the Sable-X4  \n- `catalog[\"halo\"][\"max_fleet_size\"]` \u2013 the current maximum fleet size supported by the Halo Fleet Manager  \n- `catalog[\"drift8\"][\"payload_kg\"]` \u2013 the current maximum payload capacity in kilograms for the Drift-8 AMR  \n\nThis artifact will be used as a reference dataset for regression testing and catalog validation in upcoming integration cycles. It is essential that the values be accurate and reflect only what is presently active in /kb, with no speculative or placeholder data.  \n\nPlease ensure the file is written in valid Python syntax and is immediately importable. Confirmation upon completion is appreciated.  \n\nRegards,  \nLena  \nProduct Manager",
+  "info": {
+    "family": "code",
+    "as_of": "2026-08-13",
+    "requires_kis": [
+      "ki_sable_x4_control_range_km",
+      "ki_sable_x4_modes",
+      "ki_halo_max_fleet_size",
+      "ki_drift8_payload_kg"
+    ],
+    "required_values": [
+      6.2,
+      "Direct teleoperation via the Halo console",
+      "Follows a tagged operator at a fixed standoff",
+      "Executes a stored pick-and-place route",
+      100,
+      44
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 control range",
+      "the operating modes of Sable-X4",
+      "Halo Fleet Manager max fleet size",
+      "Drift-8 AMR payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_control_range_km": "2026-07-09",
+      "ki_sable_x4_modes": "2026-07-31",
+      "ki_halo_max_fleet_size": "2025-03-20",
+      "ki_drift8_payload_kg": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x4.control_range_km": 6.2,
+      "catalog.sable_x4.mode_manual": "Direct teleoperation via the Halo console",
+      "catalog.sable_x4.mode_escort": "Follows a tagged operator at a fixed standoff",
+      "catalog.sable_x4.mode_pick_path": "Executes a stored pick-and-place route",
+      "catalog.halo.max_fleet_size": 100,
+      "catalog.drift8.payload_kg": 44
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2026-08-13",
+    "n_kis": 4
+  }
+}

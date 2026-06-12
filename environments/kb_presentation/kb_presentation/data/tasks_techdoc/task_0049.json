@@ -1,0 +1,71 @@
+{
+  "task_name": "task_0049",
+  "instruction": "[INTERNAL-DOC-REQ-442]  \n**Summary**: Draft release note for internal use covering key product updates as of early April 2025  \n**Reporter**: Lena, Product Manager  \n**Priority**: High  \n**Labels**: documentation, release-notes, hardware  \n\nPlease prepare a Markdown release note documenting recent updates and specifications for internal stakeholders. Save the final file to `/app/DOC.md`.  \n\nThis document must be written in clear, concise technical prose and formatted with the following headings:  \n- Summary  \n- Changes  \n- Affected Models  \n- Upgrade Notes  \n\nUnder each section, ensure the following points are fully covered:  \n\n**Summary**: Provide a high-level overview of what this release note addresses, focusing on updates relevant to operations and support teams as of early April 2025.  \n\n**Changes**:  \n- Include the current Drift-6 charge time based on latest testing.  \n- Document the full set of fault codes for the Drift-6, along with their human-readable meanings and recommended actions.  \n\n**Affected Models**:  \n- Specifically list the Drift-6 and Sable-X2.  \n- For the Sable-X2, clearly state the standard warranty period in months as of current policy.  \n\n**Upgrade Notes**:  \n- Highlight any operational considerations when upgrading or maintaining the Drift-6, especially in relation to interpreting fault codes and managing charge cycles.  \n\nAll information must reflect current specs and policies as of early April 2025. Pull data only from approved internal knowledge sources \u2014 do not assume or infer values.  \n\nComplete this by EOD Thursday.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-04-05",
+    "requires_kis": [
+      "ki_drift6_charge_time_h",
+      "ki_drift6_faultcodes",
+      "ki_sable_x2_warranty_months"
+    ],
+    "required_values": [
+      1.0,
+      "Fleet link lost > 5 s",
+      "Dock alignment out of tolerance",
+      "Emergency stop engaged",
+      "Firmware older than required",
+      "Vehicle outside geofence",
+      "IMU heading drift over threshold",
+      "Battery below safe reserve",
+      "Payload exceeds rated limit",
+      "Primary sensor occluded",
+      24
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 charge time",
+      "the fault codes and meanings for Drift-6",
+      "Sable-X2 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_charge_time_h": "2025-02-10",
+      "ki_drift6_faultcodes": "2025-03-22",
+      "ki_sable_x2_warranty_months": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2025-04-05",
+    "n_kis": 3
+  }
+}

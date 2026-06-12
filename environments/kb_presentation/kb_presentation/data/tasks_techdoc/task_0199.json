@@ -1,0 +1,64 @@
+{
+  "task_name": "task_0199",
+  "instruction": "Sol: \"Hey, I need a fault code reference doc drafted by end of day. Save it as /app/DOC.md \u2014 Markdown format. Use today\u2019s date, 2026-05-10, for all current specs. I want three sections: Summary, Fault Codes, and Recommended Actions. In the Summary, clearly call out the operating modes of the Sable-X2 and the Drift-6 \u2014 don't mix them up. Also include the Orveon Dock D1 footprint in square meters. The Fault Codes section needs to reflect only the active codes as of now. And Recommended Actions should map clearly to each fault \u2014 no vague language. Keep it clean and internal-use ready. Thanks.\"",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-05-10",
+    "requires_kis": [
+      "ki_sable_x2_modes",
+      "ki_drift6_modes",
+      "ki_dock_d1_footprint_m2"
+    ],
+    "required_values": [
+      "Autonomously returns to the nearest free dock",
+      "Follows a tagged operator at a fixed standoff",
+      "Direct teleoperation via the Halo console",
+      "Executes a stored pick-and-place route",
+      0.83
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Sable-X2",
+      "the operating modes of Drift-6",
+      "Orveon Dock D1 footprint m2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_modes": "2024-12-30",
+      "ki_drift6_modes": "2025-03-22",
+      "ki_dock_d1_footprint_m2": "2025-04-18"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "brisk",
+    "verb": "medium",
+    "as_of": "2026-05-10",
+    "n_kis": 3
+  }
+}

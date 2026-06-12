@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0141",
+  "instruction": "To: Support Organization  \nFrom: Idris, VP Engineering  \nDate: 2025-12-21  \nSubject: Request for Updated Technical Reference Slide Deck \u2013 Appreciation for Continued Partnership  \n\nDear Support Team,\n\nI hope this message finds you well. As we approach the close of the year, I want to extend my sincere appreciation for the exceptional work you continue to deliver in supporting our customers and field teams. Your technical acumen, responsiveness, and dedication have been instrumental in maintaining the high standards we\u2019ve established across customer touchpoints.\n\nIn recognition of your critical role, I am requesting an updated slide deck tailored specifically for the support organization. This deck will serve as a timely, authoritative reference as we enter the new year and continue to expand our deployment footprint. To ensure alignment and accuracy, please include the following coverage points using current data as of 2025-12-21:\n\n- An updated specification summary highlighting the navigation accuracy in millimeters for the Drift-8 AMR platform under real-world operating conditions. This has been a frequent topic in escalation reviews, and having precise figures will strengthen first-contact resolution.\n\n- A comprehensive listing of all robot models currently supported under the latest stable release of Cortex OS, including any end-of-support timelines for legacy hardware. This will greatly assist in triaging compatibility-related inquiries and deployment planning.\n\n- The current ingress protection (IP) rating for the Drift-4 unit, with brief context on environmental resilience\u2014particularly as it relates to recommended operating environments and maintenance considerations.\n\nPlease ensure the content reflects the most up-to-date verified figures and configurations from the engineering knowledge base. Given the technical nature of your work, clarity and precision in these details are paramount. I greatly value the way your team bridges engineering intent with customer experience, and I am committed to ensuring you have the most accurate, on-brand materials at your disposal.\n\nThank you again for your professionalism and tireless support. I look forward to reviewing the completed deck and reinforcing our shared success in delivering reliable, cutting-edge automation solutions.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-12-21",
+    "requires_kis": [
+      "ki_drift8_nav_accuracy_mm",
+      "ki_cortex_supported_models",
+      "ki_drift4_ip_rating"
+    ],
+    "required_values": [
+      38,
+      "Drift + Sable",
+      "IP66"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR nav accuracy mm",
+      "Cortex OS supported models",
+      "Drift-4 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_nav_accuracy_mm": "2025-09-22",
+      "ki_cortex_supported_models": "2024-08-01",
+      "ki_drift4_ip_rating": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2025-12-21",
+    "n_kis": 3
+  }
+}

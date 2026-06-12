@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0062",
+  "instruction": "From: Mei, Chief Revenue Officer  \nDate: 2025-05-25  \n\nPlease prepare a Python file at `/app/solution.py` that defines a dictionary named `catalog`, where `catalog[entity_id][attribute]` reflects the current state of the knowledge base as of today (2025-05-25). All values must be pulled directly from `/kb`\u2014do not assume or hardcode based on prior knowledge.\n\nSpecifically, include the following entry:  \n- `catalog[\"drift6\"][\"ip_rating\"]` \u2014 this should hold the current IP rating for the Drift-6 device.\n\nThe script must also include `assert` statements immediately after each assignment, verifying the value read from `/kb`. This ensures the script serves as both a data snapshot and a correctness check.\n\nUse clean, readable code. This will be used as a regression baseline in CI.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-05-25",
+    "requires_kis": [
+      "ki_drift6_ip_rating"
+    ],
+    "required_values": [
+      "IP66"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_ip_rating": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift6.ip_rating": "IP66"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2025-05-25",
+    "n_kis": 1
+  }
+}

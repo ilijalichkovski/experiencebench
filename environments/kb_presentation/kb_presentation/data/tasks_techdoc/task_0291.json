@@ -1,0 +1,60 @@
+{
+  "task_name": "task_0291",
+  "instruction": "[URGENT] Tech Doc Request: Drift-4 Fault Code Reference \u2013 due immediately\n\nFrom: Tom, Marketing Lead  \nPriority: High  \nAs-of Date: early November 2026  \n\nWe need a clear, internal-facing fault code reference for the Drift-4 unit\u2014this is holding up customer support materials and field training updates. Please produce a Markdown document and save it to `/app/DOC.md` as soon as possible.\n\nThis document must include the following sections:\n- **Summary**: Brief overview of the Drift-4 diagnostic system and the purpose of fault codes as of early November 2026.\n- **Fault Codes**: Comprehensive list of all active fault codes for the Drift-4 model, including their numeric or alphanumeric identifiers and exact meanings based on current firmware specs.\n- **Recommended Actions**: Actionable next steps for each fault code, tailored to field technician response protocols.\n\nMake sure every known Drift-4 fault code and its definition is covered\u2014this must reflect only verified data from the internal knowledge base. No placeholders or external sources.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-11-06",
+    "requires_kis": [
+      "ki_drift4_faultcodes"
+    ],
+    "required_values": [
+      "Fleet link lost > 5 s",
+      "Emergency stop engaged",
+      "Firmware older than required",
+      "LiDAR returns lost > 200 ms",
+      "Drive motor over temperature",
+      "Primary sensor occluded",
+      "Sustained wheel slip detected"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the fault codes and meanings for Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_faultcodes": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2026-11-06",
+    "n_kis": 1
+  }
+}

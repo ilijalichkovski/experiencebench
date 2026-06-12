@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0222",
+  "instruction": "Hey, can you please set up a Python file at /app/solution.py for me? Need it to define a dictionary called `catalog` that captures a point-in-time snapshot of specific product specs from /kb as of 2026-07-09 \u2014 treat it like a CI catalog fixture or regression baseline.\n\nSpecifically, make sure it includes current values for:\n- The flight time in minutes of the Sable-X4, stored as catalog[\"sable_x4\"][\"flight_time_min\"]\n- The weight of the Drift-4 in kilograms, stored as catalog[\"drift4\"][\"weight_kg\"]\n\nPull the values directly from /kb \u2014 no defaults, no stubs. This is just a lightweight spec snapshot, but accuracy matters since we're using it to validate downstream billing mappings.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-07-09",
+    "requires_kis": [
+      "ki_sable_x4_flight_time_min",
+      "ki_drift4_weight_kg"
+    ],
+    "required_values": [
+      45,
+      155
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 flight time",
+      "Drift-4 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_flight_time_min": "2026-07-09",
+      "ki_drift4_weight_kg": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x4.flight_time_min": 45,
+      "catalog.drift4.weight_kg": 155
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2026-07-09",
+    "n_kis": 2
+  }
+}

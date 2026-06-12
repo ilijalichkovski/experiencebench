@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0103",
+  "instruction": "Hey, could you please put together a fault code reference doc for the Lumen L3 and Tessera V3 units? We\u2019re getting a bunch of support tickets coming in and the team needs something internal to reference quickly. Make it a Markdown file and drop it at /app/DOC.md \u2014 as of today, 2025-09-07, so we\u2019re using the latest specs.\n\nJust need three sections: Summary, Fault Codes, and Recommended Actions. In the Summary, include the Lumen L3\u2019s list price, its range (like distance and beam spread), and the Tessera V3\u2019s resolution \u2014 that\u2019ll help folks distinguish the models at a glance. The Fault Codes section should list all known codes we\u2019ve seen in the field, and Recommended Actions needs clear, step-by-step responses for each. \n\nThanks \u2014 this\u2019ll be super helpful for customer support and onboarding.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-09-07",
+    "requires_kis": [
+      "ki_lumen_l3_list_price_usd",
+      "ki_lumen_l3_range_m",
+      "ki_tessera_v3_resolution_mp"
+    ],
+    "required_values": [
+      6450,
+      95,
+      20
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 list price",
+      "Lumen L3 range",
+      "Tessera V3 resolution"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_list_price_usd": "2025-08-05",
+      "ki_lumen_l3_range_m": "2025-08-05",
+      "ki_tessera_v3_resolution_mp": "2025-01-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2025-09-07",
+    "n_kis": 3
+  }
+}

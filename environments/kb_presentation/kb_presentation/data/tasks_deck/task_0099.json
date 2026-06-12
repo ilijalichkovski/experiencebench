@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0099",
+  "instruction": "Hey team,  \n\nI just wanted to take a moment to say how genuinely impressed I am with the diligence and care you've all been putting into field reliability work lately\u2014your attention to real-world performance and long-term stability doesn\u2019t go unnoticed, and it\u2019s making a tangible difference in how customers experience our products.  \n\nWith that in mind, I\u2019d really appreciate it if we could put together a focused slide deck for the field-reliability engineers, pulling in the latest insights as of late August 2025. Specifically, it\u2019d be great to include a deep dive on Lumen L2 power behavior under sustained load conditions\u2014the data we\u2019ve been gathering from the field shows some subtle thermal patterns we should communicate clearly.  \n\nThis deck will help ensure everyone\u2019s aligned on expectations and troubleshooting baselines, especially as newer units roll out into more diverse environments. Let\u2019s make sure the narrative is practical, grounded in observed performance, and reflects the engineering rigor you all bring every day.  \n\nThanks again for your ongoing commitment to quality and precision\u2014this kind of work is why our customers trust the hardware in their hands.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-08-28",
+    "requires_kis": [
+      "ki_lumen_l2_power_w"
+    ],
+    "required_values": [
+      8
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 power"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_power_w": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2025-08-28",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0034",
+  "instruction": "hey team \u2014 could you please put together a slide deck for the field-reliability engineers as of February 9, 2025? we need to make sure it includes updated technical context around lumen l2\u2019s field of view performance, particularly how it translates to detection accuracy and system responsiveness under real-world conditions. this group tends to dig into specs, so we should be precise about fov measurements and any adjustments made in the latest firmware. let\u2019s keep it on-brand with our usual technical depth but make sure it\u2019s accessible for field use. thanks.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-02-09",
+    "requires_kis": [
+      "ki_lumen_l2_fov_deg"
+    ],
+    "required_values": [
+      360
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 fov"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_fov_deg": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2025-02-09",
+    "n_kis": 1
+  }
+}

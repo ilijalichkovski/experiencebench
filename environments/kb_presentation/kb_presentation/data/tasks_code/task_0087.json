@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0087",
+  "instruction": "**[JIRA] Create Catalog Snapshot from KB as of July 29, 2025**\n\n**Project:** INFRA  \n**Issue Type:** Task  \n**Reporter:** Marcus, Chief of Staff  \n**Priority:** High  \n**Due:** EOD  \n\nCreate `/app/solution.py` defining a dictionary `catalog` with current field values pulled exclusively from `/kb` as of July 29, 2025. Do not hardcode or infer values.\n\nThe `catalog` must include exactly the following entries:\n- `catalog[\"sable_x3\"][\"flight_time_min\"]` \u2013 current flight time for Sable-X3\n- `catalog[\"sable_x3\"][\"max_wind_ms\"]` \u2013 current maximum tolerable wind speed for Sable-X3\n- `catalog[\"drift4\"][\"charge_time_h\"]` \u2013 current charge duration for Drift-4 in hours\n\nEnsure all values reflect the authoritative state in `/kb` as of the stated date. This snapshot will be used for CI validation.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-07-29",
+    "requires_kis": [
+      "ki_sable_x3_flight_time_min",
+      "ki_sable_x3_max_wind_ms",
+      "ki_drift4_charge_time_h"
+    ],
+    "required_values": [
+      52,
+      10.1,
+      2.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 flight time",
+      "Sable-X3 max wind",
+      "Drift-4 charge time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_flight_time_min": "2025-06-12",
+      "ki_sable_x3_max_wind_ms": "2025-06-12",
+      "ki_drift4_charge_time_h": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x3.flight_time_min": 52,
+      "catalog.sable_x3.max_wind_ms": 10.1,
+      "catalog.drift4.charge_time_h": 2.4
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "formal",
+    "verb": "terse",
+    "as_of": "2025-07-29",
+    "n_kis": 3
+  }
+}

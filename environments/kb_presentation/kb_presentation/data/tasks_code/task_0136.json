@@ -1,0 +1,82 @@
+{
+  "task_name": "task_0136",
+  "instruction": "Hey team,  \n\nQuick heads-up\u2014we're prepping for the Q4 review with the execs next week, and I\u2019d love to get a clean snapshot of certain product specs as they stand right now. Could you help generate a Python fixture that captures the current state of key configuration values from /kb as of December 6, 2025?\n\nWould you mind writing a file at `/app/solution.py` that defines a dictionary called `catalog`? It should hold the live values we have on record today\u2014nothing speculative, just what's actually in /kb.\n\nSpecifically, we need the following entries:\n- `catalog[\"drift6\"][\"fault_E100\"]` for Drift-6 fault E100  \n- `catalog[\"drift6\"][\"fault_E201\"]` for Drift-6 fault E201  \n- `catalog[\"drift6\"][\"fault_E402\"]` for Drift-6 fault E402  \n- `catalog[\"drift6\"][\"fault_E203\"]` for Drift-6 fault E203  \n- `catalog[\"drift6\"][\"fault_E104\"]` for Drift-6 fault E104  \n- `catalog[\"drift6\"][\"fault_E305\"]` for Drift-6 fault E305  \n- `catalog[\"drift6\"][\"fault_E506\"]` for Drift-6 fault E506  \n- `catalog[\"drift6\"][\"fault_E107\"]` for Drift-6 fault E107  \n- `catalog[\"drift6\"][\"fault_E108\"]` for Drift-6 fault E108  \n- `catalog[\"sable_x3\"][\"warranty_months\"]` for Sable-X3 warranty duration  \n- `catalog[\"drift4\"][\"iface_RTSP\"]` for Drift-4 RTSP interface support  \n- `catalog[\"drift4\"][\"iface_EtherCAT\"]` for Drift-4 EtherCAT interface support  \n- `catalog[\"drift4\"][\"iface_USB-C\"]` for Drift-4 USB-C interface support  \n\nThis\u2019ll be used as a stable reference in our meeting materials, so accuracy as of today is key. Let me know if anything looks off in /kb\u2014we want this to reflect exactly what\u2019s shipping.  \n\nThanks so much!  \nNina",
+  "info": {
+    "family": "code",
+    "as_of": "2025-12-06",
+    "requires_kis": [
+      "ki_drift6_faultcodes",
+      "ki_sable_x3_warranty_months",
+      "ki_drift4_interfaces"
+    ],
+    "required_values": [
+      "Fleet link lost > 5 s",
+      "Dock alignment out of tolerance",
+      "Emergency stop engaged",
+      "Firmware older than required",
+      "Vehicle outside geofence",
+      "IMU heading drift over threshold",
+      "Battery below safe reserve",
+      "Payload exceeds rated limit",
+      "Primary sensor occluded",
+      24,
+      "net @ n/a (camera stream)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ 10 Gbps (service + logs)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the fault codes and meanings for Drift-6",
+      "Sable-X3 warranty months",
+      "the I/O interfaces of Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_faultcodes": "2025-03-22",
+      "ki_sable_x3_warranty_months": "2025-06-12",
+      "ki_drift4_interfaces": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift6.fault_E100": "Fleet link lost > 5 s",
+      "catalog.drift6.fault_E201": "Dock alignment out of tolerance",
+      "catalog.drift6.fault_E402": "Emergency stop engaged",
+      "catalog.drift6.fault_E203": "Firmware older than required",
+      "catalog.drift6.fault_E104": "Vehicle outside geofence",
+      "catalog.drift6.fault_E305": "IMU heading drift over threshold",
+      "catalog.drift6.fault_E506": "Battery below safe reserve",
+      "catalog.drift6.fault_E107": "Payload exceeds rated limit",
+      "catalog.drift6.fault_E108": "Primary sensor occluded",
+      "catalog.sable_x3.warranty_months": 24,
+      "catalog.drift4.iface_RTSP": "net @ n/a (camera stream)",
+      "catalog.drift4.iface_EtherCAT": "bus @ 100 Mbps (high-rate telemetry)",
+      "catalog.drift4.iface_USB-C": "io @ 10 Gbps (service + logs)"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2025-12-06",
+    "n_kis": 3
+  }
+}

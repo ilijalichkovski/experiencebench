@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0045",
+  "instruction": "Hey team,\n\nHope you're all doing well. As we head into late March 2025, I\u2019d love to get a refreshed slide deck together for the integrations team that covers where we stand with the Lumen L2 range. Specifically, it\u2019d be great to highlight the current capabilities, integration touchpoints, and any recent performance improvements we\u2019ve shipped.\n\nLet\u2019s make sure the deck reflects the latest state\u2014especially around scalability and cross-platform compatibility within the Lumen ecosystem. Nothing too flashy, just a clear, up-to-date snapshot we can align on.\n\nThanks!",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-03-21",
+    "requires_kis": [
+      "ki_lumen_l2_range_m"
+    ],
+    "required_values": [
+      135
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_range_m": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2025-03-21",
+    "n_kis": 1
+  }
+}

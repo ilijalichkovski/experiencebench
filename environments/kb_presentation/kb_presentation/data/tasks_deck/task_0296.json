@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0296",
+  "instruction": "Need a slide deck by EOD tomorrow for a systems integrator meeting \u2014 urgent. Deck must reflect early December 2026 data. Cover Sable-X3 flight duration and Drift-6 unit weight. Keep content precise and on-brand.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-12-01",
+    "requires_kis": [
+      "ki_sable_x3_flight_time_min",
+      "ki_drift6_weight_kg"
+    ],
+    "required_values": [
+      52,
+      115
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 flight time",
+      "Drift-6 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_flight_time_min": "2025-06-12",
+      "ki_drift6_weight_kg": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "urgent",
+    "verb": "terse",
+    "as_of": "2026-12-01",
+    "n_kis": 2
+  }
+}

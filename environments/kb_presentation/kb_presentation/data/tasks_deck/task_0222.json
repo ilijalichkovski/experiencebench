@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0222",
+  "instruction": "Hey team \u2014 Ravi here from RevOps. Pulling together the monthly support org deck as of 2026-07-09 and need your help shaping the narrative. We\u2019ve got to highlight where we stand on performance, especially around Drift-4 weight \u2014 that\u2019s the latest metric tied to first-response latency under peak load, and it\u2019s become a key signal for customer satisfaction in high-volume scenarios. Let\u2019s make sure the deck reflects how we\u2019re tracking against that benchmark, with current data and operational context. Send over any inputs by EOD Thursday so I can lock the slides. Appreciate the quick turnaround.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-07-09",
+    "requires_kis": [
+      "ki_drift4_weight_kg"
+    ],
+    "required_values": [
+      155
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_weight_kg": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2026-07-09",
+    "n_kis": 1
+  }
+}

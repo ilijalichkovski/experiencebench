@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0239",
+  "instruction": "Hey, can you pull together a slide deck for the product team by tomorrow? I need it finalized as of August 13, 2026 \u2014 make sure all the data reflects that cut-off.  \n\nKey things to cover: the updated control range specs for Sable-X4, and we absolutely need to include the latest verified frame rate performance from the Tessera V3 testing. Product\u2019s been asking for clarity, so let\u2019s get them something tight and accurate. Thanks.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-08-13",
+    "requires_kis": [
+      "ki_sable_x4_control_range_km",
+      "ki_tessera_v3_frame_rate_fps"
+    ],
+    "required_values": [
+      6.2,
+      60
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 control range",
+      "Tessera V3 frame rate"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_control_range_km": "2026-07-09",
+      "ki_tessera_v3_frame_rate_fps": "2025-01-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2026-08-13",
+    "n_kis": 2
+  }
+}

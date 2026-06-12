@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0109",
+  "instruction": "Hey team,  \n\nJust a quick heads-up\u2014we\u2019ve got the quarterly ops review coming up next week, and I want to make sure we\u2019re aligned on Sable-X2 fault handling. Could you please put together a fault code reference doc by EOD Wednesday? Save it as /app/DOC.md so we can all access it ahead of the meeting.\n\nWe\u2019re aiming for clarity and consistency, so please use Markdown and stick to the following sections: **Summary**, **Fault Codes**, and **Recommended Actions**.\n\nAs of 2025-09-27, include the current I/O interfaces supported by the Sable-X2 in the Summary section\u2014things like digital input/output channels, serial ports, and Ethernet connectivity should be covered. The Fault Codes section should list each code we currently recognize, what it indicates, and the associated subsystem. Then in Recommended Actions, pair each fault with the appropriate initial response\u2014things like \u201ccheck power cycle sequence\u201d or \u201cinspect terminal block connections,\u201d based on the latest internal specs.\n\nLet me know if you hit any snags pulling the latest info. Appreciate the help\u2014this\u2019ll be super helpful not just for the meeting but for the field team, too.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-09-27",
+    "requires_kis": [
+      "ki_sable_x2_interfaces"
+    ],
+    "required_values": [
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)",
+      "net @ n/a (fleet events)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the I/O interfaces of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_interfaces": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2025-09-27",
+    "n_kis": 1
+  }
+}

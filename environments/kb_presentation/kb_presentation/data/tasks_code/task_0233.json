@@ -1,0 +1,74 @@
+{
+  "task_name": "task_0233",
+  "instruction": "Ravi, RevOps: Sync catalog values as of 2026-08-03. Need /app/solution.py with dict `catalog` pulling current values from /kb. Specifically: sable_x4 ip_rating and flight_time_min; sable_x3 faults E400, E301, E202, E603, E504, E305, E406. No extras, just those keys.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-08-03",
+    "requires_kis": [
+      "ki_sable_x4_ip_rating",
+      "ki_sable_x4_flight_time_min",
+      "ki_sable_x3_faultcodes"
+    ],
+    "required_values": [
+      "IP55",
+      45,
+      "Fleet link lost > 5 s",
+      "Dock alignment out of tolerance",
+      "Firmware older than required",
+      "LiDAR returns lost > 200 ms",
+      "Battery below safe reserve",
+      "Payload exceeds rated limit",
+      "Primary sensor occluded"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 ip rating",
+      "Sable-X4 flight time",
+      "the fault codes and meanings for Sable-X3"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_ip_rating": "2026-07-09",
+      "ki_sable_x4_flight_time_min": "2026-07-09",
+      "ki_sable_x3_faultcodes": "2025-07-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x4.ip_rating": "IP55",
+      "catalog.sable_x4.flight_time_min": 45,
+      "catalog.sable_x3.fault_E400": "Fleet link lost > 5 s",
+      "catalog.sable_x3.fault_E301": "Dock alignment out of tolerance",
+      "catalog.sable_x3.fault_E202": "Firmware older than required",
+      "catalog.sable_x3.fault_E603": "LiDAR returns lost > 200 ms",
+      "catalog.sable_x3.fault_E504": "Battery below safe reserve",
+      "catalog.sable_x3.fault_E305": "Payload exceeds rated limit",
+      "catalog.sable_x3.fault_E406": "Primary sensor occluded"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2026-08-03",
+    "n_kis": 3
+  }
+}

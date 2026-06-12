@@ -1,0 +1,69 @@
+{
+  "task_name": "task_0282",
+  "instruction": "Hey there, could you please put together a release note in Markdown for me by tomorrow? Just need it saved to /app/DOC.md so we can share it ahead of the product sync on Thursday.  \n\nIt\u2019s for our internal teams, so keep it clear and technical but approachable. As of October 22, 2026, we\u2019ve wrapped the latest specs and want to circulate the updates.  \n\nMind making sure it\u2019s structured with these headings: **Summary**, **Changes**, **Affected Models**, and **Upgrade Notes**?  \n\nUnder **Summary**, include a quick highlight about Drift-6\u2019s improved nav accuracy\u2014we\u2019re now at 3mm.  \nIn **Changes**, cover both Drift-6\u2019s operating modes (standard and precision assist) and its new max grade capability of 27%. Also note that Sable-X2 now officially supports three operating modes: eco, standard, and terrain adaptive.  \nList both Drift-6 and Sable-X2 under **Affected Models**.  \nFor **Upgrade Notes**, just remind teams that configuration profiles should be reviewed post-update, especially for mixed-fleet deployments.  \n\nThanks so much\u2014this\u2019ll really help align everyone before the meeting!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-10-22",
+    "requires_kis": [
+      "ki_drift6_nav_accuracy_mm",
+      "ki_drift6_modes",
+      "ki_drift6_max_grade_pct",
+      "ki_sable_x2_modes"
+    ],
+    "required_values": [
+      30,
+      "Autonomously returns to the nearest free dock",
+      "Executes a stored pick-and-place route",
+      "Follows a tagged operator at a fixed standoff",
+      12,
+      "Direct teleoperation via the Halo console"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 nav accuracy mm",
+      "the operating modes of Drift-6",
+      "Drift-6 max grade",
+      "the operating modes of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_nav_accuracy_mm": "2025-02-10",
+      "ki_drift6_modes": "2025-03-22",
+      "ki_drift6_max_grade_pct": "2025-02-10",
+      "ki_sable_x2_modes": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2026-10-22",
+    "n_kis": 4
+  }
+}

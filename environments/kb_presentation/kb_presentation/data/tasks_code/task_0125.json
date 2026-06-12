@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0125",
+  "instruction": "Hey, could you please put together a small Python file at `/app/solution.py` that captures a snapshot of specific product specs from the knowledge base as of mid November 2025? We need this for a consistency check across some internal sales tools, and it'd help to have a structured reference point.\n\nSpecifically, I need a dictionary called `catalog` that holds the current values pulled directly from `/kb`. This isn\u2019t about historical or projected data\u2014just the most up-to-date specs we\u2019re working with right now.\n\nPlease make sure the file defines:\n- `catalog[\"drift8\"][\"warranty_months\"]` \u2014 this should reflect the current warranty period in months for the Drift-8 AMR\n- `catalog[\"sable_x2\"][\"max_wind_ms\"]` \u2014 the current maximum wind tolerance in meters per second for the Sable-X2 model\n\nThese values need to come strictly from `/kb`\u2014no defaults or assumptions. We're using this file as a fixed catalog point for regression validation, so accuracy and source fidelity are key. Let me know if anything looks inconsistent in the source.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-11-11",
+    "requires_kis": [
+      "ki_drift8_warranty_months",
+      "ki_sable_x2_max_wind_ms"
+    ],
+    "required_values": [
+      12,
+      12.6
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR warranty months",
+      "Sable-X2 max wind"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_warranty_months": "2025-09-22",
+      "ki_sable_x2_max_wind_ms": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift8.warranty_months": 12,
+      "catalog.sable_x2.max_wind_ms": 12.6
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2025-11-11",
+    "n_kis": 2
+  }
+}

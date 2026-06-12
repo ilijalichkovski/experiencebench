@@ -1,0 +1,50 @@
+{
+  "task_name": "task_0250",
+  "instruction": "To: Warehouse-Ops Buyers  \nFrom: Ravi, RevOps  \nDate: As of late August 2026  \n\nSubject: Request for Internal Slide Deck \u2013 Drift-6 Runtime  \n\nPlease prepare a concise slide deck addressing the current Drift-6 runtime performance, as validated in production environments as of late August 2026. Ensure coverage includes system uptime, processing latency under peak load, and any observed degradation patterns requiring corrective action.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-08-28",
+    "requires_kis": [
+      "ki_drift6_runtime_h"
+    ],
+    "required_values": [
+      6.62
+    ],
+    "forbidden_values": [
+      7.2
+    ],
+    "required_topics": [
+      "Drift-6 runtime"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_runtime_h": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2026-08-28",
+    "n_kis": 1
+  }
+}

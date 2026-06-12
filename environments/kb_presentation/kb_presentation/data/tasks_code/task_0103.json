@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0103",
+  "instruction": "Hey there\u2014just passing off a quick request from Marketing side. We\u2019re finalizing the Q3 comms package and need a little dev lift to lock in the product spec snapshot we\u2019ll be referencing in the backend. As of today\u2014so, **2025-09-07**\u2014can you please set up a small Python file at `/app/solution.py` that defines a dict called `catalog`? This\u2019ll act as our canonical source for approved, up-to-date product specs pulled straight from the knowledge base.\n\nSpecifically, we need three current values pulled from `/kb` (no hardcoded guesses\u2014must reflect the live state as of this morning):\n\n- `catalog[\"lumen_l3\"][\"list_price_usd\"]` \u2014 that\u2019s the current list price in USD for the Lumen L3  \n- `catalog[\"lumen_l3\"][\"range_m\"]` \u2014 the official range in meters for the Lumen L3  \n- `catalog[\"tessera_v3\"][\"resolution_mp\"]` \u2014 the resolution in megapixels for the Tessera V3  \n\nNothing else needed for now\u2014we\u2019re keeping this scope tight. Just make sure the values are exactly what\u2019s in `/kb` right now, since we\u2019re using this file as a regression-safe reference for email copy, web assets, and legal disclosures. Thanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2025-09-07",
+    "requires_kis": [
+      "ki_lumen_l3_list_price_usd",
+      "ki_lumen_l3_range_m",
+      "ki_tessera_v3_resolution_mp"
+    ],
+    "required_values": [
+      6450,
+      95,
+      20
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 list price",
+      "Lumen L3 range",
+      "Tessera V3 resolution"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_list_price_usd": "2025-08-05",
+      "ki_lumen_l3_range_m": "2025-08-05",
+      "ki_tessera_v3_resolution_mp": "2025-01-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.lumen_l3.list_price_usd": 6450,
+      "catalog.lumen_l3.range_m": 95,
+      "catalog.tessera_v3.resolution_mp": 20
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2025-09-07",
+    "n_kis": 3
+  }
+}

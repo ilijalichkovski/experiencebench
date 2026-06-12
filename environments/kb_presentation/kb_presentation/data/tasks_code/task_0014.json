@@ -1,0 +1,67 @@
+{
+  "task_name": "task_0014",
+  "instruction": "Formal Memo\n\nFrom: Reggie, Operations Lead  \nTo: Engineering Team  \nDate: November 27, 2024  \nSubject: Request for Catalog Snapshot as of Late November 2024 \u2013 Formal Specification Entry  \n\nDear Engineering Team,\n\nI hope this message finds you well. I\u2019d like to extend my sincere appreciation for the consistent precision and reliability your work brings to our systems. Your attention to detail continues to be a cornerstone of our operational excellence, and I\u2019m grateful for the care you take in maintaining data integrity across our knowledge base and deployment environments.\n\nAs part of our ongoing efforts to solidify our configuration infrastructure and ensure cross-team alignment, I am requesting a structured snapshot of select hardware specifications as of late November 2024. This will serve as a verified reference point for internal validation, procurement planning, and compatibility modeling in our upcoming integration cycle.\n\nTo support this, I kindly ask that you prepare a Python file located at `/app/solution.py` which defines a dictionary named `catalog`. This dictionary should capture the *current, authoritative* values as they stand in the `/kb` knowledge base, effective as of the close of business in late November 2024. No interpolation or estimation is needed\u2014only the exact, live values retrieved directly from `/kb` should be reflected.\n\nSpecifically, the following (entity, attribute) pairs must be included in the catalog:\n\n- `catalog[\"lumen_l2\"][\"accuracy_mm\"]` corresponding to the current accuracy specification (in millimeters) for the Lumen L2 platform  \n- `catalog[\"sable_x2\"][\"max_speed_ms\"]` representing the maximum operational speed (in meters per second) for the Sable-X2 unit  \n- `catalog[\"drift4\"][\"top_speed_ms\"]`, capturing the top speed (in m/s) for the Drift-4 model  \n- `catalog[\"drift4\"][\"list_price_usd\"]`, which reflects the current list price of the Drift-4 in U.S. dollars  \n\nThis catalog will be used to anchor several regression checks and pricing validations in our upcoming release pipeline, so accuracy and fidelity to the present state of `/kb` are paramount. Please ensure that the data is pulled directly from the source without modification or substitution.\n\nThank you again for your dedication and partnership. Your role in hardening our data foundation does not go unnoticed\u2014it enables clarity and confidence across the entire organization.\n\nWarm regards,  \nReggie  \nOperations Lead",
+  "info": {
+    "family": "code",
+    "as_of": "2024-11-26",
+    "requires_kis": [
+      "ki_lumen_l2_accuracy_mm",
+      "ki_sable_x2_max_speed_ms",
+      "ki_drift4_top_speed_ms",
+      "ki_drift4_list_price_usd"
+    ],
+    "required_values": [
+      28,
+      21.2,
+      1.5,
+      53900
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 accuracy mm",
+      "Sable-X2 max speed",
+      "Drift-4 top speed",
+      "Drift-4 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_accuracy_mm": "2024-10-20",
+      "ki_sable_x2_max_speed_ms": "2024-11-25",
+      "ki_drift4_top_speed_ms": "2024-09-15",
+      "ki_drift4_list_price_usd": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.lumen_l2.accuracy_mm": 28,
+      "catalog.sable_x2.max_speed_ms": 21.2,
+      "catalog.drift4.top_speed_ms": 1.5,
+      "catalog.drift4.list_price_usd": 53900
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2024-11-26",
+    "n_kis": 4
+  }
+}

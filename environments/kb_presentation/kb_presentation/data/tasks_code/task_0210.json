@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0210",
+  "instruction": "Subject: Request: Catalog Snapshot for Testing \u2013 Early June 2026\n\nHi,\n\nCan you set up a Python file at `/app/solution.py` for use in this quarter\u2019s regression testing? We need a static catalog snapshot reflecting current pricing and specs as of early June 2026, pulled directly from `/kb`.\n\nPlease define a dict called `catalog` that includes exactly these entries:\n\n- `catalog[\"lumen_l3\"][\"list_price_usd\"]` \u2014 grab the current Lumen L3 list price\n- `catalog[\"sable_x2\"][\"camera_mp\"]` \u2014 pull the latest camera resolution spec for the Sable-X2\n\nAll values must come from `/kb` \u2014 no hardcoded guesses. Let\u2019s keep it clean and deterministic for CI.\n\nThanks,  \nMei",
+  "info": {
+    "family": "code",
+    "as_of": "2026-06-09",
+    "requires_kis": [
+      "ki_lumen_l3_list_price_usd",
+      "ki_sable_x2_camera_mp"
+    ],
+    "required_values": [
+      7095,
+      48
+    ],
+    "forbidden_values": [
+      6450
+    ],
+    "required_topics": [
+      "Lumen L3 list price",
+      "Sable-X2 camera"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_list_price_usd": "2025-08-05",
+      "ki_sable_x2_camera_mp": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.lumen_l3.list_price_usd": 7095,
+      "catalog.sable_x2.camera_mp": 48
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "brisk",
+    "verb": "medium",
+    "as_of": "2026-06-09",
+    "n_kis": 2
+  }
+}

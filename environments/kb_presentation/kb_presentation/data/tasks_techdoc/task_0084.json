@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0084",
+  "instruction": "**[JIRA-TICKET]**  \n**Project:** Embedded Systems Documentation  \n**Issue Type:** Task  \n**Summary:** Create spec sheet for Orveon Dock D1 (firmware-facing electrical specs)  \n**Reporter:** Ko, Staff Firmware Engineer  \n**Priority:** High  \n**Labels:** docs, hardware, charging, dock-d1  \n**Due Date:** 2025-07-30  \n\n**Description:**  \n\nPer internal hardware team sync on 2025-07-29, draft a Markdown spec sheet for the Orveon Dock D1. This document is intended for internal firmware team use during driver development and integration testing. Save final output to `/app/DOC.md`.\n\nPlease ensure the following sections are present and clearly delineated with headings:\n\n## Overview  \nProvide a concise summary of the Orveon Dock D1, focusing on its role in the product ecosystem and core charging functionality.\n\n## Specifications  \nList key technical parameters. Must include:  \n- Maximum charge power delivered by the Orveon Dock D1 (in watts)\n\n## Operating Notes  \nInclude any known operational behaviors, thermal considerations, or firmware-relevant limitations tied to charging performance.\n\nUse only data current as of 2025-07-29 from the internal knowledge base (/kb). No external or assumed values. Accuracy is critical\u2014this will inform power management logic in upcoming firmware releases.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-07-29",
+    "requires_kis": [
+      "ki_dock_d1_charge_power_kw"
+    ],
+    "required_values": [
+      6.7
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Orveon Dock D1 charge power"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_dock_d1_charge_power_kw": "2025-04-18"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2025-07-29",
+    "n_kis": 1
+  }
+}

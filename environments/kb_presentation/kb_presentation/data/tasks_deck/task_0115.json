@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0115",
+  "instruction": "Handing off to engineering for tomorrow\u2019s field reliability sync. Deck needs to focus on real-world performance of the Lumen L3 power subsystem \u2014 specifically how sustained output and thermal management have held up across active deployments as of 2025-10-22. Make sure the data reflects current field units and recent environmental stress cycles. Keep it technical but actionable \u2014 these teams need clarity on what\u2019s holding, what\u2019s degrading, and where we\u2019re seeing early wear indicators. No fluff.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-10-22",
+    "requires_kis": [
+      "ki_lumen_l3_power_w"
+    ],
+    "required_values": [
+      11
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 power"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_power_w": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "brisk",
+    "verb": "medium",
+    "as_of": "2025-10-22",
+    "n_kis": 1
+  }
+}

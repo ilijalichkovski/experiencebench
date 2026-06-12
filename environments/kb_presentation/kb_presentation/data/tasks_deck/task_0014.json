@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0014",
+  "instruction": "To: Systems Integrator Leadership Team  \nFrom: Reggie, Operations Lead  \nDate: Late November 2024  \n\nSubject: Request for Updated Technical Slide Deck \u2013 Lumen L2 and Drift-4 Platform Specifications  \n\nDear Colleagues,  \n\nI hope this message finds you well. I am writing to formally request an updated technical slide deck tailored for our systems integrator partners, incorporating the latest validated performance metrics as of late November 2024. Your ongoing collaboration and technical stewardship continue to be deeply valued, and this deck will play a critical role in ensuring alignment across deployment and integration workflows.  \n\nAs we progress into the final integration phases for several key initiatives, it has become imperative to circulate a current and authoritative reference document that accurately reflects the capabilities of our core systems. Specifically, the presentation should include detailed coverage of the Lumen L2 system\u2019s positional accuracy, expressed in millimeters, based on recent calibration and field-validation results. This metric remains central to integration planning, particularly in precision-dependent environments.  \n\nIn addition, the deck must address the peak operational velocity of the Drift-4 platform\u2014its top speed under real-world load and environmental conditions. This performance characteristic is increasingly influential in throughput assessments and system pairing decisions, and stakeholders across our partner network have emphasized the need for clarity and consistency in this specification.  \n\nPlease ensure that all data points reflect measurements and benchmarks collected no earlier than mid-November 2024 to maintain relevance and fidelity. Given the technical depth and strategic importance of this material, a thorough and visually clear presentation format will serve both our internal teams and implementation partners effectively.  \n\nThank you for your continued excellence in delivering technically robust, on-brand materials. I appreciate your prompt attention to this request and look forward to reviewing the completed deck.",
+  "info": {
+    "family": "deck",
+    "as_of": "2024-11-26",
+    "requires_kis": [
+      "ki_lumen_l2_accuracy_mm",
+      "ki_drift4_top_speed_ms"
+    ],
+    "required_values": [
+      28,
+      1.5
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 accuracy mm",
+      "Drift-4 top speed"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_accuracy_mm": "2024-10-20",
+      "ki_drift4_top_speed_ms": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2024-11-26",
+    "n_kis": 2
+  }
+}

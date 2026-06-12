@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0152",
+  "instruction": "Hey, can you urgently put together a Python file at /app/solution.py? We need a snapshot of key product specs from the knowledge base as of mid January 2026 for a sales engineering review.  \n\nPlease define a dict called `catalog` where `catalog[\"lumen_l2\"][\"fov_deg\"]` holds the current field of view (in degrees) for the Lumen L2 \u2014 pull that value directly from /kb.  \n\nAlso, include assert statements right after the dict to lock in each value \u2014 treat it like a regression-safe fixture. We\u2019re only tracking `lumen_l2`\u2019s `fov_deg` right now, but make sure the assert clearly documents the expected number based on what\u2019s live in /kb today.  \n\nThis is time-sensitive for a client demo prep \u2014 appreciate the quick turn!",
+  "info": {
+    "family": "code",
+    "as_of": "2026-01-20",
+    "requires_kis": [
+      "ki_lumen_l2_fov_deg"
+    ],
+    "required_values": [
+      360
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 fov"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_fov_deg": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.lumen_l2.fov_deg": 360
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2026-01-20",
+    "n_kis": 1
+  }
+}

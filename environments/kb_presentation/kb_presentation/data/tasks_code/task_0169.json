@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0169",
+  "instruction": "MEMORANDUM  \nTO: Engineering Team  \nFROM: Sol, CEO  \nDATE: 5 March 2026  \nSUBJECT: Request for Solution File \u2013 Sable-X2 Warranty Configuration Snapshot  \n\nPer our configuration audit as of late February 2026, prepare a Python file at `/app/solution.py` that defines a dictionary named `catalog`. This dictionary must reflect the current configuration state as recorded in `/kb`.\n\nSpecifically, include the following entry:  \n- `catalog[\"sable_x2\"][\"warranty_months\"]` \u2014 representing the current warranty duration in months for the Sable-X2 model.\n\nThe value must be read directly from `/kb`; do not hardcode or infer. Include `assert` statements in the file verifying each assigned value to ensure traceability and serve as a regression safeguard.\n\nThis file will serve as a formal snapshot of the system state for compliance validation.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-02-24",
+    "requires_kis": [
+      "ki_sable_x2_warranty_months"
+    ],
+    "required_values": [
+      24
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_warranty_months": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x2.warranty_months": 24
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "formal",
+    "verb": "terse",
+    "as_of": "2026-02-24",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0215",
+  "instruction": "Hey, Yara here \u2014 mind writing a quick Python file at /app/solution.py that captures a snapshot of our pricing and performance as of June 19, 2026? Just need a dict called `catalog` pulling the current values straight from /kb. Specifically: include catalog[\"lumen_l2\"][\"list_price_usd\"] for Lumen L2's list price and catalog[\"tessera_v4\"][\"latency_ms\"] for Tessera V4's latency. Oh, and add assert statements next to each to lock in the actual values from the KB \u2014 helps with validation later. Keep it clean, no extras. Thanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2026-06-19",
+    "requires_kis": [
+      "ki_lumen_l2_list_price_usd",
+      "ki_tessera_v4_latency_ms"
+    ],
+    "required_values": [
+      8750,
+      16
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 list price",
+      "Tessera V4 latency"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_list_price_usd": "2024-10-20",
+      "ki_tessera_v4_latency_ms": "2026-02-14"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.lumen_l2.list_price_usd": 8750,
+      "catalog.tessera_v4.latency_ms": 16
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2026-06-19",
+    "n_kis": 2
+  }
+}

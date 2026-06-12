@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0003",
+  "instruction": "hey can you toss a quick py file into /app/solution.py? need a dict called `catalog` with current kb values as of 2024-11-06. specifically:  \n- catalog[\"lumen_l2\"][\"fov_deg\"] for the Lumen L2's field of view  \n- catalog[\"lumen_l2\"][\"list_price_usd\"] for its list price  \n- catalog[\"cortex\"][\"min_ram_mb\"] for Cortex OS min ram  \n\njust pull whatever's live in /kb right now\u2014don\u2019t hardcode, don\u2019t guess. need it for a regression fixture. thx.",
+  "info": {
+    "family": "code",
+    "as_of": "2024-11-06",
+    "requires_kis": [
+      "ki_lumen_l2_fov_deg",
+      "ki_lumen_l2_list_price_usd",
+      "ki_cortex_min_ram_mb"
+    ],
+    "required_values": [
+      360,
+      8750,
+      512
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 fov",
+      "Lumen L2 list price",
+      "Cortex OS min ram"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_fov_deg": "2024-10-20",
+      "ki_lumen_l2_list_price_usd": "2024-10-20",
+      "ki_cortex_min_ram_mb": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.lumen_l2.fov_deg": 360,
+      "catalog.lumen_l2.list_price_usd": 8750,
+      "catalog.cortex.min_ram_mb": 512
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "casual",
+    "verb": "terse",
+    "as_of": "2024-11-06",
+    "n_kis": 3
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "task_name": "task_0129",
+  "instruction": "To: Engineering Team  \nFrom: Mei, Chief Revenue Officer  \nDate: November 16, 2025  \nSubject: Request for CI Catalog Snapshot \u2013 Drift Product Line  \n\nPlease prepare a Python file at `/app/solution.py` that defines a dictionary named `catalog`, capturing the current state of specified product attributes from `/kb` as of today, November 16, 2025.  \n\nThe script should include the following entries:  \n- `catalog[\"drift8\"][\"iface_MQTT\"]` \u2013 current MQTT interface availability for Drift-8 AMR  \n- `catalog[\"drift8\"][\"iface_GPIO-8\"]` \u2013 current GPIO-8 interface availability for Drift-8 AMR  \n- `catalog[\"drift8\"][\"iface_USB-C\"]` \u2013 current USB-C interface availability for Drift-8 AMR  \n- `catalog[\"drift4\"][\"warranty_months\"]` \u2013 current warranty duration in months for Drift-4  \n\nPlease populate each value from `/kb` and include `assert` statements in the file verifying the actual values observed. This will serve as a regression-safe snapshot for our Q4 integration pipeline.  \n\nThank you.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-11-16",
+    "requires_kis": [
+      "ki_drift8_interfaces",
+      "ki_drift4_warranty_months"
+    ],
+    "required_values": [
+      "net @ n/a (fleet events)",
+      "io @ n/a (aux peripherals)",
+      "io @ 10 Gbps (service + logs)",
+      12
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the I/O interfaces of Drift-8 AMR",
+      "Drift-4 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_interfaces": "2025-09-27",
+      "ki_drift4_warranty_months": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift8.iface_MQTT": "net @ n/a (fleet events)",
+      "catalog.drift8.iface_GPIO-8": "io @ n/a (aux peripherals)",
+      "catalog.drift8.iface_USB-C": "io @ 10 Gbps (service + logs)",
+      "catalog.drift4.warranty_months": 12
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2025-11-16",
+    "n_kis": 2
+  }
+}

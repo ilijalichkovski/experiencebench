@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0006",
+  "instruction": "Hey team,\n\nHope you're all having a solid week. I'm putting together a quick deck for the field-reliability engineers and wanted to make sure we\u2019re aligned on a few key specs\u2014using data current as of November 6, 2024.\n\nCould we get slides covering Drift-4\u2019s navigation accuracy in millimeters, so the team can contextualize real-world performance? Also, let\u2019s include a clear breakdown of Drift-4\u2019s I/O interfaces\u2014focus on connectivity options and integration points they\u2019ll actually interact with in the field. And don\u2019t forget to specify the minimum RAM required for Cortex OS; that\u2019s been a common point in deployment reviews lately.\n\nKeep it practical and grounded\u2014these folks are hands-on, so clarity over fluff. Thanks for pulling this together!",
+  "info": {
+    "family": "deck",
+    "as_of": "2024-11-06",
+    "requires_kis": [
+      "ki_drift4_nav_accuracy_mm",
+      "ki_drift4_interfaces",
+      "ki_cortex_min_ram_mb"
+    ],
+    "required_values": [
+      10,
+      "net @ n/a (camera stream)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ 10 Gbps (service + logs)",
+      512
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 nav accuracy mm",
+      "the I/O interfaces of Drift-4",
+      "Cortex OS min ram"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_nav_accuracy_mm": "2024-09-15",
+      "ki_drift4_interfaces": "2024-09-22",
+      "ki_cortex_min_ram_mb": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2024-11-06",
+    "n_kis": 3
+  }
+}

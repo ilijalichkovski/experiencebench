@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0284",
+  "instruction": "Subject: Request for Release Notes Documentation \u2013 Sable-X3 Flight Time Update\n\nHi [Technical Writer's Name],\n\nI hope you're doing well. I'm reaching out to request a formal release note document to communicate an important update regarding the Sable-X3 platform, specifically related to its flight time performance. As we approach the final stages of internal validation in early November 2026, we need to ensure consistent and accurate documentation is available for cross-functional teams, particularly for finance, operations, and customer support, who are preparing for the upcoming product announcement.\n\nCould you please prepare a Markdown-formatted release note and save it to `/app/DOC.md`? The document should reflect current specifications as of early November 2026 and be structured with the following sections: **Summary**, **Changes**, **Affected Models**, and **Upgrade Notes**.\n\nUnder **Summary**, please provide an overview of the update, highlighting that this release introduces an improved flight time metric for the Sable-X3, reflecting recent optimizations in power efficiency and battery utilization.\n\nIn the **Changes** section, detail the updated flight time, including the revised nominal duration under standard operating conditions. This should clearly communicate the improvement compared to prior estimates.\n\nFor **Affected Models**, specify that only the Sable-X3 is impacted by this change\u2014no other models in the product line are involved.\n\nFinally, in **Upgrade Notes**, clarify that no physical or firmware upgrades are required, as this update is based on newly validated performance data rather than a functional change. However, teams should update their internal documentation, customer-facing materials, and sales tools to reflect the accurate flight time.\n\nPlease ensure all information aligns strictly with the current specs from the engineering team as of early November 2026. Let me know if you need any clarification.\n\nThanks for your support on this.\n\nBest regards,  \nYara  \nChief Financial Officer",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-11-01",
+    "requires_kis": [
+      "ki_sable_x3_flight_time_min"
+    ],
+    "required_values": [
+      52
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 flight time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_flight_time_min": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2026-11-01",
+    "n_kis": 1
+  }
+}

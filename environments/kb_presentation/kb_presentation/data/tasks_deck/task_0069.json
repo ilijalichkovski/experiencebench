@@ -1,0 +1,50 @@
+{
+  "task_name": "task_0069",
+  "instruction": "Hey team,\n\nHope you're all doing well \u2014 quick ask for a slide deck I need to prep for the field reliability crew.\n\nCan you pull together something that covers the I/O interfaces on the Sable-X2? Specifically, we need to show what ports and connections are available, their specs, and how they support field diagnostics and integration with monitoring tools. Make sure we\u2019re using the latest info as of June 19, 2025 \u2014 especially around throughput and compatibility.\n\nThis deck will help the engineers troubleshoot faster on-site, so clarity on real-world use is key.\n\nThanks \u2014 let me know if you need any context.\n\nTom",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-06-19",
+    "requires_kis": [
+      "ki_sable_x2_interfaces"
+    ],
+    "required_values": [
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)",
+      "net @ n/a (fleet events)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the I/O interfaces of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_interfaces": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2025-06-19",
+    "n_kis": 1
+  }
+}

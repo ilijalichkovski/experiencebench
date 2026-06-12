@@ -1,3 +1,0 @@
-- spec: Lumen L3 LiDAR  
-- date: 2026-04-18  
-- max range: 140 m

@@ -1,0 +1,73 @@
+{
+  "task_name": "task_0227",
+  "instruction": "hey ko, can you whip up a quick python file for me at `/app/solution.py`? i need a little data snapshot of some current product specs as of late july 2\u626b\u9ed1\u9664 for a regression check i'm setting up.  \n\njust need a dict called `catalog` where `catalog[entity_id][attribute]` gives the *current* value pulled straight from `/kb` \u2014 nothing hardcoded or guessed, just what\u2019s live right now.  \n\nalso, drop in some `assert` statements right below the dict that document each actual value you found in `/kb`, so we can see at a glance what was expected. think of it like a CI fixture that\u2019s both code and doc.  \n\nhere\u2019s exactly what i need included \u2014 make sure we don\u2019t miss any:  \n- `catalog[\"drift6\"][\"nav_accuracy_mm\"]` \u2014 that\u2019s the Drift-6's navigation accuracy in millimeters  \n- `catalog[\"halo\"][\"seat_price_usd\"]` \u2014 current per-seat price for Halo Fleet Manager  \n- `catalog[\"drift6\"][\"max_grade_pct\"]` \u2014 max incline percentage the Drift-6 can handle  \n- `catalog[\"sable_x2\"][\"mode_charge_seek\"]` \u2014 whether charge_seek mode is enabled on Sable-X2  \n- `catalog[\"sable_x2\"][\"mode_escort\"]` \u2014 same for escort mode  \n- `catalog[\"sable_x2\"][\"mode_manual\"]` \u2014 and manual mode, all from /kb  \n\nsuper casual, nothing fancy \u2014 just get it accurate and assert the live values. lmk if anything looks off or if /kb is flaky on those keys. thanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2026-07-24",
+    "requires_kis": [
+      "ki_drift6_nav_accuracy_mm",
+      "ki_halo_seat_price_usd",
+      "ki_drift6_max_grade_pct",
+      "ki_sable_x2_modes"
+    ],
+    "required_values": [
+      30,
+      243,
+      12,
+      "Autonomously returns to the nearest free dock",
+      "Follows a tagged operator at a fixed standoff",
+      "Direct teleoperation via the Halo console"
+    ],
+    "forbidden_values": [
+      270
+    ],
+    "required_topics": [
+      "Drift-6 nav accuracy mm",
+      "Halo Fleet Manager seat price",
+      "Drift-6 max grade",
+      "the operating modes of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_nav_accuracy_mm": "2025-02-10",
+      "ki_halo_seat_price_usd": "2025-03-20",
+      "ki_drift6_max_grade_pct": "2025-02-10",
+      "ki_sable_x2_modes": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift6.nav_accuracy_mm": 30,
+      "catalog.halo.seat_price_usd": 243,
+      "catalog.drift6.max_grade_pct": 12,
+      "catalog.sable_x2.mode_charge_seek": "Autonomously returns to the nearest free dock",
+      "catalog.sable_x2.mode_escort": "Follows a tagged operator at a fixed standoff",
+      "catalog.sable_x2.mode_manual": "Direct teleoperation via the Halo console"
+    }
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2026-07-24",
+    "n_kis": 4
+  }
+}

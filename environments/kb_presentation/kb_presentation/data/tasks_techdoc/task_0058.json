@@ -1,0 +1,69 @@
+{
+  "task_name": "task_0058",
+  "instruction": "Hey Tom,\n\nJust a quick note to flag that we should have the latest spec sheet ready before next week\u2019s cross-functional meeting. Could you please draft a Markdown spec sheet for internal use, saved to /app/DOC.md? Let\u2019s make sure it\u2019s dated as of May 15, 2025, to reflect current platform specs.\n\nThe doc should cover the Halo Fleet Manager latest release, focusing on two key models: Drift-6 and Sable-X2. Please include these sections:\n\n- **Overview** \u2013 a brief summary of Halo Fleet Manager and its role in our fleet ecosystem  \n- **Specifications** \u2013 detailed configuration parameters and default settings for both Drift-6 and Sable-X2  \n- **Operating Notes** \u2013 including the Drift-6 charge time and any relevant operational considerations  \n\nThis\u2019ll help align engineering and marketing on the exact capabilities we\u2019re promoting. Let me know if you need clarification\u2014otherwise, just drop it in the shared path when ready!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-05-15",
+    "requires_kis": [
+      "ki_halo_latest_version",
+      "ki_drift6_config",
+      "ki_drift6_charge_time_h",
+      "ki_sable_x2_config"
+    ],
+    "required_values": [
+      "5.7",
+      1.0,
+      "warn",
+      100,
+      60,
+      "info",
+      0.9
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Halo Fleet Manager latest",
+      "the configuration parameters and defaults of Drift-6",
+      "Drift-6 charge time",
+      "the configuration parameters and defaults of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_halo_latest_version": "2025-03-20",
+      "ki_drift6_config": "2025-03-22",
+      "ki_drift6_charge_time_h": "2025-02-10",
+      "ki_sable_x2_config": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2025-05-15",
+    "n_kis": 4
+  }
+}

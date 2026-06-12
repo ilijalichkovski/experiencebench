@@ -1,0 +1,74 @@
+{
+  "task_name": "task_0162",
+  "instruction": "To: Technical Documentation Team  \nFrom: Owen, Field Reliability Lead  \nDate: February 9, 2026  \nSubject: Request for Internal Fault Code Reference Documentation \u2013 Sable and Drift Product Line  \n\nPlease prepare a comprehensive fault code reference document in Markdown format for internal use, to be saved to `/app/DOC.md`. This document is intended to support field engineering and support teams in diagnosing and resolving issues related to our current automated mobile robotics (AMR) systems.\n\nThe document must reflect current product specifications as of **February 9, 2026**, and include the following sections:\n\n**Summary**  \n- Include the warranty period for the Sable-X2 model as specified in internal product records.  \n- Mention the sensor configuration of the Sable-X3, with emphasis on its integrated stereo-vision camera system.  \n- Reference the Drift-4 motion controller\u2019s configurable parameters and their factory default settings, including velocity thresholds and communication timeouts.\n\n**Fault Codes**  \n- List all standardized fault codes specific to the Drift-8 AMR platform.  \n- Provide a clear definition and technical description for each code, indicating whether the condition originates from hardware, firmware, or environmental triggers.\n\n**Recommended Actions**  \n- For each fault code listed, outline the recommended troubleshooting and remediation steps.  \n- Include guidance on when to escalate to engineering support versus on-site resolution.\n\nEnsure all data is drawn exclusively from the internal knowledge base (/kb). This document must be technically accurate, concise, and formatted with proper Markdown syntax for compatibility with our documentation pipeline. Please complete this by end of week.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-02-09",
+    "requires_kis": [
+      "ki_sable_x2_warranty_months",
+      "ki_drift4_config",
+      "ki_sable_x3_camera_mp",
+      "ki_drift8_faultcodes"
+    ],
+    "required_values": [
+      24,
+      2,
+      90,
+      "info",
+      1.3,
+      48,
+      "Fleet link lost > 5 s",
+      "Firmware older than required",
+      "IMU heading drift over threshold",
+      "LiDAR returns lost > 200 ms",
+      "Battery below safe reserve",
+      "Primary sensor occluded"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 warranty months",
+      "the configuration parameters and defaults of Drift-4",
+      "Sable-X3 camera",
+      "the fault codes and meanings for Drift-8 AMR"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_warranty_months": "2024-11-25",
+      "ki_drift4_config": "2024-09-22",
+      "ki_sable_x3_camera_mp": "2025-06-12",
+      "ki_drift8_faultcodes": "2025-09-27"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-02-09",
+    "n_kis": 4
+  }
+}

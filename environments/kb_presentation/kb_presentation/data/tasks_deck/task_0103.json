@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0103",
+  "instruction": "Hey team,  \n\nJust wanted to pass along a quick note ahead of next week\u2019s leadership sync\u2014could someone please pull together a quick slide deck for the group? Totally understand we\u2019re all juggling a lot right now, but this would be a huge help for keeping everyone aligned.  \n\nThe main things we\u2019ll want to cover in the deck, as of September 7, 2025, are: the current list price for Lumen L3 (just so leadership\u2019s clear on the official number we\u2019re using), a sense of the overall range that Lumen L3 fits into\u2014so positioning, competitive context, that kind of thing\u2014and we should also include an update on Tessera V3\u2019s resolution specs, since that\u2019s come up a few times in recent convos and it\u2019s key to how we\u2019re differentiating right now.  \n\nNothing too flashy needed\u2014just clear, accurate, and up to date. Let me know if you need any input from my end. Thanks a ton!  \n\n\u2014Tom",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-09-07",
+    "requires_kis": [
+      "ki_lumen_l3_list_price_usd",
+      "ki_lumen_l3_range_m",
+      "ki_tessera_v3_resolution_mp"
+    ],
+    "required_values": [
+      6450,
+      95,
+      20
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 list price",
+      "Lumen L3 range",
+      "Tessera V3 resolution"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_list_price_usd": "2025-08-05",
+      "ki_lumen_l3_range_m": "2025-08-05",
+      "ki_tessera_v3_resolution_mp": "2025-01-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2025-09-07",
+    "n_kis": 3
+  }
+}

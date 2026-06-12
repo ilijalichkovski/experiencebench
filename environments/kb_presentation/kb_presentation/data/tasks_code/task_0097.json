@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0097",
+  "instruction": "Hey team, could you please put together a quick Python file at /app/solution.py that defines a `catalog` dict with current values from /kb as of August 23, 2025? Just need two entries: `catalog[\"lumen_l3\"][\"range_m\"]` for the Lumen L3 range and `catalog[\"drift6\"][\"list_price_usd\"]` for the Drift-6 list price. Thanks\u2014really appreciate the help getting this snapshot locked in!",
+  "info": {
+    "family": "code",
+    "as_of": "2025-08-23",
+    "requires_kis": [
+      "ki_lumen_l3_range_m",
+      "ki_drift6_list_price_usd"
+    ],
+    "required_values": [
+      95,
+      52900
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 range",
+      "Drift-6 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_range_m": "2025-08-05",
+      "ki_drift6_list_price_usd": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.lumen_l3.range_m": 95,
+      "catalog.drift6.list_price_usd": 52900
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "appreciative",
+    "verb": "terse",
+    "as_of": "2025-08-23",
+    "n_kis": 2
+  }
+}

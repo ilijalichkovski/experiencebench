@@ -1,0 +1,50 @@
+{
+  "task_name": "task_0042",
+  "instruction": "Hi team,\n\nHope you're all doing well! I'm putting together a quick deck for the exec staff to help them get a clearer picture of where Sable-X2 stands from a firmware perspective, as of March 6, 2025.\n\nThe main focus will be on the current configuration parameters and their default settings\u2014nothing too deep, but enough to show how the system is initially set up and where we\u2019ve landed post-validation. It\u2019ll be a concise overview, just to keep everyone aligned.\n\nLet me know if there are any specific angles you\u2019d like covered, but otherwise, I\u2019ll aim to circulate the draft by end of week.\n\nBest,  \nKo",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-03-06",
+    "requires_kis": [
+      "ki_sable_x2_config"
+    ],
+    "required_values": [
+      60,
+      "info",
+      0.9
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the configuration parameters and defaults of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_config": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2025-03-06",
+    "n_kis": 1
+  }
+}

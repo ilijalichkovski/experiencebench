@@ -1,0 +1,79 @@
+{
+  "task_name": "task_0160",
+  "instruction": "Sol: Urgent \u2014 need a Python file at /app/solution.py by EOD. Define a dict called `catalog` with current values from /kb as of February 9, 2026. Must include: catalog[\"lumen_l2\"][\"accuracy_mm\"] for Lumen L2 accuracy in mm, catalog[\"lumen_l2\"][\"range_m\"] for its range in meters. For Sable-X2, pull all active faults \u2014 E400, E601, E302, E103, E404, and E305 \u2014 plus max wind tolerance in m/s under max_wind_ms. Every entry must have an assert statement verifying the exact value from /kb. No defaults, no guesses \u2014 source strictly from /kb. This is for a regression baseline.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-02-09",
+    "requires_kis": [
+      "ki_lumen_l2_accuracy_mm",
+      "ki_sable_x2_faultcodes",
+      "ki_sable_x2_max_wind_ms",
+      "ki_lumen_l2_range_m"
+    ],
+    "required_values": [
+      28,
+      "Dock alignment out of tolerance",
+      "Vehicle outside geofence",
+      "Battery below safe reserve",
+      "Drive motor over temperature",
+      "Payload exceeds rated limit",
+      "Sustained wheel slip detected",
+      12.6,
+      148
+    ],
+    "forbidden_values": [
+      135
+    ],
+    "required_topics": [
+      "Lumen L2 accuracy mm",
+      "the fault codes and meanings for Sable-X2",
+      "Sable-X2 max wind",
+      "Lumen L2 range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_accuracy_mm": "2024-10-20",
+      "ki_sable_x2_faultcodes": "2024-12-30",
+      "ki_sable_x2_max_wind_ms": "2024-11-25",
+      "ki_lumen_l2_range_m": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.lumen_l2.accuracy_mm": 28,
+      "catalog.sable_x2.fault_E400": "Dock alignment out of tolerance",
+      "catalog.sable_x2.fault_E601": "Vehicle outside geofence",
+      "catalog.sable_x2.fault_E302": "Battery below safe reserve",
+      "catalog.sable_x2.fault_E103": "Drive motor over temperature",
+      "catalog.sable_x2.fault_E404": "Payload exceeds rated limit",
+      "catalog.sable_x2.fault_E305": "Sustained wheel slip detected",
+      "catalog.sable_x2.max_wind_ms": 12.6,
+      "catalog.lumen_l2.range_m": 148
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "urgent",
+    "verb": "terse",
+    "as_of": "2026-02-09",
+    "n_kis": 4
+  }
+}

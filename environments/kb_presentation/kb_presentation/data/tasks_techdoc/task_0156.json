@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0156",
+  "instruction": "[PROJECT: CUSTOMER SUPPORT]  \n[ISSUE TYPE: Documentation Request]  \n[PRIORITY: High]  \n[REPORTER: Nina, Customer Success Lead]  \n[CREATED: February 4, 2026]  \n[STATUS: Open]  \n\n**Subject:** URGENT: Need Updated Fault Code Reference for Drift-8 AMR \u2013 Customers Escalating  \n\nWe\u2019re seeing a sharp spike in inbound support tickets tied to unclear error states on the Drift-8 AMR units, and our frontline team is flying blind without a centralized, up-to-date reference. Multiple enterprise clients are reporting unplanned downtimes, and we\u2019re getting hammered on SLA adherence because we can\u2019t quickly decode what the fault codes mean or how to resolve them. This is now blocking resolution on at least five open Tier 2 cases\u2014compliance is watching.\n\nI need a comprehensive fault code reference document created **immediately** and saved to `/app/DOC.md`. This must be a Markdown file, internal-use only, and reflect the **current firmware specs as of February 4, 2026**. We can\u2019t afford outdated or incomplete data\u2014every field tech and support agent needs to be on the same page.\n\nDocument must include the following sections exactly:\n\n**Summary**  \nBrief overview of the Drift-8 AMR's fault reporting system, including purpose of the document, scope, and how it should be used by support and operations teams.\n\n**Fault Codes**  \nComplete list of all active fault codes (e.g., F101, F205, etc.) currently in use by the Drift-8 AMR as of February 4, 2026. Each code must include its exact label, numeric ID if applicable, and a clear, non-technical description of what the code indicates (e.g., motor overload, sensor timeout, etc.). This list must be sourced from the official internal knowledge base\u2014no assumptions.\n\n**Recommended Actions**  \nFor each fault code listed, provide a step-by-step recommended action path: immediate user response, troubleshooting steps, when to escalate to engineering, and whether the unit can safely continue partial operation. Include safety warnings where relevant.\n\nThis document is critical to reducing resolution time and preventing customer escalations. Please confirm when `/app/DOC.md` has been generated and validated. No shortcuts\u2014accuracy is non-negotiable.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-02-04",
+    "requires_kis": [
+      "ki_drift8_faultcodes"
+    ],
+    "required_values": [
+      "Fleet link lost > 5 s",
+      "Firmware older than required",
+      "IMU heading drift over threshold",
+      "LiDAR returns lost > 200 ms",
+      "Battery below safe reserve",
+      "Primary sensor occluded"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the fault codes and meanings for Drift-8 AMR"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_faultcodes": "2025-09-27"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2026-02-04",
+    "n_kis": 1
+  }
+}

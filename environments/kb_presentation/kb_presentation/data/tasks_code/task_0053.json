@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0053",
+  "instruction": "[Task] Snapshot current Sable-X2 interface specs for catalog stub  \n\nFrom: Tom, Marketing Lead  \nAs of 2025-04-10, please generate `/app/solution.py` defining a dict `catalog` with current values from `/kb` for Sable-X2 interfaces.  \n\nNeed this exactly:  \n- `catalog[\"sable_x2\"][\"iface_EtherCAT\"]` (Sable-X2 iface EtherCAT)  \n- `catalog[\"sable_x2\"][\"iface_GPIO-8\"]` (Sable-X2 iface GPIO-8)  \n- `catalog[\"sable_x2\"][\"iface_MQTT\"]` (Sable-X2 iface MQTT)  \n\nInclude `assert` statements that document the actual values read from `/kb`. This is just a lightweight fixture for a CI check\u2014no frills.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-04-10",
+    "requires_kis": [
+      "ki_sable_x2_interfaces"
+    ],
+    "required_values": [
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)",
+      "net @ n/a (fleet events)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the I/O interfaces of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_interfaces": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x2.iface_EtherCAT": "bus @ 100 Mbps (high-rate telemetry)",
+      "catalog.sable_x2.iface_GPIO-8": "io @ n/a (aux peripherals)",
+      "catalog.sable_x2.iface_MQTT": "net @ n/a (fleet events)"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "casual",
+    "verb": "terse",
+    "as_of": "2025-04-10",
+    "n_kis": 1
+  }
+}

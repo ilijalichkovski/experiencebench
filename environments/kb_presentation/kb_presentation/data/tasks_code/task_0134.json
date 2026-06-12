@@ -1,0 +1,61 @@
+{
+  "task_name": "task_0134",
+  "instruction": "Hi there,\n\nCould you please generate a small Python file at `/app/solution.py` that defines a `catalog` dict with the current values from `/kb` as of December 1, 2025? \n\nWe\u2019d like it to include:\n- `catalog[\"drift4\"][\"warranty_months\"]` (Drift-4 warranty duration)\n- `catalog[\"sable_x3\"][\"cfg_speed_cap_pct\"]` (Sable-X3 speed cap percentage)\n- `catalog[\"sable_x3\"][\"cfg_max_tilt_deg\"]` (Sable-X3 max tilt in degrees)\n- `catalog[\"sable_x3\"][\"cfg_standoff_m\"]` (Sable-X3 standoff distance in meters)\n\nPlease pull the live values from `/kb` and include `assert` statements next to each to document what was observed. This will help us lock in a known-good state for a regression check.\n\nThanks \u2014 this is a big help!",
+  "info": {
+    "family": "code",
+    "as_of": "2025-12-01",
+    "requires_kis": [
+      "ki_drift4_warranty_months",
+      "ki_sable_x3_config"
+    ],
+    "required_values": [
+      12,
+      90,
+      16,
+      0.6
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 warranty months",
+      "the configuration parameters and defaults of Sable-X3"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_warranty_months": "2024-09-15",
+      "ki_sable_x3_config": "2025-07-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift4.warranty_months": 12,
+      "catalog.sable_x3.cfg_speed_cap_pct": 90,
+      "catalog.sable_x3.cfg_max_tilt_deg": 16,
+      "catalog.sable_x3.cfg_standoff_m": 0.6
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "appreciative",
+    "verb": "terse",
+    "as_of": "2025-12-01",
+    "n_kis": 2
+  }
+}

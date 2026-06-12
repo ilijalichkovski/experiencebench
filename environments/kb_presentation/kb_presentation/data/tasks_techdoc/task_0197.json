@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0197",
+  "instruction": "Hey there, just a quick note to say thanks for all the awesome work you\u2019ve been doing\u2014your docs have been an absolute lifesaver lately. I really appreciate how clear and thorough you make everything, especially with all the moving parts we juggle.  \n\nCould you whip up an integration guide for Halo Fleet Manager? I know you\u2019re swamped, but this one\u2019s been on the backburner too long, and getting it documented will help so many teams. If you could save it as Markdown to `/app/DOC.md`, that\u2019d be perfect.  \n\nWe\u2019re locking in early May 2026 specs, so please make sure it's current with that version.  \n\nHere\u2019s what we definitely need covered:  \n- **Overview** \u2013 general purpose and role of the integration  \n- **Prerequisites** \u2013 what systems, access, or setup are needed before starting  \n- **Configuration** \u2013 step-by-step setup, with special attention to the fact that Halo Fleet Manager supports a maximum fleet size of 10,000 vehicles  \n- **Troubleshooting** \u2013 common hiccups and how to resolve them  \n\nThanks again\u2014your consistency and attention to detail don\u2019t go unnoticed!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-05-10",
+    "requires_kis": [
+      "ki_halo_max_fleet_size"
+    ],
+    "required_values": [
+      100
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Halo Fleet Manager max fleet size"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_halo_max_fleet_size": "2025-03-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2026-05-10",
+    "n_kis": 1
+  }
+}

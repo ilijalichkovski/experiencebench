@@ -1,0 +1,63 @@
+{
+  "task_name": "task_0029",
+  "instruction": "Handing off to engineering: please draft release notes for internal review and save as /app/DOC.md. Use Markdown format. Ensure all sections\u2014Summary, Changes, Affected Models, Upgrade Notes\u2014are included as headings. Base content on current specs as of 2025-01-30. Document must cover: Tessera V3 field of view (fov) update, Tessera V3 power consumption changes, and Lumen L2 accuracy measured in millimeters.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-01-30",
+    "requires_kis": [
+      "ki_tessera_v3_fov_deg",
+      "ki_tessera_v3_power_w",
+      "ki_lumen_l2_accuracy_mm"
+    ],
+    "required_values": [
+      120,
+      6.9,
+      28
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V3 fov",
+      "Tessera V3 power",
+      "Lumen L2 accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v3_fov_deg": "2025-01-15",
+      "ki_tessera_v3_power_w": "2025-01-15",
+      "ki_lumen_l2_accuracy_mm": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "formal",
+    "verb": "terse",
+    "as_of": "2025-01-30",
+    "n_kis": 3
+  }
+}

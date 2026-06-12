@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0218",
+  "instruction": "Hey team, can you put together a fault code reference doc for the Sable-X2? Let\u2019s get this wrapped up by end of day tomorrow. Please save it as a Markdown file to /app/DOC.md.\n\nWe\u2019re working off current specs as of June 24, 2026, so make sure everything reflects the latest build. I need it to include three main sections: Summary, Fault Codes, and Recommended Actions.\n\nIn the Summary, give a brief overview of the system, and be sure to list all the I/O interfaces available on the Sable-X2\u2014pull that info straight from the internal knowledge base. The Fault Codes section should clearly list each code, what it means, and its severity level. Then in Recommended Actions, pair each code with the appropriate troubleshooting or resolution steps.\n\nKeep it clear and concise\u2014this is going to be used internally by support and engineering. Let me know if you run into any gaps in the data. Thanks!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-06-24",
+    "requires_kis": [
+      "ki_sable_x2_interfaces"
+    ],
+    "required_values": [
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)",
+      "net @ n/a (fleet events)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the I/O interfaces of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_interfaces": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2026-06-24",
+    "n_kis": 1
+  }
+}

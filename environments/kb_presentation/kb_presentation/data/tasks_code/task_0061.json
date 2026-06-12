@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0061",
+  "instruction": "Subject: Request for Catalog Snapshot Script  \n\nDear Engineer,  \n\nPlease create a Python file at /app/solution.py that defines a dictionary named `catalog`, capturing the current values from /kb as of 2025-05-25.  \n\nThe script must include:  \n- `catalog[\"dock_d1\"][\"list_price_usd\"]` (current Orveon Dock D1 list price)  \n- `catalog[\"sable_x2\"][\"list_price_usd\"]` (current Sable-X2 list price)  \n\nEach value must be sourced directly from /kb. Include `assert` statements verifying the exact value of each entry.  \n\nThis will serve as a reference snapshot for pricing validation.  \n\nBest regards,  \nDana  \nVP of Sales",
+  "info": {
+    "family": "code",
+    "as_of": "2025-05-25",
+    "requires_kis": [
+      "ki_dock_d1_list_price_usd",
+      "ki_sable_x2_list_price_usd"
+    ],
+    "required_values": [
+      9350,
+      10600
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Orveon Dock D1 list price",
+      "Sable-X2 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_dock_d1_list_price_usd": "2025-04-18",
+      "ki_sable_x2_list_price_usd": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.dock_d1.list_price_usd": 9350,
+      "catalog.sable_x2.list_price_usd": 10600
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "formal",
+    "verb": "terse",
+    "as_of": "2025-05-25",
+    "n_kis": 2
+  }
+}

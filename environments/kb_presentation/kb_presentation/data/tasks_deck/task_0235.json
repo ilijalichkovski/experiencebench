@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0235",
+  "instruction": "Hey team \u2014 need a solid slide deck ready by EOD tomorrow for the regional sales meeting early August 2026. This is urgent \u2014 we can't afford delays. Make sure it covers the fault codes specific to the Drift-4 unit and what each one actually means in the field. Sales needs to understand and explain these clearly to clients, so clarity is key. Double-check all info against the latest internal docs \u2014 we need current data as of early August 2026, nothing outdated. Let\u2019s get this locked down.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-08-03",
+    "requires_kis": [
+      "ki_drift4_faultcodes"
+    ],
+    "required_values": [
+      "Fleet link lost > 5 s",
+      "Emergency stop engaged",
+      "Firmware older than required",
+      "LiDAR returns lost > 200 ms",
+      "Drive motor over temperature",
+      "Primary sensor occluded",
+      "Sustained wheel slip detected"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the fault codes and meanings for Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_faultcodes": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2026-08-03",
+    "n_kis": 1
+  }
+}

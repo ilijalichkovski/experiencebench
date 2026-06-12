@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0174",
+  "instruction": "Handoff Note  \nFrom: Marcus, Chief of Staff  \n\nPrepare a Python file at /app/solution.py defining a dictionary `catalog` with current values as of mid March 2026, sourced exclusively from /kb. The file must include:  \n- `catalog[\"sable_x2\"][\"control_range_km\"]` \u2014 current control range for Sable-X2  \n\nEnsure all values reflect the latest state in /kb. No defaults or placeholders.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-03-11",
+    "requires_kis": [
+      "ki_sable_x2_control_range_km"
+    ],
+    "required_values": [
+      4.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 control range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_control_range_km": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x2.control_range_km": 4.3
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "formal",
+    "verb": "terse",
+    "as_of": "2026-03-11",
+    "n_kis": 1
+  }
+}

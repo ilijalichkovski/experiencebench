@@ -1,0 +1,53 @@
+{
+  "task_name": "task_0156",
+  "instruction": "[URGENT][Customer Success Request] \u2013 Slide Deck Required for Enterprise Customer \u2013 Drift-8 AMR Fault Code Reference \u2013 As of February 4, 2026  \n\nFROM: Nina, Customer Success Lead  \nPRIORITY: High  \nDUE: Immediate  \nAFFECTED CUSTOMER: Enterprise Account \u2013 [REDACTED]  \nAS-OF DATE FOR CONTENT: All information must reflect system and product state as of February 4, 2026  \n\nWe have an urgent request from a key enterprise customer who is currently undergoing on-site validation of their Drift-8 AMR deployment. They\u2019ve hit repeated operational pauses due to unclear fault code triggers and are demanding immediate clarity. Their engineering lead emphasized they need a formal, customer-facing slide deck \u2014 not internal docs \u2014 that clearly outlines every active fault code present in the Drift-8 AMR fleet as of February 4, 2026, along with plain-language explanations of what each code means, potential root causes, and recommended resolution paths.\n\nThis is not a troubleshooting guide \u2014 it\u2019s a reference deck they intend to distribute to their regional operations teams. The customer explicitly asked for a branded, visually consistent presentation that aligns with our enterprise materials. They want all currently recognized fault codes comprehensively covered, no omissions. Failure to provide this by EOD tomorrow risks escalation at the C-suite level due to perceived lack of support transparency.\n\nDeck must include, at minimum, a full breakdown of the fault codes and their corresponding meanings for the Drift-8 AMR \u2014 every code in the active firmware build as of February 4, 2026 must be documented with its official interpretation and operational impact. This is non-negotiable; they\u2019ve cited discrepancies in field logs and need authoritative alignment.\n\nPlease deliver the draft deck by 10:00 AM tomorrow for legal/Customer Success review. Tag me directly upon completion.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-02-04",
+    "requires_kis": [
+      "ki_drift8_faultcodes"
+    ],
+    "required_values": [
+      "Fleet link lost > 5 s",
+      "Firmware older than required",
+      "IMU heading drift over threshold",
+      "LiDAR returns lost > 200 ms",
+      "Battery below safe reserve",
+      "Primary sensor occluded"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the fault codes and meanings for Drift-8 AMR"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_faultcodes": "2025-09-27"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2026-02-04",
+    "n_kis": 1
+  }
+}

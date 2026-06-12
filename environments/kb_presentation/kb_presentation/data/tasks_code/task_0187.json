@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0187",
+  "instruction": "Hey, can you drop a quick Python file at /app/solution.py? Need a dict called `catalog` with current values from /kb as of 2026-04-10.\n\nSpecifically:\n- catalog[\"tessera_v4\"][\"list_price_usd\"] \u2192 Tessera V4 list price\n- catalog[\"tessera_v4\"][\"frame_rate_fps\"] \u2192 Tessera V4 frame rate\n- catalog[\"tessera_v3\"][\"frame_rate_fps\"] \u2192 Tessera V3 frame rate\n\nAdd assert statements to lock in each value as a sanity check. Just pull straight from /kb\u2014no guesswork. Thanks.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-04-10",
+    "requires_kis": [
+      "ki_tessera_v4_list_price_usd",
+      "ki_tessera_v4_frame_rate_fps",
+      "ki_tessera_v3_frame_rate_fps"
+    ],
+    "required_values": [
+      1650,
+      30,
+      60
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 list price",
+      "Tessera V4 frame rate",
+      "Tessera V3 frame rate"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_list_price_usd": "2026-02-14",
+      "ki_tessera_v4_frame_rate_fps": "2026-02-14",
+      "ki_tessera_v3_frame_rate_fps": "2025-01-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.tessera_v4.list_price_usd": 1650,
+      "catalog.tessera_v4.frame_rate_fps": 30,
+      "catalog.tessera_v3.frame_rate_fps": 60
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "casual",
+    "verb": "terse",
+    "as_of": "2026-04-10",
+    "n_kis": 3
+  }
+}

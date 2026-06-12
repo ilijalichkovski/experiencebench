@@ -1,4 +1,0 @@
-# Orveon Standard Warranty Policy  
-**Effective Date:** 2026-01-15  
-
-The Orveon standard warranty coverage period is 24 months. This duration applies to all products manufactured and shipped on or after January 15, 2026. This policy supersedes the previous standard warranty period of 18 months. The 24-month warranty covers defects in materials and workmanship under normal use and service. Warranty claims must be submitted through authorized Orveon support channels with proof of purchase. Coverage is void if the product has been altered, improperly maintained, or damaged by external factors. This standard warranty is valid globally and is non-transferable upon resale. Extended warranty options remain available through certified partners. All warranty repairs or replacements will be conducted at Orveon-approved facilities. No additional terms or representations are implied.

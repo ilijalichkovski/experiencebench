@@ -1,0 +1,60 @@
+{
+  "task_name": "task_0057",
+  "instruction": "Handing off to the leadership team \u2014 deck as of May 15, 2025, covering: Orveon Dock D1's list price and number of bays, Tessera V3's list price, and Drift-4 navigation accuracy in millimeters. All info pulled from internal sources, on-brand and ready for review.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-05-15",
+    "requires_kis": [
+      "ki_dock_d1_list_price_usd",
+      "ki_dock_d1_bays",
+      "ki_tessera_v3_list_price_usd",
+      "ki_drift4_nav_accuracy_mm"
+    ],
+    "required_values": [
+      9350,
+      4,
+      3150,
+      10
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Orveon Dock D1 list price",
+      "Orveon Dock D1 bays",
+      "Tessera V3 list price",
+      "Drift-4 nav accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_dock_d1_list_price_usd": "2025-04-18",
+      "ki_dock_d1_bays": "2025-04-18",
+      "ki_tessera_v3_list_price_usd": "2025-01-15",
+      "ki_drift4_nav_accuracy_mm": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2025-05-15",
+    "n_kis": 4
+  }
+}

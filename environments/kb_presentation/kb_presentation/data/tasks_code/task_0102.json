@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0102",
+  "instruction": "Marcus \u2014  \nPer today\u2019s ops sync, we need a quick turnaround on a Python artifact to snapshot key product specs as of early September 2025 for inclusion in the next regression pack. Can you please drop a script at /app/solution.py that defines a dict called `catalog`? This will feed into the CI pipeline, so it needs to reflect current field values pulled directly from /kb\u2014no approximations or defaults.\n\nSpecifically, the dict should include:\n- catalog[\"lumen_l3\"][\"list_price_usd\"] set to the current list price in USD for the Lumen L3\n- catalog[\"lumen_l3\"][\"points_per_sec\"] reflecting the latest published points-per-second throughput for the same unit\n- catalog[\"drift4\"][\"top_speed_ms\"] with the up-to-date top speed in meters per second for the Drift-4 platform\n\nAll values must come from live /kb entries as of early September 2025\u2014this version will serve as the spec anchor for Q3 review decks and legal disclosure cross-checks. Let\u2019s keep the implementation tight: just the dict, no functions, no imports beyond what\u2019s necessary to read /kb. We\u2019ll wire ingestion separately.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-09-02",
+    "requires_kis": [
+      "ki_lumen_l3_list_price_usd",
+      "ki_lumen_l3_points_per_sec",
+      "ki_drift4_top_speed_ms"
+    ],
+    "required_values": [
+      6450,
+      1200000,
+      1.5
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 list price",
+      "Lumen L3 points per sec",
+      "Drift-4 top speed"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_list_price_usd": "2025-08-05",
+      "ki_lumen_l3_points_per_sec": "2025-08-05",
+      "ki_drift4_top_speed_ms": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.lumen_l3.list_price_usd": 6450,
+      "catalog.lumen_l3.points_per_sec": 1200000,
+      "catalog.drift4.top_speed_ms": 1.5
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2025-09-02",
+    "n_kis": 3
+  }
+}

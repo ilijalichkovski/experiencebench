@@ -1,0 +1,66 @@
+{
+  "task_name": "task_0041",
+  "instruction": "MEMORANDUM  \nTO: Engineering Team  \nFROM: Ko, Staff Firmware Engineer  \nDATE: 18 February 2025  \nSUBJECT: Catalog Snapshot for CI Validation \u2013 Action Required  \n\nPer the system state as of late February 2025, generate `/app/solution.py` defining a dictionary `catalog` with current values sourced exclusively from `/kb`. The script must include `assert` statements verifying each assigned value.  \n\nInclude the following entries:  \n- `catalog[\"drift6\"][\"charge_time_h\"]` \u2013 Drift-6 charge time  \n- `catalog[\"sable_x2\"][\"cfg_speed_cap_pct\"]` \u2013 Sable-X2 configured speed cap percentage  \n- `catalog[\"sable_x2\"][\"cfg_log_level\"]` \u2013 Sable-X2 configured log level  \n- `catalog[\"sable_x2\"][\"cfg_standoff_m\"]` \u2013 Sable-X2 configured standoff distance in meters  \n- `catalog[\"drift4\"][\"weight_kg\"]` \u2013 Drift-4 weight in kilograms  \n\nEnsure all values reflect the latest /kb state. No defaults or stubs.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-02-24",
+    "requires_kis": [
+      "ki_drift6_charge_time_h",
+      "ki_sable_x2_config",
+      "ki_drift4_weight_kg"
+    ],
+    "required_values": [
+      1.0,
+      60,
+      "info",
+      0.9,
+      155
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 charge time",
+      "the configuration parameters and defaults of Sable-X2",
+      "Drift-4 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_charge_time_h": "2025-02-10",
+      "ki_sable_x2_config": "2024-12-30",
+      "ki_drift4_weight_kg": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift6.charge_time_h": 1.0,
+      "catalog.sable_x2.cfg_speed_cap_pct": 60,
+      "catalog.sable_x2.cfg_log_level": "info",
+      "catalog.sable_x2.cfg_standoff_m": 0.9,
+      "catalog.drift4.weight_kg": 155
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "formal",
+    "verb": "terse",
+    "as_of": "2025-02-24",
+    "n_kis": 3
+  }
+}

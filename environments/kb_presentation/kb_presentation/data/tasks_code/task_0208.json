@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0208",
+  "instruction": "To: Engineering Team  \nFrom: Tom, Marketing Lead  \nDate: June 4, 2026  \nSubject: Request for Updated Product Data Snapshot \u2013 Python Catalog File  \n\nHi team,\n\nI hope you're all doing well. As part of an upcoming cross-functional sync, we need an accurate, code-based snapshot of select product specifications as they stand today\u2014June 4, 2026\u2014for use in marketing documentation and internal alignment.\n\nCould you please create a Python file at `/app/solution.py` that defines a dictionary named `catalog`? This should reflect the *current, up-to-date values* pulled directly from `/kb`, with no manual overrides.\n\nSpecifically, we require the following entries in the format `catalog[entity_id][attribute]`:\n\n- `catalog[\"cortex\"][\"latest_version\"]` \u2013 representing the latest released version of Cortex OS  \n- `catalog[\"drift6\"][\"max_grade_pct\"]` \u2013 indicating the maximum incline the Drift-6 can climb  \n\nPlease ensure all values are sourced only from the knowledge base and reflect their state as of today. For traceability and validation, include `assert` statements beneath each assigned value, documenting the expected literal based on `/kb`.\n\nThis will help us maintain consistency across teams and reduce the risk of outdated specs appearing in collateral.\n\nThanks so much for your support\u2014let me know if you need any clarification!  \n\nBest regards,  \nTom",
+  "info": {
+    "family": "code",
+    "as_of": "2026-06-04",
+    "requires_kis": [
+      "ki_cortex_latest_version",
+      "ki_drift6_max_grade_pct"
+    ],
+    "required_values": [
+      "6.1",
+      12
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex OS latest",
+      "Drift-6 max grade"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex_latest_version": "2024-08-01",
+      "ki_drift6_max_grade_pct": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.cortex.latest_version": "6.1",
+      "catalog.drift6.max_grade_pct": 12
+    }
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2026-06-04",
+    "n_kis": 2
+  }
+}

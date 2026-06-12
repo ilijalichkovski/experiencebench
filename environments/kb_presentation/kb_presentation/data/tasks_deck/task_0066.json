@@ -1,0 +1,65 @@
+{
+  "task_name": "task_0066",
+  "instruction": "@integrations-team Please prepare a slide deck for review by EOD. Use data current as of 2025-06-14. Include: Orveon Dock D1 bay configurations, Sable-X3 camera specs, Sable-X2 control range parameters, and the full set of Sable-X2 fault codes with interpretations. Keep formatting consistent with prior engineering decks.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-06-14",
+    "requires_kis": [
+      "ki_dock_d1_bays",
+      "ki_sable_x3_camera_mp",
+      "ki_sable_x2_control_range_km",
+      "ki_sable_x2_faultcodes"
+    ],
+    "required_values": [
+      4,
+      48,
+      4.3,
+      "Dock alignment out of tolerance",
+      "Vehicle outside geofence",
+      "Battery below safe reserve",
+      "Drive motor over temperature",
+      "Payload exceeds rated limit",
+      "Sustained wheel slip detected"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Orveon Dock D1 bays",
+      "Sable-X3 camera",
+      "Sable-X2 control range",
+      "the fault codes and meanings for Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_dock_d1_bays": "2025-04-18",
+      "ki_sable_x3_camera_mp": "2025-06-12",
+      "ki_sable_x2_control_range_km": "2024-11-25",
+      "ki_sable_x2_faultcodes": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "formal",
+    "verb": "terse",
+    "as_of": "2025-06-14",
+    "n_kis": 4
+  }
+}

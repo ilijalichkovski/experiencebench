@@ -1,0 +1,65 @@
+{
+  "task_name": "task_0241",
+  "instruction": "Meeting-prep note \u2014 Action required: regenerate solution.py with latest KB snapshot for mid-August 2026\n\nPriya to Engineering Team \u2014 URGENT\n\nWe need an updated CI-ready Python fixture by EOD tomorrow to reflect the current state of product configurations in the knowledge base as of mid-August 2026. This is critical for validating the upcoming fleet deployment logic and unblocking the regression suite. Please treat this as high priority.\n\nPlease generate /app/solution.py to define a dictionary named `catalog` that captures the live values *exactly* as they appear in /kb right now. All entries must reflect mid-August 2026 state\u2014no historical or speculative data. Do not infer or hardcode; pull only what\u2019s currently live in /kb.\n\nSpecifically, ensure the following key-value pairs are present in the `catalog` dict:\n\n- `catalog[\"sable_x4\"][\"mode_manual\"]` set to the current Sable-X4 manual mode setting  \n- `catalog[\"sable_x4\"][\"mode_escort\"]` reflecting the live Escort mode behavior for Sable-X4  \n- `catalog[\"sable_x4\"][\"mode_pick_path\"]` with the present pick_path mode value for Sable-X4  \n- `catalog[\"drift4\"][\"iface_RTSP\"]` using the actual RTSP interface status currently listed for Drift-4  \n- `catalog[\"drift4\"][\"iface_EtherCAT\"]` pulled directly from Drift-4\u2019s EtherCAT interface entry in /kb  \n- `catalog[\"drift4\"][\"iface_USB-C\"]` set to the current USB-C interface support level for Drift-4\n\nThis file will serve as the golden reference for tomorrow\u2019s architecture review and test pipeline update. Treat it like a spec snapshot: accuracy and timeliness are non-negotiable. Reach out if /kb access is blocked, but do not delay.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-08-13",
+    "requires_kis": [
+      "ki_sable_x4_modes",
+      "ki_drift4_interfaces"
+    ],
+    "required_values": [
+      "Direct teleoperation via the Halo console",
+      "Follows a tagged operator at a fixed standoff",
+      "Executes a stored pick-and-place route",
+      "net @ n/a (camera stream)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ 10 Gbps (service + logs)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Sable-X4",
+      "the I/O interfaces of Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_modes": "2026-07-31",
+      "ki_drift4_interfaces": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x4.mode_manual": "Direct teleoperation via the Halo console",
+      "catalog.sable_x4.mode_escort": "Follows a tagged operator at a fixed standoff",
+      "catalog.sable_x4.mode_pick_path": "Executes a stored pick-and-place route",
+      "catalog.drift4.iface_RTSP": "net @ n/a (camera stream)",
+      "catalog.drift4.iface_EtherCAT": "bus @ 100 Mbps (high-rate telemetry)",
+      "catalog.drift4.iface_USB-C": "io @ 10 Gbps (service + logs)"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2026-08-13",
+    "n_kis": 2
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0000",
+  "instruction": "MEMORANDUM  \nTO: Engineering Team  \nFROM: Bea, Technical Writer  \nDATE: November 1, 2024  \nSUBJECT: URGENT: Snapshot of Current System Requirements for Documentation  \n\nPer updated specifications as of November 1, 2024, prepare a Python file at `/app/solution.py` that defines a dictionary named `catalog`. This must reflect the current values exactly as recorded in `/kb`, with no overrides or defaults.  \n\nInclude the following entry:  \n- `catalog[\"cortex\"][\"min_ram_mb\"]` \u2014 current minimum RAM requirement for the Cortex OS  \n\nThis file will serve as the authoritative runtime reference for documentation builds. Ensure all values are pulled directly from `/kb` as of today\u2019s date.  \n\nAction required immediately.",
+  "info": {
+    "family": "code",
+    "as_of": "2024-11-01",
+    "requires_kis": [
+      "ki_cortex_min_ram_mb"
+    ],
+    "required_values": [
+      512
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex OS min ram"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex_min_ram_mb": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.cortex.min_ram_mb": 512
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "urgent",
+    "verb": "terse",
+    "as_of": "2024-11-01",
+    "n_kis": 1
+  }
+}

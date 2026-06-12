@@ -1,6 +1,6 @@
 # Orveon brand guidelines
 
-_Last updated 2025-06-01._
+_Last updated 2024-08-01._
 
 ## Logo
 Primary mark: `orveon_logo_primary.svg` (teal wordmark). Mono mark: `orveon_logo_mono.svg`.

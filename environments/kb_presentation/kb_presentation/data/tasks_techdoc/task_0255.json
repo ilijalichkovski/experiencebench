@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0255",
+  "instruction": "[INTERNAL DOCS REQUEST]  \n**Document Type:** Release Note  \n**Priority:** High  \n**Requested By:** Mei, Chief Revenue Officer  \n**As Of Date:** 2026-09-12  \n**Delivery Location:** /app/DOC.md  \n**Format:** Markdown  \n\nPlease prepare a formal release note in Markdown format to be saved to `/app/DOC.md`, reflecting the latest product updates effective as of 2026-09-12. This document must adhere strictly to the following section structure and include all specified coverage points.\n\n**Sections Required:**\n\n- **Summary**  \n  Provide a high-level overview of the release, focusing on its significance to internal stakeholders and customer-facing teams. Emphasize clarity and consistency with current product messaging.\n\n- **Changes**  \n  Detail all relevant updates, with specific inclusion of the revised warranty duration for the Sable-X2 model. Ensure accurate representation of policy adjustments.\n\n- **Affected Models**  \n  List the products impacted by this release. The Sable-X2 must be explicitly identified as the affected model.\n\n- **Upgrade Notes**  \n  Include guidance for internal teams on how to communicate the warranty change to partners and customers. Reference the updated warranty period for the Sable-X2, ensuring alignment with current commercial terms.\n\nAll information must be sourced from the internal knowledge base as of 2026-09-12. The tone throughout must remain professional and consistent with executive-facing documentation. This release note will be used to align sales, support, and partner teams on current warranty specifications.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-09-12",
+    "requires_kis": [
+      "ki_sable_x2_warranty_months"
+    ],
+    "required_values": [
+      24
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_warranty_months": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "formal",
+    "verb": "verbose",
+    "as_of": "2026-09-12",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0130",
+  "instruction": "Hey \u2014 can you set up a Python file at /app/solution\u6e38\u620f\u526f\u672c.py that defines a dictionary called `catalog`? We need it to capture a snapshot of specific device specs as of **2025-11-21**, pulling current values directly from /kb \u2014 nothing inferred or hardcoded from elsewhere.\n\nThe structure should be `catalog[entity_id][attribute] = value`, and only include the following entries:\n\n- `catalog[\"drift8\"][\"max_grade_pct\"]` \u2014 this should reflect the current max grade percentage for the Drift-8 AMR as recorded in /kb  \n- `catalog[\"drift6\"][\"runtime_h\"]` \u2014 the current runtime in hours for the Drift-6, per /kb\n\nAlso, please add `assert` statements right after the dict definition that document each of these values explicitly, so we can verify correctness and catch regressions if the knowledge base changes later.\n\nNo extra formatting, just a clean script \u2014 this'll be used as a reference fixture in our regression pipeline. Thanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2025-11-21",
+    "requires_kis": [
+      "ki_drift8_max_grade_pct",
+      "ki_drift6_runtime_h"
+    ],
+    "required_values": [
+      15,
+      6.62
+    ],
+    "forbidden_values": [
+      7.2
+    ],
+    "required_topics": [
+      "Drift-8 AMR max grade",
+      "Drift-6 runtime"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_max_grade_pct": "2025-09-22",
+      "ki_drift6_runtime_h": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift8.max_grade_pct": 15,
+      "catalog.drift6.runtime_h": 6.62
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2025-11-21",
+    "n_kis": 2
+  }
+}

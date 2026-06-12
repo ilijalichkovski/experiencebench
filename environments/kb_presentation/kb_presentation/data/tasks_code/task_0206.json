@@ -1,0 +1,67 @@
+{
+  "task_name": "task_0206",
+  "instruction": "Issue: Create catalog snapshot from KB as of May 25, 2026  \nReporter: Nina, Customer Success Lead  \n\nPlease create `/app/solution.py` defining a dict `catalog` with current values pulled from `/kb` as of May 25, 2026.  \n\nThe file must include:\n- `catalog[\"cortex6\"][\"ota_size_mb\"]` (Cortex 6 Edge OTA size in MB)  \n- `catalog[\"cortex6\"][\"latest_version\"]` (Cortex 6 Edge latest firmware version)  \n- `catalog[\"lumen_l2\"][\"power_w\"]` (Lumen L2 power draw in watts)  \n- `catalog[\"sable_x3\"][\"warranty_months\"]` (Sable-X3 warranty period in months)  \n\nInclude assert statements verifying each value matches the source in KB.  \nDo not hardcode or infer \u2014 values must reflect live KB state as of May 25, 2026.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-05-25",
+    "requires_kis": [
+      "ki_cortex6_ota_size_mb",
+      "ki_cortex6_latest_version",
+      "ki_lumen_l2_power_w",
+      "ki_sable_x3_warranty_months"
+    ],
+    "required_values": [
+      320,
+      "6.4",
+      8,
+      24
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex 6 Edge ota size",
+      "Cortex 6 Edge latest",
+      "Lumen L2 power",
+      "Sable-X3 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_ota_size_mb": "2026-04-01",
+      "ki_cortex6_latest_version": "2026-04-01",
+      "ki_lumen_l2_power_w": "2024-10-20",
+      "ki_sable_x3_warranty_months": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.cortex6.ota_size_mb": 320,
+      "catalog.cortex6.latest_version": "6.4",
+      "catalog.lumen_l2.power_w": 8,
+      "catalog.sable_x3.warranty_months": 24
+    }
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2026-05-25",
+    "n_kis": 4
+  }
+}

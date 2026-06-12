@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0147",
+  "instruction": "Hey Tom \u2014 per our chat, please draft a spec sheet for internal use, saved as /app/DOC.md, based on the latest info as of 2026-01-15. Make it clean and scannable in Markdown.\n\nNeed these sections:\n- **Overview** \u2013 keep it tight\n- **Specifications** \u2013 must cover Sable-X3\u2019s configuration parameters and their defaults\n- **Operating Notes** \u2013 include the I/O interfaces for the Sable-X2 here\n\nLet me know if anything\u2019s unclear, but this should be straightforward from the /kb. Drop it in the app when done.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-01-15",
+    "requires_kis": [
+      "ki_sable_x3_config",
+      "ki_sable_x2_interfaces"
+    ],
+    "required_values": [
+      90,
+      16,
+      0.6,
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)",
+      "net @ n/a (fleet events)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the configuration parameters and defaults of Sable-X3",
+      "the I/O interfaces of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_config": "2025-07-01",
+      "ki_sable_x2_interfaces": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "brisk",
+    "verb": "medium",
+    "as_of": "2026-01-15",
+    "n_kis": 2
+  }
+}

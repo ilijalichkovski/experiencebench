@@ -1,0 +1,61 @@
+{
+  "task_name": "task_0180",
+  "instruction": "Hey there, hope you're doing well! I really appreciate all the work you've been putting into the docs lately \u2014 it's making a huge difference on our end. I've got a quick ask that would help us close out this sprint strong.\n\nCould you please draft a release note in Markdown for the upcoming firmware release? We need it saved to `/app/DOC`\nmd by EOD if possible. As of 2026-03-21, we're finalizing the specs and want the note to reflect the current state.\n\nJust make sure it includes the following sections: **Summary**, **Changes**, **Affected Models**, and **Upgrade Notes**.\n\nIn the content, I need you to cover the updated field of view for the Tessera V4 \u2014 specifically the new fov calibration improvements \u2014 and also detail the operating modes for Drift-4, making sure to explain how each mode behaves under different conditions.\n\nThanks again for your support \u2014 this doc will be super helpful for the team and downstream comms. Let me know if you need a quick sync to clarify anything!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-03-21",
+    "requires_kis": [
+      "ki_tessera_v4_fov_deg",
+      "ki_drift4_modes"
+    ],
+    "required_values": [
+      70,
+      "Continuous loop of a defined waypoint set",
+      "Follows a tagged operator at a fixed standoff",
+      "Autonomously returns to the nearest free dock"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 fov",
+      "the operating modes of Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_fov_deg": "2026-02-14",
+      "ki_drift4_modes": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2026-03-21",
+    "n_kis": 2
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0099",
+  "instruction": "Hey, hope you're doing well! I just wanted to take a moment to say how much I appreciate the work you've been putting in lately\u2014your attention to detail and consistency really don't go unnoticed. It's making a huge difference across the board.\n\nQuick ask: could you please set up a small Python file at `/app/solution.py` that captures a snapshot of a few key specs from our knowledge base as of late August 2025? This will help us lock in a consistent reference point for a few internal checks and validation scripts.\n\nSpecifically, I need a dictionary called `catalog` where `catalog[entity_id][attribute]` pulls the current value directly from `/kb`. Right now, we only need one entry, but let's structure it so it's easy to extend later:\n\n- `catalog[\"lumen_l2\"][\"power_w\"]` should hold the current power draw in watts for the Lumen L2 model\u2014make sure it's the latest value recorded in `/kb` as of late August 2025.\n\nPlease pull the actual value from `/kb`\u2014no placeholder or manual input\u2014so we keep this accurate and traceable. This\u2019ll serve as a lightweight but reliable fixture for a few regression checks we\u2019re setting up.\n\nThanks again for being so responsive and thorough. Let me know if anything comes up!",
+  "info": {
+    "family": "code",
+    "as_of": "2025-08-28",
+    "requires_kis": [
+      "ki_lumen_l2_power_w"
+    ],
+    "required_values": [
+      8
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 power"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_power_w": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.lumen_l2.power_w": 8
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2025-08-28",
+    "n_kis": 1
+  }
+}

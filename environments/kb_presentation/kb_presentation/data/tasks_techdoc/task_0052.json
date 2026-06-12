@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0052",
+  "instruction": "hey team \u2014 can you draft a release note for me in Markdown and save it to /app/DOC.md? need it based on today\u2019s info (as of 2025-04-10). keep it clear but straightforward.\n\nmake sure it includes these sections:  \n**Summary** \u2013 just a quick overview  \n**Changes** \u2013 specifically mention the Drift-4 IP rating update  \n**Affected Models** \u2013 list any models impacted by the Drift-4 change  \n**Upgrade Notes** \u2013 anything teams should watch for during upgrades\n\nthanks! \ud83d\ude4c",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-04-10",
+    "requires_kis": [
+      "ki_drift4_ip_rating"
+    ],
+    "required_values": [
+      "IP66"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_ip_rating": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2025-04-10",
+    "n_kis": 1
+  }
+}

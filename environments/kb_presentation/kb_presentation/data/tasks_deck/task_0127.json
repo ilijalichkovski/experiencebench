@@ -1,0 +1,68 @@
+{
+  "task_name": "task_0127",
+  "instruction": "Handing off to you ahead of next week\u2019s customer demos\u2014urgently need a new slide deck built for prospective customers using current data as of November 11, 2025.  \n\nThe deck must clearly explain the fault codes and their interpretations specific to the Drift-8 AMR so clients can quickly diagnose onboard alerts. Include the full set of configuration parameters and factory default settings for the Drift-8 as well\u2014prospects are asking for transparency before integration.  \n\nAlso make sure to highlight the Drift-4\u2019s turning radius; that\u2019s been a key differentiator in tight-space logistics tours. And don\u2019t forget to state the standard warranty duration for the Drift-6 in months\u2014recent leads are comparing coverage terms across vendors.  \n\nThis needs to feel polished but technical enough for operations leads and engineering evaluators. Use only verified specs from the internal knowledge base\u2014no placeholders.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-11-11",
+    "requires_kis": [
+      "ki_drift8_faultcodes",
+      "ki_drift8_config",
+      "ki_drift4_turning_radius_m",
+      "ki_drift6_warranty_months"
+    ],
+    "required_values": [
+      "Fleet link lost > 5 s",
+      "Firmware older than required",
+      "IMU heading drift over threshold",
+      "LiDAR returns lost > 200 ms",
+      "Battery below safe reserve",
+      "Primary sensor occluded",
+      "debug",
+      1.0,
+      2,
+      8,
+      0.58,
+      24
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the fault codes and meanings for Drift-8 AMR",
+      "the configuration parameters and defaults of Drift-8 AMR",
+      "Drift-4 turning radius",
+      "Drift-6 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_faultcodes": "2025-09-27",
+      "ki_drift8_config": "2025-09-27",
+      "ki_drift4_turning_radius_m": "2024-09-15",
+      "ki_drift6_warranty_months": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2025-11-11",
+    "n_kis": 4
+  }
+}

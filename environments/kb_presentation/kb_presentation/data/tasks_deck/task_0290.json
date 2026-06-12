@@ -1,0 +1,60 @@
+{
+  "task_name": "task_0290",
+  "instruction": "MEMORANDUM  \nTO: Systems Integrator Partner  \nFROM: Marcus, Chief of Staff  \nDATE: Early November 2026  \nSUBJECT: Request for Internal Slide Deck \u2013 Product Specifications and Pricing  \n\nPrepare a slide deck for external partner use, current as of early November 2026. Include the Halo Fleet Manager seat pricing, the operational modes supported by the Sable-X2 platform, and the maximum incline rating for Drift-6 under full load. Ensure all data reflects the latest verified figures. Deck must align with current branding and technical disclosures approved for partner sharing. Deliver by end of week.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-11-06",
+    "requires_kis": [
+      "ki_halo_seat_price_usd",
+      "ki_sable_x2_modes",
+      "ki_drift6_max_grade_pct"
+    ],
+    "required_values": [
+      243,
+      "Autonomously returns to the nearest free dock",
+      "Follows a tagged operator at a fixed standoff",
+      "Direct teleoperation via the Halo console",
+      12
+    ],
+    "forbidden_values": [
+      270
+    ],
+    "required_topics": [
+      "Halo Fleet Manager seat price",
+      "the operating modes of Sable-X2",
+      "Drift-6 max grade"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_halo_seat_price_usd": "2025-03-20",
+      "ki_sable_x2_modes": "2024-12-30",
+      "ki_drift6_max_grade_pct": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2026-11-06",
+    "n_kis": 3
+  }
+}

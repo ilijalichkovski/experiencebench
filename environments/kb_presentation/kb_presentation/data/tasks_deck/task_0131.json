@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0131",
+  "instruction": "Handing off to the sales team for tomorrow\u2019s enterprise review\u2014urgent input needed on the deck for our prospect\u2019s technical stakeholders. Make sure it reflects current figures as of November 21, 2025. The customer is specifically asking about the maximum fleet size supported under Halo Fleet Manager; that detail must be clearly addressed with up-to-date capacity specs from the internal knowledge base. Keep the tone professional but lean into scalability as a strength\u2014this client is evaluating long-term fit.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-11-21",
+    "requires_kis": [
+      "ki_halo_max_fleet_size"
+    ],
+    "required_values": [
+      100
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Halo Fleet Manager max fleet size"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_halo_max_fleet_size": "2025-03-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2025-11-21",
+    "n_kis": 1
+  }
+}

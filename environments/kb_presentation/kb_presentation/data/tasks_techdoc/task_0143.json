@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0143",
+  "instruction": "Subject: Request: Sable-X2 Fault Code Reference \u2013 Draft Needed by EOD  \n\nHi,  \n\nNeed a fault code reference for the Sable-X2 pulled together as Markdown and saved to /app/DOC.md. Please complete this by end of day.  \n\nDocument should be based on specs current as of December 26, 2025. Include the following sections:  \n\n**Summary** \u2013 Overview of the Sable-X2\u2019s I/O interfaces, including types and supported protocols.  \n**Fault Codes** \u2013 Comprehensive list of all possible fault codes the device can generate, with descriptions.  \n**Recommended Actions** \u2013 Clear troubleshooting steps for each fault code, including resets, cabling checks, or escalation paths.  \n\nMake sure all coverage points from the internal knowledge base are addressed, particularly around interface specs (e.g., RS-485, Ethernet, digital I/O channels). No fluff\u2014just accurate, actionable content.  \n\nThanks,  \nNina",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-12-26",
+    "requires_kis": [
+      "ki_sable_x2_interfaces"
+    ],
+    "required_values": [
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)",
+      "net @ n/a (fleet events)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the I/O interfaces of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_interfaces": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "brisk",
+    "verb": "medium",
+    "as_of": "2025-12-26",
+    "n_kis": 1
+  }
+}

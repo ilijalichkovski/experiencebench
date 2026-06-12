@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0130",
+  "instruction": "Hey team\u2014quick heads-up for the regional sales deck we\u2019re prepping: as of November 21, 2025, please make sure the latest specs are reflected, especially regarding the Drift-8 AMR\u2019s maximum incline capability and the Drift-6\u2019s full operational runtime. We need the sales teams to have precise, up-to-date technical details so they can confidently address customer questions in the field. Let\u2019s confirm both points are clearly covered in the performance section of the slide deck\u2014accuracy here is key for maintaining trust and alignment.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-11-21",
+    "requires_kis": [
+      "ki_drift8_max_grade_pct",
+      "ki_drift6_runtime_h"
+    ],
+    "required_values": [
+      15,
+      6.62
+    ],
+    "forbidden_values": [
+      7.2
+    ],
+    "required_topics": [
+      "Drift-8 AMR max grade",
+      "Drift-6 runtime"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_max_grade_pct": "2025-09-22",
+      "ki_drift6_runtime_h": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2025-11-21",
+    "n_kis": 2
+  }
+}

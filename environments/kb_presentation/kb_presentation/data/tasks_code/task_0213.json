@@ -1,0 +1,67 @@
+{
+  "task_name": "task_0213",
+  "instruction": "hey, could you please write a quick python file at /app/solution.py that pulls in the current hardware specs from /kb as of 2026-06-14? we need it for a customer catalog sync.  \n\njust need the following values stored in a dict called `catalog`:  \n- `catalog[\"drift4\"][\"ip_rating\"]` for the Drift-4's IP rating  \n- `catalog[\"lumen_l3\"][\"range_m\"]` for the Lumen L3's range in meters  \n- `catalog[\"tessera_v3\"][\"resolution_mp\"]` for the Tess rece V3's camera resolution  \n- `catalog[\"sable_x2\"][\"weight_g\"]` for the Sable-X2's weight in grams  \n\nmake sure it's pulling the live values from /kb as of today\u2014no hardcoded guesses, just what's actually there. thanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2026-06-14",
+    "requires_kis": [
+      "ki_drift4_ip_rating",
+      "ki_lumen_l3_range_m",
+      "ki_tessera_v3_resolution_mp",
+      "ki_sable_x2_weight_g"
+    ],
+    "required_values": [
+      "IP66",
+      95,
+      20,
+      2150
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 ip rating",
+      "Lumen L3 range",
+      "Tessera V3 resolution",
+      "Sable-X2 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_ip_rating": "2024-09-15",
+      "ki_lumen_l3_range_m": "2025-08-05",
+      "ki_tessera_v3_resolution_mp": "2025-01-15",
+      "ki_sable_x2_weight_g": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift4.ip_rating": "IP66",
+      "catalog.lumen_l3.range_m": 95,
+      "catalog.tessera_v3.resolution_mp": 20,
+      "catalog.sable_x2.weight_g": 2150
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2026-06-14",
+    "n_kis": 4
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0024",
+  "instruction": "hey, can you please put together a small Python file at /app/solution.py? we need it to define a dictionary called `catalog` that captures the current, as-of-record values for a few key product specs from /kb as of January 10, 2025. this is mostly for aligning some internal tooling with the latest catalog state, so accuracy is important.\n\nspecifically, the `catalog` dict should include the following entries exactly:\n\n- `catalog[\"sable_x2\"][\"warranty_months\"]` \u2014 pull in the current warranty duration in months for the Sable-X2  \n- `catalog[\"sable_x2\"][\"flight_time_min\"]` \u2014 grab the current flight time in minutes for the Sable-X2  \n- `catalog[\"drift4\"][\"max_grade_pct\"]` \u2014 capture the max grade percentage the Drift-4 can handle  \n\nall values should come directly from /kb \u2014 no defaults or hard-coded guesses. we\u2019re treating this as a point-in-time snapshot for consistency across systems, so let\u2019s make sure it reflects what\u2019s documented as live on January 10, 2025. thanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2025-01-10",
+    "requires_kis": [
+      "ki_sable_x2_warranty_months",
+      "ki_sable_x2_flight_time_min",
+      "ki_drift4_max_grade_pct"
+    ],
+    "required_values": [
+      24,
+      52,
+      9
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 warranty months",
+      "Sable-X2 flight time",
+      "Drift-4 max grade"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_warranty_months": "2024-11-25",
+      "ki_sable_x2_flight_time_min": "2024-11-25",
+      "ki_drift4_max_grade_pct": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x2.warranty_months": 24,
+      "catalog.sable_x2.flight_time_min": 52,
+      "catalog.drift4.max_grade_pct": 9
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2025-01-10",
+    "n_kis": 3
+  }
+}

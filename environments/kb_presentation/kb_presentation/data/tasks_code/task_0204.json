@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0204",
+  "instruction": "Hey, could you whip up a /app/solution.py real quick? Just need a dict called `catalog` with the *current* values from /kb as of May 25, 2026.  \n\nSpecifically:  \n- `catalog[\"drift8\"][\"weight_kg\"]` \u2192 Drift-8 AMR weight  \n\nToss in `assert` statements next to each to lock in the documented values. Thanks! \ud83d\ude4c",
+  "info": {
+    "family": "code",
+    "as_of": "2026-05-25",
+    "requires_kis": [
+      "ki_drift8_weight_kg"
+    ],
+    "required_values": [
+      215
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_weight_kg": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift8.weight_kg": 215
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2026-05-25",
+    "n_kis": 1
+  }
+}

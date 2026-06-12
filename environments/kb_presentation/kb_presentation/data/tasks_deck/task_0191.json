@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0191",
+  "instruction": "Hey team\u2014huge thanks for all the great collaboration lately, it\u2019s been awesome seeing how we\u2019re aligning across engineering and sales. As we get closer to mid-year planning, could we put together a slide deck tailored for the regional sales teams? I\u2019d love to make sure they have a clear, concise view of where we stand technically\u2014using info as of April 25, 024. Specifically, it\u2019d be great if the deck could highlight the latest on Cortex OS, covering the recent improvements and current capabilities so the field teams feel confident talking to clients about what\u2019s new and supported. Let me know if you need any input from my side to move this forward\u2014really appreciate the thoughtfulness you all bring to these materials.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-04-25",
+    "requires_kis": [
+      "ki_cortex_latest_version"
+    ],
+    "required_values": [
+      "6.1"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex OS latest"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex_latest_version": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2026-04-25",
+    "n_kis": 1
+  }
+}

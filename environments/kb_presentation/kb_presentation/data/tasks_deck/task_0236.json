@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0236",
+  "instruction": "Hi team \u2014 could you please prepare a slide deck for the regional sales team\u2019s next quarterly planning session? I\u2019d like it ready by early August 2026 so we\u2019re using the most current data. The primary focus should be on Lumen L3\u2019s performance measured in points per second, as that\u2019s becoming a key metric for client benchmarking and deal positioning. Let\u2019s make sure the deck reflects the latest internal benchmarks and is aligned with our current messaging. Thanks.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-08-08",
+    "requires_kis": [
+      "ki_lumen_l3_points_per_sec"
+    ],
+    "required_values": [
+      1200000
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 points per sec"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_points_per_sec": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-08-08",
+    "n_kis": 1
+  }
+}

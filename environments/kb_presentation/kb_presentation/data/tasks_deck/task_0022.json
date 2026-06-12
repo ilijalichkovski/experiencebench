@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0022",
+  "instruction": "Hey everyone,\n\nHope you're all starting the week well and had a good break over the holidays\u2014January always feels like a fresh sprint, doesn\u2019t it? I wanted to circle back with you ahead of our Q1 planning session, and ask for a quick deck to get us aligned on where we stand with our current product commitments as of January 5, 2025.\n\nSpecifically, I\u2019d love for the deck to cover where things sit with the Drift-4 warranty period\u2014how many months are included under the standard coverage, any notable shifts from previous models, and how that lines up with customer expectations and support readiness. That\u2019ll be key as we move into the launch ramp and begin gathering long-term feedback.\n\nLet\u2019s make sure it\u2019s clear and grounded in the latest details\u2014nothing hypothetical. I know the team\u2019s deep in the weeds on this stuff already, so I trust it\u2019ll be sharp. Once it\u2019s ready, just drop it in the leadership folder and we\u2019ll review together Tuesday morning.\n\nThanks as always for the hustle\u2014really excited to see what this quarter holds.\n\nBest,  \nSol",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-01-05",
+    "requires_kis": [
+      "ki_drift4_warranty_months"
+    ],
+    "required_values": [
+      12
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_warranty_months": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2025-01-05",
+    "n_kis": 1
+  }
+}

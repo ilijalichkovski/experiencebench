@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0237",
+  "instruction": "Hey there\u2014hope you're doing well! \ud83d\udc4b  \n\nQuick one for you: could you whip up a small Python file at `/app/solution.py` that defines a `catalog` dict with the *current* hardware specs as of 2026-08-08? I need it to serve as a reliable snapshot from the knowledge base for a client audit.  \n\nSpecifically, please include just this entry for now:  \n- `catalog[\"lumen_l2\"][\"power_w\"]` \u2014 that\u2019s the Lumen L2\u2019s power draw in watts, pulled straight from `/kb`.  \n\nNo estimates or defaults\u2014just the live value from the KB as of that date. We\u2019ll use this as a regression fixture, so accuracy\u2019s key.  \n\nThanks so much\u2014you\u2019re a star! \ud83c\udf1f",
+  "info": {
+    "family": "code",
+    "as_of": "2026-08-08",
+    "requires_kis": [
+      "ki_lumen_l2_power_w"
+    ],
+    "required_values": [
+      8
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 power"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_power_w": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.lumen_l2.power_w": 8
+    }
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2026-08-08",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "task_name": "task_0271",
+  "instruction": "[Task] Request: Slide Deck for Support Org \u2013 Drift-6 Operating Modes  \nReporter: Tom, Marketing Lead  \nCreated: 2026-10-02  \n\nHey team,\n\nCould we please get a slide deck pulled together for the support org? Ideally something clear, light on jargon, and focused entirely on how Drift-6 actually operates in the field\u2014specifically, we need to walk through its operating modes so support can recognize and troubleshoot each one appropriately.\n\nAs of today (2026-10-02), the deck should reflect current functionality, and it\u2019s critical we cover all known operating modes of Drift-6. I\u2019m talking full spectrum: normal operational mode, low-power standby, adaptive drift correction cycles, manual override states, and any fault-mitigation behaviors the system falls into when it detects environmental anomalies.\n\nSupport needs to be able to look at telemetry and know which mode the unit is in, why it might have transitioned, and what thresholds trigger each state. No fluff\u2014just actionable clarity.\n\nLet me know if the product docs from /kb are up to date on this. If not, ping engineering for validation before finalizing the deck.  \n\nThanks!",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-10-02",
+    "requires_kis": [
+      "ki_drift6_modes"
+    ],
+    "required_values": [
+      "Autonomously returns to the nearest free dock",
+      "Executes a stored pick-and-place route",
+      "Follows a tagged operator at a fixed standoff"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_modes": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2026-10-02",
+    "n_kis": 1
+  }
+}

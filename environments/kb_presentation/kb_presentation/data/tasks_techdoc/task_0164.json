@@ -1,0 +1,61 @@
+{
+  "task_name": "task_0164",
+  "instruction": "Hey, could you please put together a release note in Markdown for me and save it to /app/DOC.md? Just needs to be internal-facing. As of February 14, 2026, we\u2019ve got a few things to document.  \n\nWe need four sections: Summary, Changes, Affected Models, and Upgrade Notes.  \n\nIn the Summary, include the list price for Tessera V4. Then under Changes, detail the configuration parameters and their default settings for Drift-6. Make sure all the parameter names and defaults are accurate per the current build.  \n\nAffected Models should list which models are impacted\u2014definitely include Tessera V4 and any variant using Drift-6. Finally, in Upgrade Notes, mention any migration considerations related to Drift-6\u2019s new defaults or pricing impact for existing customers moving to Tessera V4.  \n\nNothing too flashy\u2014just clear and factual. Thanks.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-02-14",
+    "requires_kis": [
+      "ki_tessera_v4_list_price_usd",
+      "ki_drift6_config"
+    ],
+    "required_values": [
+      1650,
+      1.0,
+      "warn",
+      100
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 list price",
+      "the configuration parameters and defaults of Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_list_price_usd": "2026-02-14",
+      "ki_drift6_config": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "neutral",
+    "verb": "medium",
+    "as_of": "2026-02-14",
+    "n_kis": 2
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0297",
+  "instruction": "[REQ] Slide deck for integrations team - Dec '26 data needed\n\nHey team,  \n\nCould we please get a fresh slide deck put together for the integrations team? We\u2019re aligning some cross-functional updates in early December 2026 and need to make sure everyone\u2019s working from the latest specs.\n\nWhen you get a moment, please include coverage on the Drift-8 AMR\u2019s updated weight metrics and the power profile for Tessera V4\u2014those are key for integration planning. Let\u2019s make sure we\u2019re using current numbers as of early December 2026 so nothing gets out of sync downstream.\n\nThanks!  \nReggie",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-12-06",
+    "requires_kis": [
+      "ki_drift8_weight_kg",
+      "ki_tessera_v4_power_w"
+    ],
+    "required_values": [
+      215,
+      5.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR weight",
+      "Tessera V4 power"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_weight_kg": "2025-09-22",
+      "ki_tessera_v4_power_w": "2026-02-14"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2026-12-06",
+    "n_kis": 2
+  }
+}

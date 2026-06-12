@@ -1,0 +1,61 @@
+{
+  "task_name": "task_0134",
+  "instruction": "Hi, could you please create an integration guide in Markdown and save it to /app/DOC.md by end of day?  \n\nIt should follow the standard sections: Overview, Prerequisites, Configuration, Troubleshooting.  \n\nPlease ensure it reflects specs as of December 1, 2025, and includes:  \n- Drift-4\u2019s 24-month warranty period  \n- All configuration parameters and default settings for Sable-X3  \n\nReally appreciate the fast turnaround on this.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-12-01",
+    "requires_kis": [
+      "ki_drift4_warranty_months",
+      "ki_sable_x3_config"
+    ],
+    "required_values": [
+      12,
+      90,
+      16,
+      0.6
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 warranty months",
+      "the configuration parameters and defaults of Sable-X3"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_warranty_months": "2024-09-15",
+      "ki_sable_x3_config": "2025-07-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "appreciative",
+    "verb": "terse",
+    "as_of": "2025-12-01",
+    "n_kis": 2
+  }
+}

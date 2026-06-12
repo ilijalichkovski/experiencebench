@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0189",
+  "instruction": "Hey, appreciate you jumping on this. We\u2019ve had a few field teams ask for clearer specs on the newer units, so could you put together a clean spec sheet for internal use? Just needs to be a straightforward Markdown doc saved to /app/DOC.md \u2014 think of it as a quick reference for support and deployment folks.\n\nAs of early April 2026, please include the following sections:\n\n- **Overview**: Brief intro to the Drift-6 and Orveon Dock D1, nothing too detailed\u2014just enough to set context.\n- **Specifications**: Cover the Drift-6\u2019s maximum operational grade and the Orveon Dock D1\u2019s footprint in square meters.\n- **Operating Notes**: Any practical field considerations based on those specs\u2014like terrain limitations or placement clearance.\n\nLet me know if anything\u2019s unclear, but otherwise I trust your sense of what\u2019s useful out in the field. Thanks again\u2014this\u2019ll get used more than you\u2019d think.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-04-10",
+    "requires_kis": [
+      "ki_drift6_max_grade_pct",
+      "ki_dock_d1_footprint_m2"
+    ],
+    "required_values": [
+      12,
+      0.83
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 max grade",
+      "Orveon Dock D1 footprint m2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_max_grade_pct": "2025-02-10",
+      "ki_dock_d1_footprint_m2": "2025-04-18"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2026-04-10",
+    "n_kis": 2
+  }
+}

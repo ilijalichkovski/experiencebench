@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0197",
+  "instruction": "Hey team,  \n\nJust wanted to drop a quick note to say thanks for all the hard work you've been putting in\u2014your focus and collaboration haven\u2019t gone unnoticed, and it\u2019s making a real difference on the ops side. As we head into early May 2026, I\u2019m pulling together some current insights for planning, and it\u2019d be super helpful to get an updated slide deck that covers, among other things, the current understanding of Halo Fleet Manager\u2019s maximum fleet size under standard operating conditions. Having that on hand with up-to-date figures will help us align capacity projections and keep everything running smoothly.  \n\nAppreciate your continued partnership\u2014let me know if you need any input from us to get it finalized!  \n\nBest,  \nReggie",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-05-10",
+    "requires_kis": [
+      "ki_halo_max_fleet_size"
+    ],
+    "required_values": [
+      100
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Halo Fleet Manager max fleet size"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_halo_max_fleet_size": "2025-03-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2026-05-10",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "task_name": "task_0122",
+  "instruction": "Hey there,  \n\nCould you please draft a release note in Markdown and save it to `/app/DOC.md`? We need it ready by early November 2025.\n\nJust include these sections:  \n- **Summary**  \n- **Changes**  \n- **Affected Models**  \n- **Upgrade Notes**  \n\nMake sure it covers the Drift-8 AMR battery update, the new fault codes and what they mean for the Drift-8 AMR, and the updated specs for the Sable-X3 weight.  \n\nThanks\u2014appreciate it!  \n\nOwen",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-11-01",
+    "requires_kis": [
+      "ki_drift8_battery_kwh",
+      "ki_drift8_faultcodes",
+      "ki_sable_x3_weight_g"
+    ],
+    "required_values": [
+      3.4,
+      "Fleet link lost > 5 s",
+      "Firmware older than required",
+      "IMU heading drift over threshold",
+      "LiDAR returns lost > 200 ms",
+      "Battery below safe reserve",
+      "Primary sensor occluded",
+      1250
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR battery",
+      "the fault codes and meanings for Drift-8 AMR",
+      "Sable-X3 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_battery_kwh": "2025-09-22",
+      "ki_drift8_faultcodes": "2025-09-27",
+      "ki_sable_x3_weight_g": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2025-11-01",
+    "n_kis": 3
+  }
+}

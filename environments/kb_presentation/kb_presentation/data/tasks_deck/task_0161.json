@@ -1,0 +1,63 @@
+{
+  "task_name": "task_0161",
+  "instruction": "Hey team,\n\nHope you're all doing well! As we gear up for next week\u2019s regional sales meeting, I\u2019m pulling together the latest deck to ensure we\u2019re all aligned on key product specs and pricing\u2014nothing too flashy, just the crisp, up-to-date info you need when you're in front of clients.\n\nCould you please send over the current slide deck with details on the following, all current as of February 9, 2026?  \n\n- The list price for Sable-X3  \n- Control range specs for the Sable-X2  \n- Drift-6\u2019s runtime performance  \n- Payload capacity of the Sable-X2  \n\nLet\u2019s make sure we\u2019re reflecting the most accurate figures, especially with the regional Q1 pushes starting up. Appreciate the quick turnaround\u2014happy to answer any questions if anything\u2019s unclear.  \n\nThanks as always,  \nMarcus",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-02-09",
+    "requires_kis": [
+      "ki_sable_x3_list_price_usd",
+      "ki_sable_x2_control_range_km",
+      "ki_drift6_runtime_h",
+      "ki_sable_x2_payload_kg"
+    ],
+    "required_values": [
+      13800,
+      4.3,
+      6.62,
+      4.48
+    ],
+    "forbidden_values": [
+      7.2,
+      4.0
+    ],
+    "required_topics": [
+      "Sable-X3 list price",
+      "Sable-X2 control range",
+      "Drift-6 runtime",
+      "Sable-X2 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_list_price_usd": "2025-06-12",
+      "ki_sable_x2_control_range_km": "2024-11-25",
+      "ki_drift6_runtime_h": "2025-02-10",
+      "ki_sable_x2_payload_kg": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2026-02-09",
+    "n_kis": 4
+  }
+}

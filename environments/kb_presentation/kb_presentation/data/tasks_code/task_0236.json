@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0236",
+  "instruction": "@engineer \u2014 could you please create a Python file at `/app/solution.py` that captures a snapshot of specific entity attributes as of early August 2026?  \n\nI need a dict named `catalog` where `catalog[entity_id][attribute]` reflects the **current** value read from `/kb`, with no hardcoding or assumptions. Additionally, include `assert` statements right after each assignment to explicitly document the expected value based on the knowledge base.\n\nPlease include exactly this entry:\n- `catalog[\"lumen_l3\"][\"points_per_sec\"]` \u2014 capture the current points per second for the Lumen L3 model\n\nMake sure all values are pulled directly from `/kb` and reflect the system state as of early August 2026. This will serve as a regression-safe reference for downstream validation.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-08-08",
+    "requires_kis": [
+      "ki_lumen_l3_points_per_sec"
+    ],
+    "required_values": [
+      1200000
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 points per sec"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_points_per_sec": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.lumen_l3.points_per_sec": 1200000
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-08-08",
+    "n_kis": 1
+  }
+}

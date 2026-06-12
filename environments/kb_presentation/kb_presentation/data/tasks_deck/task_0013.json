@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0013",
+  "instruction": "Hey team \u2014  \n\nJust wrapping up the doc pass for the board deck and wanted to toss this over while it\u2019s fresh. We\u2019re finalizing things for late November 2024, so all stats and references should reflect that as-of date \u2014 let\u2019s make sure we\u2019re pulling the latest confirmed numbers, especially on performance metrics.  \n\nFor the board audience, they\u2019ll want the high points without getting neck-deep in the engineering weeds, but still enough substance to show momentum. Key things to highlight: the expanded capabilities of the Sable-X2 payload \u2014 not just mass and volume, but how the updated modularity improves mission flexibility (think rapid reconfigs and compatibility across deployment profiles). Also absolutely need to feature Drift-4\u2019s top speed; it\u2019s become a major differentiator, and recent tests pushed it to reliably hit that peak velocity in real-world conditions, which is exactly the kind of proof point the board likes seeing.  \n\nLet me know if you need any backup assets or earlier drafts for context. Otherwise, this should cover the must-haves for the current slide set.",
+  "info": {
+    "family": "deck",
+    "as_of": "2024-11-26",
+    "requires_kis": [
+      "ki_sable_x2_payload_kg",
+      "ki_drift4_top_speed_ms"
+    ],
+    "required_values": [
+      4.0,
+      1.5
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 payload",
+      "Drift-4 top speed"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_payload_kg": "2024-11-25",
+      "ki_drift4_top_speed_ms": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2024-11-26",
+    "n_kis": 2
+  }
+}

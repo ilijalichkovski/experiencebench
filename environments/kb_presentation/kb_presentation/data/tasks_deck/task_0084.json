@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0084",
+  "instruction": "[2025-07-29] Request: Slide Deck for Exec Staff \u2013 Orveon Dock D1 Charge Power Performance\n\nNeed a concise but comprehensive slide deck prepared for the exec staff, due by EOD Thursday. Deck must reflect current firmware and hardware benchmarks as of 2025-07-29.\n\nPrimary focus: performance characterization of charge power delivery on the Orveon Dock D1. Include observed output behavior across active use cases (idle, moderate load, peak sync+charge), thermal throttling incidence, and firmware-mediated power allocation logic. Highlight any deviations from nameplate specs and mitigations in place.\n\nDeck must align with exec comms standards\u2014minimal jargon, emphasis on user impact and reliability metrics. No deep dive into register maps or I\u00b2C transactions; keep it strategic.\n\nConfirm all data pulls from internal test logs post-2025-07-15 to ensure alignment with latest stable build (v2.3.10+).",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-07-29",
+    "requires_kis": [
+      "ki_dock_d1_charge_power_kw"
+    ],
+    "required_values": [
+      6.7
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Orveon Dock D1 charge power"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_dock_d1_charge_power_kw": "2025-04-18"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2025-07-29",
+    "n_kis": 1
+  }
+}

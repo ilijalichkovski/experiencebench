@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0073",
+  "instruction": "To: Warehouse Operations Buyers  \nFrom: Ravi, Revenue Operations  \nDate: Early July 2025  \n\nSubject: Request for Internal Slide Deck \u2013 Q3 Procurement Review  \n\nDear Team,\n\nI hope you're all off to a strong start in Q3. As we align on upcoming procurement planning, I\u2019m reaching out to request an updated internal slide deck tailored for the warehouse operations buying team. This will support our cross-functional review scheduled later this month.\n\nThe deck should reflect the latest product and performance data as of early July 2025, with clear focus on two key offerings: the Sable-X3 camera system and the Lumen L2\u2019s precision measurement capabilities. Specifically, please include details on the Sable-X3\u2019s integration readiness for high-throughput environments, and highlight the Lumen L2\u2019s sub-millimeter accuracy, which continues to set benchmarks in spatial validation during inbound and outbound cycles.\n\nKindly ensure all figures and specifications are current and aligned with internal product documentation. We\u2019re aiming for a concise but comprehensive overview that speaks directly to operational efficiency, reliability, and ease of deployment\u2014points we know matter most to the warehouse team.\n\nPlease share the draft by July 10th so we can route for final input. Appreciate your support in keeping this on track.\n\nBest regards,  \nRavi  \nRevenue Operations",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-07-04",
+    "requires_kis": [
+      "ki_sable_x3_camera_mp",
+      "ki_lumen_l2_accuracy_mm"
+    ],
+    "required_values": [
+      48,
+      28
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 camera",
+      "Lumen L2 accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_camera_mp": "2025-06-12",
+      "ki_lumen_l2_accuracy_mm": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2025-07-04",
+    "n_kis": 2
+  }
+}

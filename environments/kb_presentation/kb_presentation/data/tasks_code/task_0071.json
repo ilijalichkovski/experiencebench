@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0071",
+  "instruction": "Hey, can you knock out a quick Python file for me? Need /app/solution.py by EOD if possible \u2014 it\u2019s urgent.  \n\nWe\u2019re snapshotting the current state of the CI catalog as of late June 2025 for a regression baseline. I need a dict called `catalog` that pulls the *current* live values from /kb \u2014 nothing guessed or hardcoded from memory.\n\nSpecifically, make sure it includes:  \n- `catalog[\"halo\"][\"latest_version\"]` \u2014 this should be the latest version of Halo Fleet Manager as recorded in /kb right now.\n\nJust pull exactly what\u2019s in /kb as of late June 2025 \u2014 no more, no less. This is going into a validation pipeline, so accuracy matters. Let me know if anything\u2019s missing or stale.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-06-29",
+    "requires_kis": [
+      "ki_halo_latest_version"
+    ],
+    "required_values": [
+      "5.7"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Halo Fleet Manager latest"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_halo_latest_version": "2025-03-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.halo.latest_version": "5.7"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2025-06-29",
+    "n_kis": 1
+  }
+}

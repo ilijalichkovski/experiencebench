@@ -1,0 +1,73 @@
+{
+  "task_name": "task_0221",
+  "instruction": "Hey, so \u2014 quick thing for the docs side of things: I'm trying to lock down a canonical snapshot of the Drift-6 fault codes and its base weight as of early July 2026, pulled straight from /kb, and I need a little help setting up a reference file. Could you please write a Python script at /app/solution.py that defines a dictionary called `catalog`? Specifically, I need it populated with the current values for Drift-6 \u2014 all under catalog[\"drift6\"] \u2014 including each of these keys: fault_E100, fault_E201, fault_E402, fault_E203, fault_E104, fault_E305, fault_E506, fault_E107, fault_E108, and weight_kg.  \n\nJust to clarify, every value should be read from /kb as it stands now \u2014 no defaults, no guesses \u2014 so it\u2019s a real as-of snapshot. Oh, and could you add assert statements right after each assignment? Just so we have a built-in check that the values haven\u2019t drifted (ha) since this freeze date. Makes it solid for regression testing too. Thanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2026-07-04",
+    "requires_kis": [
+      "ki_drift6_faultcodes",
+      "ki_drift6_weight_kg"
+    ],
+    "required_values": [
+      "Fleet link lost > 5 s",
+      "Dock alignment out of tolerance",
+      "Emergency stop engaged",
+      "Firmware older than required",
+      "Vehicle outside geofence",
+      "IMU heading drift over threshold",
+      "Battery below safe reserve",
+      "Payload exceeds rated limit",
+      "Primary sensor occluded",
+      115
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the fault codes and meanings for Drift-6",
+      "Drift-6 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_faultcodes": "2025-03-22",
+      "ki_drift6_weight_kg": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift6.fault_E100": "Fleet link lost > 5 s",
+      "catalog.drift6.fault_E201": "Dock alignment out of tolerance",
+      "catalog.drift6.fault_E402": "Emergency stop engaged",
+      "catalog.drift6.fault_E203": "Firmware older than required",
+      "catalog.drift6.fault_E104": "Vehicle outside geofence",
+      "catalog.drift6.fault_E305": "IMU heading drift over threshold",
+      "catalog.drift6.fault_E506": "Battery below safe reserve",
+      "catalog.drift6.fault_E107": "Payload exceeds rated limit",
+      "catalog.drift6.fault_E108": "Primary sensor occluded",
+      "catalog.drift6.weight_kg": 115
+    }
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2026-07-04",
+    "n_kis": 2
+  }
+}

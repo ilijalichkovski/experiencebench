@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0239",
+  "instruction": "Hey, can you drop what you're doing and grab a snapshot of the CI catalog real quick? I need a Python file at /app/solution.py that defines a dict called `catalog` with the *current* values pulled straight from /kb as of 2026-08-13\u2014nothing speculative, just what\u2019s live right now.  \n\nSpecifically, I need two entries in there:  \n- `catalog[\"sable_x4\"][\"control_range_km\"]` for the Sable-X4\u2019s control range  \n- `catalog[\"tessera_v3\"][\"frame_rate_fps\"]` for the Tessera V3\u2019s frame rate  \n\nAnd make sure to include assert statements right below each assignment that lock in the exact values from /kb today\u2014this is for a regression baseline, so accuracy matters. Double-check the /kb source so we\u2019re not baking in stale data. Do not guess or approximate.  \n\nThis is blocking a vendor audit prep, so please push it within the hour.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-08-13",
+    "requires_kis": [
+      "ki_sable_x4_control_range_km",
+      "ki_tessera_v3_frame_rate_fps"
+    ],
+    "required_values": [
+      6.2,
+      60
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 control range",
+      "Tessera V3 frame rate"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_control_range_km": "2026-07-09",
+      "ki_tessera_v3_frame_rate_fps": "2025-01-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x4.control_range_km": 6.2,
+      "catalog.tessera_v3.frame_rate_fps": 60
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2026-08-13",
+    "n_kis": 2
+  }
+}

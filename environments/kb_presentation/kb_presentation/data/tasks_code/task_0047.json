@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0047",
+  "instruction": "MEMORANDUM  \nFROM: Lena, Product Manager  \nTO: Engineering Team  \nDATE: April 1, 2025  \nSUBJECT: Request for Solution File \u2013 Drift-4 Battery Specification Snapshot  \n\nPer the product specification snapshot as of March 31, 2025, please prepare a Python file at `/app/solution.py` that defines a dictionary named `catalog`. This dictionary must reflect current values sourced exclusively from `/kb`.\n\nInclude the following entry:  \n- `catalog[\"drift4\"][\"battery_kwh\"]` \u2014 current battery capacity for Drift-4\n\nEnsure all values are current as of March 31, 2025, and retrieved directly from `/kb`. No placeholder or inferred data should be used.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-03-31",
+    "requires_kis": [
+      "ki_drift4_battery_kwh"
+    ],
+    "required_values": [
+      1.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 battery"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_battery_kwh": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift4.battery_kwh": 1.4
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2025-03-31",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0005",
+  "instruction": "Hey team\u2014can you pull together a quick deck for Nov 6, 2024? Need an update on which models are currently supported in Cortex OS. Keep it tight, just the facts. Thanks.",
+  "info": {
+    "family": "deck",
+    "as_of": "2024-11-06",
+    "requires_kis": [
+      "ki_cortex_supported_models"
+    ],
+    "required_values": [
+      "Drift + Sable"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex OS supported models"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex_supported_models": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "casual",
+    "verb": "terse",
+    "as_of": "2024-11-06",
+    "n_kis": 1
+  }
+}

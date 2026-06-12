@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0230",
+  "instruction": "Hey team, need your attention on something urgent\u2014pulling together a deck for regional sales ahead of the leadership sync this Friday, and I need it sharp. As of July 29, 2026, we\u2019re finalizing the latest performance indicators and must ensure alignment on key differentiators. One critical area I need highlighted across all materials: the Lumen L3's superior weight advantage\u2014we\u2019ve got real traction positioning it as the lightest commercial-grade option in its class. Make sure the deck clearly calls out how this spec impacts deployability and end-user satisfaction, especially in field-heavy regions. Don\u2019t just state the number\u2014contextualize why it matters now. I\u2019ll need this baked into the narrative, not buried in specs. Let\u2019s get this locked down by EOD tomorrow.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-07-29",
+    "requires_kis": [
+      "ki_lumen_l3_weight_g"
+    ],
+    "required_values": [
+      450
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_weight_g": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2026-07-29",
+    "n_kis": 1
+  }
+}

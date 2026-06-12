@@ -1,0 +1,73 @@
+{
+  "task_name": "task_0140",
+  "instruction": "@engineer \u2013 Please create `/app/solution.py` defining a dict `catalog` with current values as of 2025-12-21, pulled exclusively from `/kb`. The file must include:  \n- `catalog[\"sable_x2\"][\"flight_time_min\"]` (Sable-X2 flight time)  \n- `catalog[\"drift8\"][\"ip_rating\"]` (Drift-8 AMR IP rating)  \n- `catalog[\"tessera_v3\"][\"list_price_usd\"]` (Tessera V3 list price)  \n- `catalog[\"sable_x2\"][\"cfg_speed_cap_pct\"]` (Sable-X2 config speed cap)  \n- `catalog[\"sable_x2\"][\"cfg_log_level\"]` (Sable-X2 config log level)  \n- `catalog[\"sable_x2\"][\"cfg_standoff_m\"]` (Sable-X2 config standoff distance)  \n\nUse only live /kb data \u2013 no defaults or stubs. This is for a CI catalog snapshot.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-12-21",
+    "requires_kis": [
+      "ki_sable_x2_flight_time_min",
+      "ki_drift8_ip_rating",
+      "ki_tessera_v3_list_price_usd",
+      "ki_sable_x2_config"
+    ],
+    "required_values": [
+      57,
+      "IP66",
+      3150,
+      60,
+      "info",
+      0.9
+    ],
+    "forbidden_values": [
+      52
+    ],
+    "required_topics": [
+      "Sable-X2 flight time",
+      "Drift-8 AMR ip rating",
+      "Tessera V3 list price",
+      "the configuration parameters and defaults of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_flight_time_min": "2024-11-25",
+      "ki_drift8_ip_rating": "2025-09-22",
+      "ki_tessera_v3_list_price_usd": "2025-01-15",
+      "ki_sable_x2_config": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x2.flight_time_min": 57,
+      "catalog.drift8.ip_rating": "IP66",
+      "catalog.tessera_v3.list_price_usd": 3150,
+      "catalog.sable_x2.cfg_speed_cap_pct": 60,
+      "catalog.sable_x2.cfg_log_level": "info",
+      "catalog.sable_x2.cfg_standoff_m": 0.9
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "formal",
+    "verb": "terse",
+    "as_of": "2025-12-21",
+    "n_kis": 4
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0060",
+  "instruction": "From: Idris, VP Engineering  \nDate: May 25, 2025  \nSubject: Draft Integration Guide for Sable-X2  \n\nPlease prepare an integration guide in Markdown and save it to `/app/DOC.md`. Use the following sections: Overview, Prerequisites, Configuration, Troubleshooting.  \n\nEnsure the guide includes the Sable-X2 weight as part of the specs. Keep it concise and aligned with current specs as of May 25, 2025.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-05-25",
+    "requires_kis": [
+      "ki_sable_x2_weight_g"
+    ],
+    "required_values": [
+      2150
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_weight_g": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "casual",
+    "verb": "terse",
+    "as_of": "2025-05-25",
+    "n_kis": 1
+  }
+}

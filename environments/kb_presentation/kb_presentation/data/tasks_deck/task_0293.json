@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0293",
+  "instruction": "Need a slide deck for the integrations team\u2014use late November 2026 data. Cover Tessera V3 latency, Sable-X3 IP rating, and Drift-6 top speed. Keep it on-brand, no fluff.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-11-26",
+    "requires_kis": [
+      "ki_tessera_v3_latency_ms",
+      "ki_sable_x3_ip_rating",
+      "ki_drift6_top_speed_ms"
+    ],
+    "required_values": [
+      24,
+      "IP55",
+      1.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V3 latency",
+      "Sable-X3 ip rating",
+      "Drift-6 top speed"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v3_latency_ms": "2025-01-15",
+      "ki_sable_x3_ip_rating": "2025-06-12",
+      "ki_drift6_top_speed_ms": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2026-11-26",
+    "n_kis": 3
+  }
+}

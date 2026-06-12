@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0059",
+  "instruction": "Hey team, can you set up a Python file for me at `/app/solution.py`? I need it to define a dictionary called `catalog` that captures the current system specs as of **May 15, 2025**, pulled from `/kb`.\n\nSpecifically, please include this entry:  \n- `catalog[\"sable_x2\"][\"max_wind_ms\"]` \u2014 this should reflect the current max wind threshold for the Sable-X2 platform, as recorded in the knowledge base.\n\nInside the file, can you also add `assert` statements right after each value assignment to document what the expected value should be according to `/kb`? This will help us validate correctness and keep the file self-documenting.\n\nLet me know if you need clarity \u2014 otherwise, treat this as a point-in-time catalog snapshot for regression reference.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-05-15",
+    "requires_kis": [
+      "ki_sable_x2_max_wind_ms"
+    ],
+    "required_values": [
+      12.6
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 max wind"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_max_wind_ms": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x2.max_wind_ms": 12.6
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "neutral",
+    "verb": "medium",
+    "as_of": "2025-05-15",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "task_name": "task_0175",
+  "instruction": "Hey team\u2014huge thanks for all the seamless coordination lately; it\u2019s made a real difference on the ops side. As we head into mid-March 2026, could you please put together a quick deck for the integrations team? Just need a concise but current look at where we stand with the Drift-8 AMR runtime\u2014specifically how it's performing in live environments, any recent stability tweaks, and its compatibility footprint across our active deployment clusters. Appreciate you keeping this aligned with the latest telemetry and config baselines\u2014we\u2019re leaning on this intel for a few cross-functional planning pushes.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-03-16",
+    "requires_kis": [
+      "ki_drift8_runtime_h"
+    ],
+    "required_values": [
+      6.03
+    ],
+    "forbidden_values": [
+      6.7
+    ],
+    "required_topics": [
+      "Drift-8 AMR runtime"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_runtime_h": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2026-03-16",
+    "n_kis": 1
+  }
+}

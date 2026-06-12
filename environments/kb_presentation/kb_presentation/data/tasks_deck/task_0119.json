@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0119",
+  "instruction": "Subject: Slide Deck Needed by EOD \u2013 Field Reliability Audience  \n\nDana here. Need a slide deck ready by tomorrow morning \u2013 this is urgent.  \n\nIt\u2019s for field-reliability engineers, as of late October 2025. Must cover Drift-8 AMR\u2019s navigation accuracy in millimeters and the Sable-X2\u2019s maximum wind tolerance. Nothing else. Keep it tight, factual, and on-brand.  \n\nSend draft by 08:00 tomorrow. No excuses.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-10-27",
+    "requires_kis": [
+      "ki_drift8_nav_accuracy_mm",
+      "ki_sable_x2_max_wind_ms"
+    ],
+    "required_values": [
+      38,
+      12.6
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR nav accuracy mm",
+      "Sable-X2 max wind"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_nav_accuracy_mm": "2025-09-22",
+      "ki_sable_x2_max_wind_ms": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "urgent",
+    "verb": "terse",
+    "as_of": "2025-10-27",
+    "n_kis": 2
+  }
+}

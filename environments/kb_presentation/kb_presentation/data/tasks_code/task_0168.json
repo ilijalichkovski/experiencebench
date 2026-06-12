@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0168",
+  "instruction": "Look, I know it\u2019s late, but we\u2019ve got a critical escalation from the Munich site\u2014entirely tied to version skew in the perception stack, and they\u2019re blaming config drift. I need you to drop everything and generate a canonical snapshot of the current sensor specs as of *today*\u2014that\u2019s **2026-02-24**, hardcoded into a fixture. No exceptions.\n\nWrite a Python file at `/app/solution.py` that defines a dict called `catalog`. This *must* capture the *current* golden values pulled straight from `/kb`\u2014nothing cached, nothing inferred. Specifically, I need three entries verified and locked down:\n\n- `catalog[\"tessera_v4\"][\"resolution_mp\"]` should reflect the *live* resolution in megapixels for the Tessera V4 camera.  \n- `catalog[\"tessera_v4\"][\"fov_deg\"]` must match the current field-of-view value in degrees for that same unit.  \n- And `catalog[\"drift8\"][\"nav_accuracy_mm\"]` needs to be the up-to-date navigation accuracy spec, in millimeters, for the Drift-8 AMR.\n\nHere\u2019s the deal: in that same file, add `assert` statements right below the dict\u2014each one verifying the actual value we\u2019re currently running with. This isn\u2019t just documentation; it\u2019s going into a regression gate. If any value drifts in the next cycle, the build *must* break.\n\nDo *not* make up numbers. Pull exactly what\u2019s in `/kb` as of 2026-02-24. This file becomes our single source of truth for the CI pipeline starting tonight. Move fast, but don\u2019t cut corners.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-02-24",
+    "requires_kis": [
+      "ki_tessera_v4_resolution_mp",
+      "ki_tessera_v4_fov_deg",
+      "ki_drift8_nav_accuracy_mm"
+    ],
+    "required_values": [
+      8,
+      70,
+      38
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 resolution",
+      "Tessera V4 fov",
+      "Drift-8 AMR nav accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_resolution_mp": "2026-02-14",
+      "ki_tessera_v4_fov_deg": "2026-02-14",
+      "ki_drift8_nav_accuracy_mm": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.tessera_v4.resolution_mp": 8,
+      "catalog.tessera_v4.fov_deg": 70,
+      "catalog.drift8.nav_accuracy_mm": 38
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2026-02-24",
+    "n_kis": 3
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0170",
+  "instruction": "// Ravi, RevOps  \n2026-03-01  \n\nDrop a `/app/solution.py` with `catalog` dict using *current* `/kb` values. Need:  \n- `catalog[\"tessera_v4\"][\"list_price_usd\"]` (Tessera V4 list price)  \n- `catalog[\"tessera_v4\"][\"resolution_mp\"]` (Tessera V4 resolution)  \n- `catalog[\"halo\"][\"max_fleet_size\"]` (Halo Fleet Manager max fleet size)  \n\nAdd `assert` for each value. No guesswork\u2014pull live from `/kb`.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-03-01",
+    "requires_kis": [
+      "ki_tessera_v4_list_price_usd",
+      "ki_tessera_v4_resolution_mp",
+      "ki_halo_max_fleet_size"
+    ],
+    "required_values": [
+      1650,
+      8,
+      100
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 list price",
+      "Tessera V4 resolution",
+      "Halo Fleet Manager max fleet size"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_list_price_usd": "2026-02-14",
+      "ki_tessera_v4_resolution_mp": "2026-02-14",
+      "ki_halo_max_fleet_size": "2025-03-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.tessera_v4.list_price_usd": 1650,
+      "catalog.tessera_v4.resolution_mp": 8,
+      "catalog.halo.max_fleet_size": 100
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2026-03-01",
+    "n_kis": 3
+  }
+}

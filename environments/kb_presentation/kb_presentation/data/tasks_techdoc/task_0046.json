@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0046",
+  "instruction": "To: Technical Writing Team  \nFrom: Sol, CEO  \nDate: March 21, 2025  \nSubject: Request for Internal Integration Guide Documentation  \n\nPlease prepare a formal integration guide in Markdown format for internal use, to be saved as /app/DOC.md. This document must reflect the current specifications as of March 21, 2025, and adhere to the following structure and content requirements.  \n\nThe guide must include the following headings: Overview, Prerequisites, Configuration, and Troubleshooting.  \n\nUnder Overview, clearly state that the maximum fleet size supported by Halo Fleet Manager is 250 units. Also include that the Sable-X2 model operates with a control range of up to 300 kilometers under standard conditions.  \n\nThe Prerequisites section must list all necessary hardware, software, and access requirements for integrating the Sable-X2 into a fleet managed by Halo Fleet Manager.  \n\nIn Configuration, provide step-by-step instructions for setting up communication between Halo Fleet Manager and the Sable-X2 fleet units, including range validation procedures.  \n\nThe Troubleshooting section should address common connectivity issues related to exceeding the Sable-X2\u2019s control range and managing fleets approaching the 250-unit limit in Halo Fleet Manager.  \n\nEnsure the document is concise, technically accurate, and based solely on verified internal knowledge. Upon completion, save the file to the designated path: /app/DOC.md.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-03-21",
+    "requires_kis": [
+      "ki_halo_max_fleet_size",
+      "ki_sable_x2_control_range_km"
+    ],
+    "required_values": [
+      100,
+      4.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Halo Fleet Manager max fleet size",
+      "Sable-X2 control range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_halo_max_fleet_size": "2025-03-20",
+      "ki_sable_x2_control_range_km": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2025-03-21",
+    "n_kis": 2
+  }
+}

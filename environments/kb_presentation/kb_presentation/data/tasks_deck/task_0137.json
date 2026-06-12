@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0137",
+  "instruction": "Hey, Marcus here\u2014just a quick one. I\u2019m putting together a deck for some new prospects we\u2019re onboarding, so I need a slide deck tailored for prospective customers with a focus on the key differentiators we\u2019ve been talking about. Can we make sure it pulls in the latest data as of December 16, 2025? Big thing\u2014I absolutely need that Lumen L3 accuracy metric highlighted clearly, like in millimeters. That number\u2019s been coming up in every conversation lately, and our clients are really zeroing in on precision. Let\u2019s make it visual, easy to grasp, but still technically solid. Keep the tone clean but not too stiff\u2014these are smart folks but not all engineers. Thanks!",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-12-16",
+    "requires_kis": [
+      "ki_lumen_l3_accuracy_mm"
+    ],
+    "required_values": [
+      40
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_accuracy_mm": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2025-12-16",
+    "n_kis": 1
+  }
+}

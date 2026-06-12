@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0166",
+  "instruction": "Hey \u2014 per our chat, can you draft release notes for the Drift-4 update as of mid February 2026? Just a quick one in Markdown, save it to /app/DOC.md.  \n\nNeed these sections:  \n- **Summary**  \n- **Changes** \u2013 include the new IP rating  \n- **Affected Models** \u2013 Drift-4 only  \n- **Upgrade Notes** \u2013 standard path applies  \n\nThanks! \ud83d\ude80",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-02-19",
+    "requires_kis": [
+      "ki_drift4_ip_rating"
+    ],
+    "required_values": [
+      "IP66"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_ip_rating": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2026-02-19",
+    "n_kis": 1
+  }
+}

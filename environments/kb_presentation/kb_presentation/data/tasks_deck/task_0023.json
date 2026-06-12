@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0023",
+  "instruction": "Meeting-prep note  \nFrom: Ko, Staff Firmware Engineer  \n\nFor customer briefing on January 5, 2025: prepare slide deck covering Sable-X2 I/O interface specifications and Drift-4 charge time performance. Ensure all data reflects current as-of January 5, 2025 figures. Deck to be shared with prospective customers\u2014maintain technical accuracy and brand consistency.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-01-05",
+    "requires_kis": [
+      "ki_sable_x2_interfaces",
+      "ki_drift4_charge_time_h"
+    ],
+    "required_values": [
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)",
+      "net @ n/a (fleet events)",
+      2.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the I/O interfaces of Sable-X2",
+      "Drift-4 charge time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_interfaces": "2024-12-30",
+      "ki_drift4_charge_time_h": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "formal",
+    "verb": "terse",
+    "as_of": "2025-01-05",
+    "n_kis": 2
+  }
+}

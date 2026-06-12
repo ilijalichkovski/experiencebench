@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0008",
+  "instruction": "hey ravi \u2014 drop a quick integration guide in /app/DOC.md by eod. markdown, keep it clean. as of nov 11, 2024.  \n\nneeds these sections:  \n- **Overview** \u2014 cover lumen l2 fov  \n- **Prerequisites** \u2014 call out cortex os min ram  \n- **Configuration** \u2014 standard setup steps  \n- **Troubleshooting** \u2014 common hiccups and fixes  \n\nno fluff, just what teams need to plug in fast.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2024-11-11",
+    "requires_kis": [
+      "ki_lumen_l2_fov_deg",
+      "ki_cortex_min_ram_mb"
+    ],
+    "required_values": [
+      360,
+      512
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 fov",
+      "Cortex OS min ram"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_fov_deg": "2024-10-20",
+      "ki_cortex_min_ram_mb": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "casual",
+    "verb": "terse",
+    "as_of": "2024-11-11",
+    "n_kis": 2
+  }
+}

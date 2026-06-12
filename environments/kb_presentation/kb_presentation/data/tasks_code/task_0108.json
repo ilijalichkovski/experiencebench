@@ -1,0 +1,67 @@
+{
+  "task_name": "task_0108",
+  "instruction": "To: Engineering  \nFrom: Yara, CFO  \nDate: September 22, 2025  \nSubject: Request for Catalog Snapshot \u2013 Action Required  \n\nHey team,\n\nNeed a quick CI fixture updated\u2014can you please create `/app/solution.py` that defines a `catalog` dict with current specs as of today, September 22, 2025? Pull all values directly from `/kb`.\n\nWe\u2019re locking in the following for a regression check:  \n- `catalog[\"drift8\"][\"charge_time_h\"]` \u2192 current charge time for Drift-8 AMR  \n- `catalog[\"lumen_l3\"][\"list_price_usd\"]` \u2192 Lumen L3 list price  \n- `catalog[\"lumen_l2\"][\"fov_deg\"]` \u2192 field of view for Lumen L2  \n- `catalog[\"drift4\"][\"ip_rating\"]` \u2192 IP rating for Drift-4  \n\nInclude `assert` statements next to each entry confirming the value pulled. No guesswork\u2014everything must reflect `/kb` as of right now.\n\nThanks,  \nYara",
+  "info": {
+    "family": "code",
+    "as_of": "2025-09-22",
+    "requires_kis": [
+      "ki_drift8_charge_time_h",
+      "ki_lumen_l3_list_price_usd",
+      "ki_lumen_l2_fov_deg",
+      "ki_drift4_ip_rating"
+    ],
+    "required_values": [
+      2.5,
+      6450,
+      360,
+      "IP66"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR charge time",
+      "Lumen L3 list price",
+      "Lumen L2 fov",
+      "Drift-4 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_charge_time_h": "2025-09-22",
+      "ki_lumen_l3_list_price_usd": "2025-08-05",
+      "ki_lumen_l2_fov_deg": "2024-10-20",
+      "ki_drift4_ip_rating": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift8.charge_time_h": 2.5,
+      "catalog.lumen_l3.list_price_usd": 6450,
+      "catalog.lumen_l2.fov_deg": 360,
+      "catalog.drift4.ip_rating": "IP66"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "casual",
+    "verb": "terse",
+    "as_of": "2025-09-22",
+    "n_kis": 4
+  }
+}

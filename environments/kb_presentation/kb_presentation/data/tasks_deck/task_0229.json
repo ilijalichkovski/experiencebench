@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0229",
+  "instruction": "Deck for a systems integrator by EOD? Need current (as of July 29, 2026) coverage on Sable-X4 camera integration and Drift-6 runtime support. Keep it concise.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-07-29",
+    "requires_kis": [
+      "ki_sable_x4_camera_mp",
+      "ki_drift6_runtime_h"
+    ],
+    "required_values": [
+      24,
+      6.62
+    ],
+    "forbidden_values": [
+      7.2
+    ],
+    "required_topics": [
+      "Sable-X4 camera",
+      "Drift-6 runtime"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_camera_mp": "2026-07-09",
+      "ki_drift6_runtime_h": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2026-07-29",
+    "n_kis": 2
+  }
+}

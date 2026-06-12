@@ -1,0 +1,64 @@
+{
+  "task_name": "task_0149",
+  "instruction": "Hey team, Yara here. I need a slide deck put together for the integrations team \u2014 something clear and technical but not overly detailed. As of mid January 2026, I'd like it to cover the fault codes and their corresponding meanings specifically for the Sable-X2 and Sable-X3 models. Make sure to differentiate between the two since there are some differences in how they report faults. Also include information on the Drift-8 AMR payload \u2014 we\u2019re integrating that into monitoring workflows, so the team needs to understand what data it carries and how it's formatted. Let me know if you need clarifications, but aim to have this ready by end of week.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-01-15",
+    "requires_kis": [
+      "ki_sable_x2_faultcodes",
+      "ki_sable_x3_faultcodes",
+      "ki_drift8_payload_kg"
+    ],
+    "required_values": [
+      "Dock alignment out of tolerance",
+      "Vehicle outside geofence",
+      "Battery below safe reserve",
+      "Drive motor over temperature",
+      "Payload exceeds rated limit",
+      "Sustained wheel slip detected",
+      "Fleet link lost > 5 s",
+      "Firmware older than required",
+      "LiDAR returns lost > 200 ms",
+      "Primary sensor occluded",
+      44
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the fault codes and meanings for Sable-X2",
+      "the fault codes and meanings for Sable-X3",
+      "Drift-8 AMR payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_faultcodes": "2024-12-30",
+      "ki_sable_x3_faultcodes": "2025-07-01",
+      "ki_drift8_payload_kg": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "neutral",
+    "verb": "medium",
+    "as_of": "2026-01-15",
+    "n_kis": 3
+  }
+}

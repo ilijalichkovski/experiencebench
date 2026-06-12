@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0148",
+  "instruction": "Hey there\u2014\n\nHope you\u2019re having a solid week! I just wanted to send a quick note of appreciation for all the work you\u2019ve been putting into the docs\u2014they\u2019ve been such a huge help in keeping everyone aligned, especially with how fast things have been moving.\n\nWe\u2019ve got the roadmap sync coming up next week, and I\u2019d like to get an internal release note drafted ahead of time to walk the team through the latest model updates. Could you please put together a Markdown release note, saved to `/app/DOC.md`, by EOD Thursday? \n\nThis will be focused on the January 15, 2026 (as-of date) changes so we\u2019re all working off the current spec. I know we\u2019re primarily rolling out the Drift-6 weight update this cycle, so it\u2019d be great to capture that clearly for the team.\n\nWhen you have a moment, please structure the note with the following sections:\n- **Summary**: a concise overview of the release\n- **Changes**: detailed description of what\u2019s new or modified, specifically including the update to Drift-6 weight\n- **Affected Models**: list the models impacted by the Drift-6 weight change\n- **Upgrade Notes**: any guidance or actions teams should take when upgrading\n\nThanks again for your attention to detail and for making complex stuff digestible. Let me know if you need a quick sync to clarify anything!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-01-15",
+    "requires_kis": [
+      "ki_drift6_weight_kg"
+    ],
+    "required_values": [
+      115
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_weight_kg": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2026-01-15",
+    "n_kis": 1
+  }
+}

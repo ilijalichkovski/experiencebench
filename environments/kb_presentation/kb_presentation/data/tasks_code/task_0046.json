@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0046",
+  "instruction": "To: Engineering Team  \nFrom: Sol, CEO  \nDate: March 21, 2025  \nSubject: Request for Configuration Catalog Snapshot \u2013 Action Required\n\nPlease prepare a Python module at `/app/solution.py` that captures the current state of key system specifications as of March 21, 2025. This file will serve as an official reference for the integration catalog and must be constructed to reflect only verified, up-to-date values sourced exclusively from the knowledge base (`/kb`).\n\nThe module must define a dictionary named `catalog`, structured such that:\n\n```python\ncatalog[entity_id][attribute]\n```\n\nevaluates to the current, authoritative value for that entity-attribute pair.\n\nSpecifically, include the following entries:\n\n- `catalog[\"halo\"][\"max_fleet_size\"]` \u2014 representing the maximum fleet size as defined in the Halo Fleet Manager configuration.\n- `catalog[\"sable_x2\"][\"control_range_km\"]` \u2014 reflecting the operational control range in kilometers for the Sable-X2 unit.\n\nAdditionally, include `assert` statements immediately following the `catalog` definition that document and verify each assigned value. These assertions must use only the values currently recorded in `/kb`, ensuring traceability and enabling automated validation.\n\nThis snapshot will be used in regression testing and cross-team alignment efforts, so accuracy and source fidelity are critical. Do not estimate or infer values\u2014retrieve them directly from `/kb`.\n\nPlease complete this task by end of day to maintain schedule alignment.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-03-21",
+    "requires_kis": [
+      "ki_halo_max_fleet_size",
+      "ki_sable_x2_control_range_km"
+    ],
+    "required_values": [
+      100,
+      4.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Halo Fleet Manager max fleet size",
+      "Sable-X2 control range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_halo_max_fleet_size": "2025-03-20",
+      "ki_sable_x2_control_range_km": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.halo.max_fleet_size": 100,
+      "catalog.sable_x2.control_range_km": 4.3
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2025-03-21",
+    "n_kis": 2
+  }
+}

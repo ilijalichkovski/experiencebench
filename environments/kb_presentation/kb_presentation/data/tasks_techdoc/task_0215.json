@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0215",
+  "instruction": "Hey, can you draft a release note in Markdown and save it to /app/DOC.md? Just keep it concise\u2014use the standard sections: Summary, Changes, Affected Models, Upgrade Notes. Do it as of June 19, 2026. Make sure to include the new list price for Lumen L2 and the updated latency specs for Tessera V4. Friendly tone, nothing too formal. Thanks!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-06-19",
+    "requires_kis": [
+      "ki_lumen_l2_list_price_usd",
+      "ki_tessera_v4_latency_ms"
+    ],
+    "required_values": [
+      8750,
+      16
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 list price",
+      "Tessera V4 latency"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_list_price_usd": "2024-10-20",
+      "ki_tessera_v4_latency_ms": "2026-02-14"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2026-06-19",
+    "n_kis": 2
+  }
+}

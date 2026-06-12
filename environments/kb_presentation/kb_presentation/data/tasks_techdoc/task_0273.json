@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0273",
+  "instruction": "Hey, could you put together a quick fault code reference doc for the Orveon Dock D1? I\u2019d like us to have an internal Markdown file ready for the team\u2014save it to /app/DOC.md. As of today, 2026-10-07, we need to cover specifically the footprint m2 model.  \n\nJust three sections: Summary, Fault Codes, and Recommended Actions. The Summary should briefly explain what the D1 m2 is and where it\u2019s used. Fault Codes should list all known active and historical codes relevant to this footprint. Then Recommended Actions should map each code to the right response\u2014diagnostics, resets, part swaps, or escalation paths.  \n\nLet me know if you need log samples or past case data. Appreciate it!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-10-07",
+    "requires_kis": [
+      "ki_dock_d1_footprint_m2"
+    ],
+    "required_values": [
+      0.83
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Orveon Dock D1 footprint m2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_dock_d1_footprint_m2": "2025-04-18"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2026-10-07",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "task_name": "task_0127",
+  "instruction": "Handing off to engineering: we need a snapshot of current CI configuration values as of November 11, 2025, pulled directly from /kb to lock in for regression testing. Please write a Python file at /app/solution.py that defines a dict named `catalog`, where `catalog[entity_id][attribute]` gives the current value from /kb.  \n\nPopulate it with exactly these entries\u2014do not source from anywhere else:  \n- Drift-8 AMR\u2019s active fault codes: E300, E201, E302, E503, E204, and E705  \n- Drift-8 AMR\u2019s runtime config: log_level, standoff_m, heartbeat_s, and max_tilt_deg  \n- Drift-4\u2019s turning_radius_m  \n- Drift-6\u2019s warranty_months  \n\nThis will anchor our compliance baseline, so accuracy and sourcing strictly from /kb is critical. No defaults, no stubs\u2014only what\u2019s live as of today.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-11-11",
+    "requires_kis": [
+      "ki_drift8_faultcodes",
+      "ki_drift8_config",
+      "ki_drift4_turning_radius_m",
+      "ki_drift6_warranty_months"
+    ],
+    "required_values": [
+      "Fleet link lost > 5 s",
+      "Firmware older than required",
+      "IMU heading drift over threshold",
+      "LiDAR returns lost > 200 ms",
+      "Battery below safe reserve",
+      "Primary sensor occluded",
+      "debug",
+      1.0,
+      2,
+      8,
+      0.58,
+      24
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the fault codes and meanings for Drift-8 AMR",
+      "the configuration parameters and defaults of Drift-8 AMR",
+      "Drift-4 turning radius",
+      "Drift-6 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_faultcodes": "2025-09-27",
+      "ki_drift8_config": "2025-09-27",
+      "ki_drift4_turning_radius_m": "2024-09-15",
+      "ki_drift6_warranty_months": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift8.fault_E300": "Fleet link lost > 5 s",
+      "catalog.drift8.fault_E201": "Firmware older than required",
+      "catalog.drift8.fault_E302": "IMU heading drift over threshold",
+      "catalog.drift8.fault_E503": "LiDAR returns lost > 200 ms",
+      "catalog.drift8.fault_E204": "Battery below safe reserve",
+      "catalog.drift8.fault_E705": "Primary sensor occluded",
+      "catalog.drift8.cfg_log_level": "debug",
+      "catalog.drift8.cfg_standoff_m": 1.0,
+      "catalog.drift8.cfg_heartbeat_s": 2,
+      "catalog.drift8.cfg_max_tilt_deg": 8,
+      "catalog.drift4.turning_radius_m": 0.58,
+      "catalog.drift6.warranty_months": 24
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2025-11-11",
+    "n_kis": 4
+  }
+}

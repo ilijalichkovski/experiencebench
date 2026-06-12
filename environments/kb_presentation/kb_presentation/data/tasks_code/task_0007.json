@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0007",
+  "instruction": "Hey there! \ud83d\udc4b Hope you're having a great start to the week!\n\nI'm putting together a spec snapshot for the next phase of our Cortex OS rollout, and I\u2019d love your help locking in a canonical view of our current supported models as of **November 11, 2024**. Could you please create a small Python file at `/app/solution.py` that defines a dictionary called `catalog`? This will help us use it as a consistent reference point in CI and for regression testing going forward.\n\nSpecifically, I need it to include just this one key for now (but structured to be expandable later):\n\n- `catalog[\"cortex\"][\"supported_models\"]` \u2014 this should hold the **current** list of supported models for Cortex OS, as recorded in `/kb` as of today (2024-11-11). No retro values or guesses \u2014 just the live state from the knowledge base.\n\nNothing fancy \u2014 just a clean, minimal `.py` file that defines the `catalog` dict with the above. We\u2019ll treat this as a point-in-time fixture so we can baseline future changes.\n\nThanks so much! Let me know if anything\u2019s unclear. \ud83d\ude4c",
+  "info": {
+    "family": "code",
+    "as_of": "2024-11-11",
+    "requires_kis": [
+      "ki_cortex_supported_models"
+    ],
+    "required_values": [
+      "Drift + Sable"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex OS supported models"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex_supported_models": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.cortex.supported_models": "Drift + Sable"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2024-11-11",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0292",
+  "instruction": "Hey\u2014can you drop a quick Python file at /app/solution.py for our meeting prep? Need a `catalog` dict with current values from /kb as of 2026-11-11. Just this one entry for now: `catalog[\"drift6\"][\"weight_kg\"]` (Drift-6 weight). Let\u2019s keep it clean\u2014pull straight from /kb, no guesswork.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-11-11",
+    "requires_kis": [
+      "ki_drift6_weight_kg"
+    ],
+    "required_values": [
+      115
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_weight_kg": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift6.weight_kg": 115
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2026-11-11",
+    "n_kis": 1
+  }
+}

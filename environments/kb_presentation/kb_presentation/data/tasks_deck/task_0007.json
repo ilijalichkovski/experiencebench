@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0007",
+  "instruction": "Hey team! \ud83d\udc4b Hope you're all having a great start to the week. I'm putting together a deck for our upcoming conversations with warehouse-ops buyers and wanted to make sure we\u2019re aligned on the content. Could you help me get a solid slide deck pulled together by end of week?\n\nWe\u2019ll be sharing this with warehouse-ops decision-makers who are really focused on platform reliability and long-term compatibility, so it\u2019s key we get the details just right. As of today\u2014November 11, 2024\u2014I\u2019d love the deck to clearly lay out which hardware models are officially supported under Cortex OS. These buyers need to know exactly what\u2019s in scope for deployment, maintenance, and future-proofing their fleets. Let\u2019s make sure we\u2019re highlighting the full range of compatible models based on the latest internal data, and maybe include a quick note about support timelines if we have that info handy.\n\nNothing too flashy\u2014just clear, accurate, and buyer-focused. Thanks so much for pulling this together! \ud83d\ude4c",
+  "info": {
+    "family": "deck",
+    "as_of": "2024-11-11",
+    "requires_kis": [
+      "ki_cortex_supported_models"
+    ],
+    "required_values": [
+      "Drift + Sable"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex OS supported models"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex_supported_models": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2024-11-11",
+    "n_kis": 1
+  }
+}

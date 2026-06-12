@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0072",
+  "instruction": "MEMORANDUM  \nFROM: Marcus, Chief of Staff  \nDATE: 2025-06-29  \nSUBJECT: Catalog Snapshot for Sable-X3 and Lumen L2  \n\nPrepare a Python file at /app/solution.py that defines a dictionary named `catalog`, capturing the current values as of 2025-06-29 from /kb.  \n\nInclude the following entries:  \n- catalog[\"sable_x3\"][\"max_wind_ms\"] \u2014 record the current maximum wind tolerance for the Sable-X3 platform  \n- catalog[\"lumen_l2\"][\"points_per_sec\"] \u2014 record the current point processing rate for the Lumen L2 sensor  \n\nValues must be sourced exclusively from /kb. Do not estimate or populate with defaults.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-06-29",
+    "requires_kis": [
+      "ki_sable_x3_max_wind_ms",
+      "ki_lumen_l2_points_per_sec"
+    ],
+    "required_values": [
+      10.1,
+      600000
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 max wind",
+      "Lumen L2 points per sec"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_max_wind_ms": "2025-06-12",
+      "ki_lumen_l2_points_per_sec": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x3.max_wind_ms": 10.1,
+      "catalog.lumen_l2.points_per_sec": 600000
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2025-06-29",
+    "n_kis": 2
+  }
+}

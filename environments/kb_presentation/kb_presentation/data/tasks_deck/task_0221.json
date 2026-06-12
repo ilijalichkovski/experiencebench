@@ -1,0 +1,60 @@
+{
+  "task_name": "task_0221",
+  "instruction": "So, uh, hey \u2014 this is Bea, from docs. I\u2019m putting together a slide deck for an enterprise customer, and I need it to be solid, you know? It\u2019s for early July 2026, so make sure anything in there reflects what\u2019s current *as of that time* \u2014 none of the old spec stuff, please. Anyway, the ask is pretty focused: I need the slide deck to cover the fault codes for Drift-6 \u2014 like, all the ones that are still active or relevant \u2014 and what each one actually *means* in practice. Not just the code, but the real-world implication. Also, gotta include the official weight of the Drift-6 unit itself; that\u2019s non-negotiable for this client. They\u2019re doing some integration planning, so precision matters. Yeah, just make sure both of those points are in there, clear and sourced right from the internal systems. Thanks.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-07-04",
+    "requires_kis": [
+      "ki_drift6_faultcodes",
+      "ki_drift6_weight_kg"
+    ],
+    "required_values": [
+      "Fleet link lost > 5 s",
+      "Dock alignment out of tolerance",
+      "Emergency stop engaged",
+      "Firmware older than required",
+      "Vehicle outside geofence",
+      "IMU heading drift over threshold",
+      "Battery below safe reserve",
+      "Payload exceeds rated limit",
+      "Primary sensor occluded",
+      115
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the fault codes and meanings for Drift-6",
+      "Drift-6 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_faultcodes": "2025-03-22",
+      "ki_drift6_weight_kg": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2026-07-04",
+    "n_kis": 2
+  }
+}

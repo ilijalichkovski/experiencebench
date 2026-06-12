@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0208",
+  "instruction": "To: Prospective Customers  \nFrom: Tom, Marketing Lead  \nDate: June 4, 2026  \nSubject: Product Overview Deck Request  \n\nDear valued partners,\n\nI hope this message finds you well. As we continue to strengthen our engagement with innovative organizations like yours, I\u2019d like to share an up-to-date overview of our current platform capabilities.  \n\nTo ensure you have the most accurate and comprehensive information, I kindly request the latest internal slide deck intended for prospective customers, current as of June 4, 2026. Specifically, it would be helpful if the deck includes coverage of the recent Cortex OS release, highlighting its latest features and performance enhancements. Additionally, please confirm that the material reflects the full specifications of the Drift-6 model, particularly its maximum grade capability.  \n\nThis will support our efforts in delivering technically sound, relevant demonstrations that align with customer expectations. Thank you for your support in maintaining the consistency and quality of our outreach.  \n\nBest regards,  \nTom  \nMarketing Lead",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-06-04",
+    "requires_kis": [
+      "ki_cortex_latest_version",
+      "ki_drift6_max_grade_pct"
+    ],
+    "required_values": [
+      "6.1",
+      12
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex OS latest",
+      "Drift-6 max grade"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex_latest_version": "2024-08-01",
+      "ki_drift6_max_grade_pct": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2026-06-04",
+    "n_kis": 2
+  }
+}

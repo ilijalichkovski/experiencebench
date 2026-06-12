@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0247",
+  "instruction": "To: Engineering Team  \nFrom: Ko, Staff Firmware Engineer  \nDate: September 1, 2026  \nSubject: Request for Catalog Snapshot \u2013 Sable-X3 Interface Configuration (Late August 2026 Baseline)  \n\nDear Team,  \n\nI hope this message finds you well. I\u2019d like to thank you in advance for your continued support in maintaining accurate system references.  \n\nAs part of an upcoming firmware traceability review, I kindly request a Python script be prepared that captures the definitive interface configuration state of the Sable-X3 platform as of late August 2026. This will serve as a consistent baseline for validation across integration pipelines.  \n\nPlease create a file at `/app/solution.py` that defines a dictionary named `catalog`, populated with current values read directly from `/kb`. Specifically, the following entries must be included:  \n\n- `catalog[\"sable_x3\"][\"iface_USB-C\"]` \u2014 current value for Sable-X3 USB-C interface support  \n- `catalog[\"sable_x3\"][\"iface_EtherCAT\"]` \u2014 current value for Sable-X3 EtherCAT interface capability  \n- `catalog[\"sable_x3\"][\"iface_GPIO-8\"]` \u2014 current value for Sable-X3 8-channel GPIO interface availability  \n\nAll values should reflect the authoritative state recorded in `/kb` as of late August 2026. Please ensure no values are hard-coded or inferred\u2014only those explicitly present in the knowledge base should be used.  \n\nThis script will be used as a catalog fixture in regression testing, so accuracy and consistency are critical. I truly appreciate your attention to detail and timely assistance in helping lock down this reference point.  \n\nBest regards,  \nKo",
+  "info": {
+    "family": "code",
+    "as_of": "2026-08-23",
+    "requires_kis": [
+      "ki_sable_x3_interfaces"
+    ],
+    "required_values": [
+      "io @ 10 Gbps (service + logs)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the I/O interfaces of Sable-X3"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_interfaces": "2025-07-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x3.iface_USB-C": "io @ 10 Gbps (service + logs)",
+      "catalog.sable_x3.iface_EtherCAT": "bus @ 100 Mbps (high-rate telemetry)",
+      "catalog.sable_x3.iface_GPIO-8": "io @ n/a (aux peripherals)"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2026-08-23",
+    "n_kis": 1
+  }
+}

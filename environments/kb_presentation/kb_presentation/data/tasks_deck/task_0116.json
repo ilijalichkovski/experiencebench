@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0116",
+  "instruction": "Meeting-prep note \u2014 2025-10-22\n\nWe\u2019re preparing for a customer-facing technical review with prospective clients evaluating our automation stack, and I\u2019d like a slide deck tailored to their expectations around integration readiness and power infrastructure. Given their likely focus on deployment logistics and compatibility with existing systems, the presentation should cover the I/O interfaces of the Drift-8 AMR in detail\u2014emphasizing supported protocols, physical port configurations, extensibility options, and real-world interfacing scenarios with warehouse control systems. Additionally, the deck must include a dedicated section on Lumen L2 power, outlining its role in sustaining fleet operations, compatibility with Drift-8\u2019s charging cycles, and how the pairing supports continuous runtime in variable-shift environments. Ensure all specifications reflect the current product state as of today, 2025-10-22, with accurate technical baselines pulled from internal documentation. This is not a sales overview\u2014it should maintain an engineering-grade tone appropriate for technical decision-makers in logistics and operations.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-10-22",
+    "requires_kis": [
+      "ki_drift8_interfaces",
+      "ki_lumen_l2_power_w"
+    ],
+    "required_values": [
+      "net @ n/a (fleet events)",
+      "io @ n/a (aux peripherals)",
+      "io @ 10 Gbps (service + logs)",
+      8
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the I/O interfaces of Drift-8 AMR",
+      "Lumen L2 power"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_interfaces": "2025-09-27",
+      "ki_lumen_l2_power_w": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2025-10-22",
+    "n_kis": 2
+  }
+}

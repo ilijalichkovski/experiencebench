@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0099",
+  "instruction": "Hey there\u2014hope you're having a solid week! \n\nI\u2019ve been meaning to loop you in on something important. With the Lumen L2 rollout picking up steam heading into late August 2025, we\u2019re seeing more cross-functional teams\u2014support, hardware ops, even some folks on the sustainability side\u2014asking for a clear, centralized reference on the device\u2019s core capabilities and constraints. It\u2019s clear we need a solid spec sheet to keep everyone aligned and reduce redundant inquiries.\n\nWould you be up for drafting a clean, internal-facing Markdown document to serve as the go-to source of truth? We\u2019d love to have it saved to `/app/DOC.md` when ready. Your knack for turning dense technical details into digestible content is exactly what this needs.\n\nWhen you get a chance, could you structure it with the following sections: **Overview**, **Specifications**, and **Operating Notes**?  \n\nIn particular, please make sure to cover the Lumen L2\u2019s power characteristics\u2014things like input voltage range, typical and peak power draw, thermal envelope, and anything relevant for deployment in diverse environments. Teams are especially keen to understand safe operating margins and any power-saving modes now that we\u2019re looking at broader edge deployments.\n\nThanks so much for owning this\u2014it really makes a difference across the org. Let me know if you need a quick sync to align on any details, but otherwise, go ahead when it fits your flow.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-08-28",
+    "requires_kis": [
+      "ki_lumen_l2_power_w"
+    ],
+    "required_values": [
+      8
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 power"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_power_w": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2025-08-28",
+    "n_kis": 1
+  }
+}

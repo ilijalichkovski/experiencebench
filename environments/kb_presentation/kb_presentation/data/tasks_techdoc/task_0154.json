@@ -1,0 +1,60 @@
+{
+  "task_name": "task_0154",
+  "instruction": "Hey, Tom here\u2014hope you're doing well! I really appreciate you taking this on; I know how swamped things get, and the fact that you're making time for it means a lot.  \n\nLook, I need a spec sheet put together for internal use\u2014specifically in Markdown, saved to `/app/DOC.md`. Could you go ahead and draft that up when you get a moment? Just want to make sure we\u2019ve got something clear and consistent on hand for cross-team reference.  \n\nAs of the 2026-01-25 internal knowledge base, we need it split into three clear sections: **Overview**, **Specifications**, and **Operating Notes**.  \n\nUnder **Overview**, let\u2019s keep it high-level but informative\u2014nothing too technical yet, just a solid intro that sets the stage.  \n\nThen in **Specifications**, we absolutely need the current L2 model\u2019s weight listed\u2014so pull the exact figure for the Lumen L2 as of that date, whatever\u2019s in the kb. Also, make sure to include the runtime value for the Drift-6 under that same section.  \n\nFinally, in **Operating Notes**, just a concise summary of key usage considerations\u2014best practices, environmental limits, anything relevant from the kb that field teams or support should know day-to-day.  \n\nNothing too flashy\u2014clean, accurate, and sourced only from what\u2019s officially documented as of this week. And again, seriously\u2014I really appreciate you knocking this out.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-01-25",
+    "requires_kis": [
+      "ki_lumen_l2_weight_g",
+      "ki_drift6_runtime_h"
+    ],
+    "required_values": [
+      250,
+      6.62
+    ],
+    "forbidden_values": [
+      7.2
+    ],
+    "required_topics": [
+      "Lumen L2 weight",
+      "Drift-6 runtime"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_weight_g": "2024-10-20",
+      "ki_drift6_runtime_h": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2026-01-25",
+    "n_kis": 2
+  }
+}

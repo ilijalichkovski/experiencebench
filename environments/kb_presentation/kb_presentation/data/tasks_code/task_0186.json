@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0186",
+  "instruction": "Priya: Need a Python file at /app/solution.py by EOD \u2014 define a dict `catalog` with current values from /kb as of early April 2026. Specifically include catalog[\"lumen_l2\"][\"points_per_sec\"] (Lumen L2 points per second). Pull actual values from /kb, no stubs. This is for a CI catalog snapshot.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-04-05",
+    "requires_kis": [
+      "ki_lumen_l2_points_per_sec"
+    ],
+    "required_values": [
+      600000
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 points per sec"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_points_per_sec": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.lumen_l2.points_per_sec": 600000
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2026-04-05",
+    "n_kis": 1
+  }
+}

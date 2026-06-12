@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0183",
+  "instruction": "[ENG-482] Snapshot current hardware specs into Python catalog dict  \nFrom: Priya, Engineering Manager  \n\nAs of 2026-03-31, create `/app/solution.py` defining a dict `catalog` with current values from `/kb`:  \n- `catalog[\"tessera_v4\"][\"resolution_mp\"]` \u2190 Tessera V4 resolution  \n- `catalog[\"drift6\"][\"payload_kg\"]` \u2190 Drift-6 payload capacity  \n\nUse live data from `/kb` only. No additional entries.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-03-31",
+    "requires_kis": [
+      "ki_tessera_v4_resolution_mp",
+      "ki_drift6_payload_kg"
+    ],
+    "required_values": [
+      8,
+      44
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 resolution",
+      "Drift-6 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_resolution_mp": "2026-02-14",
+      "ki_drift6_payload_kg": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.tessera_v4.resolution_mp": 8,
+      "catalog.drift6.payload_kg": 44
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2026-03-31",
+    "n_kis": 2
+  }
+}

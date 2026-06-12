@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0236",
+  "instruction": "@tech-ops-team, good morning.  \n\nPer our Q3 integration planning, I\u2019d like to request an internal integration guide to be drafted in Markdown and saved to `/app/DOC.md`. The document should reflect the current state of our system as of early August 2026.  \n\nPlease structure the guide with the following sections:  \n- **Overview** \u2014 include a concise summary of the integration\u2019s purpose and scope, specifically noting support for Lumen L3 points per second.  \n- **Prerequisites** \u2014 list all required access, permissions, and dependencies needed before initiating the integration.  \n- **Configuration** \u2014 detail the step-by-step setup process, including any environment variables, API endpoints, and authentication methods.  \n- **Troubleshooting** \u2014 provide common error scenarios and recommended resolution paths.  \n\nEnsure all technical details align with the internal knowledge base. This guide will serve as a reference for onboarding partner teams, so clarity and completeness are essential.  \n\nThank you for prioritizing this. Let me know if you need any context.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-08-08",
+    "requires_kis": [
+      "ki_lumen_l3_points_per_sec"
+    ],
+    "required_values": [
+      1200000
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 points per sec"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_points_per_sec": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-08-08",
+    "n_kis": 1
+  }
+}

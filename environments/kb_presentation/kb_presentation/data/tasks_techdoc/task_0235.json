@@ -1,0 +1,60 @@
+{
+  "task_name": "task_0235",
+  "instruction": "Reggie here \u2014 we\u2019ve got a critical need for a fault code reference doc ASAP. Please create a Markdown file and save it to /app/DOC.md with the following sections: Summary, Fault Codes, and Recommended Actions. This is time-sensitive \u2014 we\u2019re fielding incoming alerts and need consistency in responses by early August 2026.\n\nThe doc must cover Drift-4 fault codes and their specific meanings. Each code should be clearly defined so support teams can triage accurately. Don\u2019t forget to include actionable steps under Recommended Actions based on each code\u2019s severity and context. Let\u2019s make sure this reflects current system behavior as of early August 2026.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-08-03",
+    "requires_kis": [
+      "ki_drift4_faultcodes"
+    ],
+    "required_values": [
+      "Fleet link lost > 5 s",
+      "Emergency stop engaged",
+      "Firmware older than required",
+      "LiDAR returns lost > 200 ms",
+      "Drive motor over temperature",
+      "Primary sensor occluded",
+      "Sustained wheel slip detected"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the fault codes and meanings for Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_faultcodes": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2026-08-03",
+    "n_kis": 1
+  }
+}

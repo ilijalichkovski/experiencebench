@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0187",
+  "instruction": "Hey \u2014 per our chat, can you draft an integration guide in Markdown and drop it at /app/DOC.md? Make sure it\u2019s current as of 2026-04-10.\n\nNeed these sections: Overview, Prerequisites, Configuration, Troubleshooting.  \nInclude a note about Tessera V3 frame rate limits in the relevant section.\n\nKeep it clean, no fluff. Thanks.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-04-10",
+    "requires_kis": [
+      "ki_tessera_v3_frame_rate_fps"
+    ],
+    "required_values": [
+      60
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V3 frame rate"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v3_frame_rate_fps": "2025-01-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "casual",
+    "verb": "terse",
+    "as_of": "2026-04-10",
+    "n_kis": 1
+  }
+}

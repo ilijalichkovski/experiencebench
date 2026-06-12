@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0171",
+  "instruction": "Hey, can you draft the release note for me and drop it at /app/DOC.md?  \nMarkdown, quick one-pager as of early March 2026.  \n\nNeed these sections:  \n- **Summary**  \n- **Changes** \u2013 mention Tessera V4 frame rate bump and Drift-8 AMR warranty extension  \n- **Affected Models** \u2013 include both Tessera V4 and Drift-8 AMR  \n- **Upgrade Notes**  \n\nKeep it crisp \u2014 thanks!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-03-01",
+    "requires_kis": [
+      "ki_tessera_v4_frame_rate_fps",
+      "ki_drift8_warranty_months"
+    ],
+    "required_values": [
+      30,
+      12
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 frame rate",
+      "Drift-8 AMR warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_frame_rate_fps": "2026-02-14",
+      "ki_drift8_warranty_months": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2026-03-01",
+    "n_kis": 2
+  }
+}

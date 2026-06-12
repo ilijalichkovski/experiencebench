@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0054",
+  "instruction": "**[JIRA Ticket]**\n\n**Project:** RevOps Integration  \n**Issue Type:** Task  \n**Summary:** Generate Python catalog snapshot with current product specs as of April 20, 2025  \n**Reporter:** Ravi, RevOps  \n**Priority:** Medium  \n**Due Date:** April 24, 2025  \n\n**Description:**\n\nPlease create a Python file at `/app/solution.py` that defines a dictionary named `catalog`, capturing the current state of specified product attributes as documented in the knowledge base (`/kb`) as of **April 20, 2025**. This will serve as a reference snapshot for downstream pricing and compliance validation.\n\nThe `catalog` dict must follow this structure:  \n`catalog[<entity_id>][<attribute>] = <current_value>`\n\nInclude **only** the following entity-attribute pairs, sourcing values strictly from `/kb` (do not hardcode or estimate):\n\n- `catalog[\"dock_d1\"][\"list_price_usd\"]` \u2014 Current list price in USD for Orveon Dock D1  \n- `catalog[\"sable_x2\"][\"control_range_km\"]` \u2014 Current maximum control range in kilometers for Sable-X2\n\nAdditionally, include `assert` statements immediately after the catalog definition to document and verify each assigned value against its expected current value from `/kb`. These assertions serve as audit guards and must reflect the actual KB state on April 20, 2025.\n\nExample snippet structure:\n```python\nassert catalog[\"dock_d1\"][\"list_price_usd\"] == <value_from_kb>, \"Orveon Dock D1 list price as of 2025-04-20\"\n```\n\nEnsure the script runs without errors and that all values are accurately pulled from `/kb` as of the stated date. This file will be used in automation fixtures, so correctness and traceability are critical.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-04-20",
+    "requires_kis": [
+      "ki_dock_d1_list_price_usd",
+      "ki_sable_x2_control_range_km"
+    ],
+    "required_values": [
+      9350,
+      4.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Orveon Dock D1 list price",
+      "Sable-X2 control range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_dock_d1_list_price_usd": "2025-04-18",
+      "ki_sable_x2_control_range_km": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.dock_d1.list_price_usd": 9350,
+      "catalog.sable_x2.control_range_km": 4.3
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2025-04-20",
+    "n_kis": 2
+  }
+}

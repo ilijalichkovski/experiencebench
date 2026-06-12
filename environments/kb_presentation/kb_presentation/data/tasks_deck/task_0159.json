@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0159",
+  "instruction": "Handoff note from Priya, Engineering Manager \u2013 2026-02-04  \n\nPassing over some early work for the leadership deck on the Drift-8 integration. Right now it\u2019s focused on the AMR payload capabilities\u2014specifically how we\u2019re leveraging its modularity to support multi-modal missions with dynamic reconfiguration. The current build shows solid progress in reducing deployment latency and improving task handoff reliability between robots. Let me know if you want to expand into scaling or fleet management angles, but this version keeps it centered on payload functionality as requested. Deck\u2019s on-brand and uses the latest specs from the internal repo.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-02-04",
+    "requires_kis": [
+      "ki_drift8_payload_kg"
+    ],
+    "required_values": [
+      44
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_payload_kg": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2026-02-04",
+    "n_kis": 1
+  }
+}

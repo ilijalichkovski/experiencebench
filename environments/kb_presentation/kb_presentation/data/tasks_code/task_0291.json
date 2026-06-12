@@ -1,0 +1,64 @@
+{
+  "task_name": "task_0291",
+  "instruction": "[URGENT] - Need updated CI catalog snapshot for Drift-4 fault codes as of early November 2026\n\n@engineering-team: We're finalizing the Q4 regression suite and need a canonical reference for current Drift-4 fault code states directly from /kb. Please create `/app/solution.py` that defines a dictionary named `catalog` containing the following (and only the following) entries, each pulled from their *current* values in /kb as of early November 2026:\n\n- catalog[\"drift4\"][\"fault_E500\"]  // Drift-4 fault E500  \n- catalog[\"drift4\"][\"fault_E701\"]  // Drift-4 fault E701  \n- catalog[\"drift4\"][\"fault_E602\"]  // Drift-4 fault E602  \n- catalog[\"drift4\"][\"fault_E203\"]  // Drift-4 fault E203  \n- catalog[\"drift4\"][\"fault_E104\"]  // Drift-4 fault E104  \n- catalog[\"drift4\"][\"fault_E505\"]  // Drift-4 fault E505  \n- catalog[\"drift4\"][\"fault_E506\"]  // Drift-4 fault E506  \n\nThis is time-sensitive \u2014 required for tomorrow\u2019s compliance sync. Do *not* infer or hardcode values; source must be /kb as of the stated date. No additional keys or nested structures needed. Keep it minimal and precise.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-11-06",
+    "requires_kis": [
+      "ki_drift4_faultcodes"
+    ],
+    "required_values": [
+      "Fleet link lost > 5 s",
+      "Emergency stop engaged",
+      "Firmware older than required",
+      "LiDAR returns lost > 200 ms",
+      "Drive motor over temperature",
+      "Primary sensor occluded",
+      "Sustained wheel slip detected"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the fault codes and meanings for Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_faultcodes": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift4.fault_E500": "Fleet link lost > 5 s",
+      "catalog.drift4.fault_E701": "Emergency stop engaged",
+      "catalog.drift4.fault_E602": "Firmware older than required",
+      "catalog.drift4.fault_E203": "LiDAR returns lost > 200 ms",
+      "catalog.drift4.fault_E104": "Drive motor over temperature",
+      "catalog.drift4.fault_E505": "Primary sensor occluded",
+      "catalog.drift4.fault_E506": "Sustained wheel slip detected"
+    }
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2026-11-06",
+    "n_kis": 1
+  }
+}

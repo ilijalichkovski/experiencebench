@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0102",
+  "instruction": "Meeting-prep note \u2014 early September 2025\n\nWe\u2019re briefing an enterprise customer next week and need a slide deck that reflects current specs and pricing as of early September 2025. Ensure the deck clearly covers Lumen L3\u2019s list price in market-ready terms \u2014 no internal approximations, just the official published rate. Include the latest Lumen L3 performance metric in points per second, making sure it\u2019s the finalized benchmark figure from the most recent validation run. Also confirm inclusion of Drift-4\u2019s top operational speed under sustained load; the customer will be comparing throughput across platforms, so accuracy here is critical. Deck must be customer-facing clean \u2014 branded right, no internal jargon or draft markings.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-09-02",
+    "requires_kis": [
+      "ki_lumen_l3_list_price_usd",
+      "ki_lumen_l3_points_per_sec",
+      "ki_drift4_top_speed_ms"
+    ],
+    "required_values": [
+      6450,
+      1200000,
+      1.5
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 list price",
+      "Lumen L3 points per sec",
+      "Drift-4 top speed"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_list_price_usd": "2025-08-05",
+      "ki_lumen_l3_points_per_sec": "2025-08-05",
+      "ki_drift4_top_speed_ms": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2025-09-02",
+    "n_kis": 3
+  }
+}

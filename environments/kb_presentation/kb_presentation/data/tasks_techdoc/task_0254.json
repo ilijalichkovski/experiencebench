@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0254",
+  "instruction": "Hey, can you draft a release note for the Drift-6 config update? Need it in Markdown and saved to /app/DOC.md. As of mid September 2026 specs, so make sure it reflects current defaults.  \n\nDocument should have these sections: Summary, Changes, Affected Models, and Upgrade Notes.  \n\nUnder Summary, include an overview of the Drift-6 configuration parameters and their default settings\u2014we need that clearly laid out. The Changes section should note any recent tweaks to those defaults. Affected Models must list all devices using Drift-6. Upgrade Notes should call out any backward compatibility concerns or migration steps for teams moving to the new defaults.  \n\nLet me know if you need clarification, but aim to wrap this up today.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-09-12",
+    "requires_kis": [
+      "ki_drift6_config"
+    ],
+    "required_values": [
+      1.0,
+      "warn",
+      100
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the configuration parameters and defaults of Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_config": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "brisk",
+    "verb": "medium",
+    "as_of": "2026-09-12",
+    "n_kis": 1
+  }
+}

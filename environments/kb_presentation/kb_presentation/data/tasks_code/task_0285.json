@@ -1,0 +1,78 @@
+{
+  "task_name": "task_0285",
+  "instruction": "To: Engineering Team  \nFrom: Sol, CEO  \nDate: November 8, 2026  \nSubject: Request for Catalog Snapshot as Python Artifact \u2013 /app/solution.py  \n\nDear Team,\n\nI hope this message finds you well. As we continue to align our integration and validation efforts across multiple systems, I\u2019d like to formally request the creation of a lightweight, reproducible snapshot of certain key configuration and capability values currently in use across our product line. This will serve as a reference point for upcoming regression testing and will also support consistency checks in our CI pipelines.\n\nSpecifically, I ask that you prepare a Python file located at `/app/solution.py` that defines a dictionary named `catalog`. This dictionary should reflect the **current** operational and configuration parameters as they exist in the knowledge base (`/kb`) as of **early November 2026**. Please ensure that these values are read directly from `/kb` and not inferred or hardcoded from memory, to preserve accuracy.\n\nThe `catalog` dictionary should be structured such that `catalog[entity_id][attribute]` returns the present value of that attribute for the given entity. Only the following entries are required for this iteration\u2014please include exactly these and no others:\n\n- `catalog[\"drift6\"][\"cfg_standoff_m\"]` \u2014 representing the current standoff distance setting for Drift-6  \n- `catalog[\"drift6\"][\"cfg_heartbeat_s\"]` \u2014 the active heartbeat interval in seconds for Drift-6  \n- `catalog[\"drift6\"][\"cfg_log_level\"]` \u2014 the configured log verbosity level for Drift-6  \n- `catalog[\"drift6\"][\"cfg_speed_cap_pct\"]` \u2014 the percentage-based speed limit currently applied to Drift-6  \n- `catalog[\"drift6\"][\"turning_radius_m\"]` \u2014 the verified turning radius in meters for Drift-6  \n- `catalog[\"lumen_l2\"][\"range_m\"]` \u2014 the operational range in meters for the Lumen L2 model  \n- `catalog[\"sable_x3\"][\"cfg_speed_cap_pct\"]` \u2014 the speed cap percentage setting for Sable-X3  \n- `catalog[\"sable_x3\"][\"cfg_max_tilt_deg\"]` \u2014 the maximum allowable tilt angle in degrees for Sable-X3  \n- `catalog[\"sable_x3\"][\"cfg_standoff_m\"]` \u2014 the standoff distance configuration for Sable-X3  \n\nPlease ensure that the implementation pulls these values from `/kb` at generation time, so the output reflects the true state of the system as of the stated date. This file will be used as a reference fixture, so correctness and traceability are essential.\n\nThank you for your attention to detail and your continued commitment to building reliable, well-documented systems. Let me know if you need any clarification\u2014otherwise, I look forward to seeing the solution in place shortly.\n\nWarm regards,  \nSol",
+  "info": {
+    "family": "code",
+    "as_of": "2026-11-01",
+    "requires_kis": [
+      "ki_drift6_config",
+      "ki_lumen_l2_range_m",
+      "ki_sable_x3_config",
+      "ki_drift6_turning_radius_m"
+    ],
+    "required_values": [
+      1.0,
+      "warn",
+      100,
+      148,
+      90,
+      16,
+      0.6,
+      1.25
+    ],
+    "forbidden_values": [
+      135
+    ],
+    "required_topics": [
+      "the configuration parameters and defaults of Drift-6",
+      "Lumen L2 range",
+      "the configuration parameters and defaults of Sable-X3",
+      "Drift-6 turning radius"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_config": "2025-03-22",
+      "ki_lumen_l2_range_m": "2024-10-20",
+      "ki_sable_x3_config": "2025-07-01",
+      "ki_drift6_turning_radius_m": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift6.cfg_standoff_m": 1.0,
+      "catalog.drift6.cfg_heartbeat_s": 1,
+      "catalog.drift6.cfg_log_level": "warn",
+      "catalog.drift6.cfg_speed_cap_pct": 100,
+      "catalog.lumen_l2.range_m": 148,
+      "catalog.sable_x3.cfg_speed_cap_pct": 90,
+      "catalog.sable_x3.cfg_max_tilt_deg": 16,
+      "catalog.sable_x3.cfg_standoff_m": 0.6,
+      "catalog.drift6.turning_radius_m": 1.25
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2026-11-01",
+    "n_kis": 4
+  }
+}

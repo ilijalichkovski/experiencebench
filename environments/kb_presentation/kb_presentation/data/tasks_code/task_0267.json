@@ -1,0 +1,71 @@
+{
+  "task_name": "task_0267",
+  "instruction": "Hey, mind whipping up a quick Python file at `/app/solution.py` for me? \n\nI need a dict called `catalog` that captures the current known-good values from `/kb` as of early October 2026 \u2014 basically a snapshot of a few key specs we\u2019re tracking for regression purposes.\n\nCould you make sure it includes:\n- `catalog[\"sable_x4\"][\"mode_manual\"]` (current state of Sable-X4 manual mode)\n- `catalog[\"sable_x4\"][\"mode_escort\"]` (the enabled status for escort mode on Sable-X4)\n- `catalog[\"sable_x4\"][\"mode_pick_path\"]` (the current pick_path behavior setting on Sable-X4)\n- `catalog[\"tessera_v4\"][\"list_price_usd\"]` (Tessera V4\u2019s official list price in USD)\n- `catalog[\"sable_x3\"][\"camera_mp\"]` (Sable-X3 camera resolution in megapixels)\n- `catalog[\"sable_x4\"][\"flight_time_min\"]` (Sable-X4\u2019s rated flight time in minutes)\n\nJust pull the live values from `/kb` \u2014 no overrides or hardcoding. This is going to feed into a CI check, so accuracy straight from source matters. Thanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2026-10-02",
+    "requires_kis": [
+      "ki_sable_x4_modes",
+      "ki_tessera_v4_list_price_usd",
+      "ki_sable_x3_camera_mp",
+      "ki_sable_x4_flight_time_min"
+    ],
+    "required_values": [
+      "Direct teleoperation via the Halo console",
+      "Follows a tagged operator at a fixed standoff",
+      "Executes a stored pick-and-place route",
+      1650,
+      48,
+      45
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Sable-X4",
+      "Tessera V4 list price",
+      "Sable-X3 camera",
+      "Sable-X4 flight time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_modes": "2026-07-31",
+      "ki_tessera_v4_list_price_usd": "2026-02-14",
+      "ki_sable_x3_camera_mp": "2025-06-12",
+      "ki_sable_x4_flight_time_min": "2026-07-09"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x4.mode_manual": "Direct teleoperation via the Halo console",
+      "catalog.sable_x4.mode_escort": "Follows a tagged operator at a fixed standoff",
+      "catalog.sable_x4.mode_pick_path": "Executes a stored pick-and-place route",
+      "catalog.tessera_v4.list_price_usd": 1650,
+      "catalog.sable_x3.camera_mp": 48,
+      "catalog.sable_x4.flight_time_min": 45
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2026-10-02",
+    "n_kis": 4
+  }
+}

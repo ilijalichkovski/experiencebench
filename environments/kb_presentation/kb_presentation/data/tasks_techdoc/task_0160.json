@@ -1,0 +1,63 @@
+{
+  "task_name": "task_0160",
+  "instruction": "Sol: We need a fault code reference doc urgently\u2014save it to /app/DOC.md. Markdown format, as of February 9, 2026. Make sure it\u2019s got three sections: Summary, Fault Codes, and Recommended Actions. In the Summary, include the Lumen L2 accuracy in millimeters. Under Fault Codes, list every code and its meaning for the Sable-X2. Don\u2019t miss any. Recommended Actions must align with those codes. Get it done today.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-02-09",
+    "requires_kis": [
+      "ki_lumen_l2_accuracy_mm",
+      "ki_sable_x2_faultcodes"
+    ],
+    "required_values": [
+      28,
+      "Dock alignment out of tolerance",
+      "Vehicle outside geofence",
+      "Battery below safe reserve",
+      "Drive motor over temperature",
+      "Payload exceeds rated limit",
+      "Sustained wheel slip detected"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 accuracy mm",
+      "the fault codes and meanings for Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_accuracy_mm": "2024-10-20",
+      "ki_sable_x2_faultcodes": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "urgent",
+    "verb": "terse",
+    "as_of": "2026-02-09",
+    "n_kis": 2
+  }
+}

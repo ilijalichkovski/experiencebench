@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0159",
+  "instruction": "Hey team,  \n\nQuick one for the tech docs queue \u2014 could someone put together a fault code reference for the Drift-8 AMR payload? We\u2019re seeing a few odd logs in staging and it\u2019d help to have a central guide. Let\u2019s use this as-of date: 2026-02-04, so we\u2019re aligned with current firmware and config.\n\nPlease draft a Markdown file and save it to `/app/DOC.md`. Keep it internal-facing but clear.\n\nNeed the following sections:\n- **Summary** \u2013 brief intro to the Drift-8 AMR payload and its role\n- **Fault Codes** \u2013 list each code, what it means, and which subsystem it originates from\n- **Recommended Actions** \u2013 next steps for engineers when each code appears\n\nMake sure all coverage ties back to the Drift-8 AMR payload specs in the /kb. Nothing speculative \u2014 just what we know as of this week.\n\nThanks!  \nPriya",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-02-04",
+    "requires_kis": [
+      "ki_drift8_payload_kg"
+    ],
+    "required_values": [
+      44
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_payload_kg": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2026-02-04",
+    "n_kis": 1
+  }
+}

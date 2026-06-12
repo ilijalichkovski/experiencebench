@@ -1,0 +1,70 @@
+{
+  "task_name": "task_0228",
+  "instruction": "Hey, could you please put together the release notes for the latest product updates? Let\u2019s get a Markdown doc drafted and saved to /app/DOC.md by EOD if possible. Just something internal, but clear and complete.\n\nAs of 2026-07-29, we need to cover a few key updates across models. Please structure it with the following sections: **Summary**, **Changes**, **Affected Models**, and **Upgrade Notes**.\n\nUnder **Summary**, give a brief overview of what\u2019s new \u2014 mainly around pricing and performance tweaks. Then in **Changes**, detail that the Sable-X4 now supports a maximum wind resistance of 55 mph (that's the new max wind spec), and also include that we've adjusted the list price for the Sable-X4 to $18,500. While we're on pricing, the Lumen L3\u2019s list price is now officially $14,200. Finally, the Lumen L2\u2019s range has been updated to 42 miles per charge \u2014 make sure that\u2019s called out.\n\nFor **Affected Models**, just list Sable-X4, Lumen L3, and Lumen L2 so teams know which SKUs are impacted.\n\nAnd in **Upgrade Notes**, a quick note that existing customers on Sable-X4 and Lumen L2/L3 won\u2019t need hardware swaps, but pricing and range updates should be reflected in all customer-facing materials and quotes moving forward.\n\nThanks \u2014 let me know if you need anything else!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-07-29",
+    "requires_kis": [
+      "ki_sable_x4_max_wind_ms",
+      "ki_sable_x4_list_price_usd",
+      "ki_lumen_l3_list_price_usd",
+      "ki_lumen_l2_range_m"
+    ],
+    "required_values": [
+      12.5,
+      21800,
+      7095,
+      148
+    ],
+    "forbidden_values": [
+      6450,
+      135
+    ],
+    "required_topics": [
+      "Sable-X4 max wind",
+      "Sable-X4 list price",
+      "Lumen L3 list price",
+      "Lumen L2 range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_max_wind_ms": "2026-07-09",
+      "ki_sable_x4_list_price_usd": "2026-07-09",
+      "ki_lumen_l3_list_price_usd": "2025-08-05",
+      "ki_lumen_l2_range_m": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2026-07-29",
+    "n_kis": 4
+  }
+}

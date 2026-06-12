@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0173",
+  "instruction": "We\u2019re finalizing materials for the customer roadshow starting next week, and I need the latest slide deck for prospective customers updated and in my inbox by end of day tomorrow\u2014no exceptions. Make absolutely certain it reflects the most current performance benchmarks as of 2026-03-11.  \n\nThis deck must clearly highlight Tessera V4\u2019s industry-leading latency advancements\u2014we\u2019re leaning hard into speed as a differentiator, so the numbers need to be precise, recent, and front-and-center. Likewise, we can\u2019t overlook the Drift-8 AMR\u2019s turning radius; its unmatched maneuverability in tight environments is a key pain point solver for warehouse operators, and I want that feature emphasized with real-world context.  \n\nEvery prospect we\u2019re meeting has space constraints and throughput demands, so these two points\u2014low latency and compact agility\u2014need to land like pillars. No fluff, no outdated charts. Pull only the latest internal data from the knowledge base, ensure all figures align with today\u2019s date, and keep the tone confident but grounded. This isn\u2019t just another presentation\u2014it\u2019s our frontline message.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-03-11",
+    "requires_kis": [
+      "ki_tessera_v4_latency_ms",
+      "ki_drift8_turning_radius_m"
+    ],
+    "required_values": [
+      16,
+      1.31
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 latency",
+      "Drift-8 AMR turning radius"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_latency_ms": "2026-02-14",
+      "ki_drift8_turning_radius_m": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2026-03-11",
+    "n_kis": 2
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0124",
+  "instruction": "Subject: Big Appreciation and a Small Favor for the Sales Tech Stack  \n\nHi there,\n\nI hope you're having a fantastic start to the week \u2014 and first off, I just wanted to take a moment to say how much we in Sales appreciate the work you've been doing to keep our technical foundations solid. The tools you build directly impact our ability to close deals with confidence, and it really hasn't gone unnoticed. Seriously, thank you.\n\nI'm reaching out with a small but important request that\u2019ll help us lock in some accurate specs for our customer-facing materials. As we head into Q4 and start prepping for early 2026 launches, we need a reliable snapshot of key product specs as they stand today \u2014 specifically, as of early November 2025.\n\nWould you be able to write a Python file at `/app/solution.py` that defines a dictionary called `catalog`? This dict should hold the *current* values pulled directly from `/kb`, with each entry representing a specific attribute of a product. We\u2019re not looking for historical data or defaults \u2014 just the live values as they\u2019re recorded now.\n\nIn particular, we need the following entry included:\n- `catalog[\"drift6\"][\"turning_radius_m\"]` \u2014 the current turning radius (in meters) for the Drift-6 model\n\nCould you also include `assert` statements in the file that document the actual observed values from `/kb`? This way, we can treat the file like a regression-safe fixture and verify it stays in sync over time.\n\nHaving this in place will let us align marketing, sales engineering, and support around a single source of truth, and it\u2019ll prevent little inconsistencies from creeping into our conversations with clients.\n\nThanks again for all that you do \u2014 I truly appreciate you taking this on. Let me know if anything comes up, but otherwise, no rush \u2014 just whenever you get a moment to slot it in.\n\nWarm regards,  \nDana  \nVP of Sales",
+  "info": {
+    "family": "code",
+    "as_of": "2025-11-06",
+    "requires_kis": [
+      "ki_drift6_turning_radius_m"
+    ],
+    "required_values": [
+      1.25
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 turning radius"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_turning_radius_m": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift6.turning_radius_m": 1.25
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2025-11-06",
+    "n_kis": 1
+  }
+}

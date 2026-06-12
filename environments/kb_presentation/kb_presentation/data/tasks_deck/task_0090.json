@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0090",
+  "instruction": "Hi team,\n\nApologies for the urgency here\u2014this landed on my desk late last night and needs to be locked down ahead of Wednesday\u2019s strategy review. I need a clean, executive-facing slide deck pulled together immediately for the leadership team, using the most up-to-date figures as of early August 2025.\n\nThe deck must cover two critical product data points: first, the extended warranty terms specifically for the Sable-X3, broken down into the exact number of included warranty months based on latest packaging; and second, the current official payload capacity for the Sable-X2 platform, reflecting any post-release adjustments or validation results. These aren\u2019t summaries\u2014they need to be precise, cited, and visually tight enough for C-suite review.\n\nWe\u2019ve already had questions from Finance about warranty cost projections, and this deck is now the single source of truth. Please pull only from internal product validation sources\u2014no external or speculative inputs. And again, everything must reflect status as of early August 2025. Time is tight\u2014aim to circulate drafts by EOD tomorrow.\n\nThanks,\nRavi",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-08-03",
+    "requires_kis": [
+      "ki_sable_x3_warranty_months",
+      "ki_sable_x2_payload_kg"
+    ],
+    "required_values": [
+      24,
+      4.0
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 warranty months",
+      "Sable-X2 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_warranty_months": "2025-06-12",
+      "ki_sable_x2_payload_kg": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2025-08-03",
+    "n_kis": 2
+  }
+}

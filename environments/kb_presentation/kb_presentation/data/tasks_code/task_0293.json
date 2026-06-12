@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0293",
+  "instruction": "Need a Python file at /app/solution.py that defines a dict `catalog` with current values from /kb as of late November 2026.  \n\nSpecifically, include:\n- `catalog[\"tessera_v3\"][\"latency_ms\"]` (current latency for Tessera V3)\n- `catalog[\"sable_x3\"][\"ip_rating\"]` (current IP rating for Sable-X3)\n- `catalog[\"drift6\"][\"top_speed_ms\"]` (current top speed for Drift-6)\n\nPull only from /kb\u2014no defaults or assumptions. This is for a CI catalog snapshot.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-11-26",
+    "requires_kis": [
+      "ki_tessera_v3_latency_ms",
+      "ki_sable_x3_ip_rating",
+      "ki_drift6_top_speed_ms"
+    ],
+    "required_values": [
+      24,
+      "IP55",
+      1.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V3 latency",
+      "Sable-X3 ip rating",
+      "Drift-6 top speed"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v3_latency_ms": "2025-01-15",
+      "ki_sable_x3_ip_rating": "2025-06-12",
+      "ki_drift6_top_speed_ms": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.tessera_v3.latency_ms": 24,
+      "catalog.sable_x3.ip_rating": "IP55",
+      "catalog.drift6.top_speed_ms": 1.4
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2026-11-26",
+    "n_kis": 3
+  }
+}

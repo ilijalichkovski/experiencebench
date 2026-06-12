@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0025",
+  "instruction": "Marcus,  \nHeads up\u2014we need a revised slide deck ready ASAP for the enterprise customer review this week, and it must reflect current specs as of January 15, 2025. Critical that we include the confirmed top speed capability of Drift-4, since that\u2019s become a major benchmark in their evaluation. Make sure the data is pulled from the latest internal validation runs\u2014no outdated performance claims. This customer is deep on technical rigor, so precision matters. Get it formatted cleanly but keep the emphasis on proven metrics. Send my direction for a quick pass before client sharing.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-01-15",
+    "requires_kis": [
+      "ki_drift4_top_speed_ms"
+    ],
+    "required_values": [
+      1.5
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 top speed"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_top_speed_ms": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2025-01-15",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0082",
+  "instruction": "Subject: Urgent: Need Python Catalog Snapshot for Financial Audit \u2013 Due End of Day  \n\nHi,  \n\nThis is urgent \u2014 we\u2019re finalizing Q3 financial validations and require an immediate, exact snapshot of the current product specs from the knowledge base to align our internal records. I need a Python file written to `/app/solution.py` by end of day that defines a dictionary named `catalog`, where `catalog[entity_id][attribute]` reflects the *current, authoritative* values as of **2025-07-19**, pulled exclusively from `/kb`. No defaults, no estimates\u2014only what\u2019s in the KB as of that date.  \n\nThis will serve as our golden reference for this quarter\u2019s audit trail, so accuracy is non-negotiable. Specifically, the `catalog` dict must include the following entries:  \n\n- `catalog[\"sable_x3\"][\"weight_g\"]` \u2014 this must hold the current weight in grams of the Sable-X3, as documented in the KB  \n- `catalog[\"sable_x3\"][\"list_price_usd\"]` \u2014 the official list price in USD for the Sable-X3, per the latest KB revision  \n- `catalog[\"sable_x2\"][\"payload_kg\"]` \u2014 the up-to-date payload capacity in kilograms for the Sable-X2  \n\nAgain, all values must reflect the state of `/kb` as of 2025-07-19. These figures will be used to reconcile revenue projections and unit cost allocations, so any deviation could trigger a cascade of corrections. Please ensure the script pulls directly from source and does not hardcode or infer values outside of `/kb`.  \n\nLet me know immediately if there\u2019s any discrepancy or blocker. We cannot afford delays on this.  \n\nBest,  \nYara  \nCFO",
+  "info": {
+    "family": "code",
+    "as_of": "2025-07-19",
+    "requires_kis": [
+      "ki_sable_x3_weight_g",
+      "ki_sable_x3_list_price_usd",
+      "ki_sable_x2_payload_kg"
+    ],
+    "required_values": [
+      1250,
+      13800,
+      4.0
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 weight",
+      "Sable-X3 list price",
+      "Sable-X2 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_weight_g": "2025-06-12",
+      "ki_sable_x3_list_price_usd": "2025-06-12",
+      "ki_sable_x2_payload_kg": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x3.weight_g": 1250,
+      "catalog.sable_x3.list_price_usd": 13800,
+      "catalog.sable_x2.payload_kg": 4.0
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2025-07-19",
+    "n_kis": 3
+  }
+}

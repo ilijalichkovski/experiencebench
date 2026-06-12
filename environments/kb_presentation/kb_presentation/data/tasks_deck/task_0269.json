@@ -1,0 +1,50 @@
+{
+  "task_name": "task_0269",
+  "instruction": "Meeting prep \u2014 urgent \u2014 forSupportOrg sync on Oct 3  \n\nWe need the deck ready by EOD tomorrow, October 2, 2026 \u2014 figures must reflect current data as of that date. This is critical for alignment.  \n\nFocus the narrative squarely on Drift-4 payload performance and operational impact. We\u2019re seeing elevated ticket volume tied to throughput variances, and the support org must understand exactly how payload latency is manifesting in customer-reported issues. Include real-time telemetry trends, failure rate spikes post-deployment, and any correlation with Level 2 escalation patterns.  \n\nDo not generalize \u2014 this deck must trace specific error clusters back to Drift-4 ingestion points and clarify where frontline teams can triage effectively versus when to escalate. Expect tough questions on mean resolution time and whether current training covers the edge cases introduced by this payload\u2019s routing logic.  \n\nKeep it on-brand: factual, no fluff, laser-focused on field readiness.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-10-02",
+    "requires_kis": [
+      "ki_drift4_payload_kg"
+    ],
+    "required_values": [
+      48
+    ],
+    "forbidden_values": [
+      54
+    ],
+    "required_topics": [
+      "Drift-4 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_payload_kg": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2026-10-02",
+    "n_kis": 1
+  }
+}

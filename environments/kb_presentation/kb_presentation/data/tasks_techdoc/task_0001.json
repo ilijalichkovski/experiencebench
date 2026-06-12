@@ -1,0 +1,66 @@
+{
+  "task_name": "task_0001",
+  "instruction": "MARCUS-101: Draft Drift-4 & Cortex OS Spec Sheet for Internal Reference\n\nHey team,\n\nCould we get a consolidated spec sheet put together for the Drift-4 hardware and Cortex OS platform? We\u2019re starting to get more cross-functional asks from support, sales engineering, and compliance, and it\u2019d be great to have a single source of truth we can point folks to.\n\nPlease draft a Markdown document and save it to `/app/DOC.md` with the following sections, using November 1, 2024 as the as-of date for all specs and configurations:\n\n**Overview**  \nJust a brief intro summarizing the Drift-4 device and its integration with Cortex OS. Think one-paragraph context for someone unfamiliar\u2014what it is, where it fits in our ecosystem.\n\n**Specifications**  \nThis should include:\n- The Drift-4\u2019s standard warranty period in months\n- The field of view (FOV) for the Lumen L2 imaging module\n- The minimum RAM required to run Cortex OS\n- The typical over-the-air (OTA) update package size for Cortex OS\n\n**Operating Notes**  \nA concise section covering practical implications\u2014how warranty length affects support timelines, whether FOV impacts deployment in tight spaces, if the RAM minimum affects backward compatibility, and how OTA size influences update frequency or network planning.\n\nKeep the tone technical but approachable. This isn\u2019t for external consumption, but it should be clear enough for internal teams to quickly grasp key constraints and requirements.\n\nThanks! Let me know if any of the inputs need clarification.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2024-11-01",
+    "requires_kis": [
+      "ki_drift4_warranty_months",
+      "ki_lumen_l2_fov_deg",
+      "ki_cortex_min_ram_mb",
+      "ki_cortex_ota_size_mb"
+    ],
+    "required_values": [
+      12,
+      360,
+      512,
+      300
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 warranty months",
+      "Lumen L2 fov",
+      "Cortex OS min ram",
+      "Cortex OS ota size"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_warranty_months": "2024-09-15",
+      "ki_lumen_l2_fov_deg": "2024-10-20",
+      "ki_cortex_min_ram_mb": "2024-08-01",
+      "ki_cortex_ota_size_mb": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2024-11-01",
+    "n_kis": 4
+  }
+}

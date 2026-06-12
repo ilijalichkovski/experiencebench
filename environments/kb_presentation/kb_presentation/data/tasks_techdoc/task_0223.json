@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0223",
+  "instruction": "To: Technical Documentation Team  \nFrom: Yara, Chief Financial Officer  \nDate: 2026-07-14  \nSubject: Request for Internal Specification Sheet \u2013 Sable-X4 Camera and Sable-X2 Pricing  \n\nPlease prepare a formal specification sheet in Markdown format detailing the Sable-X4 camera and related pricing information for internal use. This document is to be saved to `/app/DOC.md` and must be completed using the most current specifications and pricing as of today\u2019s date, 2026-07-14.\n\nThe document must include the following sections with clear headings:  \n- **Overview** \u2013 Provide a concise description of the Sable-X4 camera, its intended applications, and its strategic importance within the product portfolio.  \n- **Specifications** \u2013 List the full technical specifications of the Sable-X4 camera, including sensor type, resolution, frame rate, connectivity options, and environmental tolerances. Also include the current list price of the Sable-X2 model.  \n- **Operating Notes** \u2013 Outline critical operational considerations for the Sable-X4, including compatible systems, power requirements, recommended operating conditions, and any limitations affecting deployment or integration.\n\nEnsure all data reflects the latest verified details from internal records. Accuracy, clarity, and consistency with internal nomenclature are essential. This document will support financial modeling and product planning efforts, so completeness is imperative.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-07-14",
+    "requires_kis": [
+      "ki_sable_x4_camera_mp",
+      "ki_sable_x2_list_price_usd"
+    ],
+    "required_values": [
+      24,
+      10600
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 camera",
+      "Sable-X2 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_camera_mp": "2026-07-09",
+      "ki_sable_x2_list_price_usd": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-07-14",
+    "n_kis": 2
+  }
+}

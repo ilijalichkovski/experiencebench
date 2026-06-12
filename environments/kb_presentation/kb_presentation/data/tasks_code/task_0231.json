@@ -1,0 +1,63 @@
+{
+  "task_name": "task_0231",
+  "instruction": "hey \u2014 can you toss a quick /app/solution.py together with a `catalog` dict using *current* values from /kb as of 2026-08-03? just needs these:\n\n- `catalog[\"sable_x4\"][\"ip_rating\"]` \u2192 Sable-X4\u2019s current IP rating  \n- `catalog[\"drift4\"][\"cfg_heartbeat_s\"]` \u2192 Drift-4\u2019s heartbeat setting  \n- `catalog[\"drift4\"][\"cfg_speed_cap_pct\"]` \u2192 speed cap pct  \n- `catalog[\"drift4\"][\"cfg_log_level\"]` \u2192 log level config  \n- `catalog[\"drift4\"][\"cfg_standoff_m\"]` \u2192 standoff distance in meters  \n\nall from live kb, no guessing \u2014 we\u2019re using this for a regression snapshot. thanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2026-08-03",
+    "requires_kis": [
+      "ki_sable_x4_ip_rating",
+      "ki_drift4_config"
+    ],
+    "required_values": [
+      "IP55",
+      2,
+      90,
+      "info",
+      1.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 ip rating",
+      "the configuration parameters and defaults of Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_ip_rating": "2026-07-09",
+      "ki_drift4_config": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x4.ip_rating": "IP55",
+      "catalog.drift4.cfg_heartbeat_s": 2,
+      "catalog.drift4.cfg_speed_cap_pct": 90,
+      "catalog.drift4.cfg_log_level": "info",
+      "catalog.drift4.cfg_standoff_m": 1.3
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2026-08-03",
+    "n_kis": 2
+  }
+}

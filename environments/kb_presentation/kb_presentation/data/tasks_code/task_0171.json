@@ -1,0 +1,67 @@
+{
+  "task_name": "task_0171",
+  "instruction": "Hey \u2014 quick one: could you drop a `/app/solution.py` real quick with a `catalog` dict using *current* `/kb` values as of early March 2026?  \n\nNeed these:  \n- `tessera_v4`\u2019s frame rate (fps) and FOV (deg)  \n- `drift8` warranty term in months  \n- `lumen_l3` weight in grams  \n\nJust want a snapshot from the live KB. Thanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2026-03-01",
+    "requires_kis": [
+      "ki_tessera_v4_frame_rate_fps",
+      "ki_tessera_v4_fov_deg",
+      "ki_drift8_warranty_months",
+      "ki_lumen_l3_weight_g"
+    ],
+    "required_values": [
+      30,
+      70,
+      12,
+      450
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 frame rate",
+      "Tessera V4 fov",
+      "Drift-8 AMR warranty months",
+      "Lumen L3 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_frame_rate_fps": "2026-02-14",
+      "ki_tessera_v4_fov_deg": "2026-02-14",
+      "ki_drift8_warranty_months": "2025-09-22",
+      "ki_lumen_l3_weight_g": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.tessera_v4.frame_rate_fps": 30,
+      "catalog.tessera_v4.fov_deg": 70,
+      "catalog.drift8.warranty_months": 12,
+      "catalog.lumen_l3.weight_g": 450
+    }
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2026-03-01",
+    "n_kis": 4
+  }
+}

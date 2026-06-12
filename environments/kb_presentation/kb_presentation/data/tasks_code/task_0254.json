@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0254",
+  "instruction": "Hey, can you drop a quick Python module at /app/solution.py for a mid-September 2026 catalog snapshot? Need it to define a dict called `catalog` that pulls current values straight from /kb\u2014no hardcoded defaults.  \n\nSpecifically, include these Drift-6 config entries:  \n- `catalog[\"drift6\"][\"cfg_standoff_m\"]`  \n- `catalog[\"drift6\"][\"cfg_heartbeat_s\"]`  \n- `catalog[\"drift6\"][\"cfg_log_level\"]`  \n- `catalog[\"drift6\"][\"cfg_speed_cap_pct\"]`  \n\nJust want the live /kb state as of now\u2014this is for a regression baseline. Keep it tight.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-09-12",
+    "requires_kis": [
+      "ki_drift6_config"
+    ],
+    "required_values": [
+      1.0,
+      "warn",
+      100
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the configuration parameters and defaults of Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_config": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift6.cfg_standoff_m": 1.0,
+      "catalog.drift6.cfg_heartbeat_s": 1,
+      "catalog.drift6.cfg_log_level": "warn",
+      "catalog.drift6.cfg_speed_cap_pct": 100
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "brisk",
+    "verb": "medium",
+    "as_of": "2026-09-12",
+    "n_kis": 1
+  }
+}

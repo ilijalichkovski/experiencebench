@@ -1,0 +1,61 @@
+{
+  "task_name": "task_0138",
+  "instruction": "Transcribed verbal ask from Nina, Customer Success Lead:  \n\"Please prepare a Python file at /app/solution.py that defines a dictionary named `catalog`, capturing the current state of specified product attributes as of mid December 2025, with all values sourced strictly from /kb. Include exactly these entries: the top speed in meters per second for Drift-6, and for Sable-X3, the presence of USB-C, EtherCAT, and GPIO-8 interfaces. Define each value as it currently stands in /kb. Additionally, include `assert` statements that verify each of these values to document them inline. Keep the format clean and suitable for use as a regression reference.\"",
+  "info": {
+    "family": "code",
+    "as_of": "2025-12-16",
+    "requires_kis": [
+      "ki_drift6_top_speed_ms",
+      "ki_sable_x3_interfaces"
+    ],
+    "required_values": [
+      1.4,
+      "io @ 10 Gbps (service + logs)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 top speed",
+      "the I/O interfaces of Sable-X3"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_top_speed_ms": "2025-02-10",
+      "ki_sable_x3_interfaces": "2025-07-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift6.top_speed_ms": 1.4,
+      "catalog.sable_x3.iface_USB-C": "io @ 10 Gbps (service + logs)",
+      "catalog.sable_x3.iface_EtherCAT": "bus @ 100 Mbps (high-rate telemetry)",
+      "catalog.sable_x3.iface_GPIO-8": "io @ n/a (aux peripherals)"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "formal",
+    "verb": "terse",
+    "as_of": "2025-12-16",
+    "n_kis": 2
+  }
+}

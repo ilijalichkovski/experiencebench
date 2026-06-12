@@ -1,0 +1,51 @@
+{
+  "task_name": "task_0081",
+  "instruction": "Handoff Note  \nFrom: Ko, Staff Firmware Engineer  \nTo: Regional Sales Team  \nDate: mid July 2025  \n\nPlease find below the key technical reference for the Drift-4 platform, intended to support accurate customer engagements and pre-sales discussions. The firmware configuration parameters for Drift-4 are now stabilized as of mid July 2025, and the current default settings reflect production-ready values validated across all regional test deployments.  \n\nOf particular note, the default configuration includes secure boot enabled, adaptive calibration set to automatic, and telemetry sampling at 1 Hz under nominal conditions. Network failover defaults to primary LTE with satellite backup triggered by signal threshold\u2014no user intervention required. These parameters are field-configurable but are optimized by default for reliability in distributed edge environments typical of your customer base.  \n\nEnsure sales materials and technical briefings reflect these current defaults; they form the baseline expected in all new proposals. For any customer requiring custom configurations, direct them to the official configuration guide or escalate via engineering support.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-07-19",
+    "requires_kis": [
+      "ki_drift4_config"
+    ],
+    "required_values": [
+      2,
+      90,
+      "info",
+      1.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the configuration parameters and defaults of Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_config": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2025-07-19",
+    "n_kis": 1
+  }
+}

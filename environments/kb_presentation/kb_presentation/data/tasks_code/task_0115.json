@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0115",
+  "instruction": "Handing off a spec snapshot for regression testing \u2014 as of 2025-10-22, please write a Python file to /app/solution \uc218\ud589.py that defines a global dict `catalog` with current values pulled exclusively from /kb.  \n\nSpecifically, include:  \n- `catalog[\"lumen_l3\"][\"power_w\"]` \u2014 current power draw in watts for the Lumen L3 unit  \n\nThis will anchor the CI catalog baseline. Do not infer or default; all values must reflect the live /kb state as of the date above.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-10-22",
+    "requires_kis": [
+      "ki_lumen_l3_power_w"
+    ],
+    "required_values": [
+      11
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 power"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_power_w": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.lumen_l3.power_w": 11
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "brisk",
+    "verb": "medium",
+    "as_of": "2025-10-22",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "task_name": "task_0123",
+  "instruction": "Hey team! \ud83d\udc4b Hope you're all having a great week so far.  \n\nI\u2019m reaching out because we\u2019ve been getting a few more support queries lately around error handling on the Drift-8 AMR, and it\u2019d be super helpful to have a standardized internal reference we can consult and share across Customer Success and Support.  \n\nCould you please put together a fault code reference document in Markdown and save it to `/app/DOC.md`? We\u2019re working off current specs as of **2025-11-06**, so please make sure everything reflects the latest state.  \n\nHere\u2019s what we\u2019d like to see in the doc:  \n\n- **Summary**: A quick overview that includes the key configuration parameters of the Drift-8 AMR and their default values (pull from the internal build specs). It would also be great to include the Drift-6\u2019s list price here for quick reference when we\u2019re comparing models with customers.  \n- **Fault Codes**: A clear list of all current fault codes for the Drift-8, what each one means, and under what conditions they\u2019re typically triggered.  \n- **Recommended Actions**: For each fault code (or groups where relevant), outline the recommended troubleshooting steps or resolution paths our team should guide customers through.  \n\nThis will be a go-to resource, so accuracy and clarity are key\u2014but keep it concise where possible. Let me know if you need access to any updated firmware logs or pricing docs.  \n\nThanks so much! This is going to make a big difference in how quickly we can resolve issues and keep customers happy. \ud83d\udc99",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-11-06",
+    "requires_kis": [
+      "ki_drift8_config",
+      "ki_drift6_list_price_usd"
+    ],
+    "required_values": [
+      "debug",
+      1.0,
+      2,
+      8,
+      47610
+    ],
+    "forbidden_values": [
+      52900
+    ],
+    "required_topics": [
+      "the configuration parameters and defaults of Drift-8 AMR",
+      "Drift-6 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_config": "2025-09-27",
+      "ki_drift6_list_price_usd": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2025-11-06",
+    "n_kis": 2
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "task_name": "task_0235",
+  "instruction": "Reggie here \u2014 urgent request: we need a Python file at `/app/solution.py` to snapshot current Drift-4 fault thresholds and Dock D1 specs from the KB as of early August 2026. Please define a dict called `catalog` where `catalog[\"drift4\"][fault_code]` gives the live value for each fault, and include `dock_d1` footprint too.  \n\nSpecifically, pull these *exact* entries from /kb (no defaults, no guesses):  \n- `catalog[\"drift4\"][\"fault_E500\"]` (Drift-4 fault E500)  \n- `catalog[\"drift4\"][\"fault_E701\"]` (Drift-4 fault E701)  \n- `catalog[\"drift4\"][\"fault_E602\"]` (Drift-4 fault E602)  \n- `catalog[\"drift4\"][\"fault_E203\"]` (Drift-4 fault E203)  \n- `catalog[\"drift4\"][\"fault_E104\"]` (Drift-4 fault E104)  \n- `catalog[\"drift4\"][\"fault_E505\"]` (Drift-4 fault E505)  \n- `catalog[\"drift4\"][\"fault_E506\"]` (Drift-4 fault E506)  \n- `catalog[\"dock_d1\"][\"footprint_m2\"]` (Orveon Dock D1 footprint in m\u00b2)  \n\nAlso add `assert` statements right after the dict that verify each value matches what\u2019s currently in /kb \u2014 this file will act as a regression check. Do not invent values; source strictly from KB. Thanks \u2014 this is blocking the safety audit kickoff.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-08-03",
+    "requires_kis": [
+      "ki_drift4_faultcodes",
+      "ki_dock_d1_footprint_m2"
+    ],
+    "required_values": [
+      "Fleet link lost > 5 s",
+      "Emergency stop engaged",
+      "Firmware older than required",
+      "LiDAR returns lost > 200 ms",
+      "Drive motor over temperature",
+      "Primary sensor occluded",
+      "Sustained wheel slip detected",
+      0.83
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the fault codes and meanings for Drift-4",
+      "Orveon Dock D1 footprint m2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_faultcodes": "2024-09-22",
+      "ki_dock_d1_footprint_m2": "2025-04-18"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift4.fault_E500": "Fleet link lost > 5 s",
+      "catalog.drift4.fault_E701": "Emergency stop engaged",
+      "catalog.drift4.fault_E602": "Firmware older than required",
+      "catalog.drift4.fault_E203": "LiDAR returns lost > 200 ms",
+      "catalog.drift4.fault_E104": "Drive motor over temperature",
+      "catalog.drift4.fault_E505": "Primary sensor occluded",
+      "catalog.drift4.fault_E506": "Sustained wheel slip detected",
+      "catalog.dock_d1.footprint_m2": 0.83
+    }
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2026-08-03",
+    "n_kis": 2
+  }
+}

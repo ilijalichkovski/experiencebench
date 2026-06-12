@@ -1,0 +1,60 @@
+{
+  "task_name": "task_0276",
+  "instruction": "Handing off to the content team for development of the Q4 executive briefing deck. Please build a concise slide set for the exec staff, using data current as of October 17, 2026.\n\nThe deck should cover the following points:  \n- The current weighting of Drift-8 units in the AMR forecast  \n- How Lumen L2 units are factored into the latest revenue model  \n- Warranty duration included with Sable-X2 shipments  \n- Camera specifications for the recently released Sable-X3  \n\nEnsure all figures and assumptions align with the latest RevOps dataset. Final deck should be brand-compliant and suitable for exec-level review.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-10-17",
+    "requires_kis": [
+      "ki_drift8_weight_kg",
+      "ki_lumen_l2_weight_g",
+      "ki_sable_x2_warranty_months",
+      "ki_sable_x3_camera_mp"
+    ],
+    "required_values": [
+      215,
+      250,
+      24,
+      48
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR weight",
+      "Lumen L2 weight",
+      "Sable-X2 warranty months",
+      "Sable-X3 camera"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_weight_kg": "2025-09-22",
+      "ki_lumen_l2_weight_g": "2024-10-20",
+      "ki_sable_x2_warranty_months": "2024-11-25",
+      "ki_sable_x3_camera_mp": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "neutral",
+    "verb": "medium",
+    "as_of": "2026-10-17",
+    "n_kis": 4
+  }
+}

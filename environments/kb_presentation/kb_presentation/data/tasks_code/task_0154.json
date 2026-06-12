@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0154",
+  "instruction": "Hey, just wanted to send a quick thank-you\u2014really appreciate how responsive you've been with these requests; it makes a huge difference on our end. I know this is a small one, but it\u2019s super important for locking in the latest specs for an asset we\u2019re prepping.  \n\nSo, whenever you\u2019ve got a moment, could you please put together a Python file at `/app/solution.py` that defines a dictionary called `catalog`? The values should reflect the **current** state of the knowledge base as of **January 25, 2026**\u2014so nothing from before that date.  \n\nSpecifically, we need exactly two entries included:  \n- `catalog[\"lumen_l2\"][\"weight_g\"]` should hold the current weight in grams for the Lumen L2 model, as listed in /kb.  \n- `catalog[\"drift6\"][\"runtime_h\"]` should have the up-to-date runtime in hours for the Drift-6 unit, also pulled directly from /kb.  \n\nJust to clarify\u2014only those two entries, and make sure they\u2019re pulling real, live values from the knowledge base, not defaults or placeholders. This\u2019ll be used as a snapshot for a regression check, so accuracy matters.  \n\nThanks again\u2014your help here is making a real difference on the campaign timeline.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-01-25",
+    "requires_kis": [
+      "ki_lumen_l2_weight_g",
+      "ki_drift6_runtime_h"
+    ],
+    "required_values": [
+      250,
+      6.62
+    ],
+    "forbidden_values": [
+      7.2
+    ],
+    "required_topics": [
+      "Lumen L2 weight",
+      "Drift-6 runtime"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_weight_g": "2024-10-20",
+      "ki_drift6_runtime_h": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.lumen_l2.weight_g": 250,
+      "catalog.drift6.runtime_h": 6.62
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2026-01-25",
+    "n_kis": 2
+  }
+}

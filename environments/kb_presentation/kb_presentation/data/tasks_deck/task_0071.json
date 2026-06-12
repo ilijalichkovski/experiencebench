@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0071",
+  "instruction": "Hey team \u2014 need a deck ready by EOD tomorrow for the product leads sync. We\u2019re finalizing Q3 priorities and Halo Fleet Manager\u2019s latest updates are critical input. Make sure it covers where we stand as of late June 2025 \u2014 I need the current state, active metrics, and any blockers surfaced since the last review. Keep it tight but comprehensive; they\u2019ll be using this to assess resourcing and next steps. Let\u2019s get this locked down.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-06-29",
+    "requires_kis": [
+      "ki_halo_latest_version"
+    ],
+    "required_values": [
+      "5.7"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Halo Fleet Manager latest"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_halo_latest_version": "2025-03-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2025-06-29",
+    "n_kis": 1
+  }
+}

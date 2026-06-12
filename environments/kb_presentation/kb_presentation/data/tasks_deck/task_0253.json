@@ -1,0 +1,60 @@
+{
+  "task_name": "task_0253",
+  "instruction": "To: Leadership Team  \nFrom: Y \u015fiddet Al-Hassan, CFO  \nDate: September 7, 2026  \n\nPer our upcoming review, please prepare a slide deck covering the fault codes and their meanings specific to the Sable-X4, along with the current list price for the Sable-X2. Make sure all data reflects as of today\u2019s date\u2014no outdated figures. Keep it concise but clear for the leadership walkthrough.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-09-07",
+    "requires_kis": [
+      "ki_sable_x4_faultcodes",
+      "ki_sable_x2_list_price_usd"
+    ],
+    "required_values": [
+      "Dock alignment out of tolerance",
+      "Emergency stop engaged",
+      "Firmware older than required",
+      "Vehicle outside geofence",
+      "IMU heading drift over threshold",
+      "LiDAR returns lost > 200 ms",
+      "Drive motor over temperature",
+      "Payload exceeds rated limit",
+      "Primary sensor occluded",
+      10600
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the fault codes and meanings for Sable-X4",
+      "Sable-X2 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_faultcodes": "2026-07-31",
+      "ki_sable_x2_list_price_usd": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "casual",
+    "verb": "terse",
+    "as_of": "2026-09-07",
+    "n_kis": 2
+  }
+}

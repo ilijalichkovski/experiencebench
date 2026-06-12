@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0140",
+  "instruction": "Team, please prepare a slide deck for regional sales as of 2025-12-21 covering Sable-X2 flight time and Drift-8 AMR IP rating. Ensure specs are current and on-brand.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-12-21",
+    "requires_kis": [
+      "ki_sable_x2_flight_time_min",
+      "ki_drift8_ip_rating"
+    ],
+    "required_values": [
+      57,
+      "IP66"
+    ],
+    "forbidden_values": [
+      52
+    ],
+    "required_topics": [
+      "Sable-X2 flight time",
+      "Drift-8 AMR ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_flight_time_min": "2024-11-25",
+      "ki_drift8_ip_rating": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "formal",
+    "verb": "terse",
+    "as_of": "2025-12-21",
+    "n_kis": 2
+  }
+}

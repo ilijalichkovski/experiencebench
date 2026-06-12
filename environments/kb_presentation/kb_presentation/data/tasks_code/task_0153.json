@@ -1,0 +1,68 @@
+{
+  "task_name": "task_0153",
+  "instruction": "Sol: \"Need a Python file at /app/solution.py as of January 20, 2026 \u2014 define a dict called `catalog` with current values from /kb. Include: drift4's cfg_heartbeat_s, cfg_speed_cap_pct, cfg_log_level, and cfg_standoff_m; lumen_l2's fov_deg; and drift6's warranty_months. Pull exactly what's in /kb, no more, no less.\"",
+  "info": {
+    "family": "code",
+    "as_of": "2026-01-20",
+    "requires_kis": [
+      "ki_drift4_config",
+      "ki_lumen_l2_fov_deg",
+      "ki_drift6_warranty_months"
+    ],
+    "required_values": [
+      2,
+      90,
+      "info",
+      1.3,
+      360,
+      24
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the configuration parameters and defaults of Drift-4",
+      "Lumen L2 fov",
+      "Drift-6 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_config": "2024-09-22",
+      "ki_lumen_l2_fov_deg": "2024-10-20",
+      "ki_drift6_warranty_months": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift4.cfg_heartbeat_s": 2,
+      "catalog.drift4.cfg_speed_cap_pct": 90,
+      "catalog.drift4.cfg_log_level": "info",
+      "catalog.drift4.cfg_standoff_m": 1.3,
+      "catalog.lumen_l2.fov_deg": 360,
+      "catalog.drift6.warranty_months": 24
+    }
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2026-01-20",
+    "n_kis": 3
+  }
+}

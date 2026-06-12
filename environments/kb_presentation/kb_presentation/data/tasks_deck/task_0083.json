@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0083",
+  "instruction": "Nina: Hey, need a slide deck for the product team ASAP\u2014use July 19, 2025, data. Must include the current Sable-X2 weight. That\u2019s the only point, but make sure it\u2019s accurate and up to date.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-07-19",
+    "requires_kis": [
+      "ki_sable_x2_weight_g"
+    ],
+    "required_values": [
+      2150
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_weight_g": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "urgent",
+    "verb": "terse",
+    "as_of": "2025-07-19",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0125",
+  "instruction": "Dana here \u2014 could you please put together a spec sheet for internal use by mid-November 2025? We\u2019re aligning some client proposals and need up-to-date technical references. Please create a Markdown document and save it to /app/DOC.md.\n\nI need it to cover the following sections: Overview, Specifications, and Operating Notes. \n\nUnder Overview, include a brief summary of the Drift-8 AMR\u2019s intended use and positioning. In Specifications, be sure to list the warranty period for the Drift-8 AMR in months and the maximum wind resistance rating for the Sable-X2 model. Then in Operating Notes, provide concise guidance on environmental limitations, especially as they relate to wind conditions for the Sable-X2 and any field maintenance expectations under warranty for the Drift-8 AMR.\n\nMake sure all details reflect the latest specs as of mid-November 2025. Let me know if anything\u2019s missing, but otherwise, go ahead and draft it with clear, factual language.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-11-11",
+    "requires_kis": [
+      "ki_drift8_warranty_months",
+      "ki_sable_x2_max_wind_ms"
+    ],
+    "required_values": [
+      12,
+      12.6
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR warranty months",
+      "Sable-X2 max wind"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_warranty_months": "2025-09-22",
+      "ki_sable_x2_max_wind_ms": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2025-11-11",
+    "n_kis": 2
+  }
+}

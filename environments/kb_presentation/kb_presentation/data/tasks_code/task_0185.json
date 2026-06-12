@@ -1,0 +1,71 @@
+{
+  "task_name": "task_0185",
+  "instruction": "Hi, could you please create a Python file at /app/solution\u6e38\u620f\u526f\u672c.py that defines a dictionary called `catalog` with the current production values as of 2026-04-05, sourced strictly from /kb? We need this for a config snapshot ahead of the quarterly integration release.\n\nPlease structure it so that `catalog[entity_id][attribute]` reflects the latest known value for each of these entries:\n\n- `catalog[\"cortex6\"][\"ota_size_mb\"]` should hold the current OTA size for the Cortex 6 Edge\n- `catalog[\"tessera_v4\"][\"resolution_mp\"]` the resolution in megapixels for Tessera V4\n- `catalog[\"sable_x2\"][\"control_range_km\"]` for Sable-X2\u2019s control range in kilometers\n- and for Drift-8 AMR, include three interface flags: `catalog[\"drift8\"][\"iface_MQTT\"]`, `catalog[\"drift8\"][\"iface_GPIO-8\"]`, and `catalog[\"drift8\"][\"iface_USB-C\"]`\n\nAlso, add assert statements right after each assignment to document and verify the exact values pulled from /kb as of today\u2019s date. This will serve as our ground-truth catalog reference for the CI regression suite. Thanks.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-04-05",
+    "requires_kis": [
+      "ki_cortex6_ota_size_mb",
+      "ki_tessera_v4_resolution_mp",
+      "ki_sable_x2_control_range_km",
+      "ki_drift8_interfaces"
+    ],
+    "required_values": [
+      320,
+      8,
+      4.3,
+      "net @ n/a (fleet events)",
+      "io @ n/a (aux peripherals)",
+      "io @ 10 Gbps (service + logs)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex 6 Edge ota size",
+      "Tessera V4 resolution",
+      "Sable-X2 control range",
+      "the I/O interfaces of Drift-8 AMR"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_ota_size_mb": "2026-04-01",
+      "ki_tessera_v4_resolution_mp": "2026-02-14",
+      "ki_sable_x2_control_range_km": "2024-11-25",
+      "ki_drift8_interfaces": "2025-09-27"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.cortex6.ota_size_mb": 320,
+      "catalog.tessera_v4.resolution_mp": 8,
+      "catalog.sable_x2.control_range_km": 4.3,
+      "catalog.drift8.iface_MQTT": "net @ n/a (fleet events)",
+      "catalog.drift8.iface_GPIO-8": "io @ n/a (aux peripherals)",
+      "catalog.drift8.iface_USB-C": "io @ 10 Gbps (service + logs)"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-04-05",
+    "n_kis": 4
+  }
+}

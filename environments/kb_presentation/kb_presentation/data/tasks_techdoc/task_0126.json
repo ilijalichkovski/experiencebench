@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0126",
+  "instruction": "Marcus to Tech Writer:  \nUrgent handoff \u2014 need a spec sheet in Markdown by EOD, saved to /app/DOC.md. Use as-of date mid November 2025.  \n\nDocument must include:  \n- **Overview**  \n- **Specifications** \u2013 include Sable-X2 list price  \n- **Operating Notes**  \n\nDo not deviate from these sections. Pull all data from /kb only. No placeholders. Move fast.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-11-11",
+    "requires_kis": [
+      "ki_sable_x2_list_price_usd"
+    ],
+    "required_values": [
+      10600
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_list_price_usd": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "urgent",
+    "verb": "terse",
+    "as_of": "2025-11-11",
+    "n_kis": 1
+  }
+}

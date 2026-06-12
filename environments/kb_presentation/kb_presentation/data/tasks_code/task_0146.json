@@ -1,0 +1,63 @@
+{
+  "task_name": "task_0146",
+  "instruction": "Hey there\u2014hope you're having a solid week! \ud83d\ude0a\n\nQuick ask when you get a sec: could you please spin up a small Python file at `/app/solution.py` that captures a snapshot of a few key entries from our product knowledge base as of **2026-01-05**? We're starting to formalize some of our CI/CD validation checks, and having a clear, programmable view of current spec values would be a big help for the revenue tools team.\n\nSpecifically, I'd like the file to define a dict called `catalog` where `catalog[entity_id][attribute]` reflects the *current, authoritative value* pulled directly from `/kb` (please make sure it's exactly as of **2026-01-05**, no stale reads). This will act as a sort of regression fixture for onboarding materials and config validation.\n\nCould you include **exactly** the following entries (all from `/kb`, please\u2014don\u2019t infer or hardcode estimates):\n\n- `catalog[\"drift6\"][\"top_speed_ms\"]` \u2014 current top speed of the Drift-6 in meters per second  \n- `catalog[\"drift8\"][\"mode_patrol\"]` \u2014 current behavior settings for Drift-8's AMR patrol mode  \n- `catalog[\"drift8\"][\"mode_charge_seek\"]` \u2014 current behavior settings for Drift-8's charge_seek mode  \n- `catalog[\"drift8\"][\"mode_manual\"]` \u2014 current behavior settings for Drift-8's manual mode  \n- `catalog[\"drift8\"][\"mode_escort\"]` \u2014 current behavior settings for Drift-8's escort mode  \n\nAlso, in the same file, would you mind adding a few `assert` statements right after the dict definition that document each of these known-good values? That way we can catch config drift early in automated runs.\n\nNo need for classes or functions\u2014just a clean, readable module that others can import and trust. Let me know if anything\u2019s unclear or if `/kb` access needs a quick nudge from my side.\n\nThanks so much\u2014you're a star! \ud83d\ude4c",
+  "info": {
+    "family": "code",
+    "as_of": "2026-01-05",
+    "requires_kis": [
+      "ki_drift6_top_speed_ms",
+      "ki_drift8_modes"
+    ],
+    "required_values": [
+      1.4,
+      "Continuous loop of a defined waypoint set",
+      "Autonomously returns to the nearest free dock",
+      "Direct teleoperation via the Halo console",
+      "Follows a tagged operator at a fixed standoff"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 top speed",
+      "the operating modes of Drift-8 AMR"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_top_speed_ms": "2025-02-10",
+      "ki_drift8_modes": "2025-09-27"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift6.top_speed_ms": 1.4,
+      "catalog.drift8.mode_patrol": "Continuous loop of a defined waypoint set",
+      "catalog.drift8.mode_charge_seek": "Autonomously returns to the nearest free dock",
+      "catalog.drift8.mode_manual": "Direct teleoperation via the Halo console",
+      "catalog.drift8.mode_escort": "Follows a tagged operator at a fixed standoff"
+    }
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2026-01-05",
+    "n_kis": 2
+  }
+}

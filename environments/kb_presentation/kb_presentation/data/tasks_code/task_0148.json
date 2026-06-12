@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0148",
+  "instruction": "Hey team,  \n\nJust a quick prep note ahead of our alignment session tomorrow\u2014really appreciate the collaboration and follow-through you've all been showing as we tighten up the CI/CD pipeline. One thing we\u2019d like to wrap in ahead of the meeting is having a clean, up-to-date Python representation of key product specs sourced directly from the knowledge base, so we\u2019re all referencing the same truth.\n\nWould you mind pulling together a small script at `/app/solution.py` that defines a dictionary called `catalog`? This should capture the **current** values as of **2026-01-15**\u2014please make sure it reflects what's actually in `/kb` today, not cached or stale values.\n\nSpecifically, we need the following entry included:  \n- `catalog[\"drift6\"][\"weight_kg\"]` \u2014 this should reflect the official listed weight of the Drift-6 model per the knowledge base.\n\nThis file will serve as a lightweight catalog snapshot for regression checks and integration testing, so accuracy matters\u2014we\u2019ll likely reuse this pattern moving forward. Thanks again for helping us keep things grounded in the latest data.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-01-15",
+    "requires_kis": [
+      "ki_drift6_weight_kg"
+    ],
+    "required_values": [
+      115
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_weight_kg": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift6.weight_kg": 115
+    }
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2026-01-15",
+    "n_kis": 1
+  }
+}

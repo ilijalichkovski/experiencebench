@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0101",
+  "instruction": "[FIELD-REL-887]  \nTitle: Draft Release Note for Internal Distribution \u2013 Lumen L3 Power and Sable-X2 Pricing Update  \nPriority: High  \nAssignee: Technical Documentation Team  \nReporter: Owen, Field Reliability Lead  \nCreated: September 2, 2025  \n\nPlease produce a Markdown-formatted release note to be saved at /app/DOC.md, capturing key updates as of September 2, 2025. This document is intended for internal use across support, sales engineering, and field operations. Ensure the output is clean, structured, and adheres strictly to the following required sections:\n\n**Summary**  \nProvide a high-level overview of the two primary updates being communicated: the revised power specifications for the Lumen L3 platform and the new list pricing for the Sable-X2 unit.\n\n**Changes**  \nDetail the specific change to the Lumen L3\u2019s rated power output, including updated wattage and any related performance implications. Also include the official update to the Sable-X2\u2019s list price, noting the effective date and approval source per /kb records.\n\n**Affected Models**  \nList only the Lumen L3 and Sable-X2 by full model designation. Clarify that no other systems or SKUs are impacted by these changes.\n\n**Upgrade Notes**  \nOutline any field actions, configuration considerations, or customer communications required as a result of the Lumen L3 power adjustment. For Sable-X2, note whether pricing changes affect active quotes, renewal timelines, or discount eligibility.\n\nAll details must reflect current data per the internal knowledge base as of September 2, 2025. Do not infer or supplement with external information. Final output must be a single Markdown file saved exactly to /app/DOC.md.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-09-02",
+    "requires_kis": [
+      "ki_lumen_l3_power_w",
+      "ki_sable_x2_list_price_usd"
+    ],
+    "required_values": [
+      11,
+      10600
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 power",
+      "Sable-X2 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_power_w": "2025-08-05",
+      "ki_sable_x2_list_price_usd": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2025-09-02",
+    "n_kis": 2
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0283",
+  "instruction": "Deck needed for support org by Oct 27, 2026. Cover Sable-X3 configuration settings and default values, plus Tessera V3 resolution specifics. Keep it concise and on-brand.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-10-27",
+    "requires_kis": [
+      "ki_sable_x3_config",
+      "ki_tessera_v3_resolution_mp"
+    ],
+    "required_values": [
+      90,
+      16,
+      0.6,
+      20
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the configuration parameters and defaults of Sable-X3",
+      "Tessera V3 resolution"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_config": "2025-07-01",
+      "ki_tessera_v3_resolution_mp": "2025-01-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2026-10-27",
+    "n_kis": 2
+  }
+}

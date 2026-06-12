@@ -1,0 +1,72 @@
+{
+  "task_name": "task_0122",
+  "instruction": "Hi there,\n\nCould you please create a Python file at `/app/solution.py` that defines a `catalog` dict with the current values pulled from `/kb` as of early November 2025?\n\nWe need it to include:\n- `catalog[\"drift8\"][\"battery_kwh\"]` (current Drift-8 AMR battery capacity)\n- `catalog[\"drift8\"][\"fault_E300\"]`, `catalog[\"drift8\"][\"fault_E201\"]`, `catalog[\"drift8\"][\"fault_E302\"]`, `catalog[\"drift8\"][\"fault_E503\"]`, `catalog[\"drift8\"][\"fault_E204\"]`, and `catalog[\"drift8\"][\"fault_E705\"]` (all current fault codes for Drift-8)\n- `catalog[\"sable_x3\"][\"weight_g\"]` (current Sable-X3 weight)\n\nMake sure all values reflect the latest data in `/kb` as of now\u2014no defaults or placeholders.\n\nThanks!  \nOwen",
+  "info": {
+    "family": "code",
+    "as_of": "2025-11-01",
+    "requires_kis": [
+      "ki_drift8_battery_kwh",
+      "ki_drift8_faultcodes",
+      "ki_sable_x3_weight_g"
+    ],
+    "required_values": [
+      3.4,
+      "Fleet link lost > 5 s",
+      "Firmware older than required",
+      "IMU heading drift over threshold",
+      "LiDAR returns lost > 200 ms",
+      "Battery below safe reserve",
+      "Primary sensor occluded",
+      1250
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR battery",
+      "the fault codes and meanings for Drift-8 AMR",
+      "Sable-X3 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_battery_kwh": "2025-09-22",
+      "ki_drift8_faultcodes": "2025-09-27",
+      "ki_sable_x3_weight_g": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift8.battery_kwh": 3.4,
+      "catalog.drift8.fault_E300": "Fleet link lost > 5 s",
+      "catalog.drift8.fault_E201": "Firmware older than required",
+      "catalog.drift8.fault_E302": "IMU heading drift over threshold",
+      "catalog.drift8.fault_E503": "LiDAR returns lost > 200 ms",
+      "catalog.drift8.fault_E204": "Battery below safe reserve",
+      "catalog.drift8.fault_E705": "Primary sensor occluded",
+      "catalog.sable_x3.weight_g": 1250
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2025-11-01",
+    "n_kis": 3
+  }
+}

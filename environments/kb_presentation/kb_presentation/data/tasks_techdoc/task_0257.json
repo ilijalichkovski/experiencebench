@@ -1,0 +1,67 @@
+{
+  "task_name": "task_0257",
+  "instruction": "hey reggie \u2013 can you please put together a spec sheet for the sable-x4? need it updated and finalized in markdown at /app/doc.md by eod if possible. we're using the latest info as of 2026-09-17, so make sure it reflects current specs.\n\nwhen you write it up, let\u2019s stick to these sections: Overview, Specifications, and Operating Notes. under Overview, include a quick summary of what the sable-x4 does and its main use cases. in Specifications, list out all the key config parameters \u2014 things like default baud rate, power requirements, comm protocols, io modes, etc. \u2014 and make sure to note the default values for each. also drop in the warranty period (how many months) in that section too, since that\u2019s part of the official spec.\n\nthen in Operating Notes, cover the supported operating modes \u2014 like idle, active, low-power, maintenance, whatever\u2019s documented. include any known gotchas or environmental limits ops should know, like temp ranges or reboot behaviors.\n\nthis\u2019ll go internal for support and sales, so accuracy matters but no need to over-polish the language. just clear and complete. thanks!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-09-17",
+    "requires_kis": [
+      "ki_sable_x4_modes",
+      "ki_sable_x4_config",
+      "ki_sable_x4_warranty_months"
+    ],
+    "required_values": [
+      "Direct teleoperation via the Halo console",
+      "Follows a tagged operator at a fixed standoff",
+      "Executes a stored pick-and-place route",
+      0.9,
+      100,
+      8,
+      5,
+      12
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Sable-X4",
+      "the configuration parameters and defaults of Sable-X4",
+      "Sable-X4 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_modes": "2026-07-31",
+      "ki_sable_x4_config": "2026-07-31",
+      "ki_sable_x4_warranty_months": "2026-07-09"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2026-09-17",
+    "n_kis": 3
+  }
+}

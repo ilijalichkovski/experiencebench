@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0146",
+  "instruction": "Hey team \u2014 quick request when you get a sec: could we please put together a board-ready slide deck for me? I'd like to walk the board through a few key highlights at our next meeting, and I want to make sure we're showcasing where things stand as of January 5, 2026.\n\nSpecifically, it\u2019d be great to cover Drift-6\u2019s top speed performance \u2014 that\u2019s been a strong differentiator lately and I know the board will want to see the latest figures. And then I\u2019d like a clear breakdown of the operating modes available on the Drift-8 AMR; the board\u2019s been asking about functional range and adaptability across shifts, so explaining how the modes support different operational needs would really add value.\n\nLet\u2019s make sure everything reflects our current branding and the numbers are up to date. Thanks so much \u2014 really appreciate the support!",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-01-05",
+    "requires_kis": [
+      "ki_drift6_top_speed_ms",
+      "ki_drift8_modes"
+    ],
+    "required_values": [
+      1.4,
+      "Continuous loop of a defined waypoint set",
+      "Autonomously returns to the nearest free dock",
+      "Direct teleoperation via the Halo console",
+      "Follows a tagged operator at a fixed standoff"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 top speed",
+      "the operating modes of Drift-8 AMR"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_top_speed_ms": "2025-02-10",
+      "ki_drift8_modes": "2025-09-27"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2026-01-05",
+    "n_kis": 2
+  }
+}

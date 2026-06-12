@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0258",
+  "instruction": "Meeting prep \u2014 please draft the fault code reference doc for Sable-X2 by EOD tomorrow. Save as Markdown to /app/DOC.md. Use as-of date mid September 2026.  \n\nNeed three sections:  \n- **Summary**: Brief intro covering the I/O interfaces of the Sable-X2 (pull from kb).  \n- **Fault Codes**: List all currently defined fault codes with descriptions.  \n- **Recommended Actions**: Per-code guidance for field teams.  \n\nMake sure all content reflects current specs from mid September 2026. We\u2019ll review in Thursday\u2019s readiness meeting.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-09-17",
+    "requires_kis": [
+      "ki_sable_x2_interfaces"
+    ],
+    "required_values": [
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)",
+      "net @ n/a (fleet events)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the I/O interfaces of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_interfaces": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "brisk",
+    "verb": "medium",
+    "as_of": "2026-09-17",
+    "n_kis": 1
+  }
+}

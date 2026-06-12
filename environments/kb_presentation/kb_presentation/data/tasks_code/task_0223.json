@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0223",
+  "instruction": "**MEMORANDUM**\n\n**FROM:** Yara, Chief Financial Officer  \n**DATE:** 2026-07-14  \n**TO:** Engineering Team  \n**SUBJECT:** Request for Current Product Catalog Snapshot in Python Format  \n\nThis memorandum serves to formally request the creation of a Python script to capture a precise, up-to-date snapshot of selected product specifications for internal financial reporting and audit validation purposes.  \n\nPlease prepare a file located at `/app/solution.py` that defines a dictionary named `catalog`. This dictionary must reflect the current values as of **2026-07-14**, sourced exclusively from the knowledge base (`/kb`). Under no circumstances should values be hardcoded or inferred; all data must align exactly with the current state of `/kb`.\n\nThe file should include the following entries in the `catalog` dictionary:\n\n- `catalog[\"sable_x4\"][\"camera_mp\"]` \u2014 representing the camera resolution in megapixels for the Sable-X4 model  \n- `catalog[\"sable_x2\"][\"list_price_usd\"]` \u2014 representing the official list price in USD for the Sable-X2 model  \n\nThese data points are required to finalize Q3 pricing reconciliation and must accurately reflect the latest approved product configurations.  \n\nKindly ensure the implementation retrieves and represents only the current values from `/kb` as of the date of this memo. This script will be used as a controlled input in downstream financial analyses, so correctness and traceability are paramount.  \n\nThank you for your prompt attention to this request.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-07-14",
+    "requires_kis": [
+      "ki_sable_x4_camera_mp",
+      "ki_sable_x2_list_price_usd"
+    ],
+    "required_values": [
+      24,
+      10600
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 camera",
+      "Sable-X2 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_camera_mp": "2026-07-09",
+      "ki_sable_x2_list_price_usd": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x4.camera_mp": 24,
+      "catalog.sable_x2.list_price_usd": 10600
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-07-14",
+    "n_kis": 2
+  }
+}

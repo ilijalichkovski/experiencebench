@@ -1,0 +1,69 @@
+{
+  "task_name": "task_0225",
+  "instruction": "Hi there,\n\nI hope you're having a great week! I wanted to reach out with a sincere thank-you in advance for all the incredible work you've been doing to keep our technical documentation clear and up to date\u2014it really makes a huge difference across engineering and customer-facing teams alike.\n\nWould you be able to put together an integration guide for internal use? We\u2019re getting ready to roll out a few new configurations with our robotics and vision systems, and having a solid reference will help streamline onboarding and deployment. If you could create a Markdown document and save it to `/app/DOC.md` by next week, that would be fantastic.\n\nThe guide should be based on the latest available specs as of July 24, 2026, and include the following sections: **Overview**, **Prerequisites**, **Configuration**, and **Troubleshooting**.\n\nIn the **Overview**, please mention the Sable-X4 camera and its role in the integrated system, along with the current list price of the Sable-X4 unit for reference. The **Prerequisites** section should include details about the I/O interfaces on the Drift-8 AMR\u2014this is critical for compatibility checks during deployment. Then in **Configuration**, we\u2019d like to highlight the Lumen L3\u2019s accuracy in millimeters, especially as it pertains to spatial alignment with camera data. Finally, the **Troubleshooting** section should offer practical steps to address common connection and calibration issues involving these components.\n\nI really appreciate how thorough and user-friendly your guides always turn out. This one will be a key resource for field engineers, so I\u2019m confident it\u2019ll get a lot of use.\n\nThanks again for your time and expertise! Let me know if you need any clarification from the firmware side.\n\nBest regards,  \nKo  \nStaff Firmware Engineer",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-07-24",
+    "requires_kis": [
+      "ki_sable_x4_camera_mp",
+      "ki_sable_x4_list_price_usd",
+      "ki_lumen_l3_accuracy_mm",
+      "ki_drift8_interfaces"
+    ],
+    "required_values": [
+      24,
+      21800,
+      40,
+      "net @ n/a (fleet events)",
+      "io @ n/a (aux peripherals)",
+      "io @ 10 Gbps (service + logs)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 camera",
+      "Sable-X4 list price",
+      "Lumen L3 accuracy mm",
+      "the I/O interfaces of Drift-8 AMR"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_camera_mp": "2026-07-09",
+      "ki_sable_x4_list_price_usd": "2026-07-09",
+      "ki_lumen_l3_accuracy_mm": "2025-08-05",
+      "ki_drift8_interfaces": "2025-09-27"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2026-07-24",
+    "n_kis": 4
+  }
+}

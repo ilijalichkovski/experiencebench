@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0298",
+  "instruction": "Hey \u2014 per the latest kb update as of December 6, 2026, we need a fault code reference doc thrown together for the Sable-X2. Can you draft a Markdown file and save it to /app/DOC.md?  \n\nMake sure it\u2019s got these sections: **Summary**, **Fault Codes**, and **Recommended Actions**.  \n\nIn the Summary, give a concise overview of the Sable-X2\u2019s fault reporting behavior. Under Fault Codes, list every known code (from the kb) with their full descriptions and triggers\u2014don\u2019t skip any. Then in Recommended Actions, pair each code with the verified troubleshooting steps and resolution paths.  \n\nDouble-check all entries against the current kb. This one\u2019s time-sensitive, so just get it clean and accurate\u2014no fluff.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-12-06",
+    "requires_kis": [
+      "ki_sable_x2_faultcodes"
+    ],
+    "required_values": [
+      "Dock alignment out of tolerance",
+      "Vehicle outside geofence",
+      "Battery below safe reserve",
+      "Drive motor over temperature",
+      "Payload exceeds rated limit",
+      "Sustained wheel slip detected"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the fault codes and meanings for Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_faultcodes": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2026-12-06",
+    "n_kis": 1
+  }
+}

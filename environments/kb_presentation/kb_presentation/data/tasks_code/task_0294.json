@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0294",
+  "instruction": "Handoff from Mei, Chief Revenue Officer:  \nPer late November 2026 spec snapshot, prepare a Python file at /app/solution.py that defines a dictionary `catalog`. The script must pull current values exclusively from /kb. Include exactly:  \n- `catalog[\"drift4\"][\"ip_rating\"]` for Drift-4 IP rating  \n- `catalog[\"drift8\"][\"charge_time_h\"]` for Drift-8 AMR charge time (in hours)  \n\nFinal output must reflect live /kb state as of this date\u2014no stubs or defaults.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-11-26",
+    "requires_kis": [
+      "ki_drift4_ip_rating",
+      "ki_drift8_charge_time_h"
+    ],
+    "required_values": [
+      "IP66",
+      2.5
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 ip rating",
+      "Drift-8 AMR charge time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_ip_rating": "2024-09-15",
+      "ki_drift8_charge_time_h": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift4.ip_rating": "IP66",
+      "catalog.drift8.charge_time_h": 2.5
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2026-11-26",
+    "n_kis": 2
+  }
+}

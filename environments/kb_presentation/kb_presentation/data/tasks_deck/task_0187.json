@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0187",
+  "instruction": "Hey team,\n\nCan you pull together a quick slide deck for the support org using data as of 2026-04-10? Make sure it covers the latest on Tessera V3 frame rate performance.\n\nThanks,  \nIdris",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-04-10",
+    "requires_kis": [
+      "ki_tessera_v3_frame_rate_fps"
+    ],
+    "required_values": [
+      60
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V3 frame rate"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v3_frame_rate_fps": "2025-01-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "casual",
+    "verb": "terse",
+    "as_of": "2026-04-10",
+    "n_kis": 1
+  }
+}

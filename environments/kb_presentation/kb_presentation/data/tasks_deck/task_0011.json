@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0011",
+  "instruction": "Hey team \u2014 just wanted to toss a quick note your way with genuine thanks for how seamlessly the deck came together last minute. Seriously, much appreciated. For the board meeting this Thursday, November 21, 2024, we\u2019ll need the full slide deck highlighting the latest on Drift-4\u2019s weight specs \u2014 it\u2019s a key data point they\u2019ll want in context of overall performance and design optimization. Let\u2019s make sure that number is current and clearly called out. Keep up the fantastic work!",
+  "info": {
+    "family": "deck",
+    "as_of": "2024-11-21",
+    "requires_kis": [
+      "ki_drift4_weight_kg"
+    ],
+    "required_values": [
+      155
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_weight_kg": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2024-11-21",
+    "n_kis": 1
+  }
+}

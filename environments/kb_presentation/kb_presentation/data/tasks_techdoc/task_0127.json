@@ -1,0 +1,75 @@
+{
+  "task_name": "task_0127",
+  "instruction": "Mei here \u2014 need you to draft the release note by end of day. We\u2019ve got leadership review first thing tomorrow morning, and this is critical for field ops and support teams.  \n\nAs of November 11, 2025, please compile a Markdown release note at /app/DOC.md covering the following:  \n\n- **Summary** \u2013 overview of updates  \n- **Changes** \u2013 include the new fault codes and their meanings specific to the Drift-8 AMR, plus the full list of configuration parameters and their default values for that model  \n- **Affected Models** \u2013 clearly list Drift-8 and Drift-6 by name; also include Drift-4 since its turning radius spec is now formally documented as part of this update  \n- **Upgrade Notes** \u2013 must state the updated warranty duration for Drift-6 units and any related upgrade implications  \n\nDouble-check all specs against the internal kb \u2014 no guesswork. This needs to be accurate and production-ready.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-11-11",
+    "requires_kis": [
+      "ki_drift8_faultcodes",
+      "ki_drift8_config",
+      "ki_drift4_turning_radius_m",
+      "ki_drift6_warranty_months"
+    ],
+    "required_values": [
+      "Fleet link lost > 5 s",
+      "Firmware older than required",
+      "IMU heading drift over threshold",
+      "LiDAR returns lost > 200 ms",
+      "Battery below safe reserve",
+      "Primary sensor occluded",
+      "debug",
+      1.0,
+      2,
+      8,
+      0.58,
+      24
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the fault codes and meanings for Drift-8 AMR",
+      "the configuration parameters and defaults of Drift-8 AMR",
+      "Drift-4 turning radius",
+      "Drift-6 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_faultcodes": "2025-09-27",
+      "ki_drift8_config": "2025-09-27",
+      "ki_drift4_turning_radius_m": "2024-09-15",
+      "ki_drift6_warranty_months": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2025-11-11",
+    "n_kis": 4
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0184",
+  "instruction": "To: Regional Sales Team  \nFrom: Ko, Staff Firmware Engineer  \nDate: 2026-04-05  \n\nPlease find attached the updated slide deck for your review, featuring current specifications as of 2026-04-05.  \n\nThe presentation covers supported device models for Cortex 6 Edge, power capabilities of Tessera V4, and charge time performance specific to Drift-4.  \n\nLet me know if you need further details. Thanks for your collaboration.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-04-05",
+    "requires_kis": [
+      "ki_cortex6_supported_models",
+      "ki_tessera_v4_power_w",
+      "ki_drift4_charge_time_h"
+    ],
+    "required_values": [
+      "Drift + Sable",
+      5.3,
+      2.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex 6 Edge supported models",
+      "Tessera V4 power",
+      "Drift-4 charge time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_supported_models": "2026-04-01",
+      "ki_tessera_v4_power_w": "2026-02-14",
+      "ki_drift4_charge_time_h": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2026-04-05",
+    "n_kis": 3
+  }
+}

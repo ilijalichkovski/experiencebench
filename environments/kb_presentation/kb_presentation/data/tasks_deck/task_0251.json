@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0251",
+  "instruction": "[YARA-801] Develop Q3 FY26 Sales Enablement Deck for Regional Teams  \nPriority: High  \nAssignee: Marketing Ops  \nReporter: Yara, CFO  \nCreated: August 28, 2026  \nLabels: finance-review, sales-enablement, product-update  \n\nDescription:  \nPer our quarterly planning cycle and in alignment with current fiscal objectives, I request the development of an updated internal slide deck tailored for regional sales leadership and field representatives, effective as of August 28, 2026. This material must serve as the authoritative reference for conveying financial and product performance narratives during upcoming regional briefings.\n\nThe deck must prominently feature up-to-date positioning on the latest iteration of Cortex OS, ensuring messaging reflects the most recently released capabilities and enterprise value enhancements. All technical claims and adoption metrics must be pulled from internal system sources and aligned with current quarter data.\n\nThis deliverable is required before September 5, 2026, to allow time for review and customization per region. Please coordinate with Product Strategy and Revenue Analytics to validate content accuracy, particularly on pricing assumptions and deployment timelines referenced in supporting slides.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-08-28",
+    "requires_kis": [
+      "ki_cortex_latest_version"
+    ],
+    "required_values": [
+      "6.1"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex OS latest"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex_latest_version": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "formal",
+    "verb": "verbose",
+    "as_of": "2026-08-28",
+    "n_kis": 1
+  }
+}

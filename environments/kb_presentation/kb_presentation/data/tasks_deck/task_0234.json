@@ -1,0 +1,50 @@
+{
+  "task_name": "task_0234",
+  "instruction": "Hey team,  \n\nJust a quick heads-up that I\u2019m pulling together a few slides for next week\u2019s leadership sync. The focus will be on the operating modes of Sable-X2\u2014specifically how each mode functions in real-world conditions, what triggers mode transitions, and where we\u2019re seeing the most stable performance. I\u2019ll make sure to include the latest data as of August 3, 2026, so we\u2019re all aligned on current behavior and any edge cases we\u2019re monitoring.  \n\nNothing too dense\u2014just enough to give everyone a clear picture of where things stand operationally. Let me know if there\u2019s a particular angle you want me to highlight.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-08-03",
+    "requires_kis": [
+      "ki_sable_x2_modes"
+    ],
+    "required_values": [
+      "Autonomously returns to the nearest free dock",
+      "Follows a tagged operator at a fixed standoff",
+      "Direct teleoperation via the Halo console"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_modes": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2026-08-03",
+    "n_kis": 1
+  }
+}

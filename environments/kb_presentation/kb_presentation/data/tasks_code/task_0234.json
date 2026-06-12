@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0234",
+  "instruction": "Hey, can you whip up a quick Python file at /app/solution.py ahead of next week\u2019s infra sync? Nothing fancy\u2014just a little snapshot we can use for regression checks.\n\nWe need a dict called `catalog` that pulls in the *current* values (as of August 3, 2026) from /kb for the Sable-X2\u2019s core modes. Specifically, please include these three entries:\n\n- catalog[\"sable_x2\"][\"mode_charge_seek\"] (Sable-X2 mode charge_seek)  \n- catalog[\"sable_x2\"][\"mode_escort\"] (Sable-X2 mode escort)  \n- catalog[\"sable_x2\"][\"mode_manual\"] (Sable-X2 mode manual)\n\nMake sure each value is pulled directly from /kb\u2014no hardcoding guesses. Then, add an `assert` statement under each that documents the expected value as a sanity check. This\u2019ll help us catch any config drift before the fleet update rollout.\n\nNothing urgent, but would be great to have it by Thursday so we can link it in the meeting notes.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-08-03",
+    "requires_kis": [
+      "ki_sable_x2_modes"
+    ],
+    "required_values": [
+      "Autonomously returns to the nearest free dock",
+      "Follows a tagged operator at a fixed standoff",
+      "Direct teleoperation via the Halo console"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_modes": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x2.mode_charge_seek": "Autonomously returns to the nearest free dock",
+      "catalog.sable_x2.mode_escort": "Follows a tagged operator at a fixed standoff",
+      "catalog.sable_x2.mode_manual": "Direct teleoperation via the Halo console"
+    }
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2026-08-03",
+    "n_kis": 1
+  }
+}

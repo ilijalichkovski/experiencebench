@@ -1,0 +1,69 @@
+{
+  "task_name": "task_0039",
+  "instruction": "Sol here \u2014 need a release note drafted ASAP and saved to /app/DOC.md. We\u2019re prepping for tomorrow\u2019s ops sync and I need this locked down by EOD. Use Markdown, and make sure it\u2019s clean and internal-facing.\n\nAs of 2025-02-24, include the following sections exactly: Summary, Changes, Affected Models, Upgrade Notes.\n\nUnder Summary, call out the new Tessera V3 list price. In Changes, break down the configuration parameters and defaults for Sable-X2, plus its max wind tolerance and payload capacity \u2014 be precise, pull from the latest config DB. \n\nAffected Models should explicitly name Sable-X2. Upgrade Notes must highlight any implications for existing deployments, especially around environmental limits and payload integration.\n\nThis is time-sensitive \u2014 get it to me before the deadline.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-02-24",
+    "requires_kis": [
+      "ki_tessera_v3_list_price_usd",
+      "ki_sable_x2_config",
+      "ki_sable_x2_max_wind_ms",
+      "ki_sable_x2_payload_kg"
+    ],
+    "required_values": [
+      3150,
+      60,
+      "info",
+      0.9,
+      12.6,
+      4.0
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V3 list price",
+      "the configuration parameters and defaults of Sable-X2",
+      "Sable-X2 max wind",
+      "Sable-X2 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v3_list_price_usd": "2025-01-15",
+      "ki_sable_x2_config": "2024-12-30",
+      "ki_sable_x2_max_wind_ms": "2024-11-25",
+      "ki_sable_x2_payload_kg": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2025-02-24",
+    "n_kis": 4
+  }
+}

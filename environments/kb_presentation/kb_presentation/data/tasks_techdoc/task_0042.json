@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0042",
+  "instruction": "Hey there,\n\nHope you're doing well! I'm reaching out to ask if you could put together a fault code reference document for the Sable-X2 platform. We\u2019re getting into final validation next week (as of March 6, 2025), and it\u2019d be super helpful to have a clear, centralized Markdown guide for the team.\n\nCould you please create a document and save it to `/app/DOC.md`? We need it in Markdown format so it integrates smoothly with our internal tooling.\n\nHere\u2019s what should go in:\n- **Summary**: A brief overview of the Sable-X2\u2019s fault detection system, including its configuration parameters and their default settings.\n- **Fault Codes**: A complete list of all defined fault codes, their meanings, and under what conditions they\u2019re triggered.\n- **Recommended Actions**: For each fault code (or where applicable, groups), include the recommended troubleshooting steps and recovery procedures.\n\nMake sure the defaults and config details are pulled from the latest spec\u2014this doc will be used during testing, so accuracy\u2019s key.\n\nThanks so much\u2014I know this isn\u2019t trivial, but it\u2019ll make a big difference across firmware and support teams. Let me know if you need any clarification!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-03-06",
+    "requires_kis": [
+      "ki_sable_x2_config"
+    ],
+    "required_values": [
+      60,
+      "info",
+      0.9
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the configuration parameters and defaults of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_config": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2025-03-06",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0073",
+  "instruction": "To: Engineering Team  \nFrom: Ravi, RevOps  \nDate: April 5, 2025  \nSubject: Request for Catalog Snapshot \u2013 CI Fixture for Regression Testing  \n\nHi team,\n\nI hope you're all doing well. I'm reaching out with a friendly request for a small but important deliverable to support our ongoing CI/CD pipeline improvements.\n\nCould you please generate a Python file at `/app/solution.py` that captures a point-in-time snapshot of select product specifications as of **early July 2025**? This will serve as a stable catalog reference for regression testing and configuration validation.\n\nSpecifically, we need the file to define a dictionary named `catalog` that includes the following current values directly from `/kb`:\n\n- `catalog[\"sable_x3\"][\"camera_mp\"]` \u2014 reflecting the Sable-X3's camera resolution in megapixels  \n- `catalog[\"lumen_l2\"][\"accuracy_mm\"]` \u2014 capturing the Lumen L2's positional accuracy in millimeters  \n\nPlease ensure that the values are read from `/kb` as of early July 2025 and not inferred or hardcoded from any other source. This ensures alignment across sales, support, and engineering systems.\n\nThe end result should be a clean, importable module that we can reference in automated checks. Let me know if you need any clarification on the expected output.\n\nThanks in advance for your help!\n\nBest regards,  \nRavi  \nRevOps",
+  "info": {
+    "family": "code",
+    "as_of": "2025-07-04",
+    "requires_kis": [
+      "ki_sable_x3_camera_mp",
+      "ki_lumen_l2_accuracy_mm"
+    ],
+    "required_values": [
+      48,
+      28
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 camera",
+      "Lumen L2 accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_camera_mp": "2025-06-12",
+      "ki_lumen_l2_accuracy_mm": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x3.camera_mp": 48,
+      "catalog.lumen_l2.accuracy_mm": 28
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2025-07-04",
+    "n_kis": 2
+  }
+}

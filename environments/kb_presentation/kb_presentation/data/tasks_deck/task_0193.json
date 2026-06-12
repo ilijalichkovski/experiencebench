@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0193",
+  "instruction": "To: Internal Teams  \nFrom: Mei, Chief Revenue Officer  \nDate: Late April 2026  \nSubject: Request for Customer-Facing Slide Deck \u2013 Cortex 6 Edge & Drift-6 Configuration  \n\nAs we ramp up engagements with prospective customers, I need a clean, customer-ready slide deck tailored for initial solution overviews. This will be used primarily in first- and second-touch meetings, so clarity and relevance are key.\n\nPlease prepare a presentation that covers the current state of Cortex 6 Edge, with emphasis on the OTA update package size as of late April 2026\u2014prospects are increasingly sensitive to edge footprint and bandwidth use. Include confirmation of the latest publicly available version of Cortex 6 Edge, also current as of this month, with notes on what \u201clatest\u201d entails in practice (i.e., stable release status, broad deployment).\n\nAdditionally, the deck must explain the standard configuration parameters and default settings for Drift-6, especially those that impact out-of-box performance and compatibility. Customers are asking more about tuning upfront, so we should present this clearly but without overloading with jargon.\n\nAll details must reflect the late April 2026 baseline\u2014no references to beta or forthcoming features unless already generally available. Keep the tone accessible but precise; these are technical buyers, but not all are architects.\n\nOnce drafted, please route to Solutions and Product for alignment before release. Let\u2019s have this ready by end of week.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-04-30",
+    "requires_kis": [
+      "ki_cortex6_ota_size_mb",
+      "ki_cortex6_latest_version",
+      "ki_drift6_config"
+    ],
+    "required_values": [
+      320,
+      "6.4",
+      1.0,
+      "warn",
+      100
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex 6 Edge ota size",
+      "Cortex 6 Edge latest",
+      "the configuration parameters and defaults of Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_ota_size_mb": "2026-04-01",
+      "ki_cortex6_latest_version": "2026-04-01",
+      "ki_drift6_config": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2026-04-30",
+    "n_kis": 3
+  }
+}

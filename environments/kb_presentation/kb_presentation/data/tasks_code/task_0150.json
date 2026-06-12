@@ -1,0 +1,64 @@
+{
+  "task_name": "task_0150",
+  "instruction": "Subject: Request for Catalog Snapshot Script \u2013 As of Mid-January 2026\n\nDear Engineer,\n\nI hope this message finds you well.\n\nAs part of ongoing documentation updates for the robotics product line, I kindly request a Python file to serve as a structured snapshot of current specifications. Please create `/app/solution.py` that defines a dictionary named `catalog`, where `catalog[entity_id][attribute]` reflects the current (as of mid-January 2026) values sourced exclusively from the knowledge base at `/kb`.\n\nThe script must include the following entries:\n- `catalog[\"drift8\"][\"top_speed_ms\"]` for the top speed of the Drift-8 AMR,\n- `catalog[\"tessera_v3\"][\"frame_rate_fps\"]` representing the frame rate of Tessera V3,\n- `catalog[\"sable_x3\"][\"payload_kg\"]` indicating the payload capacity of the Sable-X3 model.\n\nAll values should be populated directly from `/kb` as they stand in mid-January 2026 and must not include any placeholder or inferred data. This script will act as a reference for consistency across technical specifications and CI validation in upcoming releases.\n\nThank you for your support in ensuring our documentation remains aligned with current system states.\n\nBest regards,  \nBea  \nTechnical Writer",
+  "info": {
+    "family": "code",
+    "as_of": "2026-01-15",
+    "requires_kis": [
+      "ki_drift8_top_speed_ms",
+      "ki_tessera_v3_frame_rate_fps",
+      "ki_sable_x3_payload_kg"
+    ],
+    "required_values": [
+      1.7,
+      60,
+      2.38
+    ],
+    "forbidden_values": [
+      2.2
+    ],
+    "required_topics": [
+      "Drift-8 AMR top speed",
+      "Tessera V3 frame rate",
+      "Sable-X3 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_top_speed_ms": "2025-09-22",
+      "ki_tessera_v3_frame_rate_fps": "2025-01-15",
+      "ki_sable_x3_payload_kg": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift8.top_speed_ms": 1.7,
+      "catalog.tessera_v3.frame_rate_fps": 60,
+      "catalog.sable_x3.payload_kg": 2.38
+    }
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "email",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-01-15",
+    "n_kis": 3
+  }
+}

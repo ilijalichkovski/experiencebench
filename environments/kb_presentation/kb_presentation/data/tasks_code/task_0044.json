@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0044",
+  "instruction": "[VP Dana] \u2014 Hey folks, could we get a quick CI utility knocked out for regression baselining? Nothing fancy, just a Python snapshot of certain product spec values as they currently stand in the /kb (as of mid March 2025 \u2014 important, since specs do shift).\n\nWe\u2019re locking in a few key numbers for the upcoming sales enablement push and need a deterministic reference so Marketing and Sales Ops aren\u2019t guessing. Could you create `/app/solution.py` that defines a dict called `catalog`? The structure should be `catalog[entity_id][attribute] = current_value`, pulling strictly from `/kb` \u2014 no hardcoded guesses or stale docs.\n\nPlease include these exact entries (all values must reflect /kb state as of mid March 2025):\n\n- `catalog[\"drift6\"][\"runtime_h\"]` \u2192 current runtime (in hours) for the Drift-6 model  \n- `catalog[\"drift6\"][\"warranty_months\"]` \u2192 warranty period in months for Drift-6  \n- `catalog[\"drift4\"][\"charge_time_h\"]` \u2192 charge time in hours for the Drift-4\n\nAlso, slap in `assert` statements right below each assignment that document the expected value \u2014 basically treat them like truth checks so we catch drift (pun intended) in CI pipelines or catalog syncs later.\n\nThis\u2019ll act as our spec anchor for now. Thanks \u2014 owe you coffee!",
+  "info": {
+    "family": "code",
+    "as_of": "2025-03-16",
+    "requires_kis": [
+      "ki_drift6_runtime_h",
+      "ki_drift6_warranty_months",
+      "ki_drift4_charge_time_h"
+    ],
+    "required_values": [
+      7.2,
+      24,
+      2.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 runtime",
+      "Drift-6 warranty months",
+      "Drift-4 charge time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_runtime_h": "2025-02-10",
+      "ki_drift6_warranty_months": "2025-02-10",
+      "ki_drift4_charge_time_h": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift6.runtime_h": 7.2,
+      "catalog.drift6.warranty_months": 24,
+      "catalog.drift4.charge_time_h": 2.4
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2025-03-16",
+    "n_kis": 3
+  }
+}

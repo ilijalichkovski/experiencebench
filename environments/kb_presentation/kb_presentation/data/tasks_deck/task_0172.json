@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0172",
+  "instruction": "@RegionalSales team \u2014 please prep a slide deck using data as of March 6, 2026. Need coverage on Tessera V4\u2019s updated latency and field of view performance, plus a clear breakdown of Drift-6\u2019s configuration parameters and default settings. Keep it concise but technical enough for customer-facing discussions.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-03-06",
+    "requires_kis": [
+      "ki_tessera_v4_latency_ms",
+      "ki_tessera_v4_fov_deg",
+      "ki_drift6_config"
+    ],
+    "required_values": [
+      16,
+      70,
+      1.0,
+      "warn",
+      100
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 latency",
+      "Tessera V4 fov",
+      "the configuration parameters and defaults of Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_latency_ms": "2026-02-14",
+      "ki_tessera_v4_fov_deg": "2026-02-14",
+      "ki_drift6_config": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "neutral",
+    "verb": "medium",
+    "as_of": "2026-03-06",
+    "n_kis": 3
+  }
+}

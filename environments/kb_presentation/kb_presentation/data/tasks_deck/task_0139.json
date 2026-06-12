@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0139",
+  "instruction": "Subject: Board Deck Request \u2013 Q4 Metrics as of Late December 2025\n\nHi team,\n\nNeed the latest board deck pulled together ahead of our Q4 review cycle. Make sure it\u2019s current as of late December 2025\u2014no outdated figures.\n\nDeck is for the board, so keep it polished but concise in narrative. One key item to include: the Drift-4 navigation accuracy performance metric. We need a clear readout on how that\u2019s trending post-adjustments, especially regarding measurement methodology and observed stability over the reporting window.\n\nLet\u2019s get this wrapped by EOD Thursday so we can align internally before review. Drop any commentary in speaker notes, not on the slides.\n\nThanks,  \nRavi  \nRevOps",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-12-21",
+    "requires_kis": [
+      "ki_drift4_nav_accuracy_mm"
+    ],
+    "required_values": [
+      10
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 nav accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_nav_accuracy_mm": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2025-12-21",
+    "n_kis": 1
+  }
+}

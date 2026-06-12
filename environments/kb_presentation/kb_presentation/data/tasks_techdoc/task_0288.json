@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0288",
+  "instruction": "Dana here \u2014 we need a fault code reference doc finalized before the ops review tomorrow. This is urgent: please draft a Markdown document and save it to `/app/DOC.md` by EOD. Use today\u2019s date \u2014 2026-11-06 \u2014 as the as-of date.\n\nThe doc must include these sections: **Summary**, **Fault Codes**, and **Recommended Actions**. \n\nIn the Summary, clearly reference the Drift-4 charging time issue now in escalation. The Fault Codes section needs to list all current codes tied to the Drift-4 model, specifically calling out any related to prolonged charge cycles. Then in Recommended Actions, outline the steps support teams should take when this fault is reported \u2014 especially for cases where charge time exceeds expected duration.\n\nWe\u2019ll be using this to align engineering and support, so accuracy is critical. Pull all specs and current fault data only from the internal knowledge base. No guesswork.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-11-06",
+    "requires_kis": [
+      "ki_drift4_charge_time_h"
+    ],
+    "required_values": [
+      2.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 charge time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_charge_time_h": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2026-11-06",
+    "n_kis": 1
+  }
+}

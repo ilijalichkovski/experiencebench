@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0256",
+  "instruction": "[FIELD-8821] Create Python Solution File with Current Facility Data Catalog\n\nFrom: Owen, Field Reliability Lead  \nPriority: Medium  \nAs-of Date: September 12, 2026\n\nDescription:\n\nWe require a Python file to serve as a referenceable snapshot of current facility specifications for validation purposes. Please create the file at `/app/solution.py` that defines a dictionary named `catalog`, where `catalog[entity_id][attribute]` returns the current value as recorded in `/kb` as of September 12, 2026.\n\nSpecifically, the following (entity, attribute) pair must be included:\n\n- `catalog[\"dock_d1\"][\"footprint_m2\"]` \u2014 the current footprint in square meters of the Orveon Dock D1\n\nThe script must reflect only values present in `/kb` as of the stated date. Do not estimate or backfill.\n\nAdditionally, include `assert` statements immediately after the catalog definition that verify each assigned value. These assertions should document the expected value per the knowledge base, ensuring future traceability and correctness during CI checks or regression testing.\n\nExample pattern:\n```python\nassert catalog[\"dock_d1\"][\"footprint_m2\"] == <value_from_kb>, \"Orveon Dock D1 footprint m2 must match KB record as of 2026-09-12\"\n```\n\nThis file will be used as a baseline for integration testing and audit workflows. Ensure it is deterministic and reads only from authoritative entries in `/kb` as of the specified date.\n\nDeliverable: `/app/solution.py` with `catalog` dict and assertions as described.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-09-12",
+    "requires_kis": [
+      "ki_dock_d1_footprint_m2"
+    ],
+    "required_values": [
+      0.83
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Orveon Dock D1 footprint m2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_dock_d1_footprint_m2": "2025-04-18"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.dock_d1.footprint_m2": 0.83
+    }
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-09-12",
+    "n_kis": 1
+  }
+}

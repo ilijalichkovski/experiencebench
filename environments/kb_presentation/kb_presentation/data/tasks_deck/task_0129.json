@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0129",
+  "instruction": "To: Leadership Team  \nFrom: Mei, Chief Revenue Officer  \nDate: November 16, 2025  \n\nPlease prepare a concise slide deck for the upcoming leadership meeting, incorporating current data as of November 16, 2025. The presentation should cover the I/O interfaces featured on the Drift-8 AMR and confirm the warranty duration offered for the Drift-4 model.  \n\nKindly ensure the content remains aligned with our brand standards and reflects verified specifications. Let me know if any clarification is needed.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-11-16",
+    "requires_kis": [
+      "ki_drift8_interfaces",
+      "ki_drift4_warranty_months"
+    ],
+    "required_values": [
+      "net @ n/a (fleet events)",
+      "io @ n/a (aux peripherals)",
+      "io @ 10 Gbps (service + logs)",
+      12
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the I/O interfaces of Drift-8 AMR",
+      "Drift-4 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_interfaces": "2025-09-27",
+      "ki_drift4_warranty_months": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2025-11-16",
+    "n_kis": 2
+  }
+}

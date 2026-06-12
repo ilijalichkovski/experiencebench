@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0134",
+  "instruction": "Hi there,\n\nCould you please share the latest slide deck for our enterprise customer ahead of next week\u2019s review? We need it updated as of December 1, 2025, and must include coverage of the Drift-4 warranty period in months, plus full details on Sable-X3\u2019s configuration parameters and default settings.\n\nAppreciate your support on this\u2014thanks for helping us stay aligned and thorough.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-12-01",
+    "requires_kis": [
+      "ki_drift4_warranty_months",
+      "ki_sable_x3_config"
+    ],
+    "required_values": [
+      12,
+      90,
+      16,
+      0.6
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 warranty months",
+      "the configuration parameters and defaults of Sable-X3"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_warranty_months": "2024-09-15",
+      "ki_sable_x3_config": "2025-07-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "appreciative",
+    "verb": "terse",
+    "as_of": "2025-12-01",
+    "n_kis": 2
+  }
+}

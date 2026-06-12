@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0051",
+  "instruction": "Handing off to you today: please produce a fault code reference document in Markdown, saved to /app/DOC.md, as of April 5, 2025. Focus solely on the Sable-X2 camera.  \n\nDocument must include these sections:  \n- **Summary** \u2013 concise overview of the Sable-X2 camera and its fault reporting system  \n- **Fault Codes** \u2013 complete list of active fault codes, each with description and severity level  \n- **Recommended Actions** \u2013 clear, action-oriented guidance for each fault code  \n\nEnsure all details reflect current specs from the internal knowledge base. Final output must be concise and strictly formatted in Markdown.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-04-05",
+    "requires_kis": [
+      "ki_sable_x2_camera_mp"
+    ],
+    "required_values": [
+      48
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 camera"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_camera_mp": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "formal",
+    "verb": "terse",
+    "as_of": "2025-04-05",
+    "n_kis": 1
+  }
+}

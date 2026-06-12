@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0179",
+  "instruction": "Mei has requested a release note to document the latest updates to our model configurations, to be shared internally with the sales and solutions teams. Please create a Markdown release note and save it to `/app/DOC.md` as of late March 2026.\n\nThe document should include the following sections: **Summary**, **Changes**, **Affected Models**, and **Upgrade Notes**. Under **Changes**, clearly detail the configuration parameters introduced for Sable-X3, including their default values. This information will help ensure alignment across teams as we prepare for the upcoming release.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-03-21",
+    "requires_kis": [
+      "ki_sable_x3_config"
+    ],
+    "required_values": [
+      90,
+      16,
+      0.6
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the configuration parameters and defaults of Sable-X3"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_config": "2025-07-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "neutral",
+    "verb": "medium",
+    "as_of": "2026-03-21",
+    "n_kis": 1
+  }
+}

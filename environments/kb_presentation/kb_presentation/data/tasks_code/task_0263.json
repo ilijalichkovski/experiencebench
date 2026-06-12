@@ -1,0 +1,63 @@
+{
+  "task_name": "task_0263",
+  "instruction": "Hi there,\n\nThanks for your help keeping the CI specs up to date\u2014really appreciate it.\n\nCould you please drop a quick Python file at `/app/solution.py` that defines a dict called `catalog`, capturing the current values from `/kb` as of late September 2026? It should include exactly:\n\n- `catalog[\"sable_x4\"][\"cfg_standoff_m\"]` (Sable-X4 cfg standoff_m)  \n- `catalog[\"sable_x4\"][\"cfg_speed_cap_pct\"]` (Sable-X4 cfg speed_cap_pct)  \n- `catalog[\"sable_x4\"][\"cfg_max_tilt_deg\"]` (Sable-X4 cfg max_tilt_deg)  \n- `catalog[\"sable_x4\"][\"cfg_heartbeat_s\"]` (Sable-X4 cfg heartbeat_s)  \n- `catalog[\"tessera_v4\"][\"list_price_usd\"]` (Tessera V4 list price)  \n\nPlease add `assert` statements next to each key-value assignment confirming the current value from `/kb`. This'll lock in the snapshot we need for regression testing.\n\nThanks again!",
+  "info": {
+    "family": "code",
+    "as_of": "2026-09-27",
+    "requires_kis": [
+      "ki_sable_x4_config",
+      "ki_tessera_v4_list_price_usd"
+    ],
+    "required_values": [
+      0.9,
+      100,
+      8,
+      5,
+      1650
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the configuration parameters and defaults of Sable-X4",
+      "Tessera V4 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_config": "2026-07-31",
+      "ki_tessera_v4_list_price_usd": "2026-02-14"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x4.cfg_standoff_m": 0.9,
+      "catalog.sable_x4.cfg_speed_cap_pct": 100,
+      "catalog.sable_x4.cfg_max_tilt_deg": 8,
+      "catalog.sable_x4.cfg_heartbeat_s": 5,
+      "catalog.tessera_v4.list_price_usd": 1650
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "appreciative",
+    "verb": "terse",
+    "as_of": "2026-09-27",
+    "n_kis": 2
+  }
+}

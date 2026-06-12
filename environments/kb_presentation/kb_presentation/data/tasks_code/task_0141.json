@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0141",
+  "instruction": "To: Engineering Team  \nFrom: Idris, VP Engineering  \nDate: 2025-12-21  \nSubject: Request for Snapshot Catalog File \u2013 Action Required  \n\nDear Team,\n\nI hope this message finds you well. I\u2019d like to extend my appreciation for the consistently high-quality work demonstrated across the team\u2014your diligence and precision continue to set the standard for our technical execution.\n\nAs part of an upcoming system audit and configuration validation effort, I\u2019m formally requesting the creation of a lightweight but authoritative Python file that captures a precise snapshot of select product specifications as they stand today. This will serve as a reference point for integration testing and documentation alignment.\n\nPlease prepare a file at `/app/solution.py` that defines a dictionary named `catalog`, where for each relevant entity and attribute, `catalog[entity_id][attribute]` holds the current, officially recognized value as sourced exclusively from our knowledge base (`/kb`) as of today\u2019s date, **2025-12-21**.\n\nThe file must include the following entries\u2014no more, no less\u2014with values pulled directly from `/kb`:\n\n- `catalog[\"drift8\"][\"nav_accuracy_mm\"]` \u2014 reflecting the current navigation accuracy in millimeters for the Drift-8 autonomous mobile robot  \n- `catalog[\"cortex\"][\"supported_models\"]` \u2014 listing the currently supported models under the latest Cortex OS specification  \n- `catalog[\"drift4\"][\"ip_rating\"]` \u2014 indicating the current ingress protection rating assigned to the Drift-4 platform  \n\nKindly ensure that these values are not estimated or inferred, but rather extracted verbatim from `/kb`, as this artifact will be used to validate consistency across deployment environments.\n\nThank you in advance for your attention to detail and continued commitment to engineering excellence. This contribution will play a small but critical role in ensuring our systems remain in sync across hardware, software, and documentation.\n\nBest regards,  \nIdris  \nVP Engineering",
+  "info": {
+    "family": "code",
+    "as_of": "2025-12-21",
+    "requires_kis": [
+      "ki_drift8_nav_accuracy_mm",
+      "ki_cortex_supported_models",
+      "ki_drift4_ip_rating"
+    ],
+    "required_values": [
+      38,
+      "Drift + Sable",
+      "IP66"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR nav accuracy mm",
+      "Cortex OS supported models",
+      "Drift-4 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_nav_accuracy_mm": "2025-09-22",
+      "ki_cortex_supported_models": "2024-08-01",
+      "ki_drift4_ip_rating": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift8.nav_accuracy_mm": 38,
+      "catalog.cortex.supported_models": "Drift + Sable",
+      "catalog.drift4.ip_rating": "IP66"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2025-12-21",
+    "n_kis": 3
+  }
+}

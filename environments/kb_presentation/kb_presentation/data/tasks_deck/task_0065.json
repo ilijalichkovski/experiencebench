@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0065",
+  "instruction": "Handoff to board presentation team:  \nPrepare slide deck for board review as of 2025-06-09.  \nInclude current status of Orveon Dock D1 bays deployment, updated list pricing for Orveon Dock D1, and integration details of Sable-X2 camera.  \nDeck must reflect latest figures and positioning per internal records.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-06-09",
+    "requires_kis": [
+      "ki_dock_d1_bays",
+      "ki_dock_d1_list_price_usd",
+      "ki_sable_x2_camera_mp"
+    ],
+    "required_values": [
+      4,
+      9350,
+      48
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Orveon Dock D1 bays",
+      "Orveon Dock D1 list price",
+      "Sable-X2 camera"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_dock_d1_bays": "2025-04-18",
+      "ki_dock_d1_list_price_usd": "2025-04-18",
+      "ki_sable_x2_camera_mp": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2025-06-09",
+    "n_kis": 3
+  }
+}

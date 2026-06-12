@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0037",
+  "instruction": "[!Urgent] Release Note Required for Field Reliability Escalation \u2013 Action Due by EOD  \n\n**Issue:**  \nWe\u2019ve got two critical field-reported concerns piling up from regional support teams as of today, 2025-02-19. Without proper documentation, we\u2019re flying blind during customer escalations and post-deployment reviews. Need a formal release note drafted immediately to align engineering, support, and field ops. This is blocking several open tickets.\n\n**Request:**  \nGenerate a Markdown-formatted release note and save it to `/app/DOC.md`. This document must be written for internal technical audiences but kept accessible for cross-functional leads. DO NOT deviate from the required sections listed below. Use current specs only \u2014 outdated info is not acceptable.\n\n**Required Sections (must appear as ## headings):**  \n- **Summary**  \n- **Changes**  \n- **Affected Models**  \n- **Upgrade Notes**  \n\n**Content Coverage (must address all):**  \n- Under *Changes*, document the confirmed latency improvement in Tessera V3 units post-firmware update \u2014 include observed reduction in response time under heavy load as verified by lab stress tests.  \n- Under *Affected Models*, explicitly call out all devices within the Drift-4 product line and state their updated ingress protection rating following the hardware revision \u2014 this must reflect the current IP68 classification for dust and immersion.  \n\nThis isn\u2019t optional \u2014 we\u2019re getting hammered in the field over inconsistent messaging. Get this documented today.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-02-19",
+    "requires_kis": [
+      "ki_tessera_v3_latency_ms",
+      "ki_drift4_ip_rating"
+    ],
+    "required_values": [
+      24,
+      "IP66"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V3 latency",
+      "Drift-4 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v3_latency_ms": "2025-01-15",
+      "ki_drift4_ip_rating": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2025-02-19",
+    "n_kis": 2
+  }
+}

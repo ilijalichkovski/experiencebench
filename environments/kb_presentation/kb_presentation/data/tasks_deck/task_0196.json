@@ -1,0 +1,50 @@
+{
+  "task_name": "task_0196",
+  "instruction": "Meeting with the support organization scheduled for 2026-05-05 \u2014 please prepare a slide deck that includes current information on Drift-8 AMR runtime performance. Ensure all data cited reflects the latest available figures as of the meeting date. This overview will inform support protocols and troubleshooting guidance, so accuracy and relevance are essential.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-05-05",
+    "requires_kis": [
+      "ki_drift8_runtime_h"
+    ],
+    "required_values": [
+      6.03
+    ],
+    "forbidden_values": [
+      6.7
+    ],
+    "required_topics": [
+      "Drift-8 AMR runtime"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_runtime_h": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-05-05",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0202",
+  "instruction": "Hey, Lena here \u2014 urgent request: we need a Python file at /app/solution.py by end of day that defines a dictionary called `catalog`, capturing the current state of key device specs from the knowledge base as of mid May 2026. This is for a critical regression fixture, so accuracy matters \u2014 all values must be pulled directly from /kb, nothing assumed or hardcoded from memory.\n\nSpecifically, make sure the catalog includes:\n- `catalog[\"cortex6\"][\"latest_version\"]` for the latest released version of Cortex 6 Edge,\n- `catalog[\"cortex6\"][\"ota_size_mb\"]` for its OTA update size in megabytes,\n- and `catalog[\"sable_x2\"][\"ip_rating\"]` for the Sable-X2\u2019s official IP rating.\n\nAgain, this needs to reflect exactly what\u2019s in /kb right now \u2014 mid May 2026 snapshot \u2014 no approximations. We\u2019re using this to validate firmware logic, so if the values drift, the test breaks. Please get this file committed asap.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-05-20",
+    "requires_kis": [
+      "ki_cortex6_latest_version",
+      "ki_cortex6_ota_size_mb",
+      "ki_sable_x2_ip_rating"
+    ],
+    "required_values": [
+      "6.4",
+      320,
+      "IP54"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex 6 Edge latest",
+      "Cortex 6 Edge ota size",
+      "Sable-X2 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_latest_version": "2026-04-01",
+      "ki_cortex6_ota_size_mb": "2026-04-01",
+      "ki_sable_x2_ip_rating": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.cortex6.latest_version": "6.4",
+      "catalog.cortex6.ota_size_mb": 320,
+      "catalog.sable_x2.ip_rating": "IP54"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2026-05-20",
+    "n_kis": 3
+  }
+}

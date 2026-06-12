@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0042",
+  "instruction": "Hi there,\n\nHope you\u2019re doing well! Could you please help me set up a quick Python file for a snapshot of the current configuration catalog? I need it for regression testing and baseline tracking.\n\nWould you mind creating a file at `/app/solution.py` that defines a dictionary called `catalog`? It should capture the **current** values as of **March 6, 2025**, pulled directly from `/kb`. Specifically, I need the following entries for the Sable-X2 platform:\n\n- `catalog[\"sable_x2\"][\"cfg_speed_cap_pct\"]` \u2014 current speed cap percentage setting  \n- `catalog[\"sable_x2\"][\"cfg_log_level\"]` \u2014 current log level configuration  \n- `catalog[\"sable_x2\"][\"cfg_standoff_m\"]` \u2014 current standoff distance in meters  \n\nAlso, could you include a simple `assert` statement for each of these in the file, commenting what the expected value is based on `/kb`? That\u2019ll help us track correctness and make the file self-documenting.\n\nLet me know if anything\u2019s unclear \u2014 otherwise, assume all values come strictly from `/kb` with no fallbacks or defaults. Thanks so much!  \n\nBest,  \nKo",
+  "info": {
+    "family": "code",
+    "as_of": "2025-03-06",
+    "requires_kis": [
+      "ki_sable_x2_config"
+    ],
+    "required_values": [
+      60,
+      "info",
+      0.9
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the configuration parameters and defaults of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_config": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x2.cfg_speed_cap_pct": 60,
+      "catalog.sable_x2.cfg_log_level": "info",
+      "catalog.sable_x2.cfg_standoff_m": 0.9
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2025-03-06",
+    "n_kis": 1
+  }
+}

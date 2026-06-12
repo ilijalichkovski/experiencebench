@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0077",
+  "instruction": "Hey, hope you're doing well! \ud83d\udc4b\n\nQuick ask when you get a sec \u2014 could you spin up a small Python file at `/app/solution\u6e38\u620f\u526f\u672c` to serve as a snapshot of key drone specs from the knowledge base? We're locking in a reference for regression testing ahead of the next sprint review, and it'd be great to have this as a CI catalog baseline.\n\nHere's the ask: create a dict called `catalog` that captures the *current* values from `/kb` as of **early July 2025**. This is just a static snapshot, so no live reads \u2014 just reading the known state from the KB as it stands now.\n\nSpecifically, we need exactly these entries included:\n- `catalog[\"sable_x3\"][\"flight_time_min\"]` \u2014 grab the current flight time in minutes for the Sable-X3\n- `catalog[\"sable_x2\"][\"payload_kg\"]` \u2014 the up-to-date payload capacity in kilograms for the Sable-X2\n\nCould you also add `assert` statements right after the dict that document each expected value? Something like `assert catalog[\"sable_x3\"][\"flight_time_min\"] == XXX` \u2014 just so we have the values explicitly checked and self-documenting in the file.\n\nNothing fancy needed \u2014 just make sure the values are pulled straight from `/kb` and not inferred. This file will act as a spec anchor, so accuracy is key. Let me know if anything looks off or outdated in the KB itself!\n\nThanks \u2014 appreciate it!",
+  "info": {
+    "family": "code",
+    "as_of": "2025-07-09",
+    "requires_kis": [
+      "ki_sable_x3_flight_time_min",
+      "ki_sable_x2_payload_kg"
+    ],
+    "required_values": [
+      52,
+      4.0
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 flight time",
+      "Sable-X2 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_flight_time_min": "2025-06-12",
+      "ki_sable_x2_payload_kg": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x3.flight_time_min": 52,
+      "catalog.sable_x2.payload_kg": 4.0
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2025-07-09",
+    "n_kis": 2
+  }
+}

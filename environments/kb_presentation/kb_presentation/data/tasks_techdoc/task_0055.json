@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0055",
+  "instruction": "Hi there,\n\nHope you're doing well! I really appreciate the support you've been providing across our ops docs\u2014your clarity and attention to detail make a huge difference.\n\nCould you please put together a fault code reference document for internal use? Let\u2019s save it as Markdown to `/app/DOC.md` when complete. Since we\u2019re working off our current system specs as of 2025-04-25, please make sure all information reflects that version.\n\nThe doc should have the following sections:\n- **Summary** \u2013 a brief overview of the Drift-6 system's charge time behavior and its relevance to fault diagnostics.\n- **Fault Codes** \u2013 a list of relevant fault codes tied specifically to charge time anomalies in the Drift-6.\n- **Recommended Actions** \u2013 clear, actionable steps for resolving or mitigating issues related to those charge time faults.\n\nLet me know if you need any clarification\u2014otherwise, just ping me when it\u2019s ready. Thanks again for your help on this.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-04-25",
+    "requires_kis": [
+      "ki_drift6_charge_time_h"
+    ],
+    "required_values": [
+      1.0
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 charge time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_charge_time_h": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2025-04-25",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0043",
+  "instruction": "hey @techwriter, can you put together a fault code reference doc for the Sable-X2? need it in markdown and saved to /app/DOC.md by EOD if possible.  \n\nas of March 16, 2025 specs, please include these sections:  \n- **Summary** \u2013 cover the key system limits, especially the max wind tolerance  \n- **Fault Codes** \u2013 list each code with a brief description  \n- **Recommended Actions** \u2013 what ops should do for each code  \n\njust pull from the internal kb, no guessing. we\u2019re rolling out updated responses next week so accuracy\u2019s key. thanks!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-03-16",
+    "requires_kis": [
+      "ki_sable_x2_max_wind_ms"
+    ],
+    "required_values": [
+      12.6
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 max wind"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_max_wind_ms": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2025-03-16",
+    "n_kis": 1
+  }
+}

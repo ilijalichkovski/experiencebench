@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0275",
+  "instruction": "Hey, just wanted to circle back as we get ready for next week\u2019s cross-team sync \u2014 mind whipping up a quick Python file at `/app/solution.py` when you\u2019ve got a sec? No rush, but it\u2019d be great to lock this in ahead of the meeting.\n\nCould you set it up so it defines a dict called `catalog` that reflects the *current* configuration state from `/kb`, as of mid October 2026? We\u2019re treating this as our canonical snapshot for this quarter\u2019s hardware specs, so accuracy\u2019s key.\n\nSpecifically, we need to capture just these two data points for now (we\u2019ll expand later, but this is our minimal viable view):\n\n- `catalog[\"sable_x3\"][\"weight_g\"]` \u2014 that\u2019s the latest verified weight for the Sable-X3 platform\n- `catalog[\"drift4\"][\"payload_kg\"]` \u2014 the current declared payload capacity for Drift-4\n\nJust pull the live values from `/kb` \u2014 nothing guessed or hardcoded outside of that. Once that\u2019s in place, it\u2019ll make regression checks and pre-reads way smoother. Thanks for helping solidify this piece!",
+  "info": {
+    "family": "code",
+    "as_of": "2026-10-17",
+    "requires_kis": [
+      "ki_sable_x3_weight_g",
+      "ki_drift4_payload_kg"
+    ],
+    "required_values": [
+      1250,
+      48
+    ],
+    "forbidden_values": [
+      54
+    ],
+    "required_topics": [
+      "Sable-X3 weight",
+      "Drift-4 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_weight_g": "2025-06-12",
+      "ki_drift4_payload_kg": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x3.weight_g": 1250,
+      "catalog.drift4.payload_kg": 48
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2026-10-17",
+    "n_kis": 2
+  }
+}

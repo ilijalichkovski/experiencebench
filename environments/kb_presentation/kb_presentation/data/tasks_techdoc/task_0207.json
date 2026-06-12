@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0207",
+  "instruction": "Hey, Dana here \u2014 quick one for you: could you please put together a spec sheet for the Drift-8 AMR? Need it in Markdown and saved to /app/DOC.md when you\u2019re done. As of today (2026-06-04), so we\u2019re reflecting the latest specs.\n\nJust hit these sections with their own headings: Overview, Specifications, and Operating Notes. \n\nIn the Overview, give a concise rundown of what the Drift-8 AMR is and its main use case. Under Specifications, include all key technical details\u2014things like dimensions, weight, payload, battery life, navigation type, etc.\u2014and make sure to clearly state the warranty period, which is 24 months. Then in Operating Notes, cover any environment limits, maintenance tips, or operational best practices we should keep in mind.\n\nNo need to go full novel on it, but let\u2019s make it thorough enough for the sales team to confidently pitch and answer common customer questions. Thanks!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-06-04",
+    "requires_kis": [
+      "ki_drift8_warranty_months"
+    ],
+    "required_values": [
+      12
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_warranty_months": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2026-06-04",
+    "n_kis": 1
+  }
+}

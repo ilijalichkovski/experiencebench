@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0167",
+  "instruction": "Hey, whenever you've got a sec\u2014could you draft up a release note in Markdown and save it to /app/DOC.md? Yeah, just something quick. Today\u2019s date is February 19, 2026, so make sure it's current.  \n\nWe need it to cover the new config parameters and defaults for Drift-8 AMR. Hit the usual sections: Summary, Changes, Affected Models, and Upgrade Notes. That\u2019s the full list\u2014don\u2019t skip any.  \n\nAppreciate it\u2014thanks for squeezing this in.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-02-19",
+    "requires_kis": [
+      "ki_drift8_config"
+    ],
+    "required_values": [
+      "debug",
+      1.0,
+      2,
+      8
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the configuration parameters and defaults of Drift-8 AMR"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_config": "2025-09-27"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "appreciative",
+    "verb": "terse",
+    "as_of": "2026-02-19",
+    "n_kis": 1
+  }
+}

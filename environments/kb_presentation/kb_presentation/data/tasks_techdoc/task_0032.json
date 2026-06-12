@@ -1,0 +1,65 @@
+{
+  "task_name": "task_0032",
+  "instruction": "Hey team,  \n\nJust wanted to send a quick note ahead of our integration planning meeting next week\u2014really appreciate how everyone\u2019s been stepping up to make sure we\u2019re aligned across engineering and finance on the new deployment.  \n\nAs a prep item, could we please have a clear integration guide drafted in Markdown and saved to /app/DOC.md by EOD Thursday? This will help us evaluate cost implications and technical feasibility side by side. Please base it on the current specs as of February 4, 2025.  \n\nThe document should cover the following sections:  \n\n**Overview** \u2013 Include a concise summary of the integration scope, focusing on the Tessera V3 and Drift-4 components. Be sure to state the Tessera V3\u2019s frame rate and power requirements.  \n\n**Prerequisites** \u2013 List what\u2019s needed to begin integration, pulling in the same Tessera V3 specs and any dependencies involving the Drift-4.  \n\n**Configuration** \u2013 Detail setup steps, with emphasis on connecting systems. This section must describe the I/O interfaces available on the Drift-4.  \n\n**Troubleshooting** \u2013 Provide common issues and fixes, especially those related to frame rate instability or power draw from Tessera V3, and interface mismatches with Drift-4\u2019s I/O.  \n\nLet me know if you need any inputs from the finance side\u2014I\u2019m happy to help. Thanks again for moving this forward!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-02-04",
+    "requires_kis": [
+      "ki_tessera_v3_frame_rate_fps",
+      "ki_tessera_v3_power_w",
+      "ki_drift4_interfaces"
+    ],
+    "required_values": [
+      60,
+      6.9,
+      "net @ n/a (camera stream)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ 10 Gbps (service + logs)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V3 frame rate",
+      "Tessera V3 power",
+      "the I/O interfaces of Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v3_frame_rate_fps": "2025-01-15",
+      "ki_tessera_v3_power_w": "2025-01-15",
+      "ki_drift4_interfaces": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2025-02-04",
+    "n_kis": 3
+  }
+}

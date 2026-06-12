@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0080",
+  "instruction": "Hey, can you whip up a quick fault code reference doc for internal use? Just a simple Markdown file saved to /app/DOC.md.  \n\nWe need it based on current info as of mid July 2025.  \n\nMake sure it includes:  \n- **Summary** \u2013 short overview, nothing fancy  \n- **Fault Codes** \u2013 list the main ones we\u2019ve seen in the field lately  \n- **Recommended Actions** \u2013 clear next steps per code  \n\nOh, and in the Summary, please mention the current list prices: Sable-X3 is $18,500 and Drift-6 is $29,000.  \n\nNothing too polished\u2014just something the support team can glance at fast. Thanks!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-07-14",
+    "requires_kis": [
+      "ki_sable_x3_list_price_usd",
+      "ki_drift6_list_price_usd"
+    ],
+    "required_values": [
+      13800,
+      52900
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 list price",
+      "Drift-6 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_list_price_usd": "2025-06-12",
+      "ki_drift6_list_price_usd": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2025-07-14",
+    "n_kis": 2
+  }
+}

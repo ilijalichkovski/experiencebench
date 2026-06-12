@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0045",
+  "instruction": "Hi team,\n\nHope you're all doing well! As we approach the end of March, I'd like to get a release note drafted for the latest updates to our Lumen L2 range. Could you please put together a Markdown document summarizing the changes? Once ready, save it to `/app/DOC.md`.\n\nThis should be a standard release note with the following sections: **Summary**, **Changes**, **Affected Models**, and **Upgrade Notes**. Please make sure to cover the enhancements and adjustments specific to the Lumen L2 product line as of late March 2 2025.\n\nIn the **Summary**, give a concise overview of the release.  \nUnder **Changes**, detail what\u2019s new or improved.  \nList all impacted devices clearly in **Affected Models**.  \nAnd in **Upgrade Notes**, include any guidance or considerations for teams deploying this update.\n\nLet me know if you need anything from the engineering side\u2014happy to help.\n\nThanks!  \nIdris",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-03-21",
+    "requires_kis": [
+      "ki_lumen_l2_range_m"
+    ],
+    "required_values": [
+      135
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_range_m": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2025-03-21",
+    "n_kis": 1
+  }
+}

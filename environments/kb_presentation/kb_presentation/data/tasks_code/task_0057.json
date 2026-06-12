@@ -1,0 +1,67 @@
+{
+  "task_name": "task_0057",
+  "instruction": "Hey\u2014can you drop a quick Python fixture at /app/solution.py? Need a dict called `catalog` with current values from /kb as of May 15, 2025. Specifically:\n\n- catalog[\"dock_d1\"][\"list_price_usd\"] \u2192 Orveon Dock D1 list price  \n- catalog[\"dock_d1\"][\"bays\"] \u2192 Orveon Dock D1 bays  \n- catalog[\"tessera_v3\"][\"list_price_usd\"] \u2192 Tessera V3 list price  \n- catalog[\"drift4\"][\"nav_accuracy_mm\"] \u2192 Drift-4 nav accuracy in mm  \n\nJust pull what\u2019s live in /kb\u2014no guesswork. Thanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2025-05-15",
+    "requires_kis": [
+      "ki_dock_d1_list_price_usd",
+      "ki_dock_d1_bays",
+      "ki_tessera_v3_list_price_usd",
+      "ki_drift4_nav_accuracy_mm"
+    ],
+    "required_values": [
+      9350,
+      4,
+      3150,
+      10
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Orveon Dock D1 list price",
+      "Orveon Dock D1 bays",
+      "Tessera V3 list price",
+      "Drift-4 nav accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_dock_d1_list_price_usd": "2025-04-18",
+      "ki_dock_d1_bays": "2025-04-18",
+      "ki_tessera_v3_list_price_usd": "2025-01-15",
+      "ki_drift4_nav_accuracy_mm": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.dock_d1.list_price_usd": 9350,
+      "catalog.dock_d1.bays": 4,
+      "catalog.tessera_v3.list_price_usd": 3150,
+      "catalog.drift4.nav_accuracy_mm": 10
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2025-05-15",
+    "n_kis": 4
+  }
+}

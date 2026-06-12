@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0229",
+  "instruction": "@engineer \u2014 need a Python file at /app/solution.py by EOD that defines a dict `catalog` with current values from /kb as of July 29, 2026.  \n\nMust include:  \n- `catalog[\"sable_x4\"][\"camera_mp\"]` (Sable-X4 camera resolution in megapixels)  \n- `catalog[\"drift6\"][\"runtime_h\"]` (Drift-6 max runtime in hours)  \n\nPull actual values from /kb \u2014 don\u2019t hardcode or assume. This is for a CI catalog snapshot.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-07-29",
+    "requires_kis": [
+      "ki_sable_x4_camera_mp",
+      "ki_drift6_runtime_h"
+    ],
+    "required_values": [
+      24,
+      6.62
+    ],
+    "forbidden_values": [
+      7.2
+    ],
+    "required_topics": [
+      "Sable-X4 camera",
+      "Drift-6 runtime"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_camera_mp": "2026-07-09",
+      "ki_drift6_runtime_h": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x4.camera_mp": 24,
+      "catalog.drift6.runtime_h": 6.62
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2026-07-29",
+    "n_kis": 2
+  }
+}

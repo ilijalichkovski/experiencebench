@@ -1,0 +1,60 @@
+{
+  "task_name": "task_0206",
+  "instruction": "Issue: Generate slide deck for warehouse-ops buyers  \nReporter: Nina, Customer Success Lead  \nPriority: High  \nDue: Immediate  \nAs of Date: May 25, 2026  \n\nRequesting updated internal slide deck targeting warehouse operations buyers. Must include:  \n- OTA update size for Cortex 6 Edge  \n- Latest release status of Cortex 6 Edge  \n- Power specifications for Lumen L2  \n- Warranty duration in months for Sable-X3  \n\nEnsure all data reflects current info as of May 25, 2026. Deck must align with brand standards and AU regional compliance. No pricing or availability disclosures.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-05-25",
+    "requires_kis": [
+      "ki_cortex6_ota_size_mb",
+      "ki_cortex6_latest_version",
+      "ki_lumen_l2_power_w",
+      "ki_sable_x3_warranty_months"
+    ],
+    "required_values": [
+      320,
+      "6.4",
+      8,
+      24
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex 6 Edge ota size",
+      "Cortex 6 Edge latest",
+      "Lumen L2 power",
+      "Sable-X3 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_ota_size_mb": "2026-04-01",
+      "ki_cortex6_latest_version": "2026-04-01",
+      "ki_lumen_l2_power_w": "2024-10-20",
+      "ki_sable_x3_warranty_months": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2026-05-25",
+    "n_kis": 4
+  }
+}

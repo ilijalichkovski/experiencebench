@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0267",
+  "instruction": "Hey folks,\n\nHope you\u2019re all doing well. I\u2019m putting together a quick slide deck for the leadership team on the Sable-X4 updates, based on where things stand as of early October 2026. \n\nCould you help me get the right info into the deck? I want to make sure we cover the key points clearly: the different operating modes the Sable-X4 supports, the list price for Tessera V4 (just so leaders have context on bundling or positioning), a quick refresher on the Sable-X3 camera specs since there\u2019s still some comparison chatter, and the latest verified flight time for the X4 under standard conditions.\n\nNothing too flashy\u2014just clean, internal-facing slides that\u2019ll help leadership stay aligned. Let me know if you\u2019ve got the latest approved data or if I should pull it from the firmware repo and product docs.\n\nThanks!  \nKo",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-10-02",
+    "requires_kis": [
+      "ki_sable_x4_modes",
+      "ki_tessera_v4_list_price_usd",
+      "ki_sable_x3_camera_mp",
+      "ki_sable_x4_flight_time_min"
+    ],
+    "required_values": [
+      "Direct teleoperation via the Halo console",
+      "Follows a tagged operator at a fixed standoff",
+      "Executes a stored pick-and-place route",
+      1650,
+      48,
+      45
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Sable-X4",
+      "Tessera V4 list price",
+      "Sable-X3 camera",
+      "Sable-X4 flight time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_modes": "2026-07-31",
+      "ki_tessera_v4_list_price_usd": "2026-02-14",
+      "ki_sable_x3_camera_mp": "2025-06-12",
+      "ki_sable_x4_flight_time_min": "2026-07-09"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2026-10-02",
+    "n_kis": 4
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "task_name": "task_0289",
+  "instruction": "@engineer - Sol here. Need a quick turnaround on this: please create a Python file at `/app/solution.py` that defines a dict called `catalog`, with current values pulled *only* from `/kb` as of **early November 2026**. This is time-sensitive\u2014this will anchor our CI validation for the next release.\n\nThe file must include *exactly* these entries (no more, no less):\n- `catalog[\"drift4\"][\"fault_E500\"]` (current state of Drift-4 fault E500)  \n- `catalog[\"drift4\"][\"fault_E701\"]` (current state of Drift-4 fault E701)  \n- `catalog[\"drift4\"][\"fault_E602\"]` (current state of Drift-4 fault E602)  \n- `catalog[\"drift4\"][\"fault_E203\"]` (current state of Drift-4 fault E203)  \n- `catalog[\"drift4\"][\"fault_E104\"]` (current state of Drift-4 fault E104)  \n- `catalog[\"drift4\"][\"fault_E505\"]` (current state of Drift-4 fault E505)  \n- `catalog[\"drift4\"][\"fault_E506\"]` (current state of Drift-4 fault E506)  \n- `catalog[\"drift6\"][\"mode_charge_seek\"]` (current value for Drift-6 mode charge_seek)  \n- `catalog[\"drift6\"][\"mode_pick_path\"]` (current value for Drift-6 mode pick_path)  \n- `catalog[\"drift6\"][\"mode_escort\"]` (current value for Drift-6 mode escort)  \n\nDo *not* hardcode or guess\u2014pull directly from `/kb`. This is a snapshot for regression testing, so accuracy is critical. Let me know once it\u2019s in place.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-11-06",
+    "requires_kis": [
+      "ki_drift4_faultcodes",
+      "ki_drift6_modes"
+    ],
+    "required_values": [
+      "Fleet link lost > 5 s",
+      "Emergency stop engaged",
+      "Firmware older than required",
+      "LiDAR returns lost > 200 ms",
+      "Drive motor over temperature",
+      "Primary sensor occluded",
+      "Sustained wheel slip detected",
+      "Autonomously returns to the nearest free dock",
+      "Executes a stored pick-and-place route",
+      "Follows a tagged operator at a fixed standoff"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the fault codes and meanings for Drift-4",
+      "the operating modes of Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_faultcodes": "2024-09-22",
+      "ki_drift6_modes": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift4.fault_E500": "Fleet link lost > 5 s",
+      "catalog.drift4.fault_E701": "Emergency stop engaged",
+      "catalog.drift4.fault_E602": "Firmware older than required",
+      "catalog.drift4.fault_E203": "LiDAR returns lost > 200 ms",
+      "catalog.drift4.fault_E104": "Drive motor over temperature",
+      "catalog.drift4.fault_E505": "Primary sensor occluded",
+      "catalog.drift4.fault_E506": "Sustained wheel slip detected",
+      "catalog.drift6.mode_charge_seek": "Autonomously returns to the nearest free dock",
+      "catalog.drift6.mode_pick_path": "Executes a stored pick-and-place route",
+      "catalog.drift6.mode_escort": "Follows a tagged operator at a fixed standoff"
+    }
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2026-11-06",
+    "n_kis": 2
+  }
+}

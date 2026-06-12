@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0260",
+  "instruction": "Hey there\u2014huge thanks for jumping on this. I really appreciate you helping get the integration guide squared away. Given how central the Drift-4 integration is for our upcoming pilot, having clear documentation will make a big difference for both our team and the client.\n\nCould you please create a Markdown integration guide and save it to `/app/DOC.md`? Let\u2019s aim to have it reflect the current specs as of 2026-09-22.\n\nWhen you get a chance, make sure to include the following sections:  \n- **Overview** \u2013 should cover the purpose of the integration and highlight key capabilities, including the Drift-4 turning radius (a critical detail for deployment in tight spaces)  \n- **Prerequisites** \u2013 list what systems, access, or setup are needed before starting  \n- **Configuration** \u2013 step-by-step setup instructions  \n- **Troubleshooting** \u2013 common issues and how to resolve them  \n\nLet me know if anything\u2019s missing or unclear\u2014I know the Drift-4 turning radius spec is a big deal for installation planning, so we want that clearly stated. Thanks again for your help on this!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-09-22",
+    "requires_kis": [
+      "ki_drift4_turning_radius_m"
+    ],
+    "required_values": [
+      0.58
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 turning radius"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_turning_radius_m": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2026-09-22",
+    "n_kis": 1
+  }
+}

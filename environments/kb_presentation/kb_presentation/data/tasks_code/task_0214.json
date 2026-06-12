@@ -1,0 +1,63 @@
+{
+  "task_name": "task_0214",
+  "instruction": "Hey\u2014Dana here. Real quick request: I need a Python file at /app/solution.py by end of day that sets up a `catalog` dict with current pricing and mode configs pulled directly from /kb as of mid June 2026. This is for a critical sales toolkit snapshot, so accuracy matters.  \n\nSpecifically, make sure `catalog` includes:  \n- `[\"halo\"][\"seat_price_usd\"]` for the current Halo Fleet Manager seat price,  \n- and for Drift-6, the values for `[\"mode_charge_seek\"]`, `[\"mode_pick_path\"]`, and `[\"mode_escort\"]`.  \n\nEach of those needs to be paired with an `assert` statement right after assignment, confirming the exact value from /kb. No defaults, no guesses\u2014pull the live numbers. We\u2019re using this to validate discount logic, so if the data\u2019s off, the whole thing blows up downstream.  \n\nAgain, mid June 2026 state only. Don\u2019t pull from anywhere else. Thanks\u2014ping me when it\u2019s in.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-06-14",
+    "requires_kis": [
+      "ki_halo_seat_price_usd",
+      "ki_drift6_modes"
+    ],
+    "required_values": [
+      243,
+      "Autonomously returns to the nearest free dock",
+      "Executes a stored pick-and-place route",
+      "Follows a tagged operator at a fixed standoff"
+    ],
+    "forbidden_values": [
+      270
+    ],
+    "required_topics": [
+      "Halo Fleet Manager seat price",
+      "the operating modes of Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_halo_seat_price_usd": "2025-03-20",
+      "ki_drift6_modes": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.halo.seat_price_usd": 243,
+      "catalog.drift6.mode_charge_seek": "Autonomously returns to the nearest free dock",
+      "catalog.drift6.mode_pick_path": "Executes a stored pick-and-place route",
+      "catalog.drift6.mode_escort": "Follows a tagged operator at a fixed standoff"
+    }
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2026-06-14",
+    "n_kis": 2
+  }
+}

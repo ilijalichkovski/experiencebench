@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0280",
+  "instruction": "Idris, VP Engineering \u2014 Handoff Note  \n\nPlease prepare a release note in Markdown format for internal use, to be saved to `/app/DOC.md`. The document should reflect the current state of our hardware specs as of late October 2026. This is a standard release note intended for cross-functional distribution, so maintain clarity and precision.  \n\nThe note must include the following sections exactly: Summary, Changes, Affected Models, Upgrade Notes.  \n\nUnder **Summary**, briefly contextualize the hardware updates being communicated.  \n\nIn **Changes**, specify the updated ingress protection rating for the Drift-6 unit\u2014this is now officially rated at IP68. Also include in this section that the Sable-X3\u2019s maximum operational wind tolerance has been confirmed at 75 mph.  \n\n**Affected Models** should list Drift-6 and Sable-X3 explicitly, with no additional models unless directly relevant.  \n\nThe **Upgrade Notes** section must provide guidance on implications of these spec updates: note that no field modifications are required, but deployment planning for high-wind or high-moisture environments should now reference the updated ratings.  \n\nEnsure all details are pulled from the internal knowledge base only; do not introduce external or projected data. This document will serve as the canonical reference until the next revision.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-10-22",
+    "requires_kis": [
+      "ki_drift6_ip_rating",
+      "ki_sable_x3_max_wind_ms"
+    ],
+    "required_values": [
+      "IP66",
+      10.1
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 ip rating",
+      "Sable-X3 max wind"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_ip_rating": "2025-02-10",
+      "ki_sable_x3_max_wind_ms": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2026-10-22",
+    "n_kis": 2
+  }
+}

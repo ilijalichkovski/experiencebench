@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0027",
+  "instruction": "Transcribed verbal ask from Lena, Product Manager:  \nAs of January 20, 2025, create /app/solution.py defining a dict `catalog` with current values from /kb. Include catalog[\"lumen_l2\"][\"accuracy_mm\"] using the live KB data. No extras. Use only what\u2019s in /kb.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-01-20",
+    "requires_kis": [
+      "ki_lumen_l2_accuracy_mm"
+    ],
+    "required_values": [
+      28
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_accuracy_mm": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.lumen_l2.accuracy_mm": 28
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "formal",
+    "verb": "terse",
+    "as_of": "2025-01-20",
+    "n_kis": 1
+  }
+}

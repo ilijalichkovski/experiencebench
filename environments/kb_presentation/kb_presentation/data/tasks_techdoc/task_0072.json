@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0072",
+  "instruction": "MEMORANDUM  \nFROM: Marcus, Chief of Staff  \nDATE: 2025-06-29  \nTO: Technical Documentation Team  \nSUBJECT: URGENT: Integration Guide for Sable-X3 and Lumen L2 \u2014 /app/DOC.md  \n\nProduce an integration guide in Markdown format and save to /app/DOC.md by EOD. Use the following structure: Overview, Prerequisites, Configuration, Troubleshooting.  \n\nThe guide must include:  \n- Sable-X3 maximum wind tolerance specification  \n- Lumen L2 data output rate in points per second  \n\nUse current specs as of 2025-06-29. Accuracy and completeness are mandatory. No deviations.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-06-29",
+    "requires_kis": [
+      "ki_sable_x3_max_wind_ms",
+      "ki_lumen_l2_points_per_sec"
+    ],
+    "required_values": [
+      10.1,
+      600000
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 max wind",
+      "Lumen L2 points per sec"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_max_wind_ms": "2025-06-12",
+      "ki_lumen_l2_points_per_sec": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2025-06-29",
+    "n_kis": 2
+  }
+}

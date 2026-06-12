@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0028",
+  "instruction": "**[JIRA TICKET]**\n\n**Title:** Generate Static Catalog Snapshot for Sable-X2 Pricing as of Late January 2025\n\n**Project:** Product Infrastructure  \n**Issue Type:** Task  \n**Reporter:** Lena, Product Manager  \n**Priority:** Medium  \n**Labels:** catalog, snapshot, pricing, regression, ci-fixtures  \n**Due Date:** 2025-01-31  \n\n---\n\n**Description:**\n\nPlease generate a Python file located at `/app/solution.py` that defines a dictionary named `catalog`. This dictionary is intended to serve as a point-in-time snapshot of specific product attribute values as of **late January 2025**, sourced exclusively from the knowledge base (`/kb`).\n\nThis file will be used for regression testing, CI validation, and as a reference fixture in catalog synchronization workflows. It must reflect only the current known state per `/kb` as of the stated date\u2014no extrapolation, defaulting, or speculative values should be introduced.\n\nThe `catalog` dict must be structured such that:\n```python\ncatalog[entity_id][attribute] = value\n```\nWhere `entity_id` is a string identifying the product or component, and `attribute` is the specific property being recorded.\n\n**Required Entries:**\n\nThe following (entity, attribute) pairs must be included in the `catalog` dict:\n- `catalog[\"sable_x2\"][\"list_price_usd\"]` \u2014 The current list price in USD for the Sable-X2 model, accurate as of late January 2025, as documented in `/kb`.\n\nAll values must be retrieved directly from `/kb` and reflect the authoritative state as of the stated as-of date. This snapshot is time-sensitive and must not include values from future revisions or pending updates.\n\nPlease ensure the output is clean, importable Python code with no additional logging, prints, or side effects. The file will be consumed programmatically, so strict adherence to the specified structure is required.\n\n**Acceptance Criteria:**\n- File exists at `/app/solution.py`\n- Defines a variable `catalog` as a nested dictionary\n- Includes all specified (entity, attribute) pairs with values from `/kb` as of late January 2025\n- No extraneous keys or hard-coded fallbacks\n- Code is syntactically valid and import-safe\n\n**Dependencies:** Access to `/kb` for current attribute resolution.  \n**Note:** If discrepancies are found in `/kb`, raise them immediately for resolution prior to implementation.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-01-30",
+    "requires_kis": [
+      "ki_sable_x2_list_price_usd"
+    ],
+    "required_values": [
+      10600
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_list_price_usd": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x2.list_price_usd": 10600
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "formal",
+    "verb": "verbose",
+    "as_of": "2025-01-30",
+    "n_kis": 1
+  }
+}

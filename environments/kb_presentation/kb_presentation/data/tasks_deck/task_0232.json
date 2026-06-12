@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0232",
+  "instruction": "Hey there\u2014\n\nHope you're doing well and surviving the summer heat! I just wanted to take a moment to say how much we appreciate the work your team\u2019s been putting in lately\u2014especially with all the moving parts on the logistics side. Your feedback has been invaluable in helping us align the right tools and data to keep operations running smoothly.\n\nWith that in mind, could you please pull together a slide deck for the warehouse-ops buyers? Aim to have it ready by early August 2026 so we\u2019re working off the most current figures. It\u2019d be really helpful to include a few key points they\u2019re asking about: first, the maximum wind tolerance specs for the Sable-X4 units\u2014we\u2019ve had a few site assessments where weather resilience is top of mind. And second, the official list price for the Lumen L2 model, since budget planning is kicking into high gear across several locations.\n\nAnything you can share that ties those specs to operational uptime or cost efficiency would be a huge plus. Thanks again for being so responsive and thoughtful in your prep work\u2014it makes a real difference downstream.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-08-03",
+    "requires_kis": [
+      "ki_sable_x4_max_wind_ms",
+      "ki_lumen_l2_list_price_usd"
+    ],
+    "required_values": [
+      12.5,
+      8750
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 max wind",
+      "Lumen L2 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_max_wind_ms": "2026-07-09",
+      "ki_lumen_l2_list_price_usd": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2026-08-03",
+    "n_kis": 2
+  }
+}

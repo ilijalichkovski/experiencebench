@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0028",
+  "instruction": "[Task Type: Documentation Request]  \n[Priority: High]  \n[Reporter: Lena, Product Manager]  \n[Assignee: Documentation & Enablement Team]  \n[Due Date: 2025-02-05]  \n[Status: Open]  \n\nSubject: Request for Internal Slide Deck \u2013 Sable-X2 Pricing Reference (as of late January 2025)\n\nDescription:\n\nPer ongoing product alignment and internal readiness initiatives, I request the development and delivery of a concise internal slide deck intended for review and reference by the broader product team. This deck must be finalized using data and specifications current as of late January 2025.\n\nThe primary objective of this deck is to provide an accurate, up-to-date reference regarding the commercial positioning of the Sable-X2 model, particularly focused on its list pricing. The documentation should include a clear statement of the official Sable-X2 list price as established in the latest pricing catalog effective as of the stated date.\n\nThis information is critical for ensuring consistency across product planning, roadmap discussions, and cross-functional alignment meetings. Accuracy in the representation of the Sable-X2 list price is essential, as it will serve as a foundational data point for upcoming Q2 strategy sessions.\n\nPlease ensure the final slide deck adheres to company branding standards and is compiled using only verified, internal-source data. Upon completion, kindly circulate the artifact to the product team via the designated shared drive and include a link in the ticket resolution.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-01-30",
+    "requires_kis": [
+      "ki_sable_x2_list_price_usd"
+    ],
+    "required_values": [
+      10600
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_list_price_usd": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "formal",
+    "verb": "verbose",
+    "as_of": "2025-01-30",
+    "n_kis": 1
+  }
+}

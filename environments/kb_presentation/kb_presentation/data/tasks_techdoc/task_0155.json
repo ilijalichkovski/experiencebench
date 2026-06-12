@@ -1,0 +1,75 @@
+{
+  "task_name": "task_0155",
+  "instruction": "Hey, just wanted to say I really appreciate all the work you've been putting into these docs \u2014 it makes a huge difference for the team. Could you please put together a spec sheet for me by end of day? Just a Markdown file saved to /app/DOC.md.\n\nIf you could structure it with **Overview**, **Specifications**, and **Operating Notes** sections, that\u2019d be perfect. We\u2019re finalizing some client materials and need accurate info as of **February 4, 2026**.\n\nIn the **Overview**, maybe start with a brief summary of the current product lineup we\u2019re supporting. Then in **Specifications**, I\u2019ll need confirmed details on the Sable-X3 flight time, the Drift-4\u2019s maximum payload, and the Lumen L2\u2019s effective range \u2014 all based on current firmware and configurations. Finally, in **Operating Notes**, please include a clear breakdown of the Sable-X3 fault codes and what each one means for field troubleshooting.\n\nLet me know if anything\u2019s unclear, but otherwise, whatever you can draft by tomorrow morning works great. Thanks again \u2014 this helps so much.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-02-04",
+    "requires_kis": [
+      "ki_sable_x3_flight_time_min",
+      "ki_sable_x3_faultcodes",
+      "ki_drift4_payload_kg",
+      "ki_lumen_l2_range_m"
+    ],
+    "required_values": [
+      52,
+      "Fleet link lost > 5 s",
+      "Dock alignment out of tolerance",
+      "Firmware older than required",
+      "LiDAR returns lost > 200 ms",
+      "Battery below safe reserve",
+      "Payload exceeds rated limit",
+      "Primary sensor occluded",
+      48,
+      148
+    ],
+    "forbidden_values": [
+      54,
+      135
+    ],
+    "required_topics": [
+      "Sable-X3 flight time",
+      "the fault codes and meanings for Sable-X3",
+      "Drift-4 payload",
+      "Lumen L2 range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_flight_time_min": "2025-06-12",
+      "ki_sable_x3_faultcodes": "2025-07-01",
+      "ki_drift4_payload_kg": "2024-09-15",
+      "ki_lumen_l2_range_m": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2026-02-04",
+    "n_kis": 4
+  }
+}

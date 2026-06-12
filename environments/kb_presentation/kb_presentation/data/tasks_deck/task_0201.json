@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0201",
+  "instruction": "hey team \u2014 can we get a fresh deck pulled together for leadership review by next week? needs to reflect updates as of mid May 2026. make sure it covers the key technical thresholds we\u2019ve landed on: minimum RAM required to run Cortex 6 Edge reliably, the OTA payload size for Cortex 6 Edge so we\u2019re clear on deployment constraints, and the latest field-of-view specs for Lumen L2 under real-world conditions. keep it tight but precise \u2014 they need clear takeaways on these three points especially.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-05-15",
+    "requires_kis": [
+      "ki_cortex6_min_ram_mb",
+      "ki_cortex6_ota_size_mb",
+      "ki_lumen_l2_fov_deg"
+    ],
+    "required_values": [
+      1024,
+      320,
+      360
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex 6 Edge min ram",
+      "Cortex 6 Edge ota size",
+      "Lumen L2 fov"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_min_ram_mb": "2026-04-01",
+      "ki_cortex6_ota_size_mb": "2026-04-01",
+      "ki_lumen_l2_fov_deg": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2026-05-15",
+    "n_kis": 3
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0156",
+  "instruction": "**[JIRA: CS-8821]**  \n**Priority:** Critical  \n**Reporter:** Nina, Customer Success Lead  \n**Created:** 2026-02-04  \n**Labels:** data-catalog, regression-test, customer-blocking  \n\n**Subject:** URGENT: Generate `solution.py` with Current Drift-8 Fault Code Catalog from /kb as of February 4, 2026  \n\nWe are fielding escalating support tickets from multiple enterprise sites due to inconsistent fault code handling in the Drift-8 AMR fleet. Engineering needs a deterministic, versioned snapshot of *current* fault configurations **as of today, February 4, 2026**, to align diagnostics logic and validate recent deployment rollbacks.  \n\n**Action Required:**  \nProduce a Python file at `/app/solution.py` that defines a dictionary named `catalog`, where:  \n- `catalog[entity_id][attribute]` reflects the **current value** exactly as recorded in the `/kb` knowledge base as of February 4, 2026.  \n- The only entity is `drift8`, and the attributes are specific fault codes.  \n\nInclude **`assert` statements immediately after each value assignment** that explicitly document the expected current value pulled from `/kb`, to serve as a validation guard and audit trail.  \n\n**Required Catalog Entries (do not omit or modify keys):**  \n- `catalog[\"drift8\"][\"fault_E300\"]` \u2192 Current status of Drift-8 AMR fault E300  \n- `catalog[\"drift8\"][\"fault_E201\"]` \u2192 Current status of Drift-8 AMR fault E201  \n- `catalog[\"drift8\"][\"fault_E302\"]` \u2192 Current status of Drift-8 AMR fault E302  \n- `catalog[\"drift8\"][\"fault_E503\"]` \u2192 Current status of Drift-8 AMR fault E503  \n- `catalog[\"drift8\"][\"fault_E204\"]` \u2192 Current status of Drift-8 AMR fault E204  \n- `catalog[\"drift8\"][\"fault_E705\"]` \u2192 Current status of Drift-8 AMR fault E705  \n\n> \u26a0\ufe0f **Critical Note:** All values **must be sourced only from `/kb` as of February 4, 2026** \u2014 do not assume, infer, or use cached configurations. This file will be used as a regression test fixture and customer-facing audit artifact. Integrity of source alignment is non-negotiable.  \n\nThis is blocking customer escalations and upcoming patch certification. Please deliver by EOD.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-02-04",
+    "requires_kis": [
+      "ki_drift8_faultcodes"
+    ],
+    "required_values": [
+      "Fleet link lost > 5 s",
+      "Firmware older than required",
+      "IMU heading drift over threshold",
+      "LiDAR returns lost > 200 ms",
+      "Battery below safe reserve",
+      "Primary sensor occluded"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the fault codes and meanings for Drift-8 AMR"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_faultcodes": "2025-09-27"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift8.fault_E300": "Fleet link lost > 5 s",
+      "catalog.drift8.fault_E201": "Firmware older than required",
+      "catalog.drift8.fault_E302": "IMU heading drift over threshold",
+      "catalog.drift8.fault_E503": "LiDAR returns lost > 200 ms",
+      "catalog.drift8.fault_E204": "Battery below safe reserve",
+      "catalog.drift8.fault_E705": "Primary sensor occluded"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2026-02-04",
+    "n_kis": 1
+  }
+}

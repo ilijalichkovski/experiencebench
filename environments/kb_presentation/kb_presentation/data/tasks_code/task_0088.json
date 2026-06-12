@@ -1,0 +1,71 @@
+{
+  "task_name": "task_0088",
+  "instruction": "Hey team,\n\nJust a quick prep note ahead of tomorrow\u2019s sync \u2014 really appreciate the focused work everyone\u2019s been putting in lately, it\u2019s making a huge difference.\n\nWould you mind taking a moment to put together a Python file at `/app/solution.py` that captures a snapshot of certain current product specs as they stand in `/kb` as of **July 29, 2025**? This will help us align internally and make sure our regression baselines are solid.\n\nSpecifically, I\u2019d like a dictionary named `catalog` that maps each entity ID to its current attribute values. Could you include exactly the following entries, pulling only the live data from `/kb` (no defaults, estimates, or caching \u2014 just what\u2019s currently there)? Also, please add `assert` statements right after each assignment to document the actual observed value \u2014 this helps with traceability and keeps our assumptions explicit.\n\nWe need:\n- `catalog[\"sable_x3\"][\"control_range_km\"]` \u2014 current control range of the Sable-X3\n- `catalog[\"sable_x3\"][\"iface_USB-C\"]` \u2014 whether USB-C is supported on Sable-X3\n- `catalog[\"sable_x3\"][\"iface_EtherCAT\"]` \u2014 whether EtherCAT interface is present\n- `catalog[\"sable_x3\"][\"iface_GPIO-8\"]` \u2014 whether 8-channel GPIO is included\n- `catalog[\"drift4\"][\"battery_kwh\"]` \u2014 battery capacity of the Drift-4 model\n- `catalog[\"sable_x2\"][\"flight_time_min\"]` \u2014 current flight endurance of the Sable-X2 in minutes\n\nThe assertions should verify that the values match what\u2019s in the knowledge base as of today\u2019s freeze date. This isn\u2019t just for validation \u2014 it\u2019s becoming part of our reference artifact for the next sprint review.\n\nThanks for pulling this together \u2014 having this catalog scripted makes a real difference in how quickly we can catch drift and test against the real state of things.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-07-29",
+    "requires_kis": [
+      "ki_sable_x3_control_range_km",
+      "ki_sable_x3_interfaces",
+      "ki_drift4_battery_kwh",
+      "ki_sable_x2_flight_time_min"
+    ],
+    "required_values": [
+      11.8,
+      "io @ 10 Gbps (service + logs)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)",
+      1.4,
+      52
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 control range",
+      "the I/O interfaces of Sable-X3",
+      "Drift-4 battery",
+      "Sable-X2 flight time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_control_range_km": "2025-06-12",
+      "ki_sable_x3_interfaces": "2025-07-01",
+      "ki_drift4_battery_kwh": "2024-09-15",
+      "ki_sable_x2_flight_time_min": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x3.control_range_km": 11.8,
+      "catalog.sable_x3.iface_USB-C": "io @ 10 Gbps (service + logs)",
+      "catalog.sable_x3.iface_EtherCAT": "bus @ 100 Mbps (high-rate telemetry)",
+      "catalog.sable_x3.iface_GPIO-8": "io @ n/a (aux peripherals)",
+      "catalog.drift4.battery_kwh": 1.4,
+      "catalog.sable_x2.flight_time_min": 52
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2025-07-29",
+    "n_kis": 4
+  }
+}

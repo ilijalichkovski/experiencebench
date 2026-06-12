@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0185",
+  "instruction": "Mei has sent you a direct message:\n\n@writer-team, please prepare a fault code reference document for internal use and save it to `/app/DOC.md` by end of day. Use Markdown format and ensure all sections are clearly titled. This should be a formal, concise reference aligned with current specifications as of 2026-04-05.\n\nThe document must include the following sections:\n\n- **Summary** \u2014 Provide a brief overview of the Cortex 6 Edge and Sable-X2 systems, including the over-the-air (OTA) update size for Cortex 6 Edge and the control range specifications for Sable-X2.\n- **Fault Codes** \u2014 List all currently recognized fault codes relevant to both Cortex 6 Edge and Sable-X2 systems, with clear descriptions. Ensure the data reflects the latest OTA package sizing and control behavior as of the stated date.\n- **Recommended Actions** \u2014 For each fault code, include standardized troubleshooting steps and corrective actions. Reference system-specific behaviors tied to the Cortex 6 Edge OTA size and Sable-X2 control range where applicable.\n\nAll information must be drawn strictly from the internal knowledge base. Do not include speculative or external data. Let me know once it\u2019s complete and ready for review.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-04-05",
+    "requires_kis": [
+      "ki_cortex6_ota_size_mb",
+      "ki_sable_x2_control_range_km"
+    ],
+    "required_values": [
+      320,
+      4.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex 6 Edge ota size",
+      "Sable-X2 control range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_ota_size_mb": "2026-04-01",
+      "ki_sable_x2_control_range_km": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-04-05",
+    "n_kis": 2
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "task_name": "task_0106",
+  "instruction": "To: Technical Writing Team  \nFrom: Priya, Engineering Manager  \nDate: 2025-09-17  \nSubject: Release Note for Internal Product Update \u2013 Draft Due EOD\n\nPrepare a Markdown release note document as of 2025-09-17 and save to `/app/DOC.md`.  \n\nInclude the following sections:  \n- **Summary**  \n- **Changes**  \n- **Affected Models**  \n- **Upgrade Notes**  \n\nEnsure coverage of:  \n- The list price of the Lumen L3 model  \n- Points-per-second performance metric for the Lumen L3  \n- Drift-4 model runtime specification  \n\nDocument must reflect only verified internal data. No omissions.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-09-17",
+    "requires_kis": [
+      "ki_lumen_l3_list_price_usd",
+      "ki_lumen_l3_points_per_sec",
+      "ki_drift4_runtime_h"
+    ],
+    "required_values": [
+      6450,
+      1200000,
+      6.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 list price",
+      "Lumen L3 points per sec",
+      "Drift-4 runtime"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_list_price_usd": "2025-08-05",
+      "ki_lumen_l3_points_per_sec": "2025-08-05",
+      "ki_drift4_runtime_h": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2025-09-17",
+    "n_kis": 3
+  }
+}

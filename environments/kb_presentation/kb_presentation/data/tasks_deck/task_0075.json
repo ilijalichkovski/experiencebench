@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0075",
+  "instruction": "To: Regional Sales Team  \nFrom: Nina, Customer Success Lead  \nDate: July 4, 2025  \n\nPlease prepare a slide deck using data as of July 4, 2025, for the regional sales team.  \n\nCover the weight specs for Sable-X3 and clarify the control range for Sable-X2. Keep it concise and on-brand.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-07-04",
+    "requires_kis": [
+      "ki_sable_x3_weight_g",
+      "ki_sable_x2_control_range_km"
+    ],
+    "required_values": [
+      1250,
+      4.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 weight",
+      "Sable-X2 control range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_weight_g": "2025-06-12",
+      "ki_sable_x2_control_range_km": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "casual",
+    "verb": "terse",
+    "as_of": "2025-07-04",
+    "n_kis": 2
+  }
+}

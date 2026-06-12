@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0251",
+  "instruction": "**JIRA TICKET**  \n**Project:** Finance Systems Integration  \n**Issue Type:** Task  \n**Priority:** High  \n**Reporter:** Yara, CFO  \n**Created:** August 28, 2026  \n\n**Subject:** Generate Snapshot of Current System Versioning for Financial Audit Readiness  \n\n**Description:**  \n\nAs part of ongoing compliance and audit preparation for Q3 2026, we require a structured snapshot of key system metadata reflecting the current state of core platform versions as of August 28, 2026. This data will serve as a reference point for financial system dependency validation and lifecycle cost modeling.\n\nPlease produce a Python file located at `/app/solution.py` that defines a dictionary named `catalog`. This dictionary must contain up-to-date attribute values sourced exclusively from the knowledge base (`/kb`) as of the stated date. No inferred, default, or placeholder values are acceptable \u2014 all entries must reflect the current state recorded in `/kb`.\n\nSpecifically, the following (entity, attribute) pair must be included in the `catalog` dict:\n\n- `catalog[\"cortex\"][\"latest_version\"]` \u2014 this must reflect the current latest version of the Cortex OS as documented in `/kb`.\n\nEnsure that the implementation reads from `/kb` directly to extract the present value and populates the structure accordingly. The resulting file should be deterministic and suitable for use as a regression fixture in downstream validation pipelines.\n\nThis artifact is time-sensitive and will be incorporated into the audit submission package by September 2, 2026. Please complete this task by end of day August 28, 2026.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-08-28",
+    "requires_kis": [
+      "ki_cortex_latest_version"
+    ],
+    "required_values": [
+      "6.1"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex OS latest"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex_latest_version": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.cortex.latest_version": "6.1"
+    }
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "formal",
+    "verb": "verbose",
+    "as_of": "2026-08-28",
+    "n_kis": 1
+  }
+}

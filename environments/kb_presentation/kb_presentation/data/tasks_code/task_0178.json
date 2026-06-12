@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0178",
+  "instruction": "**[JIRA Ticket: FIN-887]**  \n**Priority:** High  \n**Component:** Financial Systems Integration  \n**Reporter:** Yara, CFO  \n**Created:** 2026-03-16  \n\n**Subject:** Request: Python Catalog Snapshot for Drift-4 Warranty Terms \u2013 As of 2026-03-16\n\nPlease prepare a Python file at `/app/solution.py` that defines a dictionary named `catalog`, capturing the current state of applicable product warranty terms as of **2026-03-16**. This snapshot is required for Q2 financial control documentation and must reflect only values sourced from the official knowledge base (`/kb`).\n\nSpecifically, the dictionary must include the following entry:\n\n- `catalog[\"drift4\"][\"warranty_months\"]` \u2013 the current warranty duration in months for the Drift-4 model\n\nThe implementation must **not** hardcode values without verification. Each value must be representative of the latest data in `/kb` as of the stated date. Additionally, include `assert` statements immediately following each assignment to document the observed value for auditability.\n\nExample structure:\n```python\nassert catalog[\"drift4\"][\"warranty_months\"] == <value_from_kb>\n```\n\nThis file will be used as a controlled reference in our compliance pipeline and must remain strictly data-accurate. Please complete by EOD 2026-03-16.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-03-16",
+    "requires_kis": [
+      "ki_drift4_warranty_months"
+    ],
+    "required_values": [
+      12
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_warranty_months": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift4.warranty_months": 12
+    }
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-03-16",
+    "n_kis": 1
+  }
+}

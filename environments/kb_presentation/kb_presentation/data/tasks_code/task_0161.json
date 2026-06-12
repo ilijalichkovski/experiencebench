@@ -1,0 +1,70 @@
+{
+  "task_name": "task_0161",
+  "instruction": "Subject: Quick Catalog Snapshot for Testing \u2013 Could You Help?\n\nHey [Engineer's First Name],\n\nHope you're off to a good week! I'm pulling together a quick snapshot of current catalog specs for a regression check, and I\u2019d love your help getting a clean readout.\n\nCould you please write a Python file at `/app/solution.py` that defines a dictionary called `catalog`? The values should reflect the **current state** of `/kb` as of **2026-02-09**.\n\nSpecifically, I need these four entries included:\n- The list price in USD for the Sable-X3 (`catalog[\"sable_x3\"][\"list_price_usd\"]`)\n- The control range (in km) of the Sable-X2 (`catalog[\"sable_x2\"][\"control_range_km\"]`)\n- The Drift-6\u2019s runtime in hours (`catalog[\"drift6\"][\"runtime_h\"]`)\n- The Sable-X2\u2019s maximum payload in kg (`catalog[\"sable_x2\"][\"payload_kg\"]`)\n\nLet me know if anything looks off\u2014we want this to reflect exactly what\u2019s live in the knowledge base today. No defaults or assumptions; just the real current values.\n\nThanks for helping lock this down \u2014 much appreciated!\n\nBest,  \nMarcus",
+  "info": {
+    "family": "code",
+    "as_of": "2026-02-09",
+    "requires_kis": [
+      "ki_sable_x3_list_price_usd",
+      "ki_sable_x2_control_range_km",
+      "ki_drift6_runtime_h",
+      "ki_sable_x2_payload_kg"
+    ],
+    "required_values": [
+      13800,
+      4.3,
+      6.62,
+      4.48
+    ],
+    "forbidden_values": [
+      7.2,
+      4.0
+    ],
+    "required_topics": [
+      "Sable-X3 list price",
+      "Sable-X2 control range",
+      "Drift-6 runtime",
+      "Sable-X2 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_list_price_usd": "2025-06-12",
+      "ki_sable_x2_control_range_km": "2024-11-25",
+      "ki_drift6_runtime_h": "2025-02-10",
+      "ki_sable_x2_payload_kg": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x3.list_price_usd": 13800,
+      "catalog.sable_x2.control_range_km": 4.3,
+      "catalog.drift6.runtime_h": 6.62,
+      "catalog.sable_x2.payload_kg": 4.48
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2026-02-09",
+    "n_kis": 4
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "task_name": "task_0188",
+  "instruction": "Lena, Product Manager  \nMeeting-Prep Note  \nApril 10, 2026  \n\nWe need to prepare a reference snapshot of key product specs from the knowledge base as part of the upcoming platform review. Please write a Python file at `/app/solution.py` that defines a dictionary called `catalog`, where `catalog[entity_id][attribute]` holds the current value for that entity-attribute pair as of today \u2014 April 10, 2026 \u2014 sourced exclusively from `/kb`. No defaults or inferred values; this should reflect the exact published state.\n\nPlease include the following entries in the `catalog`:\n\n- `catalog[\"cortex6\"][\"supported_models\"]` \u2014 this should contain the list of supported models for the Cortex 6 Edge as currently documented.\n- `catalog[\"cortex6\"][\"latest_version\"]` \u2014 the latest released version of the Cortex 6 Edge firmware.\n- `catalog[\"drift8\"][\"ip_rating\"]` \u2014 the ingress protection rating for the Drift-8 autonomous mobile robot.\n- `catalog[\"drift6\"][\"top_speed_ms\"]` \u2014 the top speed in meters per second for the Drift-6 model.\n\nIn addition, include `assert` statements immediately after each assignment that document the expected value, so we can use this file as a lightweight regression check. This will help us track if any of these specs change unexpectedly in the knowledge base over time.\n\nLet me know once it\u2019s in place so I can reference it in the pre-read. Thanks.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-04-10",
+    "requires_kis": [
+      "ki_cortex6_supported_models",
+      "ki_cortex6_latest_version",
+      "ki_drift8_ip_rating",
+      "ki_drift6_top_speed_ms"
+    ],
+    "required_values": [
+      "Drift + Sable",
+      "6.4",
+      "IP66",
+      1.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex 6 Edge supported models",
+      "Cortex 6 Edge latest",
+      "Drift-8 AMR ip rating",
+      "Drift-6 top speed"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_supported_models": "2026-04-01",
+      "ki_cortex6_latest_version": "2026-04-01",
+      "ki_drift8_ip_rating": "2025-09-22",
+      "ki_drift6_top_speed_ms": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.cortex6.supported_models": "Drift + Sable",
+      "catalog.cortex6.latest_version": "6.4",
+      "catalog.drift8.ip_rating": "IP66",
+      "catalog.drift6.top_speed_ms": 1.4
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2026-04-10",
+    "n_kis": 4
+  }
+}

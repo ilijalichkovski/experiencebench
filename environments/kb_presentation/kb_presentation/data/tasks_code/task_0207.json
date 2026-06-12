@@ -1,0 +1,78 @@
+{
+  "task_name": "task_0207",
+  "instruction": "Hey\u2014quick one: can you slap together a little Python file at /app/solution.py real quick? Need it to define a dict called `catalog` that holds the current state of a few key bits from /kb as of 2026-06-04\u2014nothing fancy, just a snapshot for reference.  \n\nSpecifically, make sure it includes:  \n- `catalog[\"drift8\"][\"warranty_months\"]` for the Drift-8 AMR warranty duration  \n- All the known Drift-6 fault codes we\u2019re tracking: E100, E201, E402, E203, E104, E305, E506, E107, and E108\u2014so each of those as `catalog[\"drift6\"][\"fault_E...\"]`  \n- And don\u2019t forget `catalog[\"drift4\"][\"list_price_usd\"]` for the Drift-4 list price  \n\nPull values straight from /kb\u2014this is just a static capture of what\u2019s live right now. We\u2019re using it to sync the CI catalog baseline and want to avoid any guesswork. No need to overthink it; just a clean, readable dict.  \n\nThanks\u2014owe you a coffee.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-06-04",
+    "requires_kis": [
+      "ki_drift8_warranty_months",
+      "ki_drift6_faultcodes",
+      "ki_drift4_list_price_usd"
+    ],
+    "required_values": [
+      12,
+      "Fleet link lost > 5 s",
+      "Dock alignment out of tolerance",
+      "Emergency stop engaged",
+      "Firmware older than required",
+      "Vehicle outside geofence",
+      "IMU heading drift over threshold",
+      "Battery below safe reserve",
+      "Payload exceeds rated limit",
+      "Primary sensor occluded",
+      53900
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR warranty months",
+      "the fault codes and meanings for Drift-6",
+      "Drift-4 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_warranty_months": "2025-09-22",
+      "ki_drift6_faultcodes": "2025-03-22",
+      "ki_drift4_list_price_usd": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift8.warranty_months": 12,
+      "catalog.drift6.fault_E100": "Fleet link lost > 5 s",
+      "catalog.drift6.fault_E201": "Dock alignment out of tolerance",
+      "catalog.drift6.fault_E402": "Emergency stop engaged",
+      "catalog.drift6.fault_E203": "Firmware older than required",
+      "catalog.drift6.fault_E104": "Vehicle outside geofence",
+      "catalog.drift6.fault_E305": "IMU heading drift over threshold",
+      "catalog.drift6.fault_E506": "Battery below safe reserve",
+      "catalog.drift6.fault_E107": "Payload exceeds rated limit",
+      "catalog.drift6.fault_E108": "Primary sensor occluded",
+      "catalog.drift4.list_price_usd": 53900
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2026-06-04",
+    "n_kis": 3
+  }
+}

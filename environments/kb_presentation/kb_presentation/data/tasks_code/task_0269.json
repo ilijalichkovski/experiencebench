@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0269",
+  "instruction": "Meeting-prep note \u2014 URGENT follow-up needed for Q4 revenue alignment\n\nFrom: Mei, Chief Revenue Officer  \nDate: October 2, 2026  \nSubject: Immediate Action Required \u2013 Snapshot of Current Satellite Payload Specs for Investment Roadmap  \n\nWe\u2019ve got the board review next week and legal just flagged a critical gap: our external materials still reference outdated payload capacity figures for Drift-4. We need to lock in the *current, system-of-record* values from /kb as of today\u2014October 2, 2026\u2014no exceptions. This is time-sensitive for investor disclosures and must reflect only what's live in the knowledge base right now.\n\nPlease generate a Python file at /app/solution.py that defines a dictionary called `catalog`, where `catalog[entity_id][attribute]` holds the current value pulled directly from /kb. No defaults, no historicals, no assumptions\u2014only what\u2019s confirmed active today.\n\nSpecifically, I need you to include this entry:\n- `catalog[\"drift4\"][\"payload_kg\"]` \u2014 this maps to the *current* payload capacity in kilograms for the Drift-4 satellite, as officially registered in /kb.\n\nAlso, add `assert` statements in the file that document each assigned value, so we have traceability in code. This file will serve as our auditable spec snapshot for the meeting.\n\nDo not invent or estimate. If the value isn\u2019t in /kb, it shouldn\u2019t be in the file. I need this ready by EOD for compliance sign-off.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-10-02",
+    "requires_kis": [
+      "ki_drift4_payload_kg"
+    ],
+    "required_values": [
+      48
+    ],
+    "forbidden_values": [
+      54
+    ],
+    "required_topics": [
+      "Drift-4 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_payload_kg": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift4.payload_kg": 48
+    }
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2026-10-02",
+    "n_kis": 1
+  }
+}

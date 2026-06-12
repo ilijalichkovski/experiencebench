@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0220",
+  "instruction": "Meeting prep: For next week\u2019s exec review, we need a snapshot of key product metrics as of early July 2026 to validate pricing consistency across systems. Please prepare a Python file at /app/solution.py that defines a dictionary called `catalog`, where each key is an entity ID and each subkey is an attribute\u2014pulling only the current values present in /kb, with no hardcoding or defaults.\n\nSpecifically, include this entry:\n- `catalog[\"lumen_l3\"][\"list_price_usd\"]` \u2013 the current list price in USD for the Lumen L3 model\n\nThe file should also contain `assert` statements immediately after the `catalog` definition that document the observed value of each attribute as of early July 2026, based on /kb. This will serve as an auditable reference point for our CI catalog pipeline. Do not infer or compute values; all data must reflect what's actually in /kb today.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-07-04",
+    "requires_kis": [
+      "ki_lumen_l3_list_price_usd"
+    ],
+    "required_values": [
+      7095
+    ],
+    "forbidden_values": [
+      6450
+    ],
+    "required_topics": [
+      "Lumen L3 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_list_price_usd": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.lumen_l3.list_price_usd": 7095
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "neutral",
+    "verb": "medium",
+    "as_of": "2026-07-04",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0059",
+  "instruction": "Hey, can you put together a slide deck for a systems integrator? Make sure it\u2019s current as of May 15, 2025. They\u2019re particularly interested in understanding the Sable-X2\u2019s maximum wind tolerance and how that impacts deployment in high-exposure areas. Just keep it factual and aligned with the usual format. Thanks.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-05-15",
+    "requires_kis": [
+      "ki_sable_x2_max_wind_ms"
+    ],
+    "required_values": [
+      12.6
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 max wind"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_max_wind_ms": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "neutral",
+    "verb": "medium",
+    "as_of": "2025-05-15",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0294",
+  "instruction": "Handoff to leadership team: as of late November 2026, include updated figures on Drift-4\u2019s IP rating and clarify Drift-8 AMR charge time in the deck. Use current internal benchmarks.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-11-26",
+    "requires_kis": [
+      "ki_drift4_ip_rating",
+      "ki_drift8_charge_time_h"
+    ],
+    "required_values": [
+      "IP66",
+      2.5
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 ip rating",
+      "Drift-8 AMR charge time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_ip_rating": "2024-09-15",
+      "ki_drift8_charge_time_h": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2026-11-26",
+    "n_kis": 2
+  }
+}

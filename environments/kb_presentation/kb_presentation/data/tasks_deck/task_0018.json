@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0018",
+  "instruction": "Please prepare a comprehensive slide deck intended for review by an enterprise customer, as of December 16, 2024. The presentation must reflect the most current specifications and capabilities relevant to our flagship offerings, ensuring alignment with our brand messaging and technical accuracy. Specifically, the material should include detailed coverage of the Sable-X2\u2019s weight characteristics, emphasizing its design efficiency and portability advantages for large-scale deployment scenarios. Additionally, the deck must address the Drift-4\u2019s ingress protection rating, clearly articulating its resilience in demanding environmental conditions. These elements are critical to demonstrating product reliability and operational suitability within enterprise-grade workflows. All content must be derived exclusively from internal knowledge sources to ensure fidelity and consistency with our official technical documentation.",
+  "info": {
+    "family": "deck",
+    "as_of": "2024-12-16",
+    "requires_kis": [
+      "ki_sable_x2_weight_g",
+      "ki_drift4_ip_rating"
+    ],
+    "required_values": [
+      2150,
+      "IP66"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 weight",
+      "Drift-4 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_weight_g": "2024-11-25",
+      "ki_drift4_ip_rating": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "formal",
+    "verb": "verbose",
+    "as_of": "2024-12-16",
+    "n_kis": 2
+  }
+}

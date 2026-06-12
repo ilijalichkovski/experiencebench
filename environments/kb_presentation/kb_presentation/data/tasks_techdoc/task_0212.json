@@ -1,0 +1,64 @@
+{
+  "task_name": "task_0212",
+  "instruction": "MEMORANDUM\n\nTO: Technical Documentation Team  \nFROM: Yara, Chief Financial Officer  \nDATE: June 9, 2026  \nSUBJECT: URGENT: Request for Internal Fault Code Reference Documentation \u2014 Action Required by End of Day  \n\nThis memo serves to issue an urgent directive for the immediate preparation and delivery of a formal internal technical document in Markdown format, to be saved without exception to the designated path: /app/DOC.md. The purpose of this document is to establish a verified, up-to-date reference for operational troubleshooting within our current hardware fleet, specifically concerning the Drift series systems. Given recent field performance reports and escalating maintenance delays, accurate and accessible fault diagnostics are now a financial and operational imperative.\n\nAs of June 9, 2026, the following documentation is required without delay:\n\n- A comprehensive fault code reference guide formatted in Markdown, saved precisely to /app/DOC.md, structured under the following mandatory section headings: **Summary**, **Fault Codes**, and **Recommended Actions**.\n\nThe content under these sections must include, without omission:\n\nUnder **Summary**: A clear statement affirming the maximum gradient tolerance\u2014commonly referred to as max grade\u2014for the Drift-6 unit, as per current engineering specifications.\n\nUnder **Fault Codes**: A complete listing and precise definition of all recognized fault codes associated exclusively with the Drift-4 model, including their technical meanings and system-level implications. This must reflect the authoritative set as validated in our internal knowledge base as of the stated date.\n\nUnder **Recommended Actions**: A corresponding set of actionable response protocols tied directly to each Drift-4 fault code listed, enabling field technicians to execute prompt and correct remediation procedures.\n\nThis document must reflect only facts sourced from the internal knowledge base (/kb) as of June 9, 2026. Under no circumstances should external assumptions, outdated versions, or speculative content be included. Accuracy, clarity, and timeliness are paramount\u2014this document will inform cost-critical service decisions and downtime management strategies at multiple operational sites.\n\nYou are directed to complete and file this document by 17:00 UTC today. Confirm via executive channel upon completion. This task overrides all lower-priority documentation assignments currently in queue.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-06-09",
+    "requires_kis": [
+      "ki_drift6_max_grade_pct",
+      "ki_drift4_faultcodes"
+    ],
+    "required_values": [
+      12,
+      "Fleet link lost > 5 s",
+      "Emergency stop engaged",
+      "Firmware older than required",
+      "LiDAR returns lost > 200 ms",
+      "Drive motor over temperature",
+      "Primary sensor occluded",
+      "Sustained wheel slip detected"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 max grade",
+      "the fault codes and meanings for Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_max_grade_pct": "2025-02-10",
+      "ki_drift4_faultcodes": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2026-06-09",
+    "n_kis": 2
+  }
+}

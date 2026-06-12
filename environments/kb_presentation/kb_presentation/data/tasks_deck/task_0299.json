@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0299",
+  "instruction": "Hey \u2014 hope you're doing well! I'm putting together a brief update for the board meeting next week and need a quick slide deck to summarize the Sable-X2's IP rating status. Could you pull something together by EOD Thursday? Just want to make sure we\u2019re showing the most current certification level as of December 6, 2026 \u2014 especially the dust and water resistance specs under real-world testing conditions. Keep it clean and board-appropriate: high-level but technically accurate. Thanks, I know this one\u2019s on the short side, but it\u2019s a key proof point for product durability.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-12-06",
+    "requires_kis": [
+      "ki_sable_x2_ip_rating"
+    ],
+    "required_values": [
+      "IP54"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_ip_rating": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2026-12-06",
+    "n_kis": 1
+  }
+}

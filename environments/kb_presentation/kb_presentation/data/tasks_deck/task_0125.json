@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0125",
+  "instruction": "Hey team,  \n\nI'm putting together a brief for the support org and need a slide deck built out to align them on a few key product specs as of mid November 2025. This isn't a sales pitch\u2014more of a reference piece so support has accurate, up-to-date technical context when handling field questions.  \n\nWe need coverage on the Drift-8 AMR's current warranty period expressed in months, as it\u2019s been adjusted recently and I want to make sure support isn\u2019t working off older documentation. Also, include the maximum wind speed the Sable-X2 is rated to operate in\u2014there\u2019s been some field confusion around safe deployment conditions, and having the definitive number documented will help standardize responses.  \n\nPlease pull the exact figures from the internal knowledge base, no approximations. Deck should be clean, on-brand, and strictly fact-based. Let me know if any of the data points are flagged as pending review.  \n\nThanks,  \nDana",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-11-11",
+    "requires_kis": [
+      "ki_drift8_warranty_months",
+      "ki_sable_x2_max_wind_ms"
+    ],
+    "required_values": [
+      12,
+      12.6
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR warranty months",
+      "Sable-X2 max wind"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_warranty_months": "2025-09-22",
+      "ki_sable_x2_max_wind_ms": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2025-11-11",
+    "n_kis": 2
+  }
+}

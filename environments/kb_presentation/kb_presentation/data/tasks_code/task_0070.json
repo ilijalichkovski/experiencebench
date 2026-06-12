@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0070",
+  "instruction": "Lena here \u2014 need a Python file at /app/solution.py by EOD. Define a dict called `catalog` with CURRENT values from /kb as of mid June 2025. Include only:\n\n- catalog[\"sable_x3\"][\"max_speed_ms\"] (Sable-X3 max speed)\n- catalog[\"sable_x2\"][\"ip_rating\"] (Sable-X2 IP rating)\n\nAlso add assert statements that check each value based on what's currently in /kb. Just pull the exact values from there \u2014 no guesswork. This is for a CI catalog snapshot.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-06-19",
+    "requires_kis": [
+      "ki_sable_x3_max_speed_ms",
+      "ki_sable_x2_ip_rating"
+    ],
+    "required_values": [
+      20.4,
+      "IP54"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 max speed",
+      "Sable-X2 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_max_speed_ms": "2025-06-12",
+      "ki_sable_x2_ip_rating": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x3.max_speed_ms": 20.4,
+      "catalog.sable_x2.ip_rating": "IP54"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2025-06-19",
+    "n_kis": 2
+  }
+}

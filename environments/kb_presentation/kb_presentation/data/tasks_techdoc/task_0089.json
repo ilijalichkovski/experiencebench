@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0089",
+  "instruction": "Hi there,\n\nI hope you're doing well. I'm reaching out to formally request that you prepare a release note document for our upcoming internal deployment, to be saved as a Markdown file at /app/DOC.md. Please ensure it's completed with thorough attention to technical accuracy and clarity.\n\nAs of August 3, 2025, we need this release note to reflect the latest updates and compatibility details related to our current navigation system improvements. Specifically, the document must include the following sections: **Summary**, **Changes**, **Affected Models**, and **Upgrade Notes**\u2014each as a top-level heading.\n\nUnder **Summary**, please provide a concise overview of the release, emphasizing improvements to navigation accuracy. The **Changes** section should detail the specific enhancements made, particularly focusing on the updated Drift-4 navigation accuracy, now measured in millimeters. In **Affected Models**, list all hardware models impacted by this update, ensuring Drift-4 is explicitly included. Finally, the **Upgrade Notes** section must outline any necessary steps or considerations for teams transitioning to this version, especially regarding calibration or integration with existing systems.\n\nPlease base all technical details strictly on current internal specifications as of the stated date, and ensure the tone remains professional and aligned with our internal documentation standards.\n\nLet me know if you need any clarification\u2014otherwise, kindly proceed with drafting and saving the file to the designated path.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-08-03",
+    "requires_kis": [
+      "ki_drift4_nav_accuracy_mm"
+    ],
+    "required_values": [
+      10
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 nav accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_nav_accuracy_mm": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "formal",
+    "verb": "verbose",
+    "as_of": "2025-08-03",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0219",
+  "instruction": "[JIRA-TICKET] Populate CI catalog fixture with current hardware specs  \nFROM: Nina, Customer Success Lead  \nHi \u2013 appreciate your help snapping the current hardware catalog for regression checks. Could you please write a Python file at `/app/solution.py` that defines a dict called `catalog`, using values **as of 2026-06-24** from `/kb`?\n\nPlease include:\n- `catalog[\"sable_x3\"][\"camera_mp\"]` for the Sable-X3 camera resolution  \n- `catalog[\"drift8\"][\"weight_kg\"]` for the Drift-8 AMR weight  \n\nOnly pull live values from `/kb`\u2014no stubs. This will anchor our next CI run.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-06-24",
+    "requires_kis": [
+      "ki_sable_x3_camera_mp",
+      "ki_drift8_weight_kg"
+    ],
+    "required_values": [
+      48,
+      215
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 camera",
+      "Drift-8 AMR weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_camera_mp": "2025-06-12",
+      "ki_drift8_weight_kg": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x3.camera_mp": 48,
+      "catalog.drift8.weight_kg": 215
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "appreciative",
+    "verb": "terse",
+    "as_of": "2026-06-24",
+    "n_kis": 2
+  }
+}

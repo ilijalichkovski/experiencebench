@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0124",
+  "instruction": "Hi team,\n\nI just wanted to take a moment to express how much I appreciate the collaboration and partnership between Sales and Product\u2014we\u2019re seeing real momentum, especially coming out of early November 2025, and a big part of that is the solid foundation we\u2019re building together. You\u2019ve consistently delivered the clarity and precision we need in the field, and I can feel the difference in every customer conversation.\n\nAs we ramp up for the next wave of enterprise demos and strategic pushes, I\u2019d love a slide deck tailored for the product team\u2019s internal use\u2014one that captures key technical differentiators we\u2019ve been highlighting with prospects. In particular, I\u2019d really appreciate it if we could feature a slide on the Drift-6\u2019s turning radius. It\u2019s become a surprisingly pivotal point in discussions with logistics and warehouse automation clients; the tighter maneuverability in constrained environments is a tangible advantage we\u2019re leveraging heavily.\n\nHaving a polished, visually clear way to present that spec will strengthen alignment across our teams and ensure we\u2019re all speaking the same language when we bring solutions to customers.\n\nThanks again for your continued support and innovation. Looking forward to seeing how we keep raising the bar together.\n\nBest,  \nDana",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-11-06",
+    "requires_kis": [
+      "ki_drift6_turning_radius_m"
+    ],
+    "required_values": [
+      1.25
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 turning radius"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_turning_radius_m": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2025-11-06",
+    "n_kis": 1
+  }
+}

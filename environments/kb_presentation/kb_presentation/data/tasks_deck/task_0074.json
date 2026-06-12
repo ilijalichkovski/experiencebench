@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0074",
+  "instruction": "This request was made by Marcus, Chief of Staff, in early July 2025:  \nWe need a presentation developed for an enterprise customer that includes detailed technical information regarding the Cortex OS over-the-air update size. The deck must reflect current specifications as of early July 2025 and clearly communicate the efficiency and scalability of the OTA package dimensions, particularly as they relate to deployment across large device fleets. The customer expects precise, up-to-date figures on payload size and compression metrics, so ensure the content draws only from verified internal sources and aligns with our standard enterprise-facing messaging.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-07-04",
+    "requires_kis": [
+      "ki_cortex_ota_size_mb"
+    ],
+    "required_values": [
+      300
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex OS ota size"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex_ota_size_mb": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "formal",
+    "verb": "verbose",
+    "as_of": "2025-07-04",
+    "n_kis": 1
+  }
+}

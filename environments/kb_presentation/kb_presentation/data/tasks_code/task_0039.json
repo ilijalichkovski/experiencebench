@@ -1,0 +1,71 @@
+{
+  "task_name": "task_0039",
+  "instruction": "Handing off to engineering: need a Python file at /app/solution.py that defines a dict called `catalog` with the current production values as of 2025-02-24, all pulled directly from /kb\u2014do not hardcode or guess any values. This is time-sensitive for a downstream CI catalog sync.\n\nPlease ensure the file contains exactly these entries:\n- catalog[\"tessera_v3\"][\"list_price_usd\"] for Tessera V3's current list price in USD\n- catalog[\"sable_x2\"][\"cfg_speed_cap_pct\"] for Sable-X2's configured speed cap percentage\n- catalog[\"sable_x2\"][\"cfg_log_level\"] for Sable-X2's active log level setting\n- catalog[\"sable_x2\"][\"cfg_standoff_m\"] for Sable-X2's standoff distance in meters\n- catalog[\"sable_x2\"][\"max_wind_ms\"] for Sable-X2's maximum operational wind speed in m/s\n- catalog[\"sable_x2\"][\"payload_kg\"] for Sable-X2's payload capacity in kilograms\n\nThis will serve as the reference snapshot for today\u2019s regression suite. Pull all values from /kb only\u2014no defaults or placeholders.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-02-24",
+    "requires_kis": [
+      "ki_tessera_v3_list_price_usd",
+      "ki_sable_x2_config",
+      "ki_sable_x2_max_wind_ms",
+      "ki_sable_x2_payload_kg"
+    ],
+    "required_values": [
+      3150,
+      60,
+      "info",
+      0.9,
+      12.6,
+      4.0
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V3 list price",
+      "the configuration parameters and defaults of Sable-X2",
+      "Sable-X2 max wind",
+      "Sable-X2 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v3_list_price_usd": "2025-01-15",
+      "ki_sable_x2_config": "2024-12-30",
+      "ki_sable_x2_max_wind_ms": "2024-11-25",
+      "ki_sable_x2_payload_kg": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.tessera_v3.list_price_usd": 3150,
+      "catalog.sable_x2.cfg_speed_cap_pct": 60,
+      "catalog.sable_x2.cfg_log_level": "info",
+      "catalog.sable_x2.cfg_standoff_m": 0.9,
+      "catalog.sable_x2.max_wind_ms": 12.6,
+      "catalog.sable_x2.payload_kg": 4.0
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2025-02-24",
+    "n_kis": 4
+  }
+}

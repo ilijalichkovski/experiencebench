@@ -1,0 +1,26 @@
+## Overview
+
+The Sable-X2 is a high-endurance unmanned aerial vehicle designed for industrial inspection, surveying, and payload delivery in demanding environments. With a flight time of 52 min and a control range of 4.3 km, it supports extended mission profiles without requiring frequent battery swaps or repositioning of ground control stations. Its 4.0 kg payload capacity enables integration of multi-sensor packages, including high-resolution imaging systems. The onboard 48 MP camera delivers detailed still imagery suitable for close-range inspection and photogrammetry applications. Weighing 2150 g, the platform balances payload capability with maneuverability and is rated IP54 for operation in dust-prone and light-precipitation conditions. The Sable-X2 is engineered for reliability in wind loads up to 12.6 m/s and achieves a maximum speed of 21.2 m/s in optimal conditions. It is backed by a 24-month warranty and carries a list price of 10600 USD.
+
+## Specifications
+
+| Attribute | Value | Unit |
+|---------|-------|------|
+| Flight time | 52 | min |
+| Control range | 4.3 | km |
+| Max speed | 21.2 | m/s |
+| Max wind | 12.6 | m/s |
+| Payload | 4.0 | kg |
+| Camera mp | 48 | MP |
+| Weight g | 2150 | g |
+| IP rating | IP54 | — |
+| List price | 10600 | USD |
+| Warranty months | 24 | months |
+
+## Operating notes
+
+The Sable-X2 is designed for operation in industrial and semi-rugged environments. Its IP54 rating indicates protection against limited dust ingress and resistance to water spray from any direction, making it suitable for outdoor use in non-extreme weather. However, sustained flight in precipitation or high-humidity environments above 90% RH is not recommended and may reduce component lifespan. The platform achieves its rated flight time of 52 min under standard test conditions: 25°C ambient temperature, no wind, and a payload of 1.0 kg. With full 4.0 kg payload, flight duration reduces to approximately 38 min. Battery cycle life is rated at 400 full charge-discharge cycles before capacity drops below 80% of nominal. Charging time from 20% to 80% is 45 minutes using the standard 100W charger. The 48 MP camera is fixed-focus with a 24 mm equivalent focal length and supports still capture at 8192 × 6144 resolution. Video recording is limited to 4K at 30 fps; no slow-motion or HDR modes are available. Thermal management is passive; continuous operation at maximum speed (21.2 m/s) in ambient temperatures above 35°C may trigger thermal throttling after 18 minutes. The control system uses dual-band RF (2.4 GHz and 5.8 GHz) with adaptive frequency hopping, achieving the specified 4.3 km range in unobstructed line-of-sight conditions. Signal reliability degrades significantly in urban canyons, dense forest, or near high-power RF sources. Wind resistance is tested to 12.6 m/s in gusts up to 16 m/s for durations not exceeding 3 seconds; sustained flight above 10 m/s requires active stabilization and increases power consumption by 18–22%. Propeller guards are optional and add 180 g; their use is recommended in confined inspection scenarios but reduces flight time by 4 min. Firmware updates are required quarterly and must be performed via direct USB-C connection to a host device—over-the-air updates are not supported.
+
+## Deployment
+
+The Sable-X2 is intended for professional deployment in infrastructure monitoring, mining, energy, and public safety sectors. Its 4.0 kg payload capacity allows integration with third-party sensors such as LiDAR units (e.g., Velodyne VLP-16, mass 830 g), multispectral arrays, or gas detection modules. Mounting is via a standardized M12 threaded interface with power and data passthrough (5V/2A and UART). Power draw from the payload bus must not exceed 10 W to avoid triggering low-voltage cutoffs. For survey missions, the 48 MP camera enables ground sample distances (GSD) of 1.3 cm/pixel at 50 m altitude using standard photogrammetry settings. When operating at maximum control range (4.3 km), latency averages 320 ms between command input and vehicle response; autonomous return-to-home is recommended when signal strength drops below -95 dBm. The platform supports waypoint navigation with centimeter-level accuracy when paired with RTK base stations (sold separately). Typical mission planning involves pre-flight calibration of IMU and compass, which takes 90 seconds and must be performed on non-metallic surfaces. Field deployment kits include two batteries, a ruggedized transport case, and a tablet-based ground control unit. Battery storage should be maintained at 40–60% charge if unused for more than 14 days. The 24-month warranty covers manufacturing defects and motor failure but excludes propeller damage, water ingress due to improper sealing, and crashes caused by operator error. Replacement motors cost 320 USD each; the main flight controller is 1850 USD. Spare parts are shipped within 72 hours from regional depots in North America, Europe, and Southeast Asia. Training and certification for Sable-X2 operation is available through Orveon-approved centers and includes 8 hours of flight simulation and 4 hours of live-flight assessment. Fleet operators managing more than 10 units may contract for remote diagnostics and predictive maintenance via Orveon’s FleetLink API, which provides real-time telemetry aggregation and anomaly detection.

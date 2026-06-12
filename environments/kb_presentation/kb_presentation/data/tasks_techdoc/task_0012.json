@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0012",
+  "instruction": "Hey team,  \n\nCould you toss together a quick spec sheet for the Lumen L2? We\u2019ve got a few big clients circling around it post-demo, and I\u2019d like something solid to hand off internally so everyone\u2019s on the same page.  \n\nJust needs to be a clean Markdown file saved to `/app/DOC.md`\u2014nothing flashy, but comprehensive. As of November 21, 2024, let\u2019s make sure it covers the current specs we\u2019re working with.  \n\nNeed three main sections:  \n- **Overview** \u2013 A short intro that frames what the Lumen L2 is and where it fits in the lineup  \n- **Specifications** \u2013 Straight-up technical details, but readable. Most important thing here: include the actual power output of the Lumen L2 and the full Drift-4 weight (yeah, the combo with the sled and standard mount)  \n- **Operating Notes** \u2013 Anything users should know day-to-day: quirks, optimal conditions, startup sequence, that sort of thing  \n\nLet me know if anything\u2019s outdated or missing on our end, but as far as I know, both the L2 power and Drift-4 weight are locked in and ready to share.  \n\nThanks\u2014this\u2019ll make life way easier for onboarding the next wave of pilot customers.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2024-11-21",
+    "requires_kis": [
+      "ki_lumen_l2_power_w",
+      "ki_drift4_weight_kg"
+    ],
+    "required_values": [
+      8,
+      155
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 power",
+      "Drift-4 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_power_w": "2024-10-20",
+      "ki_drift4_weight_kg": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2024-11-21",
+    "n_kis": 2
+  }
+}

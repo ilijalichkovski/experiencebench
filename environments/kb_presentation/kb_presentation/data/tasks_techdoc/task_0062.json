@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0062",
+  "instruction": "@TechWritingTeam \u2013 Please prepare a release note in Markdown format for internal use, to be saved at /app/DOC.md, as of 2025-05-25.  \n\nThis document should formally communicate updates related to the Drift-6 model, specifically including its IP rating. Ensure the following sections are included: **Summary**, **Changes**, **Affected Models**, and **Upgrade Notes**.  \n\nUnder *Changes*, clearly state the IP rating now confirmed for Drift-6. The *Affected Models* section must list Drift-6. All other sections should provide concise, accurate context relevant to this update.  \n\nPlease finalize this promptly.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-05-25",
+    "requires_kis": [
+      "ki_drift6_ip_rating"
+    ],
+    "required_values": [
+      "IP66"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_ip_rating": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2025-05-25",
+    "n_kis": 1
+  }
+}

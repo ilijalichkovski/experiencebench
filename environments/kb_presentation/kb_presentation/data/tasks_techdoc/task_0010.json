@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0010",
+  "instruction": "Hey Ravi,  \n\nMind putting together a quick integration guide for us? We\u2019re rolling out some new specs and need things documented internally\u2014could you whip up a Markdown file and save it to `/app/DOC.md` by EOD?  \n\nJust keep it clear and practical. We\u2019re using the latest standards as of **November 16, 2024**, so make sure everything lines up with current configs.  \n\nHere\u2019s what we need covered\u2014please use these exact headings:  \n- **Overview** \u2013 give a short intro on the integration\u2019s purpose and include a note about Drift-4\u2019s turning radius (that one keeps tripping people up)  \n- **Prerequisites** \u2013 list what needs to be in place before setup  \n- **Configuration** \u2013 step-by-step for getting it live  \n- **Troubleshooting** \u2013 common hiccups and how to fix \u2018em  \n\nAppreciate it\u2014thanks for always keeping us in docs!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2024-11-16",
+    "requires_kis": [
+      "ki_drift4_turning_radius_m"
+    ],
+    "required_values": [
+      0.58
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 turning radius"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_turning_radius_m": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2024-11-16",
+    "n_kis": 1
+  }
+}

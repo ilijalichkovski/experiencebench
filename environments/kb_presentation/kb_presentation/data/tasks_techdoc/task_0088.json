@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0088",
+  "instruction": "Hey team, hope you're all having a good week\u2014I just wanted to circle back on something ahead of next week\u2019s product sync. As we\u2019re finalizing the latest firmware push, I\u2019d really appreciate it if we could get a proper release note drafted to capture the key updates clearly and consistently for internal alignment. Would you mind putting together a Markdown release note and saving it to `/app/DOC.md`?  \n\nPlease use July 29, 2025, as the as-of date so we\u2019re reflecting the current finalized specs. The note should be thorough but readable\u2014we\u2019ll be sharing this across engineering, QA, and product leads, so clarity is key.  \n\nCould you make sure to include the following sections: **Summary**, **Changes**, **Affected Models**, and **Upgrade Notes**?  \n\nUnder **Changes**, please detail both the expanded Sable-X3 control range and the updated power management behavior in the Drift-4 battery system\u2014we saw some solid improvements there during validation and it\u2019s important folks understand the scope.  \n\nThe **Affected Models** section should explicitly call out Sable-X3 and Drift-4 so there\u2019s no ambiguity in deployment planning.  \n\nAnd in **Upgrade Notes**, just a brief but clear note reminding teams about compatibility checks, especially around the new control thresholds for Sable-X3 and the revised battery calibration steps for Drift-4.  \n\nThanks so much\u2014I know these docs aren\u2019t the flashiest work, but they make a huge difference downstream. Really appreciate you owning this.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-07-29",
+    "requires_kis": [
+      "ki_sable_x3_control_range_km",
+      "ki_drift4_battery_kwh"
+    ],
+    "required_values": [
+      11.8,
+      1.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 control range",
+      "Drift-4 battery"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_control_range_km": "2025-06-12",
+      "ki_drift4_battery_kwh": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2025-07-29",
+    "n_kis": 2
+  }
+}

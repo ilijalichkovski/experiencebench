@@ -1,0 +1,71 @@
+{
+  "task_name": "task_0067",
+  "instruction": "**[Jira Ticket]**\n\n**Title:** Create `solution.py` with current device specs catalog (as of June 14, 2025)\n\n**Reporter:** Idris, VP Engineering  \n**Priority:** Medium  \n**Labels:** config, data-catalog\n\nHi team,\n\nPlease create `/app/solution.py` defining a dict called `catalog`, where each entry contains the *current* values as of **June 14, 2025**, pulled from `/kb`.  \n\nWe need this for a regression baseline \u2014 ensure all values are accurate and reflect the latest KB state.\n\nInclude exactly:\n- `catalog[\"sable_x3\"][\"ip_rating\"]` \u2192 Sable-X3 IP rating\n- `catalog[\"dock_d1\"][\"charge_power_kw\"]` \u2192 Orveon Dock D1 charge power in kW\n- `catalog[\"sable_x2\"][\"max_wind_ms\"]` \u2192 Sable-X2 max wind speed tolerance (m/s)\n- `catalog[\"sable_x2\"][\"cfg_speed_cap_pct\"]` \u2192 Sable-X2 config speed cap (%)\n- `catalog[\"sable_x2\"][\"cfg_log_level\"]` \u2192 Sable-X2 config log level\n- `catalog[\"sable_x2\"][\"cfg_standoff_m\"]` \u2192 Sable-X2 config standoff distance (m)\n\nAdd `assert` statements in the file to document the expected value of each field \u2014 no hardcoding beyond what\u2019s in `/kb`.  \n\nDo not invent or estimate \u2014 values must be sourced from `/kb` only.  \n\nThanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2025-06-14",
+    "requires_kis": [
+      "ki_sable_x3_ip_rating",
+      "ki_dock_d1_charge_power_kw",
+      "ki_sable_x2_max_wind_ms",
+      "ki_sable_x2_config"
+    ],
+    "required_values": [
+      "IP55",
+      6.7,
+      12.6,
+      60,
+      "info",
+      0.9
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 ip rating",
+      "Orveon Dock D1 charge power",
+      "Sable-X2 max wind",
+      "the configuration parameters and defaults of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_ip_rating": "2025-06-12",
+      "ki_dock_d1_charge_power_kw": "2025-04-18",
+      "ki_sable_x2_max_wind_ms": "2024-11-25",
+      "ki_sable_x2_config": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x3.ip_rating": "IP55",
+      "catalog.dock_d1.charge_power_kw": 6.7,
+      "catalog.sable_x2.max_wind_ms": 12.6,
+      "catalog.sable_x2.cfg_speed_cap_pct": 60,
+      "catalog.sable_x2.cfg_log_level": "info",
+      "catalog.sable_x2.cfg_standoff_m": 0.9
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2025-06-14",
+    "n_kis": 4
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "task_name": "task_0058",
+  "instruction": "Hey team, just prepping for next week\u2019s call with our enterprise customer and wanted to get the right deck lined up. Could you please pull together a presentation for review by Monday? It should be tailored for an enterprise audience, highlighting our operational scale and technical reliability.\n\nWe\u2019ll need to include the latest updates on Halo Fleet Manager as of May 15, 2025\u2014especially how it integrates with our core devices. Also, please detail the configuration parameters and default settings for both Drift-6 and Sable-X2, making sure to clarify any enterprise-relevant presets. \n\nFor Drift-6 specifically, we should clearly call out its charge time performance\u2014this client is particularly interested in uptime efficiency. Let\u2019s make sure all specs reflect current configurations as of mid-May. \n\nThis deck should feel polished but technical enough to resonate with their engineering stakeholders. Let me know if you need any input from sales engineering. Thanks!",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-05-15",
+    "requires_kis": [
+      "ki_halo_latest_version",
+      "ki_drift6_config",
+      "ki_drift6_charge_time_h",
+      "ki_sable_x2_config"
+    ],
+    "required_values": [
+      "5.7",
+      1.0,
+      "warn",
+      100,
+      60,
+      "info",
+      0.9
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Halo Fleet Manager latest",
+      "the configuration parameters and defaults of Drift-6",
+      "Drift-6 charge time",
+      "the configuration parameters and defaults of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_halo_latest_version": "2025-03-20",
+      "ki_drift6_config": "2025-03-22",
+      "ki_drift6_charge_time_h": "2025-02-10",
+      "ki_sable_x2_config": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2025-05-15",
+    "n_kis": 4
+  }
+}

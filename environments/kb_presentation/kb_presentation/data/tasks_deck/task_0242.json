@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0242",
+  "instruction": "Sticky Note (from Sol, CEO):  \nAppreciate the partnership. For the deck \u2014 please include Drift-8 AMR\u2019s max grade capability as of mid August 2026.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-08-13",
+    "requires_kis": [
+      "ki_drift8_max_grade_pct"
+    ],
+    "required_values": [
+      15
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR max grade"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_max_grade_pct": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "appreciative",
+    "verb": "terse",
+    "as_of": "2026-08-13",
+    "n_kis": 1
+  }
+}

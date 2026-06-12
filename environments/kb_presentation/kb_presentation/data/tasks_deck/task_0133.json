@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0133",
+  "instruction": "Hey team,  \n\nJust a quick handoff \u2014 could we please prep a concise slide deck for the exec staff overview in late November 2025? Aim for clarity and high-level takeaways, but make sure we\u2019re grounding it in the current specs.  \n\nKey points to cover:  \n- Walk through the configuration parameters and default settings for Drift-8 AMR as they stand now  \n- Clarify the operational control range of the Sable-X2 under standard conditions  \n\nLet\u2019s keep it aligned with the latest brand materials and pull only verified figures from the internal knowledge base. Appreciate the help getting this locked in!",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-11-26",
+    "requires_kis": [
+      "ki_drift8_config",
+      "ki_sable_x2_control_range_km"
+    ],
+    "required_values": [
+      "debug",
+      1.0,
+      2,
+      8,
+      4.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the configuration parameters and defaults of Drift-8 AMR",
+      "Sable-X2 control range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_config": "2025-09-27",
+      "ki_sable_x2_control_range_km": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2025-11-26",
+    "n_kis": 2
+  }
+}

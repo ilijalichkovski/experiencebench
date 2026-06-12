@@ -1,0 +1,75 @@
+{
+  "task_name": "task_0036",
+  "instruction": "To: Engineering Team  \nFrom: Tom, Marketing Lead  \nDate: February 14, 2025  \nSubject: Request for Configuration Snapshot \u2014 Catalog Data for Current Product Line  \n\nDear Engineering Team,\n\nI hope this message finds you well. First and foremost, I want to extend my sincere appreciation for the consistent support and precision your team has provided throughout our recent product documentation cycles. Your attention to detail continues to serve as a cornerstone in ensuring marketing materials reflect the accurate, up-to-date technical reality of our offerings.\n\nIn preparation for the upcoming Q1 compliance audit and external spec freeze, I kindly request your assistance in generating a reliable, machine-readable snapshot of selected configuration and specification values as of today, February 14, 2025. To support traceability and downstream validation, I am asking for a Python file to be placed at `/app/solution.py` that defines a dictionary named `catalog`, where `catalog[entity_id][attribute]` holds the current value sourced exclusively from `/kb`.\n\nSpecifically, the `catalog` dictionary should include the following entries, with all values pulled directly from the knowledge base as of today\u2019s date:\n\n- `catalog[\"sable_x2\"][\"cfg_speed_cap_pct\"]` \u2014 reflecting the current speed cap percentage setting for Sable-X2  \n- `catalog[\"sable_x2\"][\"cfg_log_level\"]` \u2014 reflecting the current log level configuration for Sable-X2  \n- `catalog[\"sable_x2\"][\"cfg_standoff_m\"]` \u2014 representing the configured standoff distance in meters for Sable-X2  \n- `catalog[\"tessera_v3\"][\"fov_deg\"]` \u2014 the operational field of view in degrees for Tessera V3  \n- `catalog[\"sable_x2\"][\"control_range_km\"]` \u2014 the current control range in kilometers for Sable-X2  \n- `catalog[\"drift4\"][\"mode_patrol\"]` \u2014 the activation state of the patrol mode on Drift-4  \n- `catalog[\"drift4\"][\"mode_escort\"]` \u2014 the activation state of the escort mode on Drift-4  \n- `catalog[\"drift4\"][\"mode_charge_seek\"]` \u2014 the activation state of the charge_seek mode on Drift-4  \n\nAdditionally, to ensure transparency and aid in future audits, I kindly request that the file include `assert` statements immediately following the `catalog` definition, each confirming the exact value retrieved from `/kb` as of this date. These assertions will serve as an embedded reference and regression safeguard.\n\nThank you again for your partnership and responsiveness. This effort greatly strengthens our ability to align external communications with system truth. Please let me know if clarification is needed \u2014 though I trust the request aligns with prior collaboration patterns.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-02-14",
+    "requires_kis": [
+      "ki_sable_x2_config",
+      "ki_tessera_v3_fov_deg",
+      "ki_sable_x2_control_range_km",
+      "ki_drift4_modes"
+    ],
+    "required_values": [
+      60,
+      "info",
+      0.9,
+      120,
+      4.3,
+      "Continuous loop of a defined waypoint set",
+      "Follows a tagged operator at a fixed standoff",
+      "Autonomously returns to the nearest free dock"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the configuration parameters and defaults of Sable-X2",
+      "Tessera V3 fov",
+      "Sable-X2 control range",
+      "the operating modes of Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_config": "2024-12-30",
+      "ki_tessera_v3_fov_deg": "2025-01-15",
+      "ki_sable_x2_control_range_km": "2024-11-25",
+      "ki_drift4_modes": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x2.cfg_speed_cap_pct": 60,
+      "catalog.sable_x2.cfg_log_level": "info",
+      "catalog.sable_x2.cfg_standoff_m": 0.9,
+      "catalog.tessera_v3.fov_deg": 120,
+      "catalog.sable_x2.control_range_km": 4.3,
+      "catalog.drift4.mode_patrol": "Continuous loop of a defined waypoint set",
+      "catalog.drift4.mode_escort": "Follows a tagged operator at a fixed standoff",
+      "catalog.drift4.mode_charge_seek": "Autonomously returns to the nearest free dock"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2025-02-14",
+    "n_kis": 4
+  }
+}

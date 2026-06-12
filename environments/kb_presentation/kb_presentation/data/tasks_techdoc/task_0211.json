@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0211",
+  "instruction": "**[JIRA TICKET]**  \n**Issue Type:** Documentation  \n**Priority:** Critical  \n**Reporter:** Idris, VP Engineering  \n**Assignee:** Technical Writing Team  \n**Created:** 2026-06-09  \n**Summary:** URGENT: Draft Internal Integration Guide for Drift-8 AMR Navigation System  \n\nImmediate action required: We need a comprehensive internal integration guide drafted for the Drift-8 Autonomous Mobile Robot (AMR) navigation system, to be finalized and saved as Markdown at `/app/DOC.md` by EOD tomorrow. This documentation is critical for onboarding partner teams and must reflect current specifications as of **2026-06-09**.\n\nWe are rolling out v3.1 of the fleet deployment pipeline next week, and without up-to-date guidance on navigation accuracy and integration parameters, we risk misalignment across firmware, QA, and field ops. The document must be technically precise, internally consistent, and immediately actionable.\n\n**Required Sections (must appear as H2 headings):**\n\n- **Overview**  \n  Clearly introduce the Drift-8 AMR and its role in the current automation stack. Emphasize its purpose in warehouse navigation and stress the importance of accurate positioning data.\n\n- **Prerequisites**  \n  List all hardware, software, and environmental conditions necessary before attempting integration. Include minimum firmware version, required sensor calibrations, and access permissions.\n\n- **Configuration**  \n  Provide step-by-step instructions for configuring the navigation module, with special attention to setting up the AMR positioning stack. This must include the documented **Drift-8 AMR navigation accuracy of \u00b18 mm under standard operating conditions**, as verified in the latest QA cycle.\n\n- **Troubleshooting**  \n  Outline common integration failures and their resolutions. Include diagnostics for when actual navigation drift exceeds the expected \u00b18 mm threshold, potential causes (e.g., LiDAR misalignment, floor reflectivity), and corrective actions.\n\nThis document must be grounded in current system specs\u2014no legacy values or approximations. Pull all technical details from the internal knowledge base only. Save the final Markdown file to `/app/DOC.md` once complete. Flag me directly upon submission. Time is tight\u2014this is blocking downstream deployment validation.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-06-09",
+    "requires_kis": [
+      "ki_drift8_nav_accuracy_mm"
+    ],
+    "required_values": [
+      38
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR nav accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_nav_accuracy_mm": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2026-06-09",
+    "n_kis": 1
+  }
+}

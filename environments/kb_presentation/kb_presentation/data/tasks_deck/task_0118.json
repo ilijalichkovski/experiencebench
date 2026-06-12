@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0118",
+  "instruction": "[Task] Request for Updated Internal Slide Deck \u2013 Integrations Team Reference (Late October 2025 Snapshot)\n\nHi team,\n\nFirst off, massive appreciation for the continued collaboration and technical rigor you\u2019ve brought to the integrations roadmap\u2014your work is absolutely foundational as we scale our platform coherence. As part of our quarterly alignment sync, I'm putting together a request for an updated internal slide deck tailored specifically for the integrations team, reflecting the latest system-wide performance benchmarks as of late October 2025.\n\nWe\u2019re looking to finalize a clean, focused deck that captures two essential coverage points with current data:\n\n- The current Drift-8 AMR runtime performance, particularly as observed across sustained workloads and peak event ingestion cycles  \n- The latest results on Lumen L2 accuracy, with emphasis on millimeter-level precision metrics under variable latency conditions  \n\nThis deck will be used to align cross-functional dependencies and inform integration design decisions, so having accurate, up-to-date figures pulled from the latest internal telemetry is critical. Again, thank you for the care and depth you consistently bring to these efforts\u2014this context truly makes a difference in how we operationalize performance across the stack.\n\nPlease let me know when a draft is available or if you need any support pulling verified datasets.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-10-22",
+    "requires_kis": [
+      "ki_drift8_runtime_h",
+      "ki_lumen_l2_accuracy_mm"
+    ],
+    "required_values": [
+      6.7,
+      28
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR runtime",
+      "Lumen L2 accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_runtime_h": "2025-09-22",
+      "ki_lumen_l2_accuracy_mm": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2025-10-22",
+    "n_kis": 2
+  }
+}

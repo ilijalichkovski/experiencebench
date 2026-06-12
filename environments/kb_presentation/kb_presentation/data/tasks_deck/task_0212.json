@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0212",
+  "instruction": "To the Board of Directors,\n\nI am issuing this memorandum with urgency to request the immediate preparation and submission of a comprehensive presentation deck, to be delivered no later than end-of-business Thursday, June 12, 2026, for review ahead of our upcoming quarterly governance meeting. Given the materiality of the financial and operational implications tied to our current product performance metrics\u2014current as of June 9, 2026\u2014it is imperative that the board receives a clear, accurate, and technically grounded assessment without delay.\n\nThe requested deck must include, at minimum, a detailed analysis of the Drift-6 system\u2019s maximum operational grade as confirmed in the latest validation cycle. This information is critical for assessing product-tier alignment with market positioning and revenue forecasting models currently under scrutiny in Finance.\n\nAdditionally, the deck must provide a full breakdown of all active fault codes associated with the Drift-4 platform, inclusive of their technical definitions, root cause classifications, and operational impact summaries. These diagnostics have surfaced with increasing frequency in field reports, and their accurate interpretation is essential for evaluating service liability exposure, warranty cost projections, and potential remediation timelines.\n\nAll data referenced in the presentation must reflect the most current system logs and validation results as of June 9, 2026, to ensure consistency with our live operational environment. Given the board\u2019s fiduciary oversight mandate, precision and completeness in both technical detail and financial implication are not merely advisable\u2014they are required.\n\nPlease coordinate with Engineering and Product Integrity to verify accuracy prior to submission. Delay in this deliverable will directly impact the board\u2019s ability to render informed decisions on Q3 risk mitigation strategies.\n\nRegards,  \nYara  \nChief Financial Officer",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-06-09",
+    "requires_kis": [
+      "ki_drift6_max_grade_pct",
+      "ki_drift4_faultcodes"
+    ],
+    "required_values": [
+      12,
+      "Fleet link lost > 5 s",
+      "Emergency stop engaged",
+      "Firmware older than required",
+      "LiDAR returns lost > 200 ms",
+      "Drive motor over temperature",
+      "Primary sensor occluded",
+      "Sustained wheel slip detected"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 max grade",
+      "the fault codes and meanings for Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_max_grade_pct": "2025-02-10",
+      "ki_drift4_faultcodes": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2026-06-09",
+    "n_kis": 2
+  }
+}

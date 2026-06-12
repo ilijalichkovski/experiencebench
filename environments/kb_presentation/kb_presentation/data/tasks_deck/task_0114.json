@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0114",
+  "instruction": "Hey team \u2014 as of October 17, 2025, I need a slide deck prepared for a systems integrator we\u2019re engaging with later this week. The audience is technically grounded and focused on interoperability, so we\u2019ll want to ensure the content speaks directly to integration readiness and runtime behavior.  \n\nSpecifically, the deck should cover the Drift-8 AMR runtime environment in detail \u2014 how it handles task orchestration, state persistence, and real-time responsiveness under load. Pair that with a thorough breakdown of the I/O interfaces available on the Drift-6, including supported protocols, physical connectivity options, and how they\u2019re intended to interface with peripheral control systems in mixed-vendor environments.  \n\nMake sure the material reflects current specs and use cases we\u2019ve validated in the field. This partner will be assessing compatibility with their existing control layer, so precision matters. Let\u2019s keep the tone technical but accessible, and structure it so the dependencies between runtime performance and hardware-level I/O are clear.  \n\nDrop the draft in #decks-integrators once it\u2019s ready for review.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-10-17",
+    "requires_kis": [
+      "ki_drift8_runtime_h",
+      "ki_drift6_interfaces"
+    ],
+    "required_values": [
+      6.7,
+      "net @ n/a (camera stream)",
+      "bus @ 1 Mbps (drive + safety)",
+      "net @ n/a (fleet events)",
+      "io @ 10 Gbps (service + logs)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR runtime",
+      "the I/O interfaces of Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_runtime_h": "2025-09-22",
+      "ki_drift6_interfaces": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2025-10-17",
+    "n_kis": 2
+  }
+}

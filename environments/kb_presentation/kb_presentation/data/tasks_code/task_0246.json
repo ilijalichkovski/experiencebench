@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0246",
+  "instruction": "Hey there, hope you're having a solid week!  \n\nJust a quick handoff note from my end \u2014 we\u2019re wrapping up the Q3 catalog sync and need a tiny but important piece for the regression suite: a Python snapshot of a couple key product specs as they stand today, August 18, 2026.  \n\nCould you please write a file at /app/solution.py that exposes a dictionary called `catalog`? This should hold the current values pulled directly from /kb \u2014 nothing hardcoded or guessed, just a clean read as of now.  \n\nSpecifically, we need these two entries in there:  \n- `catalog[\"sable_x4\"][\"list_price_usd\"]` \u2014 that's the current list price in USD for the Sable-X4  \n- `catalog[\"lumen_l2\"][\"fov_deg\"]` \u2014 the field of view in degrees for the Lumen L2  \n\nThis\u2019ll serve as our golden reference point for a few validation checks, so accuracy straight from /kb is key. Thanks a bunch for knocking this out \u2014 let me know if anything looks off or needs clarification!  \n\nCatch you soon,  \nReggie",
+  "info": {
+    "family": "code",
+    "as_of": "2026-08-18",
+    "requires_kis": [
+      "ki_sable_x4_list_price_usd",
+      "ki_lumen_l2_fov_deg"
+    ],
+    "required_values": [
+      21800,
+      360
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 list price",
+      "Lumen L2 fov"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_list_price_usd": "2026-07-09",
+      "ki_lumen_l2_fov_deg": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x4.list_price_usd": 21800,
+      "catalog.lumen_l2.fov_deg": 360
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2026-08-18",
+    "n_kis": 2
+  }
+}

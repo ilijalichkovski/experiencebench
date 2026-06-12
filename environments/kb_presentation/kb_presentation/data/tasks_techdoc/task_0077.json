@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0077",
+  "instruction": "Hey there! \ud83d\udc4b Hope you're having a great week so far. I wanted to circle back on something\u2014can you please put together a release note for our internal teams? Would love to get everyone up to speed on the latest updates.  \n\nWe\u2019re looking at early July 2025 as the as-of date, so please make sure all specs reflect the current state as of then. The doc should be a Markdown file saved directly to `/app/DOC.md`.  \n\nCould you make sure it includes the following sections: **Summary**, **Changes**, **Affected Models**, and **Upgrade Notes**?  \n\nUnder **Summary**, a quick overview of this release cycle would be perfect. Then in **Changes**, I need it to cover two specific points:  \n- The updated flight time for the Sable-X3 model  \n- Updates to the payload capacity of the Sable-X2  \n\nThose details are key, so let\u2019s make sure they're clearly called out.  \n\nIn **Affected Models**, please list both the Sable-X3 and Sable-X2 since their specs are changing. And finally, in **Upgrade Notes**, just a helpful note or two for teams transitioning to these updated models\u2014anything they should watch out for or plan for.  \n\nLet me know if you need a quick sync to clarify anything, but I trust you\u2019ve got a good handle on it. Thanks so much for pulling this together! \ud83d\ude4c",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-07-09",
+    "requires_kis": [
+      "ki_sable_x3_flight_time_min",
+      "ki_sable_x2_payload_kg"
+    ],
+    "required_values": [
+      52,
+      4.0
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 flight time",
+      "Sable-X2 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_flight_time_min": "2025-06-12",
+      "ki_sable_x2_payload_kg": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2025-07-09",
+    "n_kis": 2
+  }
+}

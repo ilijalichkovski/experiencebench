@@ -1,0 +1,64 @@
+{
+  "task_name": "task_0049",
+  "instruction": "[Task] Update Integrations Team Slide Deck \u2013 Drift-6 and Sable-X2 Specifications  \nReporter: Lena, Product Manager  \nPriority: High  \nComponent: Documentation  \nLabels: integrations, hardware, slide-deck, q2-update  \n\nNeed an updated internal slide deck prepared for the integrations team, targeting early April 2025 implementation contexts. Deck must reflect current spec states as verified in the knowledge base as of early April 2025.\n\nKey coverage areas:\n- Clarify observed Drift-6 charge time under standard load conditions\u2014must reflect latest validation data.\n- Detail all active fault codes for Drift-6 units, including clear descriptions and recommended responses for each.\n- Confirm the official warranty duration in months for the Sable-X2 model; ensure alignment with region-agnostic policy.\n\nDeck should be technically precise but accessible to integration engineers\u2014avoid marketing fluff. Coordinate with hardware QA and support logs for fault code accuracy. Final deck due by April 10.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-04-05",
+    "requires_kis": [
+      "ki_drift6_charge_time_h",
+      "ki_drift6_faultcodes",
+      "ki_sable_x2_warranty_months"
+    ],
+    "required_values": [
+      1.0,
+      "Fleet link lost > 5 s",
+      "Dock alignment out of tolerance",
+      "Emergency stop engaged",
+      "Firmware older than required",
+      "Vehicle outside geofence",
+      "IMU heading drift over threshold",
+      "Battery below safe reserve",
+      "Payload exceeds rated limit",
+      "Primary sensor occluded",
+      24
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 charge time",
+      "the fault codes and meanings for Drift-6",
+      "Sable-X2 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_charge_time_h": "2025-02-10",
+      "ki_drift6_faultcodes": "2025-03-22",
+      "ki_sable_x2_warranty_months": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2025-04-05",
+    "n_kis": 3
+  }
+}

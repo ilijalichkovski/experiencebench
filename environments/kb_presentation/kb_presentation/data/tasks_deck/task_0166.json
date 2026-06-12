@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0166",
+  "instruction": "Hey team \u2014 can you pull a quick slide deck for warehouse-ops buyers? Needs to be ready by mid February 2026 with current specs. Make sure it covers the Drift-4\u2019s IP rating \u2014 they\u2019re asking how tough it really is. Keep it simple but sharp. Thanks!  \n\u2014 Mei",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-02-19",
+    "requires_kis": [
+      "ki_drift4_ip_rating"
+    ],
+    "required_values": [
+      "IP66"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_ip_rating": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2026-02-19",
+    "n_kis": 1
+  }
+}

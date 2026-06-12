@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0174",
+  "instruction": "Handoff note from Marcus, Chief of Staff  \n\nPrep deck for leadership team review by mid March 2026. Ensure coverage of Sable-X2 control range performance and operational limits under current configuration. Deck must reflect latest validated data as of mid March 2026.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-03-11",
+    "requires_kis": [
+      "ki_sable_x2_control_range_km"
+    ],
+    "required_values": [
+      4.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 control range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_control_range_km": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "formal",
+    "verb": "terse",
+    "as_of": "2026-03-11",
+    "n_kis": 1
+  }
+}

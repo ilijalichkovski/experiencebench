@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0131",
+  "instruction": "Yara here \u2014 need a quick turnaround on an integration guide for the new Halo Fleet Manager setup. Please draft a Markdown document and save it to /app/DOC.md by end of day. This is urgent\u2014leadership is finalizing capacity planning and we need accurate, up-to-date specs.\n\nDocument must be current as of 2025-11-21 and include these sections: Overview, Prerequisites, Configuration, Troubleshooting.\n\nUnder Overview, clearly state the maximum fleet size supported by Halo Fleet Manager per the latest internal specs. The rest of the sections should build around enabling a smooth integration, but that limit is the key data point\u2014make sure it's prominent and accurate. Double-check the kb\u2014no guesswork.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-11-21",
+    "requires_kis": [
+      "ki_halo_max_fleet_size"
+    ],
+    "required_values": [
+      100
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Halo Fleet Manager max fleet size"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_halo_max_fleet_size": "2025-03-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2025-11-21",
+    "n_kis": 1
+  }
+}

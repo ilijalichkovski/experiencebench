@@ -1,0 +1,71 @@
+{
+  "task_name": "task_0217",
+  "instruction": "Hey there \u2014 hope you\u2019re having a great week so far! \n\nJust wanted to send over a quick note as we\u2019re prepping for the Thursday exec sync and I\u2019m pulling together some of the product specs for the sales leadership deep dive next week. In order to keep everything consistent and avoid any version drift, I\u2019m trying to lock down a canonical snapshot of certain vehicle specs as they stand today\u2014specifically as of **2026-06-24**\u2014from the knowledge base.\n\nWould you mind whipping up a small Python file at `/app/solution.py` that defines a dictionary called `catalog`? The idea is that this will act like a lightweight, programmatic spec sheet \u2014 nothing fancy, just a clean, executable reference we can use in notebooks and CI checks if needed.\n\nHere\u2019s exactly what I\u2019d like it to include, with all values pulled fresh from `/kb` as of today\u2019s date:\n\n- `catalog[\"sable_x3\"][\"control_range_km\"]` \u2014 that\u2019s the Sable-X3\u2019s control range in km  \n- `catalog[\"drift8\"][\"turning_radius_m\"]` \u2014 Drift-8 AMR\u2019s tightest turning radius in meters  \n- `catalog[\"sable_x3\"][\"cfg_speed_cap_pct\"]` \u2014 Sable-X3\u2019s current config setting for speed cap (as a percentage)  \n- `catalog[\"sable_x3\"][\"cfg_max_tilt_deg\"]` \u2014 its max tilt angle in degrees under current firmware config  \n- `catalog[\"sable_x3\"][\"cfg_standoff_m\"]` \u2014 the standoff distance in meters for safety perimeter  \n- `catalog[\"drift4\"][\"charge_time_h\"]` \u2014 Drift-4\u2019s full charge time in hours\n\nCould you make sure all values are read directly from `/kb` and reflect the current state as of **2026-06-24**? This\u2019ll help us avoid any stale assumptions during the review, especially since we\u2019ve had a few config tweaks lately.\n\nNo need for comments or logic \u2014 just the dict with these entries. Super low friction, but huge help for alignment. Thanks a ton!",
+  "info": {
+    "family": "code",
+    "as_of": "2026-06-24",
+    "requires_kis": [
+      "ki_sable_x3_control_range_km",
+      "ki_drift8_turning_radius_m",
+      "ki_sable_x3_config",
+      "ki_drift4_charge_time_h"
+    ],
+    "required_values": [
+      11.8,
+      1.31,
+      90,
+      16,
+      0.6,
+      2.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 control range",
+      "Drift-8 AMR turning radius",
+      "the configuration parameters and defaults of Sable-X3",
+      "Drift-4 charge time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_control_range_km": "2025-06-12",
+      "ki_drift8_turning_radius_m": "2025-09-22",
+      "ki_sable_x3_config": "2025-07-01",
+      "ki_drift4_charge_time_h": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x3.control_range_km": 11.8,
+      "catalog.drift8.turning_radius_m": 1.31,
+      "catalog.sable_x3.cfg_speed_cap_pct": 90,
+      "catalog.sable_x3.cfg_max_tilt_deg": 16,
+      "catalog.sable_x3.cfg_standoff_m": 0.6,
+      "catalog.drift4.charge_time_h": 2.4
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2026-06-24",
+    "n_kis": 4
+  }
+}

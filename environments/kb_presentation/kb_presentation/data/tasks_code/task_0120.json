@@ -1,0 +1,67 @@
+{
+  "task_name": "task_0120",
+  "instruction": "hey, for the infra sync tomorrow\u2014can you whip up a quick Python file at /app/solution.py that we can use as a snapshot of the current robot specs from the knowledge base? just needs to define a dict called `catalog` where `catalog[entity_id][attribute]` gives the live value as of today, 2025-10-27, pulled straight from /kb\u2014no hardcoding or guessing, just what\u2019s actually in there right now.\n\nwe\u2019ll use this to baseline the CI catalog checks, so it\u2019s important it reflects the exact state in /kb. specifically, make sure it includes:\n\n- `catalog[\"drift8\"][\"ip_rating\"]` \u2014 that\u2019s the Drift-8 AMR\u2019s current IP rating  \n- `catalog[\"drift8\"][\"runtime_h\"]` \u2014 Drift-8\u2019s runtime in hours  \n- `catalog[\"drift4\"][\"top_speed_ms\"]` \u2014 top speed for the Drift-4, in m/s  \n- `catalog[\"sable_x2\"][\"max_speed_ms\"]` \u2014 max speed of the Sable-X2, also in m/s  \n\nnothing else needed for now\u2014just these four. we\u2019re treating this like a spec fixture, so accuracy matters. thanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2025-10-27",
+    "requires_kis": [
+      "ki_drift8_ip_rating",
+      "ki_drift8_runtime_h",
+      "ki_drift4_top_speed_ms",
+      "ki_sable_x2_max_speed_ms"
+    ],
+    "required_values": [
+      "IP66",
+      6.7,
+      1.5,
+      21.2
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR ip rating",
+      "Drift-8 AMR runtime",
+      "Drift-4 top speed",
+      "Sable-X2 max speed"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_ip_rating": "2025-09-22",
+      "ki_drift8_runtime_h": "2025-09-22",
+      "ki_drift4_top_speed_ms": "2024-09-15",
+      "ki_sable_x2_max_speed_ms": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift8.ip_rating": "IP66",
+      "catalog.drift8.runtime_h": 6.7,
+      "catalog.drift4.top_speed_ms": 1.5,
+      "catalog.sable_x2.max_speed_ms": 21.2
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2025-10-27",
+    "n_kis": 4
+  }
+}

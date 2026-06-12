@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0056",
+  "instruction": "Hey \u2014 urgent request from RevOps here. We\u2019re finalizing the Q2 CI catalog sync and need a snapshot of key product specs as of May 10, 2025, pulled straight from /kb to avoid any drift in our downstream systems. Can you drop everything and write a Python file at /app/solution.py that defines a dictionary called `catalog`? This needs to reflect the current state of record per /kb as of today\u2019s date \u2014 no approximations.\n\nSpecifically, make sure the dict includes:\n\n- `catalog[\"sable_x2\"][\"max_speed_ms\"]` \u2014 this is the official max speed (in m/s) for the Sable-X2 model\n\nPull that value directly from /kb \u2014 don\u2019t pull from memory or prior configs. This is going into our regression test fixtures, so accuracy is non-negotiable. Everything must reflect the live knowledge base as of EOD May 10, 2025. Let me know when it\u2019s in and I\u2019ll kick off the validation pipeline.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-05-10",
+    "requires_kis": [
+      "ki_sable_x2_max_speed_ms"
+    ],
+    "required_values": [
+      21.2
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 max speed"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_max_speed_ms": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x2.max_speed_ms": 21.2
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2025-05-10",
+    "n_kis": 1
+  }
+}

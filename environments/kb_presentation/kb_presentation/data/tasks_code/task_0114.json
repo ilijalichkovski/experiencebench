@@ -1,0 +1,63 @@
+{
+  "task_name": "task_0114",
+  "instruction": "Hey, could you please create a Python file at `/app/solution.py` that defines a dictionary called `catalog`? This should reflect the current state of the knowledge base as of October 17, 2025. The file should model specific attribute values for certain hardware configurations, pulled directly from `/kb` \u2014 no assumptions or defaults; only actual currently valid entries.\n\nSpecifically, I need the following entries included:\n\n- `catalog[\"drift8\"][\"runtime_h\"]` \u2014 this should hold the current runtime value for the Drift-8 AMR\n- `catalog[\"drift6\"][\"iface_RTSP\"]` \u2014 current RTSP interface status for Drift-6\n- `catalog[\"drift6\"][\"iface_CAN-2\"]` \u2014 current CAN-2 interface availability on Drift-6\n- `catalog[\"drift6\"][\"iface_MQTT\"]` \u2014 current MQTT interface status for Drift-6\n- `catalog[\"drift6\"][\"iface_USB-C\"]` \u2014 current USB-C interface support on Drift-6\n\nPlease set up the file with explicit `assert` statements immediately after the `catalog` definition to document each of these values \u2014 essentially validating that the expected current state is what we think it is. These will serve as inline documentation and regression guards.\n\nMake sure all values come strictly from `/kb` as of today\u2019s snapshot (October 17, 2025); do not infer or hardcode defaults. This will be used as a baseline for the CI catalog sync, so accuracy and traceability matter.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-10-17",
+    "requires_kis": [
+      "ki_drift8_runtime_h",
+      "ki_drift6_interfaces"
+    ],
+    "required_values": [
+      6.7,
+      "net @ n/a (camera stream)",
+      "bus @ 1 Mbps (drive + safety)",
+      "net @ n/a (fleet events)",
+      "io @ 10 Gbps (service + logs)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR runtime",
+      "the I/O interfaces of Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_runtime_h": "2025-09-22",
+      "ki_drift6_interfaces": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift8.runtime_h": 6.7,
+      "catalog.drift6.iface_RTSP": "net @ n/a (camera stream)",
+      "catalog.drift6.iface_CAN-2": "bus @ 1 Mbps (drive + safety)",
+      "catalog.drift6.iface_MQTT": "net @ n/a (fleet events)",
+      "catalog.drift6.iface_USB-C": "io @ 10 Gbps (service + logs)"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2025-10-17",
+    "n_kis": 2
+  }
+}

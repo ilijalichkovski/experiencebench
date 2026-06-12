@@ -1,0 +1,61 @@
+{
+  "task_name": "task_0283",
+  "instruction": "Meeting-prep note  \nFrom: Tom, Marketing Lead  \n\nPlease prepare a Python file at /app/solution.py that defines a dictionary `catalog` containing current configuration values as of October 27, 2026, sourced strictly from /kb.  \n\nInclude these entries:  \n- `catalog[\"sable_x3\"][\"cfg_speed_cap_pct\"]` (current Sable-X3 cfg speed_cap_pct)  \n- `catalog[\"sable_x3\"][\"cfg_max_tilt_deg\"]` (current Sable-X3 cfg max_tilt_deg)  \n- `catalog[\"sable_x3\"][\"cfg_standoff_m\"]` (current Sable-X3 cfg standoff_m)  \n- `catalog[\"tessera_v3\"][\"resolution_mp\"]` (current Tessera V3 resolution)  \n\nUse only values present in /kb\u2014no defaults or assumptions. This will serve as a reference snapshot for cross-team alignment.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-10-27",
+    "requires_kis": [
+      "ki_sable_x3_config",
+      "ki_tessera_v3_resolution_mp"
+    ],
+    "required_values": [
+      90,
+      16,
+      0.6,
+      20
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the configuration parameters and defaults of Sable-X3",
+      "Tessera V3 resolution"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_config": "2025-07-01",
+      "ki_tessera_v3_resolution_mp": "2025-01-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x3.cfg_speed_cap_pct": 90,
+      "catalog.sable_x3.cfg_max_tilt_deg": 16,
+      "catalog.sable_x3.cfg_standoff_m": 0.6,
+      "catalog.tessera_v3.resolution_mp": 20
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2026-10-27",
+    "n_kis": 2
+  }
+}

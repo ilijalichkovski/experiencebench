@@ -1,0 +1,50 @@
+{
+  "task_name": "task_0254",
+  "instruction": "Hey\u2014can you pull together a slide deck for a systems integrator? We need it by end of week.  \n\nMake sure it covers the configuration parameters and default settings for Drift-6, as they\u2019ll need that for integration planning. Base everything on the current state as of mid-September 2026\u2014no older snapshots. Keep it clean and on-brand; they\u2019re technical but want the key details upfront.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-09-12",
+    "requires_kis": [
+      "ki_drift6_config"
+    ],
+    "required_values": [
+      1.0,
+      "warn",
+      100
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the configuration parameters and defaults of Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_config": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "brisk",
+    "verb": "medium",
+    "as_of": "2026-09-12",
+    "n_kis": 1
+  }
+}

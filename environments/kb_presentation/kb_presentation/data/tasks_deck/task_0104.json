@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0104",
+  "instruction": "Hey team,  \n\nQuick one here \u2014 could you please put together a slide deck for an enterprise customer we\u2019re briefing on September 7, 2025? We need to make sure we\u2019re showing the most up-to-date info as of that date.  \n\nThe main point to cover is the current charge time for Drift-4. They\u2019re particularly interested in real-world performance metrics, so we should include operational averages and any relevant context around charging conditions or throughput under typical enterprise usage.  \n\nLet\u2019s keep the tone professional but accessible, and double-check all figures are pulled from the latest internal systems to ensure accuracy. This deck should reflect our current standards and specs \u2014 nothing speculative.  \n\nThanks!  \n\u2014Nina",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-09-07",
+    "requires_kis": [
+      "ki_drift4_charge_time_h"
+    ],
+    "required_values": [
+      2.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 charge time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_charge_time_h": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2025-09-07",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0033",
+  "instruction": "Meeting prep: For the upcoming sync, could you please drop a Python file at /app/solution.py that defines a `catalog` dict with current values from /kb as of early February 2025?  \n\nSpecifically, include catalog[\"drift4\"][\"runtime_h\"] for Drift-4 runtime.  \n\nAppreciate it\u2014this will help align things cleanly on our end.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-02-04",
+    "requires_kis": [
+      "ki_drift4_runtime_h"
+    ],
+    "required_values": [
+      6.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 runtime"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_runtime_h": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift4.runtime_h": 6.3
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "appreciative",
+    "verb": "terse",
+    "as_of": "2025-02-04",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "task_name": "task_0001",
+  "instruction": "[Task] Request for Executive Slide Deck \u2013 Product Health Overview  \nAssignee: Marcus, Chief of Staff  \nReporter: Marcus, Chief of Staff  \nPriority: High  \nStatus: To Do  \nLabels: exec-deck, product-intel, november-update  \n\nHey team, I'm putting together the monthly product health snapshot for the exec staff, and I'd like us to include an updated internal slide deck that consolidates the latest on key platform metrics as of November 1, 2024. This will help ensure leadership has a consistent, on-brand view of where we stand across core offerings.\n\nCould we generate a concise but informative deck tailored for the exec staff? It should reflect current specs and performance signals, pulling only from verified internal sources. Specifically, I\u2019d like coverage on the following:\n\n- The current warranty period in months for the Drift-4 hardware unit\u2014execs are tracking post-sale support costs.  \n- The measured field of view (FoV) specification for the Lumen L2 sensor array, as this impacts AR layer alignment in dense environments.  \n- The minimum RAM requirement for stable operation of Cortex OS\u2014this came up in last week\u2019s scalability review.  \n- The typical over-the-air (OTA) update package size for Cortex OS under standard differential deployment conditions\u2014important for estimating network strain during fleet rollouts.\n\nTone should be professional but accessible\u2014these are high-level decision-makers who need clarity, not jargon soup. Let\u2019s make sure all figures are current as of November 1, 2024, and that the design aligns with our latest brand templates. Appreciate the help pulling this together!",
+  "info": {
+    "family": "deck",
+    "as_of": "2024-11-01",
+    "requires_kis": [
+      "ki_drift4_warranty_months",
+      "ki_lumen_l2_fov_deg",
+      "ki_cortex_min_ram_mb",
+      "ki_cortex_ota_size_mb"
+    ],
+    "required_values": [
+      12,
+      360,
+      512,
+      300
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 warranty months",
+      "Lumen L2 fov",
+      "Cortex OS min ram",
+      "Cortex OS ota size"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_warranty_months": "2024-09-15",
+      "ki_lumen_l2_fov_deg": "2024-10-20",
+      "ki_cortex_min_ram_mb": "2024-08-01",
+      "ki_cortex_ota_size_mb": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2024-11-01",
+    "n_kis": 4
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "task_name": "task_0165",
+  "instruction": "Hey there\u2014urgent request from Sales Leadership. We\u2019ve got a major client demo scheduled for tomorrow morning, and I just got off a call with Product who confirmed some last-minute updates we need documented immediately. I need you to draft a release note in Markdown and save it to /app/DOC.md by end of day.\n\nThis is time-sensitive and will be shared directly with our enterprise accounts team ahead of the call. Please structure it with the following sections: **Summary**, **Changes**, **Affected Models**, and **Upgrade Notes**\u2014all as top-level headings.\n\nHere\u2019s what needs to be covered based on the approved internal specs as of 2026-02-19:\n- The list price for the Tessera V4 unit  \n- The supported frame rate for the Tessera V4  \n- A clear breakdown of the I/O interfaces available on the Sable-X2 model  \n\nMake sure all details reflect current pricing and technical specs\u2014no placeholders. The tone should be concise but polished; this is going out to internal stakeholders who\u2019ll use it in customer conversations. Let me know if you hit any blockers.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-02-19",
+    "requires_kis": [
+      "ki_tessera_v4_list_price_usd",
+      "ki_tessera_v4_frame_rate_fps",
+      "ki_sable_x2_interfaces"
+    ],
+    "required_values": [
+      1650,
+      30,
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)",
+      "net @ n/a (fleet events)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 list price",
+      "Tessera V4 frame rate",
+      "the I/O interfaces of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_list_price_usd": "2026-02-14",
+      "ki_tessera_v4_frame_rate_fps": "2026-02-14",
+      "ki_sable_x2_interfaces": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2026-02-19",
+    "n_kis": 3
+  }
+}

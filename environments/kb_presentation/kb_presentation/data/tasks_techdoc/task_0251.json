@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0251",
+  "instruction": "[KT-8742] Request for Release Notes Documentation \u2013 Cortex OS Latest (as of August 28, 2had 2026)\n\nSummary:  \nPer compliance and internal communication protocols, a formal release note must be authored for internal stakeholders to document the most recent updates to the Cortex OS platform. This document is to be prepared in Markdown format and saved to the designated repository at /app/DOC.md. The release note must reflect the current state of the system as of August 28, 2026,26, and serve as an authoritative reference for engineering, product, and finance teams regarding system changes, compatibility, and deployment impact.\n\nChanges:  \nThe release note must include a detailed \"Changes\" section outlining all documented updates, patches, and functional modifications introduced in the latest Cortex OS version. This includes, but is not limited to, enhancements to system performance, security patches, API adjustments, and user interface updates. The section should clearly articulate the purpose and impact of each change to support audit readiness and cross-functional awareness.\n\nAffected Models:  \nA dedicated section titled \"Affected Models\" must be included, listing all hardware and software configurations impacted by this release. This includes specific device variants, integration modules, and any third-party systems confirmed to interface with Cortex OS. The list must be accurate and aligned with the internal model registry as of August 28, 2026, to ensure correct deployment planning.\n\nUpgrade Notes:  \nThe document must contain an \"Upgrade Notes\" section providing essential guidance for system operators and DevOps personnel. This includes prerequisites, known compatibility constraints, rollback procedures, and any downtime expectations during the upgrade process. Warnings and best practices must be explicitly stated to mitigate operational risk during deployment.\n\nAll content must be derived exclusively from the internal knowledge base (/kb) and reflect only verified information. No speculative or external data should be included. The final document must be saved to /app/DOC.md upon completion. This deliverable is required by Q3 compliance deadline and must adhere to the specified structure and date accuracy.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-08-28",
+    "requires_kis": [
+      "ki_cortex_latest_version"
+    ],
+    "required_values": [
+      "6.1"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex OS latest"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex_latest_version": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "formal",
+    "verb": "verbose",
+    "as_of": "2026-08-28",
+    "n_kis": 1
+  }
+}

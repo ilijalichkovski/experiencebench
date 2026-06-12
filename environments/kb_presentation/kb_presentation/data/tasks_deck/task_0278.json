@@ -1,0 +1,60 @@
+{
+  "task_name": "task_0278",
+  "instruction": "Urgent deck for exec staff \u2014 due today. Use as-of Oct 17, 2026 data. Must include: Drift-6 turning radius, Sable-X4 camera specs, Sable-X2 control range, and Lumen L3 range. No fluff. Just facts.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-10-17",
+    "requires_kis": [
+      "ki_drift6_turning_radius_m",
+      "ki_sable_x4_camera_mp",
+      "ki_sable_x2_control_range_km",
+      "ki_lumen_l3_range_m"
+    ],
+    "required_values": [
+      1.25,
+      24,
+      4.3,
+      95
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 turning radius",
+      "Sable-X4 camera",
+      "Sable-X2 control range",
+      "Lumen L3 range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_turning_radius_m": "2025-02-10",
+      "ki_sable_x4_camera_mp": "2026-07-09",
+      "ki_sable_x2_control_range_km": "2024-11-25",
+      "ki_lumen_l3_range_m": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "urgent",
+    "verb": "terse",
+    "as_of": "2026-10-17",
+    "n_kis": 4
+  }
+}

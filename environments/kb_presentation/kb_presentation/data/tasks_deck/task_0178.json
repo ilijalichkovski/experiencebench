@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0178",
+  "instruction": "[Task] Request for Q1 2026 Product Liability Overview Deck  \nReporter: Yara, CFO  \nAssignee: [To be assigned]  \nPriority: High  \nDue Date: 2026-03-20  \nProject: Finance & Operations  \nLabels: warranty, leadership-review, Q1-2026  \n\nDescription:  \nPrepare a presentation for the leadership team summarizing key product warranty liabilities as of 2026-03-16, with specific focus on Drift-4 warranty term durations currently in effect. The deck must use the latest verified data as of that date and align with corporate reporting standards. Ensure clear articulation of coverage periods and any recent adjustments to warranty timelines for Drift-4 units. This will inform the Q1 financial review and risk assessment. Final slides are needed ahead of the March 22 leadership meeting.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-03-16",
+    "requires_kis": [
+      "ki_drift4_warranty_months"
+    ],
+    "required_values": [
+      12
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_warranty_months": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-03-16",
+    "n_kis": 1
+  }
+}

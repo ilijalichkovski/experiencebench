@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0214",
+  "instruction": "Hey, Dana here \u2014 I need a fault code reference doc put together ASAP, and I need it saved to /app/DOC.md in Markdown format. This is urgent \u2014 we\u2019ve got new onboarding next week and the team\u2019s flying blind. Make sure it\u2019s based on the current state as of mid June 2/26, so it reflects the latest specs.\n\nStructure it with three clear sections: Summary at the top, then Fault Codes, then Recommended Actions. In the Summary, include the current Halo Fleet Manager seat price \u2014 that\u2019s non-negotiable. We\u2019ve had confusion on billing lately, and support teams need the right number on hand. The whole doc needs to be clear, concise, and something we can distribute internally without needing explanation. Get it done today if possible.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-06-14",
+    "requires_kis": [
+      "ki_halo_seat_price_usd"
+    ],
+    "required_values": [
+      243
+    ],
+    "forbidden_values": [
+      270
+    ],
+    "required_topics": [
+      "Halo Fleet Manager seat price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_halo_seat_price_usd": "2025-03-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2026-06-14",
+    "n_kis": 1
+  }
+}

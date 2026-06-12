@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0032",
+  "instruction": "Hey team,  \n\nJust wanted to send a quick note ahead of our reliability sync next week\u2014really appreciate the deep work you\u2019ve all been putting in on the field performance side. As we get closer to the Q1 review, I\u2019m looking for a concise slide deck tailored for our field-reliability engineers, with current data as of February 4, 2025.  \n\nIt\u2019d be great to highlight the latest on Tessera V3, specifically around its frame rate performance and power efficiency under real-world conditions\u2014we\u2019ve been getting questions from the field on how it\u2019s holding up, and this would help align the team. Also, please include a section on the I/O interfaces of Drift-4, clarifying compatibility and signal integrity findings from recent deployments.  \n\nThis deck will support both troubleshooting readiness and customer-facing confidence, so accuracy and clarity are key. Let me know if you need any financial or deployment context from my side to round it out.  \n\nThanks again for your attention to detail\u2014your work continues to make a huge difference.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-02-04",
+    "requires_kis": [
+      "ki_tessera_v3_frame_rate_fps",
+      "ki_tessera_v3_power_w",
+      "ki_drift4_interfaces"
+    ],
+    "required_values": [
+      60,
+      6.9,
+      "net @ n/a (camera stream)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ 10 Gbps (service + logs)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V3 frame rate",
+      "Tessera V3 power",
+      "the I/O interfaces of Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v3_frame_rate_fps": "2025-01-15",
+      "ki_tessera_v3_power_w": "2025-01-15",
+      "ki_drift4_interfaces": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2025-02-04",
+    "n_kis": 3
+  }
+}

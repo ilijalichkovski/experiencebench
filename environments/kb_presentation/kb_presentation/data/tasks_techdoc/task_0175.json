@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0175",
+  "instruction": "Hey Reggie here\u2014huge thanks for all the work you\u2019ve been putting in lately; it really hasn\u2019t gone unnoticed. I know you're swamped, so I\u2019ll keep this light but we do need one thing on your radar.\n\nWhen you get a moment, could we please get an updated integration guide drafted in Markdown and saved to `/app/DOC.md`? We're aiming for consistency across teams as we roll out some coordinated updates, so it\u2019d be great to have this locked in by mid March 2026.\n\nJust needs four sections:  \n**Overview** \u2013 a clear intro to the integration flow, making sure it reflects the current state of things.  \n**Prerequisites** \u2013 what teams must have in place before starting, especially access and dependency checks.  \n**Configuration** \u2013 step-by-step setup with an emphasis on correct parameters and tooling alignment.  \n**Troubleshooting** \u2013 common failure points and how to resolve them quickly.  \n\nAnd super important\u2014throughout the doc, please make sure to reference and align with the Drift-8 AMR runtime specs as they stand now. That\u2019s our baseline as of mid March 2026, and it\u2019s critical everything maps to it accurately.\n\nReally appreciate you owning this\u2014it makes a world of difference.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-03-16",
+    "requires_kis": [
+      "ki_drift8_runtime_h"
+    ],
+    "required_values": [
+      6.03
+    ],
+    "forbidden_values": [
+      6.7
+    ],
+    "required_topics": [
+      "Drift-8 AMR runtime"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_runtime_h": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2026-03-16",
+    "n_kis": 1
+  }
+}

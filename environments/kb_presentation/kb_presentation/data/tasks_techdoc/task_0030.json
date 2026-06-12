@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0030",
+  "instruction": "hey lena here \u2014 can you draft a release note in markdown and save it to /app/DOC.md? keep it tight, as of january 30, 2025. needs these sections: Summary, Changes, Affected Models, Upgrade Notes. make sure to cover the sable-x2 payload update in there. just the facts, no fluff.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-01-30",
+    "requires_kis": [
+      "ki_sable_x2_payload_kg"
+    ],
+    "required_values": [
+      4.0
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_payload_kg": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "casual",
+    "verb": "terse",
+    "as_of": "2025-01-30",
+    "n_kis": 1
+  }
+}

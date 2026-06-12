@@ -1,0 +1,70 @@
+{
+  "task_name": "task_0228",
+  "instruction": "hey \u2014 could you whip up a quick Python file for me at /app/solution.py? i need it to define a dict called `catalog` that holds the current values from /kb as of 2026-07-29, nothing fancy, just a flat lookup-by-id-and-attribute.\n\nspecifically, i need these four entries pulled exactly as they are in /kb today:\n- `catalog[\"sable_x4\"][\"max_wind_ms\"]` for the Sable-X4's max wind resistance in m/s\n- `catalog[\"sable_x4\"][\"list_price_usd\"]` for the Sable-X4's current list price in USD\n- `catalog[\"lumen_l3\"][\"list_price_usd\"]` for the Lumen L3's list price (also in USD)\n- `catalog[\"lumen_l2\"][\"range_m\"]` for the Lumen L2's range in meters\n\nthis is basically just a snapshot for a regression test baseline, so accuracy from /kb as-of-today matters \u2014 don\u2019t infer or guess any values. just straight current reads. thanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2026-07-29",
+    "requires_kis": [
+      "ki_sable_x4_max_wind_ms",
+      "ki_sable_x4_list_price_usd",
+      "ki_lumen_l3_list_price_usd",
+      "ki_lumen_l2_range_m"
+    ],
+    "required_values": [
+      12.5,
+      21800,
+      7095,
+      148
+    ],
+    "forbidden_values": [
+      6450,
+      135
+    ],
+    "required_topics": [
+      "Sable-X4 max wind",
+      "Sable-X4 list price",
+      "Lumen L3 list price",
+      "Lumen L2 range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_max_wind_ms": "2026-07-09",
+      "ki_sable_x4_list_price_usd": "2026-07-09",
+      "ki_lumen_l3_list_price_usd": "2025-08-05",
+      "ki_lumen_l2_range_m": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x4.max_wind_ms": 12.5,
+      "catalog.sable_x4.list_price_usd": 21800,
+      "catalog.lumen_l3.list_price_usd": 7095,
+      "catalog.lumen_l2.range_m": 148
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2026-07-29",
+    "n_kis": 4
+  }
+}

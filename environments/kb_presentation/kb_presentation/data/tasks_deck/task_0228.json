@@ -1,0 +1,63 @@
+{
+  "task_name": "task_0228",
+  "instruction": "Hey team \u2014 Lena here. Hope you're all doing well and not too beat by the end of Q3. I\u2019m putting together a customer-facing demo deck for some new prospects we\u2019re onboarding next week, and I need a solid slide deck that showcases the key specs we\u2019ve been highlighting in sales conversations as of today, July 29, 2026.\n\nSpecifically, I\u2019d love slides that cover the Sable-X4\u2019s performance in high-wind conditions \u2014 that\u2019s been a big selling point lately, so we need the latest verified max wind tolerance figure in there. Also, the current list price for the Sable-X4 should be clearly called out. We\u2019re getting pretty consistent interest in the Lumen line too, so please include the list pricing for the Lumen L3 and, while we\u2019re at it, the official range rating for the Lumen L2. These numbers keep shifting slightly with regional incentives, so make sure everything reflects exactly what\u2019s live right now.\n\nWould be great if the deck feels clean and customer-ready \u2014 nothing too technical, but enough meat to reassure them we\u2019re transparent and up to date. Let me know if you need access to any updated pricing tables or engineering benchmarks. Thanks so much \u2014 super appreciate the help getting this wrapped up.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-07-29",
+    "requires_kis": [
+      "ki_sable_x4_max_wind_ms",
+      "ki_sable_x4_list_price_usd",
+      "ki_lumen_l3_list_price_usd",
+      "ki_lumen_l2_range_m"
+    ],
+    "required_values": [
+      12.5,
+      21800,
+      7095,
+      148
+    ],
+    "forbidden_values": [
+      6450,
+      135
+    ],
+    "required_topics": [
+      "Sable-X4 max wind",
+      "Sable-X4 list price",
+      "Lumen L3 list price",
+      "Lumen L2 range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_max_wind_ms": "2026-07-09",
+      "ki_sable_x4_list_price_usd": "2026-07-09",
+      "ki_lumen_l3_list_price_usd": "2025-08-05",
+      "ki_lumen_l2_range_m": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2026-07-29",
+    "n_kis": 4
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0268",
+  "instruction": "Dana here \u2014 appreciate you jumping on this. For the new product launch prep, please draft a spec sheet in Markdown and save it to /app/DOC.md. Use early October 2026 specs.  \n\nNeed the following sections:  \n- **Overview**  \n- **Specifications** \u2013 must include Sable-X2\u2019s maximum wind tolerance and Cortex OS\u2019s minimum RAM requirement  \n- **Operating Notes**  \n\nKeep it clean and factual. Thanks for owning this.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-10-02",
+    "requires_kis": [
+      "ki_sable_x2_max_wind_ms",
+      "ki_cortex_min_ram_mb"
+    ],
+    "required_values": [
+      12.6,
+      512
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 max wind",
+      "Cortex OS min ram"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_max_wind_ms": "2024-11-25",
+      "ki_cortex_min_ram_mb": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "appreciative",
+    "verb": "terse",
+    "as_of": "2026-10-02",
+    "n_kis": 2
+  }
+}

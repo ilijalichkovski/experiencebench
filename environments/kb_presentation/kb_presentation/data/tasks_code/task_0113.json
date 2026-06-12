@@ -1,0 +1,72 @@
+{
+  "task_name": "task_0113",
+  "instruction": "**[JIRA: SALES-942] Sync Drift-8 and Halo specs into CI catalog as of Oct 17, 2025**\n\n*From: Dana, VP of Sales*  \n*Priority: High*  \n*Labels: data-sync, catalog, regression-baseline*\n\nWe need a stable, reproducible snapshot of current product specs for regression testing and partner integration validation. As of **October 17, 2025**, pull the live values from /kb and lock them into a structured Python fixture at `/app/solution.py`.\n\nPlease implement a file that defines a dictionary called `catalog` where `catalog[entity_id][attribute]` returns the **current** value sourced strictly from /kb. No defaults, no guesses\u2014only what\u2019s live today.\n\nInclude **exactly** the following entries:\n\n- `catalog[\"drift8\"][\"charge_time_h\"]` \u2013 current charge time in hours for the Drift-8 AMR  \n- `catalog[\"drift8\"][\"fault_E300\"]` \u2013 description or status for Drift-8 fault code E300  \n- `catalog[\"drift8\"][\"fault_E201\"]` \u2013 description or status for Drift-8 fault code E201  \n- `catalog[\"drift8\"][\"fault_E302\"]` \u2013 description or status for Drift-8 fault code E302  \n- `catalog[\"drift8\"][\"fault_E503\"]` \u2013 description or status for Drift-8 fault code E503  \n- `catalog[\"drift8\"][\"fault_E204\"]` \u2013 description or status for Drift-8 fault code E204  \n- `catalog[\"drift8\"][\"fault_E705\"]` \u2013 description or status for Drift-8 fault code E705  \n- `catalog[\"halo\"][\"api_rate_limit\"]` \u2013 current API rate limit (req/sec) for Halo Fleet Manager  \n\nThis file will serve as the canonical reference for automation workflows and external audits this sprint. Make sure it's parseable and consistent\u2014no auxiliary functions or comments required, just the dict.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-10-17",
+    "requires_kis": [
+      "ki_drift8_charge_time_h",
+      "ki_drift8_faultcodes",
+      "ki_halo_api_rate_limit"
+    ],
+    "required_values": [
+      2.5,
+      "Fleet link lost > 5 s",
+      "Firmware older than required",
+      "IMU heading drift over threshold",
+      "LiDAR returns lost > 200 ms",
+      "Battery below safe reserve",
+      "Primary sensor occluded",
+      600
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR charge time",
+      "the fault codes and meanings for Drift-8 AMR",
+      "Halo Fleet Manager api rate limit"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_charge_time_h": "2025-09-22",
+      "ki_drift8_faultcodes": "2025-09-27",
+      "ki_halo_api_rate_limit": "2025-03-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift8.charge_time_h": 2.5,
+      "catalog.drift8.fault_E300": "Fleet link lost > 5 s",
+      "catalog.drift8.fault_E201": "Firmware older than required",
+      "catalog.drift8.fault_E302": "IMU heading drift over threshold",
+      "catalog.drift8.fault_E503": "LiDAR returns lost > 200 ms",
+      "catalog.drift8.fault_E204": "Battery below safe reserve",
+      "catalog.drift8.fault_E705": "Primary sensor occluded",
+      "catalog.halo.api_rate_limit": 600
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2025-10-17",
+    "n_kis": 3
+  }
+}

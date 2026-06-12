@@ -1,0 +1,63 @@
+{
+  "task_name": "task_0133",
+  "instruction": "Hey team,  \n\nQuick handoff from Marketing\u2014could you please set up a Python file at `/app/solution.py` that captures a snapshot of key product specs as of late November 2025? We\u2019re aligning some campaign material with the latest config data, so it\u2019s important the values are pulled directly from `/kb` to ensure accuracy.\n\nPlease define a dict called `catalog` that includes exactly the following entries:\n\n- `catalog[\"drift8\"][\"cfg_log_level\"]` \u2013 current log level setting for the Drift-8 AMR  \n- `catalog[\"drift8\"][\"cfg_standoff_m\"]` \u2013 configured standoff distance in meters for Drift-8  \n- `catalog[\"drift8\"][\"cfg_heartbeat_s\"]` \u2013 heartbeat interval in seconds  \n- `catalog[\"drift8\"][\"cfg_max_tilt_deg\"]` \u2013 maximum allowable tilt angle in degrees  \n- `catalog[\"sable_x2\"][\"control_range_km\"]` \u2013 the operational control range for Sable-X2 in kilometers  \n\nAll values should reflect what's *currently* documented in `/kb`. Also, include `assert` statements right after each value assignment to document and verify the expected setting\u2014we\u2019ll be using this as a lightweight spec fixture.\n\nThanks for helping keep us in sync!",
+  "info": {
+    "family": "code",
+    "as_of": "2025-11-26",
+    "requires_kis": [
+      "ki_drift8_config",
+      "ki_sable_x2_control_range_km"
+    ],
+    "required_values": [
+      "debug",
+      1.0,
+      2,
+      8,
+      4.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the configuration parameters and defaults of Drift-8 AMR",
+      "Sable-X2 control range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_config": "2025-09-27",
+      "ki_sable_x2_control_range_km": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift8.cfg_log_level": "debug",
+      "catalog.drift8.cfg_standoff_m": 1.0,
+      "catalog.drift8.cfg_heartbeat_s": 2,
+      "catalog.drift8.cfg_max_tilt_deg": 8,
+      "catalog.sable_x2.control_range_km": 4.3
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2025-11-26",
+    "n_kis": 2
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0092",
+  "instruction": "@EngDocs \u2014 draft release note for Lumen L2 range. Save as /app/DOC.md.  \nAs of mid August 2025.  \n\nNeed these sections:  \n- Summary  \n- Changes  \n- Affected Models  \n- Upgrade Notes  \n\nCover Lumen L2 updates only. Move fast.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-08-13",
+    "requires_kis": [
+      "ki_lumen_l2_range_m"
+    ],
+    "required_values": [
+      148
+    ],
+    "forbidden_values": [
+      135
+    ],
+    "required_topics": [
+      "Lumen L2 range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_range_m": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2025-08-13",
+    "n_kis": 1
+  }
+}

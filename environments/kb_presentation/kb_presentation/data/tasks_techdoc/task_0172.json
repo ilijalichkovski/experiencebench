@@ -1,0 +1,65 @@
+{
+  "task_name": "task_0172",
+  "instruction": "Idris here \u2014 could you please put together a quick integration guide by end of day? Need it in Markdown and saved to /app/DOC.md.  \n\nAs of March 6, 2026, please cover:  \n- **Overview**: include current specs for Tessera V4, specifically its latency and field of view (fov)  \n- **Prerequisites**: list what\u2019s needed before integration, referencing the above specs  \n- **Configuration**: detail all Drift-6 parameters and their default values  \n- **Troubleshooting**: common setup issues and how to resolve them, especially around Drift-6 misconfigurations  \n\nKeep it clear and internal-use friendly. Thanks.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-03-06",
+    "requires_kis": [
+      "ki_tessera_v4_latency_ms",
+      "ki_tessera_v4_fov_deg",
+      "ki_drift6_config"
+    ],
+    "required_values": [
+      16,
+      70,
+      1.0,
+      "warn",
+      100
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 latency",
+      "Tessera V4 fov",
+      "the configuration parameters and defaults of Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_latency_ms": "2026-02-14",
+      "ki_tessera_v4_fov_deg": "2026-02-14",
+      "ki_drift6_config": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "neutral",
+    "verb": "medium",
+    "as_of": "2026-03-06",
+    "n_kis": 3
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0248",
+  "instruction": "**[JIRA TICKET]**\n\n**Project:** Platform Infrastructure  \n**Issue Type:** Task  \n**Priority:** Medium  \n**Reporter:** Lena, Product Manager  \n**Created:** 2026-08-23  \n\n**Subject:** Generate Snapshot Catalog File with Current Hardware Specifications  \n\n**Description:**  \nPlease create a Python file at `/app/solution.py` that defines a dictionary named `catalog`, capturing a snapshot of specific hardware attributes as of **2026-08-23**. This file will serve as a regression-safe fixture for catalog validation in CI and must reflect the current values sourced exclusively from the knowledge base at `/kb`.\n\nThe dictionary should be structured such that:  \n`catalog[entity_id][attribute]` returns the current (2026-08-23) value of the specified attribute for the given entity.\n\nInclude the following entries in the `catalog`:\n\n- `catalog[\"sable_x4\"][\"weight_g\"]` \u2013 current weight in grams of the Sable-X4 model  \n- `catalog[\"sable_x4\"][\"payload_kg\"]` \u2013 current payload capacity in kilograms of the Sable-X4 model  \n- `catalog[\"sable_x2\"][\"weight_g\"]` \u2013 current weight in grams of the Sable-X2 model  \n\nAdditionally, include corresponding `assert` statements immediately after the dictionary definition to document the known correct values as of this date. These assertions must reflect the actual values retrieved from `/kb` as of 2026-08-23 and will be used to validate consistency in downstream tests.\n\nEnsure no values are hardcoded manually or inferred; all must be pulled from `/kb`. Do not include any other logic, classes, or functions in the file.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-08-23",
+    "requires_kis": [
+      "ki_sable_x4_weight_g",
+      "ki_sable_x4_payload_kg",
+      "ki_sable_x2_weight_g"
+    ],
+    "required_values": [
+      1400,
+      3.6,
+      2150
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 weight",
+      "Sable-X4 payload",
+      "Sable-X2 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_weight_g": "2026-07-09",
+      "ki_sable_x4_payload_kg": "2026-07-09",
+      "ki_sable_x2_weight_g": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x4.weight_g": 1400,
+      "catalog.sable_x4.payload_kg": 3.6,
+      "catalog.sable_x2.weight_g": 2150
+    }
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-08-23",
+    "n_kis": 3
+  }
+}

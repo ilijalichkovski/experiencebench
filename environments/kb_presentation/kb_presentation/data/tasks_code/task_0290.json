@@ -1,0 +1,68 @@
+{
+  "task_name": "task_0290",
+  "instruction": "MEMORANDUM  \nFROM: Marcus, Chief of Staff  \nDATE: November 5, 2026  \nSUBJECT: URGENT: Solution.py Update Required for Current CI Catalog Snapshot  \n\nPrepare a Python file at /app/solution.py defining a dictionary named `catalog` using current values from /kb as of early November 2026.  \n\nInclude exactly:  \n- catalog[\"halo\"][\"seat_price_usd\"] \u2014 current Halo Fleet Manager seat price  \n- catalog[\"sable_x2\"][\"mode_charge_seek\"] \u2014 active Sable-X2 mode parameter  \n- catalog[\"sable_x2\"][\"mode_escort\"] \u2014 current Sable-X2 escort mode setting  \n- catalog[\"sable_x2\"][\"mode_manual\"] \u2014 current Sable-X2 manual mode flag  \n- catalog[\"drift6\"][\"max_grade_pct\"] \u2014 maximum supported incline for Drift-6  \n\nValues must reflect live state in /kb; do not estimate. Final output must be a valid Python dict at /app/solution.py. No extras.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-11-06",
+    "requires_kis": [
+      "ki_halo_seat_price_usd",
+      "ki_sable_x2_modes",
+      "ki_drift6_max_grade_pct"
+    ],
+    "required_values": [
+      243,
+      "Autonomously returns to the nearest free dock",
+      "Follows a tagged operator at a fixed standoff",
+      "Direct teleoperation via the Halo console",
+      12
+    ],
+    "forbidden_values": [
+      270
+    ],
+    "required_topics": [
+      "Halo Fleet Manager seat price",
+      "the operating modes of Sable-X2",
+      "Drift-6 max grade"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_halo_seat_price_usd": "2025-03-20",
+      "ki_sable_x2_modes": "2024-12-30",
+      "ki_drift6_max_grade_pct": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.halo.seat_price_usd": 243,
+      "catalog.sable_x2.mode_charge_seek": "Autonomously returns to the nearest free dock",
+      "catalog.sable_x2.mode_escort": "Follows a tagged operator at a fixed standoff",
+      "catalog.sable_x2.mode_manual": "Direct teleoperation via the Halo console",
+      "catalog.drift6.max_grade_pct": 12
+    }
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2026-11-06",
+    "n_kis": 3
+  }
+}

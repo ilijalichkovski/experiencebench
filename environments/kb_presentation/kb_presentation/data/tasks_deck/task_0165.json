@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0165",
+  "instruction": "Hey team \u2014 urgent priority. I need a fully updated internal slide deck put together *today* for our upcoming meetings with warehouse-ops buyers, and it has to reflect the latest specs and pricing as of **2026-02-19**. This is time-sensitive, so please drop everything and get this prioritized.\n\nThe deck needs to clearly cover the **Tessera V4's current list price** \u2014 make sure it's the exact figure we're quoting now, nothing outdated. Buyers are already comparing, so accuracy is non-negotiable.\n\nAlso, we\u2019re getting consistent questions on performance, so include a dedicated section on the **frame rate capability of Tessera V4** \u2014 highlight what it delivers under real-world warehouse conditions, not just lab specs.\n\nAnd don\u2019t skip on hardware integration \u2014 **detail the I/O interfaces available on the Sable-X2**. Ops teams need to know how it connects to their existing PLCs, sensors, and control systems. Break down the port types, supported protocols, and anything relevant to retrofitting in existing facilities.\n\nThis deck has to speak directly to warehouse operations decision-makers \u2014 technical enough for engineers, but clear for logistics managers too. On-brand visuals, no legacy branding, and triple-check all data points against the internal knowledge base. I\u2019ll be reviewing this tonight.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-02-19",
+    "requires_kis": [
+      "ki_tessera_v4_list_price_usd",
+      "ki_tessera_v4_frame_rate_fps",
+      "ki_sable_x2_interfaces"
+    ],
+    "required_values": [
+      1650,
+      30,
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)",
+      "net @ n/a (fleet events)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 list price",
+      "Tessera V4 frame rate",
+      "the I/O interfaces of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_list_price_usd": "2026-02-14",
+      "ki_tessera_v4_frame_rate_fps": "2026-02-14",
+      "ki_sable_x2_interfaces": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2026-02-19",
+    "n_kis": 3
+  }
+}

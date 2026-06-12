@@ -1,0 +1,42 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# CONTINUAL-LEARNING PHASE 2 / 3 — TECHDOC family (structured Markdown technical docs).
+# RESUMES from phase 1's final checkpoint so the policy carries forward what it learned on the deck
+# family over the same evolving KB. Set `model` to phase 1's output checkpoint path/id (from the
+# phase-1 run artifacts) before launching — that weight-init IS the continual-learning link.
+# See rl_cl_1_deck.toml for the budget note (raise max_steps toward 300 only with more budget).
+# ─────────────────────────────────────────────────────────────────────────────
+name = "kb-cl--qwen3.5-4b--p2-techdoc"
+model = "Qwen/Qwen3.5-4B"          # <-- REPLACE with phase-1 final checkpoint for true CL resume
+loss = "rl"
+max_steps = 25
+
+batch_size = 64
+rollouts_per_example = 8
+learning_rate = 1e-5
+
+[sampling]
+max_tokens = 12000
+temperature = 0.6
+enable_thinking = false
+
+[[env]]
+id = "ilijalichkovski/kb-presentation"
+
+[env.taskset]
+families = ["techdoc"]             # <-- curriculum phase filter: techdoc only
+
+[eval]
+interval = 10
+num_examples = 32
+rollouts_per_example = 2
+eval_base_model = true
+
+[[eval.env]]
+id = "ilijalichkovski/kb-presentation"
+
+[eval.env.taskset]
+# Eval BOTH the current phase and the prior one to measure forgetting (retention of deck skill).
+families = ["techdoc", "deck"]
+
+[buffer]
+online_difficulty_filtering = false

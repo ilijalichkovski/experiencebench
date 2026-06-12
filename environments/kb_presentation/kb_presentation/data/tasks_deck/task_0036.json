@@ -1,0 +1,64 @@
+{
+  "task_name": "task_0036",
+  "instruction": "To: The Board  \nFrom: Tom, Marketing Lead  \nDate: February 14, 2025  \n\nSubject: Request for Strategic Overview Deck \u2013 Q1 2025 Technology and Product Performance Metrics  \n\nDear Esteemed Members of the Board,\n\nI hope this message finds you well. As we continue to align our external narratives with the exceptional technical advancements achieved across the organization, I would like to formally request the development of a comprehensive slide deck in preparation for our upcoming quarterly review. Your continued support and strategic guidance have been instrumental in shaping our market positioning, and I am deeply appreciative of the opportunity to contribute to our shared vision through carefully crafted communications.\n\nIn anticipation of delivering a technically grounded yet accessible presentation, I kindly request that the deck include, at minimum, an in-depth exploration of several critical product performance dimensions\u2014each of which has played a pivotal role in our recent momentum. Specifically, I would be grateful for a clear articulation of the configuration parameters and associated default settings of the Sable-X2 platform, as these underpin its adaptability and out-of-the-box efficacy across diverse deployment environments.  \n\nAdditionally, an overview of the Tessera V3\u2019s field of view (fov) characteristics is essential, as this metric directly influences sensing coverage and operational efficiency in real-world use cases. A succinct but precise summary of the Sable-X2\u2019s control range would further illuminate its operational envelope, particularly in mission-critical scenarios requiring remote coordination.  \n\nLastly, to ensure holistic understanding, the deck should detail the various operating modes available within the Drift-4 system, highlighting how these modes serve distinct functional requirements and enable optimized performance under dynamic conditions.  \n\nAll data and specifications should reflect the current state as of February 14, 2025, to ensure accuracy and alignment with our latest validated benchmarks. The final deliverable will be used to underscore our technical rigor and product leadership in front of the Board, and as such, must maintain both precision and brand consistency.\n\nThank you sincerely for your ongoing partnership and for the diligence of the teams supporting these efforts. I truly value the opportunity to present our collective achievements with the clarity and confidence they warrant.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-02-14",
+    "requires_kis": [
+      "ki_sable_x2_config",
+      "ki_tessera_v3_fov_deg",
+      "ki_sable_x2_control_range_km",
+      "ki_drift4_modes"
+    ],
+    "required_values": [
+      60,
+      "info",
+      0.9,
+      120,
+      4.3,
+      "Continuous loop of a defined waypoint set",
+      "Follows a tagged operator at a fixed standoff",
+      "Autonomously returns to the nearest free dock"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the configuration parameters and defaults of Sable-X2",
+      "Tessera V3 fov",
+      "Sable-X2 control range",
+      "the operating modes of Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_config": "2024-12-30",
+      "ki_tessera_v3_fov_deg": "2025-01-15",
+      "ki_sable_x2_control_range_km": "2024-11-25",
+      "ki_drift4_modes": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2025-02-14",
+    "n_kis": 4
+  }
+}

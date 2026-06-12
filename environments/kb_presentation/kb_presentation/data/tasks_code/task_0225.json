@@ -1,0 +1,71 @@
+{
+  "task_name": "task_0225",
+  "instruction": "Subject: Friendly Request for Catalog Snapshot Script \u2013 Appreciate Your Help!\n\nHi there,\n\nI hope you're doing great\u2014I really appreciate you always being so responsive and thoughtful with these little engineering tasks. I'm reaching out because I'm putting together a regression baseline for the embedded device catalog, and I'd be so grateful if you could help me lock in a consistent snapshot of key specs as of today's freeze point.\n\nWould you mind creating a small Python file at `/app/solution.py` that defines a dictionary called `catalog`? The goal is to capture the *current, authoritative* values from `/kb` as of **July 24, 2026**\u2014no extrapolation, just a clean readout to serve as a reference point.\n\nSpecifically, please include exactly the following entries:\n\n- `catalog[\"sable_x4\"][\"camera_mp\"]` \u2014 this should reflect the Sable-X4's main camera resolution in megapixels\n- `catalog[\"sable_x4\"][\"list_price_usd\"]` \u2014 the current U.S. list price for the Sable-X4\n- `catalog[\"lumen_l3\"][\"accuracy_mm\"]` \u2014 the Lumen L3's positional accuracy in millimeters\n- `catalog[\"drift8\"][\"iface_MQTT\"]` \u2014 whether MQTT is supported as an interface on the Drift-8 AMR\n- `catalog[\"drift8\"][\"iface_GPIO-8\"]` \u2014 whether 8-channel GPIO is available on the Drift-8\n- `catalog[\"drift8\"][\"iface_USB-C\"]` \u2014 whether USB-C interface is present on the Drift-8\n\nAlso, in the spirit of making this script self-documenting and robust, could you add `assert` statements right after each value assignment? Just a quick check that confirms each value matches what's currently in `/kb`\u2014it'll help catch any drift (no pun intended!) in future runs.\n\nThis will be a huge help for validation scripts and preventing regressions in our provisioning logic. I really appreciate how reliably you nail these specs\u2014they always come through crystal clear.\n\nLet me know if anything looks ambiguous. Otherwise, no rush, just whenever you get a moment!\n\nThanks again,  \nKo  \nStaff Firmware Engineer",
+  "info": {
+    "family": "code",
+    "as_of": "2026-07-24",
+    "requires_kis": [
+      "ki_sable_x4_camera_mp",
+      "ki_sable_x4_list_price_usd",
+      "ki_lumen_l3_accuracy_mm",
+      "ki_drift8_interfaces"
+    ],
+    "required_values": [
+      24,
+      21800,
+      40,
+      "net @ n/a (fleet events)",
+      "io @ n/a (aux peripherals)",
+      "io @ 10 Gbps (service + logs)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 camera",
+      "Sable-X4 list price",
+      "Lumen L3 accuracy mm",
+      "the I/O interfaces of Drift-8 AMR"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_camera_mp": "2026-07-09",
+      "ki_sable_x4_list_price_usd": "2026-07-09",
+      "ki_lumen_l3_accuracy_mm": "2025-08-05",
+      "ki_drift8_interfaces": "2025-09-27"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x4.camera_mp": 24,
+      "catalog.sable_x4.list_price_usd": 21800,
+      "catalog.lumen_l3.accuracy_mm": 40,
+      "catalog.drift8.iface_MQTT": "net @ n/a (fleet events)",
+      "catalog.drift8.iface_GPIO-8": "io @ n/a (aux peripherals)",
+      "catalog.drift8.iface_USB-C": "io @ 10 Gbps (service + logs)"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2026-07-24",
+    "n_kis": 4
+  }
+}

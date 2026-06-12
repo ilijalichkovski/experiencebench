@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0050",
+  "instruction": "Handing off to the field-reliability engineering team ahead of the Q2 review on April 5, 2025 \u2014 need your support finalizing the deck with accurate, up-to-date technical and service-life details. It\u2019s urgent we get alignment before the review, especially around customer-facing commitments. Please ensure the presentation clearly covers the extended warranty period now standard on the Drift-6 units\u2014this is a key differentiator we\u2019re leaning into this quarter. Also, revisit the section on legacy hardware specs to confirm the I/O interfaces for the Drift-4 are accurately documented, as field teams are reporting inconsistencies in troubleshooting guides. These points are non-negotiable for customer trust and post-deployment support. Final deck must reflect current specs as of April 5, 2025, with no outdated configurations.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-04-05",
+    "requires_kis": [
+      "ki_drift6_warranty_months",
+      "ki_drift4_interfaces"
+    ],
+    "required_values": [
+      24,
+      "net @ n/a (camera stream)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ 10 Gbps (service + logs)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 warranty months",
+      "the I/O interfaces of Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_warranty_months": "2025-02-10",
+      "ki_drift4_interfaces": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2025-04-05",
+    "n_kis": 2
+  }
+}

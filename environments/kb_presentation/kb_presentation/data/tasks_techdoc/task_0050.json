@@ -1,0 +1,61 @@
+{
+  "task_name": "task_0050",
+  "instruction": "Yara here \u2014 urgent handoff for the technical comms team. We need a release note drafted immediately for internal distribution and archival, to be saved as Markdown at /app/DOC.md. This is time-sensitive, effective as of April 5, 2025, and must reflect current product specs per the knowledge base.\n\nPlease prepare the document using the following structure: include exactly these headings \u2014 Summary, Changes, Affected Models, Upgrade Notes. Each section must be populated with the relevant details.\n\nSpecifically, the content must cover that the Drift-6 now includes a 36-month warranty period \u2014 confirm that duration is explicitly stated. Also, for backward compatibility context, include the I/O interfaces supported by the Drift-4 unit, which are: RS-485, USB-C, and dual-band Wi-Fi 6.\n\nMake sure all information aligns with the latest internal records as of today\u2019s date. This note will inform downstream support, procurement, and field engineering teams, so accuracy is critical. Draft in clear, professional Markdown \u2014 no formatting tricks, just clean, readable content. Save directly to /app/DOC.md when complete.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-04-05",
+    "requires_kis": [
+      "ki_drift6_warranty_months",
+      "ki_drift4_interfaces"
+    ],
+    "required_values": [
+      24,
+      "net @ n/a (camera stream)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ 10 Gbps (service + logs)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 warranty months",
+      "the I/O interfaces of Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_warranty_months": "2025-02-10",
+      "ki_drift4_interfaces": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2025-04-05",
+    "n_kis": 2
+  }
+}

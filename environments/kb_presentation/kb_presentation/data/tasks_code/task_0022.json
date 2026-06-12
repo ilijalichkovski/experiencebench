@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0022",
+  "instruction": "Hey there,\n\nHope you're having a great start to the week!\n\nI'm writing to ask for a quick but important addition to our codebase that'll help us lock in some key product specs as we head into the next sprint. Could you please set up a Python file at `/app/solution.py` that defines a dictionary called `catalog`? This will act as a snapshot of certain critical values pulled straight from our knowledge base as of **January 5, 2025**\u2014think of it like a CI-friendly fixture for regression checks and catalog consistency testing.\n\nSpecifically, I need one entry right now (but let\u2019s build it in a way that makes adding more easy):\n\n- `catalog[\"drift4\"][\"warranty_months\"]` should reflect the current warranty duration in months for the Drift-4 model, as recorded in `/kb`. This is the active spec we\u2019re shipping against this quarter.\n\nPlease make sure the script includes a set of `assert` statements right after the `catalog` definition to document and validate each expected value. That way, anyone running this file can instantly catch unexpected drift (pun intended) from the canonical data.\n\nLet\u2019s keep it clean and self-contained: just load the current values from `/kb`, build the `catalog` dict, and add the assertions to lock in correctness.\n\nThanks so much\u2014this\u2019ll be a big help as we tighten up the product validation pipeline.\n\nWarmly,  \nSol  \nChief Everything Officer \ud83d\ude80",
+  "info": {
+    "family": "code",
+    "as_of": "2025-01-05",
+    "requires_kis": [
+      "ki_drift4_warranty_months"
+    ],
+    "required_values": [
+      12
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_warranty_months": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift4.warranty_months": 12
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2025-01-05",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0107",
+  "instruction": "Reggie: Need a slide deck for warehouse-ops buyers\u2014use the 2025-09-22 data. Cover the Lumen L3 range and include the Lumen L2 points per second. Keep it on-brand, no extras.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-09-22",
+    "requires_kis": [
+      "ki_lumen_l3_range_m",
+      "ki_lumen_l2_points_per_sec"
+    ],
+    "required_values": [
+      95,
+      600000
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 range",
+      "Lumen L2 points per sec"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_range_m": "2025-08-05",
+      "ki_lumen_l2_points_per_sec": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2025-09-22",
+    "n_kis": 2
+  }
+}

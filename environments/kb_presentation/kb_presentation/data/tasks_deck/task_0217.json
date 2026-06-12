@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0217",
+  "instruction": "Hey team, just wanted to flag that we\u2019re finalizing materials for the upcoming board meeting on Thursday, and I\u2019d love to get the latest sales performance and product capability deck locked in by end-of-day tomorrow. Since the board\u2019s particularly interested in operational efficiency and technical differentiators this quarter, let\u2019s make sure the slide deck showcases the real-world advantages of our flagship models as of 2026-06-24.\n\nSpecifically, we should highlight how the Sable-X3\u2019s control range enables extended deployment in large-scale warehouse environments without signal degradation\u2014it\u2019s a key selling point with enterprise clients. Also important: a clear breakdown of its configuration parameters and default settings, especially around payload calibration and network handoff behavior, since the board has asked for more insight into ease of deployment.\n\nWe should also include the Drift-8 AMR\u2019s turning radius\u2014emphasize how its tight maneuverability in narrow aisles reduces downtime and improves throughput in dense facilities. And don\u2019t forget to pull the most current data on the Drift-4\u2019s charge time, showing how our rapid recharge capability improves uptime compared to competitors.\n\nLet\u2019s keep the tone professional but approachable, with visuals that reinforce the operational wins. The board\u2019s looking for proof points, not just promises. Appreciate the hustle\u2014this deck always ends up being the anchor for a solid conversation.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-06-24",
+    "requires_kis": [
+      "ki_sable_x3_control_range_km",
+      "ki_drift8_turning_radius_m",
+      "ki_sable_x3_config",
+      "ki_drift4_charge_time_h"
+    ],
+    "required_values": [
+      11.8,
+      1.31,
+      90,
+      16,
+      0.6,
+      2.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 control range",
+      "Drift-8 AMR turning radius",
+      "the configuration parameters and defaults of Sable-X3",
+      "Drift-4 charge time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_control_range_km": "2025-06-12",
+      "ki_drift8_turning_radius_m": "2025-09-22",
+      "ki_sable_x3_config": "2025-07-01",
+      "ki_drift4_charge_time_h": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2026-06-24",
+    "n_kis": 4
+  }
+}

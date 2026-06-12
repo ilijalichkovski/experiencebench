@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0105",
+  "instruction": "Hey\u2014can we get a slide deck pulled together ASAP for the leadership team? Need it by end of day. As of September 12, 2025, they\u2019re asking for a clear breakdown on the current Lumen L3 range performance and specs\u2014especially how it's tracking against projections. Also, absolutely critical to include the latest verified data on Drift-4\u2019s weight, since there\u2019s been a lot of back-and-forth on the mechanical team\u2019s recent adjustments. Both points need to be in there, clearly called out. Make sure it\u2019s concise but detailed enough for execs\u2014no fluff, just the current state.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-09-12",
+    "requires_kis": [
+      "ki_lumen_l3_range_m",
+      "ki_drift4_weight_kg"
+    ],
+    "required_values": [
+      95,
+      155
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 range",
+      "Drift-4 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_range_m": "2025-08-05",
+      "ki_drift4_weight_kg": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2025-09-12",
+    "n_kis": 2
+  }
+}

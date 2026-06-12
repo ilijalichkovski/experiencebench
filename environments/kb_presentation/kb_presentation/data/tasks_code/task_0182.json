@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0182",
+  "instruction": "**[JIRA Ticket: ENG-1874]**  \n**Priority:** Medium  \n**Component:** Firmware Catalog  \n**Assignee:** Engineering Team  \n**Reporter:** Ko, Staff Firmware Engineer  \n**Created:** 2026-03-26  \n\n**Summary:**  \nGenerate Python catalog file with current hardware specs from /kb as of 2026-03-26\n\n**Description:**  \nPlease implement a Python file at `/app/solution.py` that defines a dictionary named `catalog`, where `catalog[entity_id][attribute]` holds the current value for the given entity and attribute, as sourced exclusively from the knowledge base (`/kb`) as of 2026-03-26.\n\nThe file must include `assert` statements immediately after each value assignment to document and verify the expected current value.\n\nInclude exactly the following entries:\n\n- `catalog[\"tessera_v4\"][\"frame_rate_fps\"]` \u2014 current frame rate in frames per second for Tessera V4 imaging system\n- `catalog[\"drift8\"][\"payload_kg\"]` \u2014 current maximum payload capacity in kilograms for the Drift-8 AMR platform\n\nEnsure all values reflect the latest data in `/kb` as of today's date (2026-03-26). Do not hardcode or assume values \u2014 source them directly from `/kb`. The `assert` statements should explicitly check the assigned value against the expected constant as documented in the KB.\n\nThis file will be used as a reference snapshot for CI/CD catalog validation and regression testing.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-03-26",
+    "requires_kis": [
+      "ki_tessera_v4_frame_rate_fps",
+      "ki_drift8_payload_kg"
+    ],
+    "required_values": [
+      30,
+      44
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 frame rate",
+      "Drift-8 AMR payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_frame_rate_fps": "2026-02-14",
+      "ki_drift8_payload_kg": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.tessera_v4.frame_rate_fps": 30,
+      "catalog.drift8.payload_kg": 44
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "neutral",
+    "verb": "medium",
+    "as_of": "2026-03-26",
+    "n_kis": 2
+  }
+}

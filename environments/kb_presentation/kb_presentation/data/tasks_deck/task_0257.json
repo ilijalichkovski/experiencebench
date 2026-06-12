@@ -1,0 +1,61 @@
+{
+  "task_name": "task_0257",
+  "instruction": "hey team, hope you\u2019re all doing well and not totally buried in tickets today \ud83d\ude05 \u2014 i\u2019m putting together a quick sync for next week with the broader ops crew and was hoping you could hook me up with a solid slide deck that covers some key bits on the sable-x4, as of like, right now \u2014 ideally something up to date as of 2026-09-17 so we\u2019re all working off current info.  \n\nspecifically, it\u2019d be super clutch if the deck could walk through the operating modes of the sable-x4 \u2014 not just what they are but how they kick in, any edge cases, that sort of thing. also really need a clear breakdown of the configuration parameters and what the factory defaults are, 'cause we\u2019re seeing a few inconsistencies in deployment and i think having that spelled out will help us troubleshoot faster. oh and don\u2019t forget to slap in the warranty duration \u2014 how many months it covers, any gotchas, whether it\u2019s extendable, all that jazz.  \n\ni know you guys have been deep in the plumbing on this stuff, so whatever you\u2019ve got that\u2019s already polished or even just a draft would be a huge help. let me know if you need me to clarify anything!",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-09-17",
+    "requires_kis": [
+      "ki_sable_x4_modes",
+      "ki_sable_x4_config",
+      "ki_sable_x4_warranty_months"
+    ],
+    "required_values": [
+      "Direct teleoperation via the Halo console",
+      "Follows a tagged operator at a fixed standoff",
+      "Executes a stored pick-and-place route",
+      0.9,
+      100,
+      8,
+      5,
+      12
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Sable-X4",
+      "the configuration parameters and defaults of Sable-X4",
+      "Sable-X4 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_modes": "2026-07-31",
+      "ki_sable_x4_config": "2026-07-31",
+      "ki_sable_x4_warranty_months": "2026-07-09"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2026-09-17",
+    "n_kis": 3
+  }
+}

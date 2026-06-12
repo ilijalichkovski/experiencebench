@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0062",
+  "instruction": "@Team \u2013 Please prepare a slide deck for a systems integrator audience as of 2025-05-25. Ensure it includes coverage of the Drift-6\u2019s IP rating, highlighting its suitability for demanding environments. Maintain a professional tone and align all content with current specs from the knowledge base.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-05-25",
+    "requires_kis": [
+      "ki_drift6_ip_rating"
+    ],
+    "required_values": [
+      "IP66"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_ip_rating": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2025-05-25",
+    "n_kis": 1
+  }
+}

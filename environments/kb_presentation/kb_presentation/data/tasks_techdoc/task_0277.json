@@ -1,0 +1,61 @@
+{
+  "task_name": "task_0277",
+  "instruction": "[INTERNAL] URGENT: Generate Release Notes \u2013 Lumen L2 & Sable-X3 Pricing as of 2026-10-17  \nFROM: Ravi, RevOps  \nPRIORITY: High  \n\nCreate release note in Markdown and save to /app/DOC.md.  \nAs of 2026-10-17, document must include:\n\n- Summary  \n- Changes  \n- Affected Models  \n- Upgrade Notes  \n\nCoverage required: Lumen L2 range details and Sable-X3 list price must be explicitly stated.  \nComplete urgently\u2014impacts pricing comms.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-10-17",
+    "requires_kis": [
+      "ki_lumen_l2_range_m",
+      "ki_sable_x3_list_price_usd"
+    ],
+    "required_values": [
+      148,
+      13800
+    ],
+    "forbidden_values": [
+      135
+    ],
+    "required_topics": [
+      "Lumen L2 range",
+      "Sable-X3 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_range_m": "2024-10-20",
+      "ki_sable_x3_list_price_usd": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "urgent",
+    "verb": "terse",
+    "as_of": "2026-10-17",
+    "n_kis": 2
+  }
+}

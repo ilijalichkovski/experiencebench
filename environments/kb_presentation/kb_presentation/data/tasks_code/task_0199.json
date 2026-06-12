@@ -1,0 +1,68 @@
+{
+  "task_name": "task_0199",
+  "instruction": "Hey, Sol here\u2014quick one: as of 2026-05-10, can you generate a Python file at /app/solution.py that populates a dict called `catalog` with the current values pulled straight from /kb? No estimates, just what's live.\n\nWe need entries for:\n- sable_x2's charge_seek mode\n- sable_x2's escort mode\n- sable_x2's manual mode\n- drift6's charge_seek mode\n- drift6's pick_path mode\n- drift6's escort mode\n- and orveon dock d1's footprint in square meters\n\nSet it up so `catalog[\"sable_x2\"][\"mode_charge_seek\"]` gives the current Sable-X2 charge_seek value, and so on. Also, add assert statements right below each assignment confirming the exact value from /kb\u2014this\u2019ll act as a snapshot for regression checks.\n\nDon\u2019t infer anything; source only from /kb. Keep it tight.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-05-10",
+    "requires_kis": [
+      "ki_sable_x2_modes",
+      "ki_drift6_modes",
+      "ki_dock_d1_footprint_m2"
+    ],
+    "required_values": [
+      "Autonomously returns to the nearest free dock",
+      "Follows a tagged operator at a fixed standoff",
+      "Direct teleoperation via the Halo console",
+      "Executes a stored pick-and-place route",
+      0.83
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Sable-X2",
+      "the operating modes of Drift-6",
+      "Orveon Dock D1 footprint m2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_modes": "2024-12-30",
+      "ki_drift6_modes": "2025-03-22",
+      "ki_dock_d1_footprint_m2": "2025-04-18"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x2.mode_charge_seek": "Autonomously returns to the nearest free dock",
+      "catalog.sable_x2.mode_escort": "Follows a tagged operator at a fixed standoff",
+      "catalog.sable_x2.mode_manual": "Direct teleoperation via the Halo console",
+      "catalog.drift6.mode_charge_seek": "Autonomously returns to the nearest free dock",
+      "catalog.drift6.mode_pick_path": "Executes a stored pick-and-place route",
+      "catalog.drift6.mode_escort": "Follows a tagged operator at a fixed standoff",
+      "catalog.dock_d1.footprint_m2": 0.83
+    }
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "brisk",
+    "verb": "medium",
+    "as_of": "2026-05-10",
+    "n_kis": 3
+  }
+}

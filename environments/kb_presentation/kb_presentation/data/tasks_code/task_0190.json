@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0190",
+  "instruction": "From: Priya, Engineering Manager  \nSubject: catalog update for drift6  \n\nGenerate /app/solution.py with a dict `catalog` holding current values from /kb as of 2026-04-25. Include only:  \n- catalog[\"drift6\"][\"nav_accuracy_mm\"] (Drift-6 nav accuracy in mm)  \n\nPopulate from /kb and add `assert` statements verifying each value. Keep it tight.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-04-25",
+    "requires_kis": [
+      "ki_drift6_nav_accuracy_mm"
+    ],
+    "required_values": [
+      30
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 nav accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_nav_accuracy_mm": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift6.nav_accuracy_mm": 30
+    }
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "email",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2026-04-25",
+    "n_kis": 1
+  }
+}

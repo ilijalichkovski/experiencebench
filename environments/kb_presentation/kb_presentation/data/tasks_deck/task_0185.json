@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0185",
+  "instruction": "Hi team,  \n\nPer our planning cycle, I need a concise internal slide deck prepared for the product team by end of week. As of April 5, 2026, please include current data on Cortex 6 Edge OTA update size to ensure we\u2019re aligned on deployment efficiency, as well as the verified control range metrics for Sable-X2 under real-world conditions. These points are critical for the upcoming roadmap review, so accuracy and up-to-date figures are essential.  \n\nLet me know if you need support pulling the latest validated results. The deck should reflect our standard branding and technical rigor.  \n\nThanks,  \nMei",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-04-05",
+    "requires_kis": [
+      "ki_cortex6_ota_size_mb",
+      "ki_sable_x2_control_range_km"
+    ],
+    "required_values": [
+      320,
+      4.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex 6 Edge ota size",
+      "Sable-X2 control range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_ota_size_mb": "2026-04-01",
+      "ki_sable_x2_control_range_km": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-04-05",
+    "n_kis": 2
+  }
+}

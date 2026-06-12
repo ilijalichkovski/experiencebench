@@ -1,0 +1,50 @@
+{
+  "task_name": "task_0209",
+  "instruction": "[VP Eng] Slide Deck Request \u2013 Drift-6 Operating Modes  \nFrom: Idris  \nPriority: High  \nDue: Before June 10, 2026  \nAudience: Systems Integrator  \n\nNeed a concise slide deck for a systems integrator partner briefing as of early June 2026. Focus must be on the operating modes of Drift-6\u2014cover each mode\u2019s function, transition triggers, and integration behavior. Ensure technical accuracy and align visuals with current branding. Avoid roadmap or speculative content; stick to shipped capabilities. Deck should enable partners to design and troubleshoot deployments confidently.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-06-04",
+    "requires_kis": [
+      "ki_drift6_modes"
+    ],
+    "required_values": [
+      "Autonomously returns to the nearest free dock",
+      "Executes a stored pick-and-place route",
+      "Follows a tagged operator at a fixed standoff"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_modes": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "brisk",
+    "verb": "medium",
+    "as_of": "2026-06-04",
+    "n_kis": 1
+  }
+}

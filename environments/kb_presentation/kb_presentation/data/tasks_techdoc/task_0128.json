@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0128",
+  "instruction": "TO: Technical Writing Team  \nFROM: Tom, Marketing Lead  \nDATE: 2025-11-16  \n\nPlease prepare a fault code reference document in Markdown format and save it to `/app/DOC.md`.\n\nThe document should include the following sections: **Summary**, **Fault Codes**, and **Recommended Actions**.  \n\nEnsure coverage of the Lumen L2 fov specification, using current data as of 2025-11-16. Keep all content aligned with internal product specs from the knowledge base.  \n\nThanks.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-11-16",
+    "requires_kis": [
+      "ki_lumen_l2_fov_deg"
+    ],
+    "required_values": [
+      360
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 fov"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_fov_deg": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "casual",
+    "verb": "terse",
+    "as_of": "2025-11-16",
+    "n_kis": 1
+  }
+}

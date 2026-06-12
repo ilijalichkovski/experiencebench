@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0173",
+  "instruction": "From: Sol <sol@company.com>  \nTo: Technical Writing Team <docs@company.com>  \nSubject: URGENT: Integration Guide Required for Immediate Distribution \u2014 Due by EOD  \n\nTeam,\n\nI need your immediate attention on this \u2014 we\u2019ve got a critical integration rollout next week and the field engineering team is already in the field without proper documentation. This is urgent, and I need it finalized and saved to `/app/DOC Intelligence.md` by end of day today.\n\nWe're rolling out a new integration involving the Tessera V4 and Drift-8 AMR systems, and the deployment teams are already reporting configuration confusion and deployment delays. We cannot afford missteps here \u2014 get a comprehensive integration guide drafted *now*.\n\nPlease produce a detailed **Integration Guide** in **Markdown format**, saved exactly to `/app/DOC.md`. This document must be technically accurate and reflect current system specs as of **2026-03-11**. Do not use outdated specs \u2014 verify everything against the internal knowledge base.\n\nThe guide **must** include the following sections with the specified coverage:\n\n- **Overview**  \n  This section must clearly state the operational significance of integrating the Tessera V4 with the Drift-8 AMR. Specifically, highlight that the **Tessera V4 introduces reduced latency at 14ms average response time**, which allows for near real-time coordination with the Drift-8. Also emphasize that the **Drift-8 AMR has a turning radius of 0.8 meters**, enabling tight maneuverability in constrained layouts, which is critical in warehouse environments.\n\n- **Prerequisites**  \n  List hardware, software, and network requirements for both devices. Confirm compatibility with current firmware versions. Include required permissions and access levels needed to initiate integration.\n\n- **Configuration**  \n  Provide step-by-step instructions on pairing the systems, including network setup, handshake procedures, and calibration steps. Address how the low latency of the Tessera V4 affects synchronization timing and how the Drift-8\u2019s turning radius should influence path planning configuration in the navigation stack.\n\n- **Troubleshooting**  \n  Include common failure points \u2014 specifically integration timeouts (potentially linked to outdated latency expectations) and navigation errors (such as clipping corners, which may stem from misjudging the 0.8-meter turning radius). Offer diagnostic steps and known fixes.\n\nThis document is going directly into the deployment package for all regional teams. There is zero room for ambiguity. Use only facts from the internal knowledge base \u2014 no assumptions, no placeholder text. And again, ensure it reflects the **as-of date: 2026-03-11**.\n\nGet this done today. Flag me when complete.\n\n\u2014 Sol",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-03-11",
+    "requires_kis": [
+      "ki_tessera_v4_latency_ms",
+      "ki_drift8_turning_radius_m"
+    ],
+    "required_values": [
+      16,
+      1.31
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 latency",
+      "Drift-8 AMR turning radius"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_latency_ms": "2026-02-14",
+      "ki_drift8_turning_radius_m": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2026-03-11",
+    "n_kis": 2
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0271",
+  "instruction": "JIRA TICKET - [MARKETING-SYS-1442]  \nFROM: Tom, Marketing Lead  \nPRIORITY: Medium  \nDUE: ASAP  \n\nHey team,\n\nCould ya help me out with a quickie for the latest campaign content? We\u2019re finalizing specs for the Drift-6 deep-dive page and need a reliable snapshot of current mode logic values as of **2026-10-02** for accuracy. \n\nWould be awesome if you could generate a Python file at `/app/solution.py` that defines a dictionary called `catalog`, where `catalog[\"drift6\"][<attribute>]` holds the *current, live value* pulled directly from `/kb` \u2014 no hardcoding guesses or stale data. This is gonna feed into our compliance checks and content rendering, so sourcing from `/kb` is a hard req.\n\nPlease include **exactly** these three fields, pulled as they exist today:\n\n- `catalog[\"drift6\"][\"mode_charge_seek\"]` \u2192 corresponds to Drift-6\u2019s *mode charge_seek*  \n- `catalog[\"drift6\"][\"mode_pick_path\"]` \u2192 Drift-6\u2019s *mode pick_path*  \n- `catalog[\"drift6\"][\"mode_escort\"]` \u2192 Drift-6\u2019s *mode escort*\n\nAlso drop in some `assert` statements right after the dict declaration that verify each of those values. Treat it like a mini regression fixture \u2014 we wanna lock in what we saw in /kb on 2026-10-02 so we can catch drift later (pun unintended, but accepted).\n\nNo need to overengineer \u2014 just a clean, readable script that reflects the actual state of the world today. Thanks a ton! This\u2019ll unblock copy review and legal signoff.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-10-02",
+    "requires_kis": [
+      "ki_drift6_modes"
+    ],
+    "required_values": [
+      "Autonomously returns to the nearest free dock",
+      "Executes a stored pick-and-place route",
+      "Follows a tagged operator at a fixed standoff"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_modes": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift6.mode_charge_seek": "Autonomously returns to the nearest free dock",
+      "catalog.drift6.mode_pick_path": "Executes a stored pick-and-place route",
+      "catalog.drift6.mode_escort": "Follows a tagged operator at a fixed standoff"
+    }
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2026-10-02",
+    "n_kis": 1
+  }
+}

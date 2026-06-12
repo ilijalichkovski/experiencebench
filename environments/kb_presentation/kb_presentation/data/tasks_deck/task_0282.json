@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0282",
+  "instruction": "Hey team,  \n\nHope you\u2019re all having a great week. Just a friendly heads-up that I\u2019ll need a slide deck ready for our sync next week, and I\u2019d love to get your help putting it together.  \n\nWe\u2019re briefing the integrations team on October 22, 2026, so please make sure all data reflects that as-of date. The focus will be on key performance and operational specs for two of our systems\u2014Drift-6 and Sable-X2\u2014so we can align on integration pathways.  \n\nSpecifically, I\u2019d like the deck to cover Drift-6\u2019s navigation accuracy in millimeters, since that\u2019s been a big differentiator. Please also walk through the full range of Drift-6\u2019s operating modes\u2014how it shifts between performance states and under what conditions. Include the maximum grade it\u2019s rated for, as that keeps coming up in field discussions.  \n\nAnd while we\u2019re on modes, let\u2019s do the same for Sable-X2\u2014break down its operating modes clearly so there\u2019s no confusion on handoff points or system behavior.  \n\nKeep the tone technical but approachable, and make sure it\u2019s on-brand with our latest deck templates. Let me know if you need any input from Sales or Support to round out the context.  \n\nThanks for pulling this together\u2014I know it\u2019ll set the tone for a productive convo.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-10-22",
+    "requires_kis": [
+      "ki_drift6_nav_accuracy_mm",
+      "ki_drift6_modes",
+      "ki_drift6_max_grade_pct",
+      "ki_sable_x2_modes"
+    ],
+    "required_values": [
+      30,
+      "Autonomously returns to the nearest free dock",
+      "Executes a stored pick-and-place route",
+      "Follows a tagged operator at a fixed standoff",
+      12,
+      "Direct teleoperation via the Halo console"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 nav accuracy mm",
+      "the operating modes of Drift-6",
+      "Drift-6 max grade",
+      "the operating modes of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_nav_accuracy_mm": "2025-02-10",
+      "ki_drift6_modes": "2025-03-22",
+      "ki_drift6_max_grade_pct": "2025-02-10",
+      "ki_sable_x2_modes": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2026-10-22",
+    "n_kis": 4
+  }
+}

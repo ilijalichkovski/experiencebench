@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0076",
+  "instruction": "JIRA TICKET: [ENG-13842]  \nTITLE: Generate Static Catalog Snapshot of Key Robot Specifications for Early July 2\u6e38\u620f\u526f\u672c\n\nDESCRIPTION:  \nAs part of the ongoing CI/CD validation pipeline enhancement, we require a deterministic, version-controlled snapshot of select robot specifications as they stand in early July 2025. This snapshot will be used in regression testing and hardware compatibility checks across firmware builds. The data must be derived exclusively from the current state of the knowledge base located at `/kb`, representing the most up-to-date and authoritative values as of early July 2025.\n\nPlease implement a Python module at `/app/solution.py` that defines a dictionary named `catalog`, where each key is an entity ID and nested keys correspond to specific attributes. The values must be read directly from `/kb`; no hardcoded or guessed values are acceptable. The script must not depend on any external APIs or dynamic lookups at runtime\u2014this is a point-in-time snapshot.\n\nThe following (entity, attribute) pairs must be included exactly as specified:\n\n- `catalog[\"sable_x3\"][\"ip_rating\"]` \u2014 current IP rating for the Sable-X3 model\n- `catalog[\"drift6\"][\"turning_radius_m\"]` \u2014 current turning radius in meters for the Drift-6 platform\n\nIn addition, include `assert` statements immediately following each assignment that document the expected value as recorded in `/kb` as of early July 2025. These assertions serve as inline validation and documentation, ensuring the correctness of the snapshot and enabling future audits.\n\nExample structure (not to be copied verbatim; values must reflect `/kb`):\n\n```python\n# /app/solution.py\ncatalog = {\n    \"sable_x3\": {},\n    \"drift6\": {}\n}\n\ncatalog[\"sable_x3\"][\"ip_rating\"] = <value_from_kb>\nassert catalog[\"sable_x3\"][\"ip_rating\"] == <expected>, \"Sable-X3 ip_rating as of early July 2025\"\n\ncatalog[\"drift6\"][\"turning_radius_m\"] = <value_from_kb>\nassert catalog[\"drift6\"][\"turning_radius_m\"] == <expected>, \"Drift-6 turning_radius_m as of early July 2025\"\n```\n\nThis file will be committed to version control and used as a reference fixture. Ensure no additional keys or debug code are included.\n\nPRIORITY: Medium  \nLABELS: firmware, ci, catalog, regression  \nDUE: Before next sprint review (2025-07-12)",
+  "info": {
+    "family": "code",
+    "as_of": "2025-07-09",
+    "requires_kis": [
+      "ki_sable_x3_ip_rating",
+      "ki_drift6_turning_radius_m"
+    ],
+    "required_values": [
+      "IP55",
+      1.25
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 ip rating",
+      "Drift-6 turning radius"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_ip_rating": "2025-06-12",
+      "ki_drift6_turning_radius_m": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x3.ip_rating": "IP55",
+      "catalog.drift6.turning_radius_m": 1.25
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2025-07-09",
+    "n_kis": 2
+  }
+}

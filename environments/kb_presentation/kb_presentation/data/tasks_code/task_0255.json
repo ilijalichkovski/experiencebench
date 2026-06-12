@@ -1,0 +1,74 @@
+{
+  "task_name": "task_0255",
+  "instruction": "**Title:** Generate CI Catalog Snapshot for Sable Devices as of 2026-09-12  \n\n**Project:** Revenue Systems Integration  \n**Issue Type:** Task  \n**Reporter:** Mei, Chief Revenue Officer  \n**Priority:** High  \n**Due Date:** 2026-09-13  \n\n**Description:**  \n\nPer quarterly compliance and integration validation requirements, we require a deterministic snapshot of current product configuration and interface availability for use in downstream billing, quoting validation, and CI/CD regression suites.  \n\nPlease implement a Python module at `/app/solution.py` that defines a dictionary named `catalog`, capturing the **current (as of 2026-09-12)** state of the specified Sable product attributes, sourced exclusively from the authoritative knowledge base (`/kb`). This file will serve as a canonical reference for integration logic and must remain strictly synchronized with `/kb`.\n\nThe `catalog` dictionary must include the following **(exact keys and values must reflect the current state in `/kb` as of 2026-09-12)**:\n\n- `catalog[\"sable_x4\"][\"iface_CAN-2\"]` \u2013 Interface support status for Sable-X4 CAN-2  \n- `catalog[\"sable_x4\"][\"iface_EtherCAT\"]` \u2013 Interface support status for Sable-X4 EtherCAT  \n- `catalog[\"sable_x4\"][\"iface_GPIO-8\"]` \u2013 Interface support status for Sable-X4 GPIO-8  \n- `catalog[\"sable_x4\"][\"iface_MQTT\"]` \u2013 Interface support status for Sable-X4 MQTT  \n- `catalog[\"sable_x4\"][\"cfg_standoff_m\"]` \u2013 Configuration value for Sable-X4 standoff distance (meters)  \n- `catalog[\"sable_x4\"][\"cfg_speed_cap_pct\"]` \u2013 Configuration value for Sable-X4 speed cap (percentage)  \n- `catalog[\"sable_x4\"][\"cfg_max_tilt_deg\"]` \u2013 Configuration value for Sable-X4 maximum tilt angle (degrees)  \n- `catalog[\"sable_x4\"][\"cfg_heartbeat_s\"]` \u2013 Configuration value for Sable-X4 heartbeat interval (seconds)  \n- `catalog[\"sable_x2\"][\"warranty_months\"]` \u2013 Warranty duration in months for Sable-X2  \n\nAdditionally, include explicit `assert` statements immediately following each value assignment within the script to document and validate the expected current values as recorded in `/kb` on 2026-09-12. These assertions must not fail when executed against the current knowledge base state.  \n\nThis artifact will be referenced in automated pricing rule validation, IoT integration testing, and channel partner provisioning workflows. Accuracy and timeliness are critical.  \n\nPlease confirm completion once the file is generated and validated against the current `/kb` state.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-09-12",
+    "requires_kis": [
+      "ki_sable_x4_interfaces",
+      "ki_sable_x4_config",
+      "ki_sable_x2_warranty_months"
+    ],
+    "required_values": [
+      "bus @ 1 Mbps (drive + safety)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)",
+      "net @ n/a (fleet events)",
+      0.9,
+      100,
+      8,
+      5,
+      24
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the I/O interfaces of Sable-X4",
+      "the configuration parameters and defaults of Sable-X4",
+      "Sable-X2 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_interfaces": "2026-07-31",
+      "ki_sable_x4_config": "2026-07-31",
+      "ki_sable_x2_warranty_months": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x4.iface_CAN-2": "bus @ 1 Mbps (drive + safety)",
+      "catalog.sable_x4.iface_EtherCAT": "bus @ 100 Mbps (high-rate telemetry)",
+      "catalog.sable_x4.iface_GPIO-8": "io @ n/a (aux peripherals)",
+      "catalog.sable_x4.iface_MQTT": "net @ n/a (fleet events)",
+      "catalog.sable_x4.cfg_standoff_m": 0.9,
+      "catalog.sable_x4.cfg_speed_cap_pct": 100,
+      "catalog.sable_x4.cfg_max_tilt_deg": 8,
+      "catalog.sable_x4.cfg_heartbeat_s": 5,
+      "catalog.sable_x2.warranty_months": 24
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "formal",
+    "verb": "verbose",
+    "as_of": "2026-09-12",
+    "n_kis": 3
+  }
+}

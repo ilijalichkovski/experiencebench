@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0261",
+  "instruction": "@tech-writers Hey team \u2014 can you please draft an integration guide for internal use? Need it in Markdown and saved to `/app/DOCimed.md` by EOD if possible. As of 2026-09-22, we\u2019re updating our integration resources and this one\u2019s a priority.  \n\nThe guide should cover the following sections:  \n- **Overview**  \n- **Prerequisites**  \n- **Configuration**  \n- **Troubleshooting**  \n\nA critical piece of info to include: the Drift-6 navigation system\u2019s positional accuracy is within 2.5 mm under standard operating conditions. That spec is a key differentiator, so please feature it appropriately in the Overview.  \n\nLet me know if you need clarification, but otherwise proceed with the current internal specs. Thanks!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-09-22",
+    "requires_kis": [
+      "ki_drift6_nav_accuracy_mm"
+    ],
+    "required_values": [
+      30
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 nav accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_nav_accuracy_mm": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2026-09-22",
+    "n_kis": 1
+  }
+}

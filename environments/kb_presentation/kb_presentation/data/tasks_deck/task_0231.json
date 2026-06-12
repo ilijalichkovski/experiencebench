@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0231",
+  "instruction": "Hey team \u2014 can you pull together a quick deck for leadership by next week? Needs to cover where we\u2019re at as of 2026-08-03. Specifically, make sure to include the IP rating for Sable-X4 \u2014 that came up again in the last reliability review. Also need a clear breakdown of Drift-4\u2019s config parameters and what the defaults are; leadership wants to understand baseline settings and flexibility. Keep it concise but clear \u2014 they\u2019re looking for confidence we\u2019ve got the specs locked down. Thanks!",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-08-03",
+    "requires_kis": [
+      "ki_sable_x4_ip_rating",
+      "ki_drift4_config"
+    ],
+    "required_values": [
+      "IP55",
+      2,
+      90,
+      "info",
+      1.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 ip rating",
+      "the configuration parameters and defaults of Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_ip_rating": "2026-07-09",
+      "ki_drift4_config": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2026-08-03",
+    "n_kis": 2
+  }
+}

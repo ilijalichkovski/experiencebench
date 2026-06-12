@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0082",
+  "instruction": "Subject: Urgent: Release Notes Required for Sable-X2 Payload \u2013 Due Immediately  \n\nHi [Technical Writer's Name],  \n\nI need you to prepare a formal release note document **right away**\u2014this is high priority and must be completed today. We\u2019re finalizing internal communications around the latest system update, and we\u2019re missing the official documentation for the Sable-X2 payload rollout.  \n\nPlease create a Markdown document detailing the release and save it directly to `/app/DOC.md`. Use today\u2019s date, **2025-07-19**, as the as-of reference so all specs reflect current configurations.  \n\nThe document must include the following sections with clear headings:  \n\n- **Summary** \u2013 Overview of the release, focusing on the integration and purpose of the Sable-X2 payload.  \n- **Changes** \u2013 Specific updates or modifications introduced with this release, particularly those tied to the Sable-X2 deployment.  \n- **Affected Models** \u2013 List all models impacted by the inclusion of the Sable-X2 payload.  \n- **Upgrade Notes** \u2013 Any procedural, compatibility, or operational guidance required when upgrading to systems featuring the Sable-X2 payload.  \n\nMake sure every point is addressed thoroughly and accurately. This isn\u2019t just internal record-keeping\u2014we\u2019ll be referencing this during tomorrow\u2019s exec review, so precision is critical.  \n\nLet me know if you hit any blockers, but I expect this to be finalized within the next few hours.  \n\nThanks,  \nYara  \nCFO",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-07-19",
+    "requires_kis": [
+      "ki_sable_x2_payload_kg"
+    ],
+    "required_values": [
+      4.0
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_payload_kg": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2025-07-19",
+    "n_kis": 1
+  }
+}

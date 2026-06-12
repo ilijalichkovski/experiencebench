@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0145",
+  "instruction": "Hey Owen \u2014 need a quick release note drafted by EOD. This is urgent \u2014 we\u2019re pushing an update and the field teams need clarity ASAP.  \n\nPlease create a Markdown doc and save it to /app/DOC.md with the following sections, based on current info as of late December 2025:  \n\n- **Summary**  \n- **Changes** \u2013 must include the improvement in Drift-4 navigation accuracy, now within \u00b12 mm under standard operating conditions  \n- **Affected Models** \u2013 all devices running Drift-4 firmware  \n- **Upgrade Notes** \u2013 highlight that calibration routines should be rerun post-update to maintain spec  \n\nMake sure all points are clearly called out. This note goes straight into the patch bundle.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-12-31",
+    "requires_kis": [
+      "ki_drift4_nav_accuracy_mm"
+    ],
+    "required_values": [
+      10
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 nav accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_nav_accuracy_mm": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2025-12-31",
+    "n_kis": 1
+  }
+}

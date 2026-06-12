@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0053",
+  "instruction": "[Task] Create fault code reference doc for Sable-X2  \nFrom: Tom, Marketing Lead  \n\nHey team, can we get a fault code reference doc drafted by EOD? Need it in Markdown and saved to `/app/DOC.md` \u2014 as of 2025-04-10.\n\nJust hit the basics:  \n- Summary  \n- Fault Codes  \n- Recommended Actions  \n\nMake sure the Summary includes the I/O interfaces of the Sable-X2. Keep it clean and internal-use ready. Thanks!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-04-10",
+    "requires_kis": [
+      "ki_sable_x2_interfaces"
+    ],
+    "required_values": [
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)",
+      "net @ n/a (fleet events)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the I/O interfaces of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_interfaces": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "casual",
+    "verb": "terse",
+    "as_of": "2025-04-10",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0110",
+  "instruction": "Hey team\u2014could you please pull together a quick deck for leadership by EOD? Need it to reflect info as of September 27, 2025. Two key bits to include: the current list price for the Drift-8 AMR and an update on Tessera V3\u2019s latest frame rate performance. Keep it clean and on-brand\u2014thanks!",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-09-27",
+    "requires_kis": [
+      "ki_drift8_list_price_usd",
+      "ki_tessera_v3_frame_rate_fps"
+    ],
+    "required_values": [
+      41900,
+      60
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR list price",
+      "Tessera V3 frame rate"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_list_price_usd": "2025-09-22",
+      "ki_tessera_v3_frame_rate_fps": "2025-01-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2025-09-27",
+    "n_kis": 2
+  }
+}

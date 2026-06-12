@@ -1,0 +1,63 @@
+{
+  "task_name": "task_0201",
+  "instruction": "Hey Reggie here\u2014need a new integration guide drafted ASAP and saved to /app/DOC.md. This is for internal use, mid May 2026 specs, so make sure everything reflects current platform states.\n\nDrop a Markdown doc with the following sections: Overview, Prerequisites, Configuration, and Troubleshooting\u2014no exceptions, all four must be in there.\n\nHere\u2019s what needs to be covered:\n- Under Prerequisites, specify the minimum RAM requirement for Cortex 6 Edge devices\n- Also in Prerequisites, include the typical OTA update package size for Cortex 6 Edge\n- In the Overview, work in the field of view specs for the Lumen L2 sensor suite\n\nKeep it precise and technical, but readable for cross-functional teams. No fluff, no external references\u2014just clear details pulled from the kb. Save it straight to /app/DOC.md when you\u2019re done. Let\u2019s get this wrapped by EOD.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-05-15",
+    "requires_kis": [
+      "ki_cortex6_min_ram_mb",
+      "ki_cortex6_ota_size_mb",
+      "ki_lumen_l2_fov_deg"
+    ],
+    "required_values": [
+      1024,
+      320,
+      360
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex 6 Edge min ram",
+      "Cortex 6 Edge ota size",
+      "Lumen L2 fov"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_min_ram_mb": "2026-04-01",
+      "ki_cortex6_ota_size_mb": "2026-04-01",
+      "ki_lumen_l2_fov_deg": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2026-05-15",
+    "n_kis": 3
+  }
+}

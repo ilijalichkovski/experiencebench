@@ -1,0 +1,72 @@
+{
+  "task_name": "task_0245",
+  "instruction": "Reggie,  \nDrop a `/app/solution.py` with `catalog` dict \u2014 pull current values from `/kb` as of mid August 2026.  \n\nNeed:  \n- `catalog[\"sable_x4\"][\"warranty_months\"]` (Sable-X4 warranty)  \n- `catalog[\"sable_x4\"][\"payload_kg\"]` (Sable-X4 payload)  \n- `catalog[\"sable_x2\"][\"fault_E400\"]` through `E601`, `E302`, `E103`, `E404`, `E305` (all Sable-X2 fault codes)  \n\nAdd `assert` for each value. No stubs \u2014 real data from `/kb` only.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-08-18",
+    "requires_kis": [
+      "ki_sable_x4_warranty_months",
+      "ki_sable_x4_payload_kg",
+      "ki_sable_x2_faultcodes"
+    ],
+    "required_values": [
+      12,
+      3.6,
+      "Dock alignment out of tolerance",
+      "Vehicle outside geofence",
+      "Battery below safe reserve",
+      "Drive motor over temperature",
+      "Payload exceeds rated limit",
+      "Sustained wheel slip detected"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 warranty months",
+      "Sable-X4 payload",
+      "the fault codes and meanings for Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_warranty_months": "2026-07-09",
+      "ki_sable_x4_payload_kg": "2026-07-09",
+      "ki_sable_x2_faultcodes": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x4.warranty_months": 12,
+      "catalog.sable_x4.payload_kg": 3.6,
+      "catalog.sable_x2.fault_E400": "Dock alignment out of tolerance",
+      "catalog.sable_x2.fault_E601": "Vehicle outside geofence",
+      "catalog.sable_x2.fault_E302": "Battery below safe reserve",
+      "catalog.sable_x2.fault_E103": "Drive motor over temperature",
+      "catalog.sable_x2.fault_E404": "Payload exceeds rated limit",
+      "catalog.sable_x2.fault_E305": "Sustained wheel slip detected"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2026-08-18",
+    "n_kis": 3
+  }
+}

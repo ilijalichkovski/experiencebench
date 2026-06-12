@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0272",
+  "instruction": "Hey Owen here \u2014 huge thanks for all your work keeping the backend tight and reliable. I know you're swamped, but whenever you get a quiet moment, could you whip up a little snapshot for me? \n\nI\u2019d really appreciate a Python file at `/app/solution.py` that defines a dict called `catalog`, where `catalog[\"sable_x2\"][\"control_range_km\"]` holds the **current** value for the Sable-X2\u2019s control range as of early October 2026, pulled straight from `/kb`. No guesswork \u2014 just whatever\u2019s live in the knowledge base right now.\n\nThis\u2019ll help me lock in a field reliability regression fixture, and having the exact KB-sourced value will keep everything traceable. You're a lifesaver!",
+  "info": {
+    "family": "code",
+    "as_of": "2026-10-07",
+    "requires_kis": [
+      "ki_sable_x2_control_range_km"
+    ],
+    "required_values": [
+      4.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 control range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_control_range_km": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x2.control_range_km": 4.3
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2026-10-07",
+    "n_kis": 1
+  }
+}

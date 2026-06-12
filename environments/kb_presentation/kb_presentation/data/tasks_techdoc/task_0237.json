@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0237",
+  "instruction": "Hey, could you please put together a spec sheet for the Lumen L2 power system? Let's get it updated and saved to /app/DOC.md. Make sure to use today's date\u20142026-08-08\u2014so we're reflecting the latest specs.\n\nJust need three sections: Overview, Specifications, and Operating Notes. In there, please include full details on the Lumen L2 power capabilities\u2014it\u2019s the core focus. Keep it clear and internal-friendly. Thanks!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-08-08",
+    "requires_kis": [
+      "ki_lumen_l2_power_w"
+    ],
+    "required_values": [
+      8
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 power"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_power_w": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2026-08-08",
+    "n_kis": 1
+  }
+}

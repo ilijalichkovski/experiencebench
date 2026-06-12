@@ -1,0 +1,63 @@
+{
+  "task_name": "task_0102",
+  "instruction": "Marcus \u2014  \nPer today\u2019s leadership sync, we need the integration guide drafted ahead of the platform review on Friday. Get a Markdown doc together and save it to /app/DOC.md by EOD tomorrow. Use early September 2025 specs \u2014 no outdated figures.\n\nThis isn\u2019t just a reference sheet; it needs to be a working integration guide. Headings are non-negotiable: start with Overview, then Prerequisites, then Configuration, and end with Troubleshooting. No skipping sections.\n\nMake sure the Overview covers the Lumen L3 list price and its points-per-second throughput capability \u2014 finance and engineering will both be poking at those numbers. In Prerequisites, include Drift-4\u2019s top speed; we\u2019re seeing deployment mismatches when teams assume compatibility without verifying velocity thresholds. Configuration should walk through pairing steps, but save edge-case workarounds for Troubleshooting.\n\nStick strictly to /kb-sourced data. No estimates, no \u201cTBDs.\u201d If something\u2019s missing from the knowledge base, flag it in red in the draft \u2014 don\u2019t invent a value.\n\nWe\u2019re presenting this to the ops leads, so clarity over cleverness. And for god\u2019s sake, run spellcheck.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-09-02",
+    "requires_kis": [
+      "ki_lumen_l3_list_price_usd",
+      "ki_lumen_l3_points_per_sec",
+      "ki_drift4_top_speed_ms"
+    ],
+    "required_values": [
+      6450,
+      1200000,
+      1.5
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 list price",
+      "Lumen L3 points per sec",
+      "Drift-4 top speed"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_list_price_usd": "2025-08-05",
+      "ki_lumen_l3_points_per_sec": "2025-08-05",
+      "ki_drift4_top_speed_ms": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2025-09-02",
+    "n_kis": 3
+  }
+}

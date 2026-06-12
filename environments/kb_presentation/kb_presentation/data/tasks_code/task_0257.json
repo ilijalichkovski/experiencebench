@@ -1,0 +1,72 @@
+{
+  "task_name": "task_0257",
+  "instruction": "hey engineering team \ud83d\udc4b could y\u2019all help me out with a quick thing? i need a little python file dropped at `/app/solution.py` that defines a dict called `catalog`, which should hold the *current* config and mode values for the Sable-X4 platform as of **2026-09-17** \u2014 so make sure it\u2019s pulling from `/kb` and reflects what\u2019s actually live right now, nothing outdated or hardcoded from memory.\n\nspecifically, i need the following keys populated exactly:\n\n- `catalog[\"sable_x4\"][\"mode_manual\"]` \u2192 current state of Sable-X4 manual mode  \n- `catalog[\"sable_x4\"][\"mode_escort\"]` \u2192 current state of Sable-X4 escort mode  \n- `catalog[\"sable_x4\"][\"mode_pick_path\"]` \u2192 current pick path mode setting  \n- `catalog[\"sable_x4\"][\"cfg_standoff_m\"]` \u2192 standoff distance in meters  \n- `catalog[\"sable_x4\"][\"cfg_speed_cap_pct\"]` \u2192 speed cap as a percentage  \n- `catalog[\"sable_x4\"][\"cfg_max_tilt_deg\"]` \u2192 max allowed tilt in degrees  \n- `catalog[\"sable_x4\"][\"cfg_heartbeat_s\"]` \u2192 heartbeat interval in seconds  \n- `catalog[\"sable_x4\"][\"warranty_months\"]` \u2192 warranty duration in months  \n\nthis is basically a snapshot for a CI catalog check and regression baseline, so accuracy matters \u2014 all values should be read directly from `/kb`, no guessing or defaults. nothing else needs to be in the file, just the `catalog` dict with those entries. thanks a ton! \ud83d\ude4c",
+  "info": {
+    "family": "code",
+    "as_of": "2026-09-17",
+    "requires_kis": [
+      "ki_sable_x4_modes",
+      "ki_sable_x4_config",
+      "ki_sable_x4_warranty_months"
+    ],
+    "required_values": [
+      "Direct teleoperation via the Halo console",
+      "Follows a tagged operator at a fixed standoff",
+      "Executes a stored pick-and-place route",
+      0.9,
+      100,
+      8,
+      5,
+      12
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Sable-X4",
+      "the configuration parameters and defaults of Sable-X4",
+      "Sable-X4 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_modes": "2026-07-31",
+      "ki_sable_x4_config": "2026-07-31",
+      "ki_sable_x4_warranty_months": "2026-07-09"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x4.mode_manual": "Direct teleoperation via the Halo console",
+      "catalog.sable_x4.mode_escort": "Follows a tagged operator at a fixed standoff",
+      "catalog.sable_x4.mode_pick_path": "Executes a stored pick-and-place route",
+      "catalog.sable_x4.cfg_standoff_m": 0.9,
+      "catalog.sable_x4.cfg_speed_cap_pct": 100,
+      "catalog.sable_x4.cfg_max_tilt_deg": 8,
+      "catalog.sable_x4.cfg_heartbeat_s": 5,
+      "catalog.sable_x4.warranty_months": 12
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2026-09-17",
+    "n_kis": 3
+  }
+}

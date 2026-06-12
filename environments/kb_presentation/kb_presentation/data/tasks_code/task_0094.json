@@ -1,0 +1,63 @@
+{
+  "task_name": "task_0094",
+  "instruction": "Hey team, dropping a quick handoff: could you please write a Python file at /app/solution.py that defines a dictionary called `catalog` with the *current* values as of 2025-08-18, pulled straight from /kb?  \n\nWe need exactly these entries:  \n- `catalog[\"sable_x3\"][\"mode_patrol\"]` (Sable-X3 patrol mode)  \n- `catalog[\"sable_x3\"][\"mode_escort\"]` (Sable-X3 escort mode)  \n- `catalog[\"sable_x3\"][\"mode_pick_path\"]` (Sable-X3 pick path mode)  \n- `catalog[\"sable_x3\"][\"mode_charge_seek\"]` (Sable-X3 charge seek mode)  \n- `catalog[\"drift4\"][\"turning_radius_m\"]` (Drift-4 turning radius in meters)  \n\nAlso, include `assert` statements next to each value to document what\u2019s expected. This\u2019ll help us catch regressions and keep the CI catalog in sync. Thanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2025-08-18",
+    "requires_kis": [
+      "ki_sable_x3_modes",
+      "ki_drift4_turning_radius_m"
+    ],
+    "required_values": [
+      "Continuous loop of a defined waypoint set",
+      "Follows a tagged operator at a fixed standoff",
+      "Executes a stored pick-and-place route",
+      "Autonomously returns to the nearest free dock",
+      0.58
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Sable-X3",
+      "Drift-4 turning radius"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_modes": "2025-07-01",
+      "ki_drift4_turning_radius_m": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x3.mode_patrol": "Continuous loop of a defined waypoint set",
+      "catalog.sable_x3.mode_escort": "Follows a tagged operator at a fixed standoff",
+      "catalog.sable_x3.mode_pick_path": "Executes a stored pick-and-place route",
+      "catalog.sable_x3.mode_charge_seek": "Autonomously returns to the nearest free dock",
+      "catalog.drift4.turning_radius_m": 0.58
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2025-08-18",
+    "n_kis": 2
+  }
+}

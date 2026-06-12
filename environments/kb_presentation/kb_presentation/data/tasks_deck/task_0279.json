@@ -1,0 +1,60 @@
+{
+  "task_name": "task_0279",
+  "instruction": "hey team \u2014 need a deck pulled together ASAP for the product leadership sync this week, ideally by tomorrow morning. we\u2019re finalizing Q4 planning and they\u2019re asking for a consolidated view on Drift-6 as of mid October 2026.\n\ncan you prepare slides that cover: how Drift-6\u2019s operating modes are currently configured in production, the latest Cortex OS updates impacting stability and rollout, and the current seat pricing for Halo Fleet Manager? all three points are critical \u2014 leadership wants clarity before approving next quarter\u2019s ops budget.\n\nlet me know if you hit snags, but please treat this as top priority.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-10-17",
+    "requires_kis": [
+      "ki_drift6_modes",
+      "ki_halo_seat_price_usd",
+      "ki_cortex_latest_version"
+    ],
+    "required_values": [
+      "Autonomously returns to the nearest free dock",
+      "Executes a stored pick-and-place route",
+      "Follows a tagged operator at a fixed standoff",
+      243,
+      "6.1"
+    ],
+    "forbidden_values": [
+      270
+    ],
+    "required_topics": [
+      "the operating modes of Drift-6",
+      "Halo Fleet Manager seat price",
+      "Cortex OS latest"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_modes": "2025-03-22",
+      "ki_halo_seat_price_usd": "2025-03-20",
+      "ki_cortex_latest_version": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2026-10-17",
+    "n_kis": 3
+  }
+}

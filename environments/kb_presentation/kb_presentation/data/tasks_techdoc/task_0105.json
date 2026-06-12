@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0105",
+  "instruction": "Hey Ko, we need an integration guide pulled together ASAP\u2014save it to /app/DOC.md in Markdown format. Make sure it\u2019s dated as of September 12, 2025, so we\u2019re aligned with current specs. I need it to cover the Lumen L3 range integration, including all relevant details on setup and compatibility, and don\u2019t forget to include the Drift-4 weight specs\u2014how it impacts calibration and mounting requirements. Structure it with these sections: Overview, Prerequisites, Configuration, and Troubleshooting. Each needs to be clearly laid out so firmware and field teams can act on it immediately. This is high-priority for the field deploy next week, so let\u2019s get it locked down today.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-09-12",
+    "requires_kis": [
+      "ki_lumen_l3_range_m",
+      "ki_drift4_weight_kg"
+    ],
+    "required_values": [
+      95,
+      155
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 range",
+      "Drift-4 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_range_m": "2025-08-05",
+      "ki_drift4_weight_kg": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2025-09-12",
+    "n_kis": 2
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "task_name": "task_0155",
+  "instruction": "Hey, just wanted to put a quick request in for a slide deck we're prepping for some prospective customers next week. I'd really appreciate your help putting something together by end of day Thursday if possible \u2014 thank you so much in advance.\n\nWe need it to cover a few key points, all based on the latest info as of February 4, 2026. First, can we include the updated flight time specs for the Sable-X3? Prospects have been asking how long it can stay operational in standard conditions. \n\nAlso, it\u2019d be great to have a clear breakdown of the fault codes and what each one means for the Sable-X3 \u2014 not the full diagnostic manual, but enough that a new operator could understand the alerts at a glance.\n\nThen, for the Drift-4, let\u2019s highlight the current supported payload capacity \u2014 particularly what it can carry with stability across mixed terrain. \n\nAnd finally, I\u2019d like to feature the Lumen L2\u2019s effective range under real-world conditions, especially in low-light or obstructed environments.\n\nMake sure it all feels cohesive and customer-friendly. Nothing too technical, but solid enough that they walk away confident in the hardware. Again, really appreciate you jumping on this.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-02-04",
+    "requires_kis": [
+      "ki_sable_x3_flight_time_min",
+      "ki_sable_x3_faultcodes",
+      "ki_drift4_payload_kg",
+      "ki_lumen_l2_range_m"
+    ],
+    "required_values": [
+      52,
+      "Fleet link lost > 5 s",
+      "Dock alignment out of tolerance",
+      "Firmware older than required",
+      "LiDAR returns lost > 200 ms",
+      "Battery below safe reserve",
+      "Payload exceeds rated limit",
+      "Primary sensor occluded",
+      48,
+      148
+    ],
+    "forbidden_values": [
+      54,
+      135
+    ],
+    "required_topics": [
+      "Sable-X3 flight time",
+      "the fault codes and meanings for Sable-X3",
+      "Drift-4 payload",
+      "Lumen L2 range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_flight_time_min": "2025-06-12",
+      "ki_sable_x3_faultcodes": "2025-07-01",
+      "ki_drift4_payload_kg": "2024-09-15",
+      "ki_lumen_l2_range_m": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2026-02-04",
+    "n_kis": 4
+  }
+}

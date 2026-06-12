@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0256",
+  "instruction": "**[JIRA: FR-882]**  \n**Summary:** Request for Internal Fault Code Reference Document \u2013 Orveon Dock D1  \n**Reporter:** Owen, Field Reliability Lead  \n**Priority:** High  \n**Component:** Technical Documentation  \n**As-of Date:** September 12, 2026  \n\nPlease prepare a Markdown-format fault code reference document for internal use, to be saved at `/app/DOC.md`, reflecting product specifications current as of **September 12, 2026**.  \n\nThis document must include the following sections:\n\n- **Summary**  \n- **Fault Codes**  \n- **Recommended Actions**\n\nThe content must cover the Orveon Dock D1, specifically addressing its **footprint m2** configuration. All relevant fault codes associated with this model and their corresponding recommended field actions are to be included based on current knowledge base entries.  \n\nEnsure clarity and consistency with internal terminology. This reference will be used by field engineers and support teams to expedite diagnostics and repairs. Final document must be saved to the designated path without delay.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-09-12",
+    "requires_kis": [
+      "ki_dock_d1_footprint_m2"
+    ],
+    "required_values": [
+      0.83
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Orveon Dock D1 footprint m2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_dock_d1_footprint_m2": "2025-04-18"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-09-12",
+    "n_kis": 1
+  }
+}

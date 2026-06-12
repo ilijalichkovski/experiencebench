@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0152",
+  "instruction": "Hey, got a sec? We need to get the Lumen L2 fov fault code reference doc updated ASAP and finalized by end of day. Can you please draft it in Markdown and save it to /app/DOC.md?  \n\nWe\u2019re seeing more field tickets related to Lumen L2 fov, and support\u2019s flying blind without clear guidance. Please pull together a reference doc as of mid January 2026, covering everything we currently know.  \n\nMake sure it includes these sections:  \n- **Summary** \u2013 brief overview of the Lumen L2 fov system and its role  \n- **Fault Codes** \u2013 list all known fault codes specific to the fov subsystem, with descriptions and severity levels  \n- **Recommended Actions** \u2013 step-by-step guidance for support teams to triage, diagnose, and escalate each code  \n\nDouble-check the kb for the latest entries\u2014don\u2019t add anything speculative. This needs to be accurate and field-ready. Let me know if you hit any blockers.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-01-20",
+    "requires_kis": [
+      "ki_lumen_l2_fov_deg"
+    ],
+    "required_values": [
+      360
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 fov"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_fov_deg": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2026-01-20",
+    "n_kis": 1
+  }
+}

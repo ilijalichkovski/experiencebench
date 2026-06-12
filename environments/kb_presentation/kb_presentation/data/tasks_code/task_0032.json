@@ -1,0 +1,66 @@
+{
+  "task_name": "task_0032",
+  "instruction": "Meeting-prep note from Yara, CFO:\n\nHey \u2014 really appreciate the help getting these specs locked down ahead of the product roadmap review. For the financial modeling, I need a precise snapshot of certain hardware specs as of February 4, 2025. Could you please write a Python file at `/app/solution.py` that defines a dictionary called `catalog`, where each entry pulls the current value from `/kb`?\n\nI need exactly these fields included:\n- `catalog[\"tessera_v3\"][\"frame_rate_fps\"]` for the current frame rate of Tessera V3\n- `catalog[\"tessera_v3\"][\"power_w\"]` for its power draw in watts\n- `catalog[\"drift4\"][\"iface_RTSP\"]`, `catalog[\"drift4\"][\"iface_EtherCAT\"]`, and `catalog[\"drift4\"][\"iface_USB-C\"]` reflecting the current interface availability on Drift-4\n\nPlease make sure all values are pulled from `/kb` as of February 4, 2025 \u2014 no defaults or guesses. Also, wrap each one with an `assert` statement in the file to document the expected value for auditability. This will be used as a regression fixture, so accuracy and traceability are key. Thanks again \u2014 this helps us align finance tightly with the latest engineering baseline.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-02-04",
+    "requires_kis": [
+      "ki_tessera_v3_frame_rate_fps",
+      "ki_tessera_v3_power_w",
+      "ki_drift4_interfaces"
+    ],
+    "required_values": [
+      60,
+      6.9,
+      "net @ n/a (camera stream)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ 10 Gbps (service + logs)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V3 frame rate",
+      "Tessera V3 power",
+      "the I/O interfaces of Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v3_frame_rate_fps": "2025-01-15",
+      "ki_tessera_v3_power_w": "2025-01-15",
+      "ki_drift4_interfaces": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.tessera_v3.frame_rate_fps": 60,
+      "catalog.tessera_v3.power_w": 6.9,
+      "catalog.drift4.iface_RTSP": "net @ n/a (camera stream)",
+      "catalog.drift4.iface_EtherCAT": "bus @ 100 Mbps (high-rate telemetry)",
+      "catalog.drift4.iface_USB-C": "io @ 10 Gbps (service + logs)"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2025-02-04",
+    "n_kis": 3
+  }
+}

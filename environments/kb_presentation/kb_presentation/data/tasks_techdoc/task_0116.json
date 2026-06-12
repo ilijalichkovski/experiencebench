@@ -1,0 +1,61 @@
+{
+  "task_name": "task_0116",
+  "instruction": "Idris here \u2014 could you please draft the release note for the upcoming Drift-8 AMR update ahead of tomorrow\u2019s engineering sync? Let\u2019s keep it in Markdown and save it to /app/DOC.md so it\u2019s accessible for review. We\u2019re working off the current state as of 2025-10-22, so please reflect the latest specs.\n\nThe document should include the following sections: Summary, Changes, Affected Models, and Upgrade Notes. Under Summary, give a concise overview of the release\u2019s purpose and scope. In Changes, detail any updates or modifications introduced\u2014specifically call out the configuration and supported protocols of the I/O interfaces on the Drift-8 AMR, as well as the integration and power delivery specs related to Lumen L2. The Affected Models section should explicitly list the Drift-8 AMR as the impacted unit. Finally, in Upgrade Notes, provide guidance for teams and operators, including any dependencies or considerations when upgrading systems that rely on the Lumen L2 power interface or connect via the updated I/O ports. Let me know if you need clarification from hardware or firmware teams before finalizing.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-10-22",
+    "requires_kis": [
+      "ki_drift8_interfaces",
+      "ki_lumen_l2_power_w"
+    ],
+    "required_values": [
+      "net @ n/a (fleet events)",
+      "io @ n/a (aux peripherals)",
+      "io @ 10 Gbps (service + logs)",
+      8
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the I/O interfaces of Drift-8 AMR",
+      "Lumen L2 power"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_interfaces": "2025-09-27",
+      "ki_lumen_l2_power_w": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2025-10-22",
+    "n_kis": 2
+  }
+}

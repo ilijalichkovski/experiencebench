@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0297",
+  "instruction": "[Ops-1384] \u2013 Snapshot current hardware spec data into Python catalog for Dec 2026\n\nFrom: Reggie, Operations Lead  \nPriority: Medium  \nLabels: data-ingestion, infra, catalog\n\nHey team,\n\nAs we wrap up the Q4 hardware validation cycle, could we get a lightweight Python catalog file stood up to capture a point-in-time view of key platform specs as of early December 2026?\n\nPlease write a file to `/app/solution.py` that defines a dictionary named `catalog`. This should hold the *current, verified* values as recorded in `/kb` \u2014 nothing historical or inferred.\n\nSpecifically, include these (entity, attribute) pairs:\n\n- `catalog[\"drift8\"][\"weight_kg\"]` \u2014 the current assembled weight of the Drift-8 AMR  \n- `catalog[\"tessera_v4\"][\"power_w\"]` \u2014 the standard operational power draw of the Tessera V4 unit\n\nMake sure the values are pulled directly from `/kb` as of early December 2026 \u2014 this\u2019ll serve as our reference snapshot for the upcoming regression checks and CI validation pipeline.\n\nThanks! Let me know if the source data needs a refresh first.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-12-06",
+    "requires_kis": [
+      "ki_drift8_weight_kg",
+      "ki_tessera_v4_power_w"
+    ],
+    "required_values": [
+      215,
+      5.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR weight",
+      "Tessera V4 power"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_weight_kg": "2025-09-22",
+      "ki_tessera_v4_power_w": "2026-02-14"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift8.weight_kg": 215,
+      "catalog.tessera_v4.power_w": 5.3
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2026-12-06",
+    "n_kis": 2
+  }
+}

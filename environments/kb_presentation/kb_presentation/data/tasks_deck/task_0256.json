@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0256",
+  "instruction": "Issue: Request for Sales Presentation Deck  \nReporter: Owen, Field Reliability Lead  \nPriority: High  \nComponent: Sales Enablement  \nDue Date: 2026-09-17  \n\nA presentation deck is required for the upcoming regional sales meetings, to be delivered no later than September 17, 2026, reflecting current product specifications as of September 12, 2026.\n\nThe deck must include clear, visually supported detail on the Orveon Dock D1 unit, specifically its physical footprint measured in square meters, to support space-planning discussions with commercial clients. All technical details must be validated against the latest internal product records as of the stated date to ensure alignment with current field requirements.\n\nEnsure the content is tailored for a regional sales audience\u2014concise, application-focused, and free of engineering jargon. The final deliverable must be brand-compliant and suitable for direct use in customer-facing presentations.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-09-12",
+    "requires_kis": [
+      "ki_dock_d1_footprint_m2"
+    ],
+    "required_values": [
+      0.83
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Orveon Dock D1 footprint m2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_dock_d1_footprint_m2": "2025-04-18"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-09-12",
+    "n_kis": 1
+  }
+}

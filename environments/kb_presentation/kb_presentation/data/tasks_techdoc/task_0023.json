@@ -1,0 +1,60 @@
+{
+  "task_name": "task_0023",
+  "instruction": "Prepare fault code reference for Sable-X2, to be saved as /app/DOC.md as of January 5, 2025.  \nInclude: Summary (covering I/O interfaces of Sable-X2 and Drift-4 charge time), Fault Codes, and Recommended Actions.  \nEnsure all sections are present and based on current specifications.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-01-05",
+    "requires_kis": [
+      "ki_sable_x2_interfaces",
+      "ki_drift4_charge_time_h"
+    ],
+    "required_values": [
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)",
+      "net @ n/a (fleet events)",
+      2.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the I/O interfaces of Sable-X2",
+      "Drift-4 charge time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_interfaces": "2024-12-30",
+      "ki_drift4_charge_time_h": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "formal",
+    "verb": "terse",
+    "as_of": "2025-01-05",
+    "n_kis": 2
+  }
+}

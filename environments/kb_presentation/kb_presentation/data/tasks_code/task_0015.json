@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0015",
+  "instruction": "Hey\u2014can you generate a Python file at /app/solution.py for me by EOD? We need it to define a dictionary called `catalog` that captures a snapshot of specific current values from /kb as of 2024-12-01. This is to lock in accurate reference data for docs build and CI validation.\n\nSpecifically, the script should expose `catalog[\"cortex\"][\"supported_models\"]`, pulling the up-to-date list of supported models for Cortex OS directly from the knowledge base. Nothing hardcoded or inferred\u2014just the real, current values from /kb.\n\nThis will feed into catalog consistency checks and doc gen, so accuracy matters. Let me know if anything in /kb looks ambiguous.",
+  "info": {
+    "family": "code",
+    "as_of": "2024-12-01",
+    "requires_kis": [
+      "ki_cortex_supported_models"
+    ],
+    "required_values": [
+      "Drift + Sable"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex OS supported models"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex_supported_models": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.cortex.supported_models": "Drift + Sable"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2024-12-01",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0223",
+  "instruction": "To: Field-Reliability Engineers  \nFrom: Yara, Chief Financial Officer  \nDate: 2026-07-14  \nSubject: Request for Presentation Materials on Sable Product Line Financials  \n\nPlease prepare a comprehensive slide deck for an upcoming review session with the field-reliability team. This presentation should be based on data current as of 2026-07-14 and must be aligned with internal financial and product documentation.\n\nThe deck is to include an overview of the Sable-X4 camera\u2019s performance metrics as they relate to in-field durability and support costs, ensuring clarity on how design specifications impact long-term reliability and total cost of ownership. Additionally, the materials must detail the current list price for the Sable-X2 model, including any recent revisions to pricing structure and the implications for service planning and customer deployment strategies.\n\nAll figures and product details must be drawn exclusively from the internal knowledge base to ensure accuracy and brand consistency. The presentation should be technically grounded yet accessible to an engineering audience, emphasizing financial insights that inform product reliability assessments.\n\nKindly ensure the final deck is submitted for review by end of week.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-07-14",
+    "requires_kis": [
+      "ki_sable_x4_camera_mp",
+      "ki_sable_x2_list_price_usd"
+    ],
+    "required_values": [
+      24,
+      10600
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 camera",
+      "Sable-X2 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_camera_mp": "2026-07-09",
+      "ki_sable_x2_list_price_usd": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-07-14",
+    "n_kis": 2
+  }
+}

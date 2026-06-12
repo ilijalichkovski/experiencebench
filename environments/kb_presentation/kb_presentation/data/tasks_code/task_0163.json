@@ -1,0 +1,63 @@
+{
+  "task_name": "task_0163",
+  "instruction": "Hey, this is Ravi from RevOps. I need a quick turnaround on a Python file at /app/solution.py \u2014 just a plain script that defines a dict called `catalog`. As of 2026-02-09, populate it with current values pulled directly from /kb, no defaults. Specifically, for entity \"drift8\", include the current values for mode_patrol, mode_charge_seek, mode_manual, and mode_escort. Also include the ip_rating for \"sable_x2\". So that\u2019s catalog[\"drift8\"][\"mode_patrol\"], and so on for the rest. Make sure each entry in the dict reflects exactly what's in /kb today. Also add assert statements right below each assignment verifying the actual value \u2014 treat it like a regression-safe snapshot. This will feed into the CI catalog sync, so accuracy matters. Thanks, appreciate it.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-02-09",
+    "requires_kis": [
+      "ki_drift8_modes",
+      "ki_sable_x2_ip_rating"
+    ],
+    "required_values": [
+      "Continuous loop of a defined waypoint set",
+      "Autonomously returns to the nearest free dock",
+      "Direct teleoperation via the Halo console",
+      "Follows a tagged operator at a fixed standoff",
+      "IP54"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Drift-8 AMR",
+      "Sable-X2 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_modes": "2025-09-27",
+      "ki_sable_x2_ip_rating": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift8.mode_patrol": "Continuous loop of a defined waypoint set",
+      "catalog.drift8.mode_charge_seek": "Autonomously returns to the nearest free dock",
+      "catalog.drift8.mode_manual": "Direct teleoperation via the Halo console",
+      "catalog.drift8.mode_escort": "Follows a tagged operator at a fixed standoff",
+      "catalog.sable_x2.ip_rating": "IP54"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "brisk",
+    "verb": "medium",
+    "as_of": "2026-02-09",
+    "n_kis": 2
+  }
+}

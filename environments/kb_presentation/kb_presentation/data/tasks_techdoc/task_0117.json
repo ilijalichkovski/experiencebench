@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0117",
+  "instruction": "To: Technical Writing Team  \nFrom: Yara, CFO  \nDate: October 22, 2025  \n\nSubject: Request for Release Note Documentation \u2013 Sable-X3 Update  \n\nHey team,\n\nHope you're all doing well. I\u2019m sending over a quick formal ask for a release note that we need finalized and saved to `/app/DOC.md` as soon as possible. Even though this is coming from me on the finance side, we\u2019re rolling out some important hardware updates that\u2019ll impact client contracts and deployment planning, so we need clear, accurate docs in place.\n\nPlease produce a Markdown-formatted release note, current as of **October 22, 2025**, detailing the latest updates around the Sable-X3 unit\u2014specifically, we need it to reflect the latest confirmed specs, particularly around durability and environmental resistance. This will help field teams and partners communicate properly with clients.\n\nThe document needs to include the following sections, each as a heading:\n\n- **Summary**  \n- **Changes**  \n- **Affected Models**  \n- **Upgrade Notes**\n\nUnder **Summary**, give a brief but clear overview of the update, focusing on the new ingress protection level achieved. In **Changes**, list the specific update related to the Sable-X3\u2019s IP rating\u2014make it clear what\u2019s new and when it took effect. For **Affected Models**, confirm that only the Sable-X3 is impacted by this specific change. Then in **Upgrade Notes**, include guidance about what this means for installation environments, maintenance, and any operational implications due to the new IP rating.\n\nMake sure all information reflects the current state of the product as of **October 22, 2025**\u2014no outdated specs. This doc will be referenced across departments, so precision matters, even if the tone stays clear and approachable.\n\nOnce it\u2019s ready, just save it to `/app/DOC.md`. Let me know if you hit any snags.\n\nThanks,  \nYara",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-10-22",
+    "requires_kis": [
+      "ki_sable_x3_ip_rating"
+    ],
+    "required_values": [
+      "IP55"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_ip_rating": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2025-10-22",
+    "n_kis": 1
+  }
+}

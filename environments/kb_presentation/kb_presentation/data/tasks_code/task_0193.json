@@ -1,0 +1,67 @@
+{
+  "task_name": "task_0193",
+  "instruction": "To: Engineering Team  \nFrom: Mei, Chief Revenue Officer  \nDate: Late April 2026  \nSubject: Snapshot Request for Current Product Specs \u2013 Python Catalog Needed  \n\nHey folks,\n\nHope things are running smoothly on your end. I'm putting together a client-facing summary and need a quick but precise snapshot of certain current product configurations as they stand in late April 2026. Could you help me lock in a reference point by writing a Python file at `/app/solution.py`?\n\nThe file should define a dictionary called `catalog` where `catalog[entity_id][attribute]` reflects the current value pulled directly from `/kb`\u2014no defaults, no guesses, just what's live right now.\n\nPlease include exactly these entries:\n\n- `catalog[\"cortex6\"][\"ota_size_mb\"]` \u2013 OTA package size for Cortex 6 Edge  \n- `catalog[\"cortex6\"][\"latest_version\"]` \u2013 Latest released version of Cortex 6 Edge  \n- `catalog[\"drift6\"][\"cfg_standoff_m\"]` \u2013 Drift-6 configuration for standoff distance in meters  \n- `catalog[\"drift6\"][\"cfg_heartbeat_s\"]` \u2013 Drift-6 heartbeat interval in seconds  \n- `catalog[\"drift6\"][\"cfg_log_level\"]` \u2013 Drift-6 logging verbosity setting  \n- `catalog[\"drift6\"][\"cfg_speed_cap_pct\"]` \u2013 Drift-6 speed cap percentage  \n\nAlso, add `assert` statements right after each assignment in the script to document the actual current values observed in `/kb`. This helps make the file self-validating and doubles as clear documentation.\n\nLet me know if anything looks off or stale\u2014we want this to reflect the real, deployed state as of now.\n\nThanks!  \nMei",
+  "info": {
+    "family": "code",
+    "as_of": "2026-04-30",
+    "requires_kis": [
+      "ki_cortex6_ota_size_mb",
+      "ki_cortex6_latest_version",
+      "ki_drift6_config"
+    ],
+    "required_values": [
+      320,
+      "6.4",
+      1.0,
+      "warn",
+      100
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex 6 Edge ota size",
+      "Cortex 6 Edge latest",
+      "the configuration parameters and defaults of Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_ota_size_mb": "2026-04-01",
+      "ki_cortex6_latest_version": "2026-04-01",
+      "ki_drift6_config": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.cortex6.ota_size_mb": 320,
+      "catalog.cortex6.latest_version": "6.4",
+      "catalog.drift6.cfg_standoff_m": 1.0,
+      "catalog.drift6.cfg_heartbeat_s": 1,
+      "catalog.drift6.cfg_log_level": "warn",
+      "catalog.drift6.cfg_speed_cap_pct": 100
+    }
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2026-04-30",
+    "n_kis": 3
+  }
+}

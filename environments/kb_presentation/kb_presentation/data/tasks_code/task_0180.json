@@ -1,0 +1,61 @@
+{
+  "task_name": "task_0180",
+  "instruction": "Hey Ko, hope you're doing well! I really appreciate all the thoughtful work you've been putting into the firmware side of things\u2014your attention to detail doesn't go unnoticed, and it's making a huge difference in how smoothly the integration pieces are coming together.\n\nI\u2019ve got a small but time-sensitive ask that I\u2019d love your help with. For an internal consistency check and as a reference snapshot for next week\u2019s regression testing, could you please generate a Python file at `/app/solution.py` that defines a dictionary called `catalog`? The values should reflect the *current* state of the knowledge base as of **2026-03-21**, pulled directly from `/kb`, nothing interpolated or stale.\n\nSpecifically, we need the following entries included exactly:\n\n- `catalog[\"tessera_v4\"][\"fov_deg\"]` \u2014 this should hold the current field of view value for Tessera V4\n- `catalog[\"drift4\"][\"mode_patrol\"]` \u2014 Drift-4\u2019s patrol mode configuration\n- `catalog[\"drift4\"][\"mode_escort\"]` \u2014 Drift-4\u2019s escort mode settings\n- `catalog[\"drift4\"][\"mode_charge_seek\"]` \u2014 the charge_seek mode parameters for Drift-4\n\nThis will serve as our golden reference for the CI catalog pipeline this sprint, so accuracy straight from `/kb` is key. No defaults or fallbacks\u2014just the live values as they stand today.\n\nThanks again for always being so reliable with these precision asks. Let me know if anything looks off or ambiguous in the kb paths, but I\u2019m confident you\u2019ve got the right context.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-03-21",
+    "requires_kis": [
+      "ki_tessera_v4_fov_deg",
+      "ki_drift4_modes"
+    ],
+    "required_values": [
+      70,
+      "Continuous loop of a defined waypoint set",
+      "Follows a tagged operator at a fixed standoff",
+      "Autonomously returns to the nearest free dock"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 fov",
+      "the operating modes of Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_fov_deg": "2026-02-14",
+      "ki_drift4_modes": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.tessera_v4.fov_deg": 70,
+      "catalog.drift4.mode_patrol": "Continuous loop of a defined waypoint set",
+      "catalog.drift4.mode_escort": "Follows a tagged operator at a fixed standoff",
+      "catalog.drift4.mode_charge_seek": "Autonomously returns to the nearest free dock"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2026-03-21",
+    "n_kis": 2
+  }
+}

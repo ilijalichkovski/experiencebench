@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0012",
+  "instruction": "Hey team \u2014 quick handoff from my side.  \n\nWe\u2019re prepping for the Q4 hardware spec freeze and need a clean snapshot of a couple key product specs as they stand today (November 21, 2024). Could you please generate a small Python file at `/app/solution.py` that defines a dict called `catalog`? This should reflect only the current values pulled straight from `/kb` \u2014 nothing inferred or hardcoded from memory.\n\nSpecifically, we need two entries in there:\n- `catalog[\"lumen_l2\"][\"power_w\"]` for the current power draw (in watts) of the Lumen L2 unit  \n- `catalog[\"drift4\"][\"weight_kg\"]` for the up-to-date shipping weight (in kg) of the Drift-4 model  \n\nThese will feed into a regression check for the deployment pipeline, so accuracy and sourcing strictly from `/kb` is key. Let me know if anything looks off or inconsistent in the source data.  \n\nThanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2024-11-21",
+    "requires_kis": [
+      "ki_lumen_l2_power_w",
+      "ki_drift4_weight_kg"
+    ],
+    "required_values": [
+      8,
+      155
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 power",
+      "Drift-4 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_power_w": "2024-10-20",
+      "ki_drift4_weight_kg": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.lumen_l2.power_w": 8,
+      "catalog.drift4.weight_kg": 155
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2024-11-21",
+    "n_kis": 2
+  }
+}

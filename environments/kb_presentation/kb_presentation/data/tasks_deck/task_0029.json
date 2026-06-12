@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0029",
+  "instruction": "Handoff Note  \nFrom: Bea, Technical Writer  \nTo: Design Team  \n\nPrepare slide deck for prospective customers as of 2025-01-30. Include coverage of Tessera V3 field of view, Tessera V3 power efficiency, and Lumen L2 millimeter-level accuracy. Ensure technical precision and brand alignment.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-01-30",
+    "requires_kis": [
+      "ki_tessera_v3_fov_deg",
+      "ki_tessera_v3_power_w",
+      "ki_lumen_l2_accuracy_mm"
+    ],
+    "required_values": [
+      120,
+      6.9,
+      28
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V3 fov",
+      "Tessera V3 power",
+      "Lumen L2 accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v3_fov_deg": "2025-01-15",
+      "ki_tessera_v3_power_w": "2025-01-15",
+      "ki_lumen_l2_accuracy_mm": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "formal",
+    "verb": "terse",
+    "as_of": "2025-01-30",
+    "n_kis": 3
+  }
+}

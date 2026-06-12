@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0094",
+  "instruction": "Hey\u2014can you draft the release note for me and drop it at /app/DOC.md?  \nJust needs to be a quick one in Markdown, current as of 2025-08-18.  \n\nHeadings: Summary, Changes, Affected Models, Upgrade Notes.  \n\nInclude the Sable-X3's operating modes and Drift-4's turning radius.  \nThanks!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-08-18",
+    "requires_kis": [
+      "ki_sable_x3_modes",
+      "ki_drift4_turning_radius_m"
+    ],
+    "required_values": [
+      "Continuous loop of a defined waypoint set",
+      "Follows a tagged operator at a fixed standoff",
+      "Executes a stored pick-and-place route",
+      "Autonomously returns to the nearest free dock",
+      0.58
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Sable-X3",
+      "Drift-4 turning radius"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_modes": "2025-07-01",
+      "ki_drift4_turning_radius_m": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2025-08-18",
+    "n_kis": 2
+  }
+}

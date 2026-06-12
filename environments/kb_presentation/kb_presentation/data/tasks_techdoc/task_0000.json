@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0000",
+  "instruction": "MEMO  \nTO: Engineering Team  \nFROM: Bea, Technical Writer  \nDATE: November 1, 2024  \nSUBJECT: URGENT: Request for Integration Guide \u2013 Immediate Action Required  \n\nPrepare a comprehensive integration guide in Markdown format and save to /app/DOC.md by EOD. Use current specifications as of November 1, 2024.  \n\nDocument must include the following sections:  \n- **Overview**  \n- **Prerequisites** \u2013 Clearly state the minimum RAM requirement for Cortex OS  \n- **Configuration**  \n- **Troubleshooting**  \n\nThis is time-sensitive. No omissions permitted. Ensure all coverage points from /kb are accurately reflected.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2024-11-01",
+    "requires_kis": [
+      "ki_cortex_min_ram_mb"
+    ],
+    "required_values": [
+      512
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex OS min ram"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex_min_ram_mb": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "urgent",
+    "verb": "terse",
+    "as_of": "2024-11-01",
+    "n_kis": 1
+  }
+}

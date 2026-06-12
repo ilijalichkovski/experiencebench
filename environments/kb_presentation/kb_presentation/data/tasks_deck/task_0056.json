@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0056",
+  "instruction": "Hey team \u2014 flagging this as urgent: I need a slide deck pulled together for the exec staff by EOD tomorrow, using data as of May 10, 2025. This is high-visibility and they\u2019re specifically asking for a clear breakdown on Sable-X2\u2019s max speed performance \u2014 we need to show we\u2019re on top of the technical benchmarks and how they align with real-world throughput scenarios. Make sure the numbers are current and scrubbed from the latest test logs; no estimates. Deck\u2019s got to be tight, on-brand, and ready for board-adjacent eyes. Let\u2019s move quickly on this.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-05-10",
+    "requires_kis": [
+      "ki_sable_x2_max_speed_ms"
+    ],
+    "required_values": [
+      21.2
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 max speed"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_max_speed_ms": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2025-05-10",
+    "n_kis": 1
+  }
+}

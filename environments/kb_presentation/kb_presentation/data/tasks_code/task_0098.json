@@ -1,0 +1,67 @@
+{
+  "task_name": "task_0098",
+  "instruction": "Hi, could you please prepare a Python file at /app/solution.py that defines a dictionary named `catalog` with the current specifications as of August 23, 2025, pulled exclusively from /kb? We need this for an updated CI catalog snapshot.\n\nSpecifically, include the following entries:\n- `catalog[\"lumen_l3\"][\"accuracy_mm\"]` for the Lumen L3's current accuracy in millimeters\n- `catalog[\"lumen_l3\"][\"range_m\"]` for the Lumen L3's operational range in meters\n- `catalog[\"cortex\"][\"min_ram_mb\"]` reflecting Cortex OS\u2019s minimum required RAM in MB\n- `catalog[\"sable_x3\"][\"ip_rating\"]` for the Sable-X3's ingress protection rating\n\nEnsure all values are read directly from /kb as of the specified date\u2014no defaults or placeholders. This will serve as a reference fixture for downstream validation.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-08-23",
+    "requires_kis": [
+      "ki_lumen_l3_accuracy_mm",
+      "ki_lumen_l3_range_m",
+      "ki_cortex_min_ram_mb",
+      "ki_sable_x3_ip_rating"
+    ],
+    "required_values": [
+      40,
+      95,
+      512,
+      "IP55"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 accuracy mm",
+      "Lumen L3 range",
+      "Cortex OS min ram",
+      "Sable-X3 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_accuracy_mm": "2025-08-05",
+      "ki_lumen_l3_range_m": "2025-08-05",
+      "ki_cortex_min_ram_mb": "2024-08-01",
+      "ki_sable_x3_ip_rating": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.lumen_l3.accuracy_mm": 40,
+      "catalog.lumen_l3.range_m": 95,
+      "catalog.cortex.min_ram_mb": 512,
+      "catalog.sable_x3.ip_rating": "IP55"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2025-08-23",
+    "n_kis": 4
+  }
+}

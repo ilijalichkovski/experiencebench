@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0047",
+  "instruction": "MEMORANDUM  \nFROM: Lena, Product Manager  \nTO: Technical Writing Team  \nDATE: March 31, 2025  \nSUBJECT: Request for Drift-4 Battery Spec Sheet  \n\nPrepare a Markdown spec sheet for the Drift-4 battery and save it to /app/DOC.md.  \n\nDocument must include the following sections:  \n- Overview  \n- Specifications  \n- Operating Notes  \n\nEnsure all content reflects current specifications as of March 31, 2025, based on internal knowledge base records.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-03-31",
+    "requires_kis": [
+      "ki_drift4_battery_kwh"
+    ],
+    "required_values": [
+      1.4
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 battery"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_battery_kwh": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2025-03-31",
+    "n_kis": 1
+  }
+}

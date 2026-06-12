@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0119",
+  "instruction": "Subject: Urgent: Integration Guide Needed by EOD  \n\nDana here \u2014 need a Markdown integration guide drafted and saved to /app/DOC.md ASAP, using specs current as of late October 2025. This is urgent.  \n\nDocument must include these sections: Overview, Prerequisites, Configuration, Troubleshooting.  \n\nCover the following:  \n- Drift-8 AMR\u2019s navigation accuracy in millimeters  \n- Maximum wind tolerance for Sable-X2  \n\nNo fluff \u2014 just clear, accurate details. Get it done today.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-10-27",
+    "requires_kis": [
+      "ki_drift8_nav_accuracy_mm",
+      "ki_sable_x2_max_wind_ms"
+    ],
+    "required_values": [
+      38,
+      12.6
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR nav accuracy mm",
+      "Sable-X2 max wind"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_nav_accuracy_mm": "2025-09-22",
+      "ki_sable_x2_max_wind_ms": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "urgent",
+    "verb": "terse",
+    "as_of": "2025-10-27",
+    "n_kis": 2
+  }
+}

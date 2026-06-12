@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0244",
+  "instruction": "[JIRA-9476] \u2013 Create static Python catalog of Drift-8 AMR operational modes as of August 18, 2026\n\nHi team,\n\nCould one of you please set up a quick Python fixture for me under `/app/solution.py`? I'm pulling together docs for the next site deployment and need a stable reference snapshot of the current Drift-8 AMR mode configurations as they stand in the knowledge base *as of August 18, 2026*. This will help keep our onboarding materials in sync with actual system state.\n\nWhat I\u2019d like is a simple Python file that defines a dictionary called `catalog`, where each key is an entity ID (just \"drift8\" in this case), and the value is another dictionary mapping specific mode attributes to their current string values pulled *directly from /kb* \u2014 no guessing or hardcoding based on memory.\n\nSpecifically, I need the following entries included:\n\n- `catalog[\"drift8\"][\"mode_patrol\"]` \u2013 current value of the Drift-8 AMR's patrol mode setting  \n- `catalog[\"drift8\"][\"mode_charge_seek\"]` \u2013 current value for charge-seeking behavior  \n- `catalog[\"drift8\"][\"mode_manual\"]` \u2013 current manual control mode configuration  \n- `catalog[\"drift8\"][\"mode_escort\"]` \u2013 current escort mode setting  \n\nPlease make sure all values are pulled exactly as recorded in `/kb` on August 18, 2026. This isn\u2019t a template or example \u2014 I need the real current-state values so we can treat this file like a regression-safe data point for verification and training content.\n\nLet me know if the KB access is spotty or if any of these keys are missing \u2014 I\u2019ll follow up with controls.\n\nThanks!  \n\u2014Bea",
+  "info": {
+    "family": "code",
+    "as_of": "2026-08-18",
+    "requires_kis": [
+      "ki_drift8_modes"
+    ],
+    "required_values": [
+      "Continuous loop of a defined waypoint set",
+      "Autonomously returns to the nearest free dock",
+      "Direct teleoperation via the Halo console",
+      "Follows a tagged operator at a fixed standoff"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Drift-8 AMR"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_modes": "2025-09-27"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift8.mode_patrol": "Continuous loop of a defined waypoint set",
+      "catalog.drift8.mode_charge_seek": "Autonomously returns to the nearest free dock",
+      "catalog.drift8.mode_manual": "Direct teleoperation via the Halo console",
+      "catalog.drift8.mode_escort": "Follows a tagged operator at a fixed standoff"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2026-08-18",
+    "n_kis": 1
+  }
+}

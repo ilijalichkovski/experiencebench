@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0030",
+  "instruction": "Hey, can you whip up a quick Python file at /app/solution.py? Just need a dict called `catalog` with the current values from /kb as of January 30, 2025. Only one entry for now: catalog[\"sable_x2\"][\"payload_kg\"] \u2014 that\u2019s the Sable-X2\u2019s payload in kilograms. Make sure to pull the actual number from /kb, not a guess. Oh, and drop in an assert for it too, just so we document what we\u2019re expecting. Keep it tight.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-01-30",
+    "requires_kis": [
+      "ki_sable_x2_payload_kg"
+    ],
+    "required_values": [
+      4.0
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_payload_kg": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x2.payload_kg": 4.0
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "casual",
+    "verb": "terse",
+    "as_of": "2025-01-30",
+    "n_kis": 1
+  }
+}

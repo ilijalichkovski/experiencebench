@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0144",
+  "instruction": "Hey, so\u2014just wanted to flag that we\u2019ve got a customer demo coming up in early January, and I need a quick slide deck ready by next week for the folks in sales to use. Audience is prospective customers, nothing too deep, but we gotta make sure it\u2019s solid.  \n\nCan we get something together that shows, uh, late December 2025 specs\u2014specifically: the IP rating for the Drift-8 AMR, and also a clear breakdown of the I/O interfaces on the Sable-X3? Nothing too technical, but they should walk away knowing what\u2019s available and where it\u2019s protected. Keep it clean, friendly, y\u2019know\u2014on brand.  \n\nLet me know if you need anything from my team. Thanks!",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-12-31",
+    "requires_kis": [
+      "ki_drift8_ip_rating",
+      "ki_sable_x3_interfaces"
+    ],
+    "required_values": [
+      "IP66",
+      "io @ 10 Gbps (service + logs)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR ip rating",
+      "the I/O interfaces of Sable-X3"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_ip_rating": "2025-09-22",
+      "ki_sable_x3_interfaces": "2025-07-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2025-12-31",
+    "n_kis": 2
+  }
+}

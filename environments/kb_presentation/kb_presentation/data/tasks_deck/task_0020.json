@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0020",
+  "instruction": "Subject: URGENT: Board Slide Deck Needed by EOD \u2013 Sable-X2 and Cortex OS Details for December 21, 2024 Meeting\n\nHi Team,\n\nWe\u2019re finalizing materials for the upcoming board meeting, and I need a comprehensive slide deck pulled together urgently\u2014ideally by end of day today. This is high priority, as the board has specifically requested updated, as-of December 21, 2024, insights across several key product and pricing metrics.\n\nThe deck must be clean, leadership-ready, and reflect our current internal intelligence as of that date. Please ensure the following points are thoroughly covered:\n\nFirst, we need definitive data on the Sable-X2\u2019s maximum operational speed\u2014this will be a focal point in the performance review section. The board has been asking about real-world throughput benchmarks, so we need the most up-to-date validated figure.\n\nSecond, the list price for the Sable-X2 must be included. They\u2019re evaluating unit economics and market positioning, so pricing accuracy as of December 21, 2024 is critical\u2014no placeholder ranges or estimates.\n\nFinally, a clear breakdown of which hardware models are supported under the Cortex OS must be presented. The board wants to understand platform scalability and ecosystem alignment, so this shouldn\u2019t just be a list\u2014it should reflect compatibility status and any deprecation timelines already in motion.\n\nAgain, all figures and statuses must reflect the state of the business as of December 21, 2024. No forward-looking projections unless explicitly labeled. And please\u2014no external sources or third-party data. Only what\u2019s documented in our internal knowledge base.\n\nThis deck goes straight to the board, so clarity, brevity, and precision matter. I\u2019ll need it soon so legal and comms can do their pass before circulation.\n\nAppreciate the hustle on this\u2014please treat this as top-of-list.\n\nBest,  \nMarcus",
+  "info": {
+    "family": "deck",
+    "as_of": "2024-12-21",
+    "requires_kis": [
+      "ki_sable_x2_max_speed_ms",
+      "ki_sable_x2_list_price_usd",
+      "ki_cortex_supported_models"
+    ],
+    "required_values": [
+      21.2,
+      10600,
+      "Drift + Sable"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 max speed",
+      "Sable-X2 list price",
+      "Cortex OS supported models"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_max_speed_ms": "2024-11-25",
+      "ki_sable_x2_list_price_usd": "2024-11-25",
+      "ki_cortex_supported_models": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2024-12-21",
+    "n_kis": 3
+  }
+}

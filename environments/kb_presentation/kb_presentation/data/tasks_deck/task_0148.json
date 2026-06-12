@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0148",
+  "instruction": "Hey team,\n\nJust wanted to take a moment to express how much I appreciate the collaboration we\u2019ve been seeing across engineering and support\u2014your feedback continues to shape how we prioritize and communicate, and it really shows in our momentum. As we gear up for the upcoming sync, I\u2019m putting together a brief slide deck tailored for the support org to help keep everyone aligned on a key design shift we\u2019ve implemented.\n\nPer the as-of date of January 15, 2026, I\u2019ll be highlighting updates around the Drift-6 weight reduction initiative\u2014specifically how the refinements have improved handling and endurance without compromising structural integrity. I know this detail matters for how you guide customer conversations, especially when addressing durability questions or performance comparisons.\n\nI\u2019ll make sure the deck is clear, visual, and grounded in current specs so it\u2019s as useful as possible for your day-to-day. Thanks again for being such thoughtful partners\u2014we\u2019re building better because of you.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-01-15",
+    "requires_kis": [
+      "ki_drift6_weight_kg"
+    ],
+    "required_values": [
+      115
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_weight_kg": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2026-01-15",
+    "n_kis": 1
+  }
+}

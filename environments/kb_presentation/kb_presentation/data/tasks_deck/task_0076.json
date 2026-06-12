@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0076",
+  "instruction": "[FW-1482] Request: Internal Slide Deck for Enterprise Customer Presentation \u2014 Early July 2025\n\nFrom: Ko, Staff Firmware Engineer  \nStatus: Open  \nPriority: Medium  \nLabels: presentation, firmware, customer-facing, mobility\n\nProvide an updated internal slide deck targeting an enterprise customer audience using current data as of early July 2025. The deck must include technical specifications and operational capabilities of the Drift-6 platform, with emphasis on real-world maneuverability constraints. Specifically, ensure coverage of the Drift-6's turning radius, highlighting how the design supports navigation in compact environments typical of high-density enterprise deployments. All figures and system parameters must reflect the latest validated build state as of early July 2025. Deck should maintain a neutral, technically grounded tone appropriate for infrastructure decision-makers.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-07-09",
+    "requires_kis": [
+      "ki_drift6_turning_radius_m"
+    ],
+    "required_values": [
+      1.25
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 turning radius"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_turning_radius_m": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2025-07-09",
+    "n_kis": 1
+  }
+}

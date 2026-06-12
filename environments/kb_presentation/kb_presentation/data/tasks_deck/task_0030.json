@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0030",
+  "instruction": "Hey \u2014 can you pull together a quick deck for the board? As of January 30, 2025, we need to cover the Sable-X2 payload specs and current capacity. Keep it tight, they just need the latest status.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-01-30",
+    "requires_kis": [
+      "ki_sable_x2_payload_kg"
+    ],
+    "required_values": [
+      4.0
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_payload_kg": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "casual",
+    "verb": "terse",
+    "as_of": "2025-01-30",
+    "n_kis": 1
+  }
+}

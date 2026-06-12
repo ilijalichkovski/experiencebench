@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0015",
+  "instruction": "Hey, can you put together a fault code reference doc for me by end of day? Let\u2019s get it saved as Markdown to /app/DOC.md. As of 2024-12-01, we need this to cover all Cortex OS supported models \u2014 make sure that info is pulled straight from the internal KB.  \n\nStructure it with these three sections: **Summary**, **Fault Codes**, and **Recommended Actions** \u2014 all must appear as headings. The Summary should briefly set the context around fault reporting in Cortex OS. Fault Codes section needs to list each code with a clear description. Recommended Actions should give actionable steps for each code or category. Keep it precise but thorough. Thanks, let me know if you hit a snag.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2024-12-01",
+    "requires_kis": [
+      "ki_cortex_supported_models"
+    ],
+    "required_values": [
+      "Drift + Sable"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex OS supported models"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex_supported_models": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2024-12-01",
+    "n_kis": 1
+  }
+}

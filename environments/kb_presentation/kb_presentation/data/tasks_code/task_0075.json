@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0075",
+  "instruction": "To: Engineering Team  \nFrom: Nina, Customer Success Lead  \nDate: July 4, 2025  \nSubject: Catalog Snapshot Request for Regression Fixture  \n\nHey folks,  \n\nCould you please generate a Python file at `/app/solution.py` that defines a dict called `catalog` with the current values as of today\u2014July 4, 2025\u2014pulled directly from `/kb`?  \n\nWe need this for a CI catalog baseline, so please include exactly these entries:  \n- `catalog[\"sable_x3\"][\"weight_g\"]` \u2014 grab the latest recorded weight for the Sable-X3  \n- `catalog[\"sable_x2\"][\"control_range_km\"]` \u2014 current control range value for the Sable-X2  \n\nNo extras, no defaults\u2014just what\u2019s live in `/kb` right now. Values should reflect the true operational spec as of this morning.  \n\nThanks!  \n\u2014Nina",
+  "info": {
+    "family": "code",
+    "as_of": "2025-07-04",
+    "requires_kis": [
+      "ki_sable_x3_weight_g",
+      "ki_sable_x2_control_range_km"
+    ],
+    "required_values": [
+      1250,
+      4.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 weight",
+      "Sable-X2 control range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_weight_g": "2025-06-12",
+      "ki_sable_x2_control_range_km": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x3.weight_g": 1250,
+      "catalog.sable_x2.control_range_km": 4.3
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "casual",
+    "verb": "terse",
+    "as_of": "2025-07-04",
+    "n_kis": 2
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0004",
+  "instruction": "Hey there\u2014hope you're doing well. I'm reaching out to formally request a small but time-sensitive deliverable for documentation alignment ahead of the upcoming audit.  \n\nCould you please prepare a Python file at `/app/solution.py` that defines a dictionary named `catalog`, capturing a precise snapshot of specific product attributes as they currently stand in our knowledge base? This will serve as a controlled reference point for the compliance team, so accuracy and timeliness are critical.\n\nPlease ensure the script reflects the **current state of the /kb as of November 6, 2024**, with no extrapolation or assumptions\u2014values must be pulled directly from source. The `catalog` dict should include exactly the following entries:\n\n- `catalog[\"drift4\"][\"warranty_months\"]` \u2014 representing the current warranty duration in months for the Drift-4 device  \n- `catalog[\"drift4\"][\"ip_rating\"]` \u2014 indicating the present ingress protection rating assigned to the Drift-4  \n- `catalog[\"cortex\"][\"supported_models\"]` \u2014 listing the up-to-date set of hardware models officially supported under Cortex OS  \n\nThis file will be used as a regression fixture and ingested into our configuration management pipeline, so it's essential that only the above keys are present and that their values are exactly as recorded in /kb on the stated date.  \n\nLet me know if you foresee any issues pulling this together by EOD. Appreciate your support on this\u2014it's a small task with outsized impact.",
+  "info": {
+    "family": "code",
+    "as_of": "2024-11-06",
+    "requires_kis": [
+      "ki_drift4_warranty_months",
+      "ki_drift4_ip_rating",
+      "ki_cortex_supported_models"
+    ],
+    "required_values": [
+      12,
+      "IP66",
+      "Drift + Sable"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 warranty months",
+      "Drift-4 ip rating",
+      "Cortex OS supported models"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_warranty_months": "2024-09-15",
+      "ki_drift4_ip_rating": "2024-09-15",
+      "ki_cortex_supported_models": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift4.warranty_months": 12,
+      "catalog.drift4.ip_rating": "IP66",
+      "catalog.cortex.supported_models": "Drift + Sable"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "formal",
+    "verb": "verbose",
+    "as_of": "2024-11-06",
+    "n_kis": 3
+  }
+}

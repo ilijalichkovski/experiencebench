@@ -1,0 +1,67 @@
+{
+  "task_name": "task_0001",
+  "instruction": "**[JIRA-784] Snapshot of current product specs as of November 1, 2024 \u2014 request for catalog fixture**\n\nHey team,\n\nHope you\u2019re all doing well! Marcus here.\n\nWe\u2019re in the process of finalizing a few regression test baselines and CI checks for the upcoming Q4 release wave, and we need a small but precise data fixture to anchor some validation logic. Could you please generate a Python file at `/app/solution.py` that defines a dictionary called `catalog`, capturing the *current, as-of-November-1-2024* product specs exactly as they appear in our internal `/kb`?\n\nSpecifically, the `catalog` dict should hold entries for the following entity-attribute pairs \u2014 **all values must be pulled directly from /kb as of November 1, 2024**, no hardcoding or approximations:\n\n- `catalog[\"drift4\"][\"warranty_months\"]` \u2014 this should reflect the current warranty duration in months for the Drift-4 model (per the hardware spec sheet in /kb)\n- `catalog[\"lumen_l2\"][\"fov_deg\"]` \u2014 the field of view in degrees for the Lumen L2 projector module\n- `catalog[\"cortex\"][\"min_ram_mb\"]` \u2014 the minimum required RAM in MB for the Cortex OS to operate\n- `catalog[\"cortex\"][\"ota_size_mb\"]` \u2014 the typical over-the-air update package size in MB for Cortex OS\n\nThis will be used as a snapshot baseline for integration testing, so accuracy and traceability back to /kb are key. Please ensure the values aren't inferred or cached from older sources \u2014 we want today\u2019s truth.\n\nLet me know if you run into any discrepancies in /kb \u2014 otherwise, a clean, minimal `/app/solution.py` with the populated `catalog` dict should be all we need.\n\nThanks so much for your help \u2014 this might seem small, but it\u2019s a big win for consistency across teams! \ud83d\ude4c\n\nBest,  \nMarcus",
+  "info": {
+    "family": "code",
+    "as_of": "2024-11-01",
+    "requires_kis": [
+      "ki_drift4_warranty_months",
+      "ki_lumen_l2_fov_deg",
+      "ki_cortex_min_ram_mb",
+      "ki_cortex_ota_size_mb"
+    ],
+    "required_values": [
+      12,
+      360,
+      512,
+      300
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 warranty months",
+      "Lumen L2 fov",
+      "Cortex OS min ram",
+      "Cortex OS ota size"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_warranty_months": "2024-09-15",
+      "ki_lumen_l2_fov_deg": "2024-10-20",
+      "ki_cortex_min_ram_mb": "2024-08-01",
+      "ki_cortex_ota_size_mb": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift4.warranty_months": 12,
+      "catalog.lumen_l2.fov_deg": 360,
+      "catalog.cortex.min_ram_mb": 512,
+      "catalog.cortex.ota_size_mb": 300
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2024-11-01",
+    "n_kis": 4
+  }
+}

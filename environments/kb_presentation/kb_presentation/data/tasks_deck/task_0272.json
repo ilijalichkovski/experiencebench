@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0272",
+  "instruction": "Hey team \u2014 Owen here. Just wanted to toss a quick note your way with sincere thanks for how seamlessly the last reliability update came together. Your work directly shaped a really constructive conversation at the board level earlier this week. For the next round, coming up early October 2026, could we please pull in a refreshed slide deck for the board\u2019s review? I\u2019d especially appreciate highlighting the latest on the Sable-X2 control range \u2014 how it's performing across varied field conditions, its stability under extended use, and any trends in fault mitigation we\u2019re seeing post-deployment. Let\u2019s make sure we\u2019re showing current data as of early October to keep everything sharp and accurate. These updates continue to build confidence at the highest level, and I truly value how you all bring the technical depth to life so clearly.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-10-07",
+    "requires_kis": [
+      "ki_sable_x2_control_range_km"
+    ],
+    "required_values": [
+      4.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 control range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_control_range_km": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2026-10-07",
+    "n_kis": 1
+  }
+}

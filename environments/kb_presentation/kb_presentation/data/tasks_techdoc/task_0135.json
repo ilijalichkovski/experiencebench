@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0135",
+  "instruction": "[Marketing Team Request]  \n**Title:** Create Sable-X2 Spec Sheet (Markdown)  \n\n**Priority:** Medium  \n**Due:** By EOD Friday  \n**Assignee:** Technical Writing Team  \n**From:** Tom, Marketing Lead  \n\nHi team,  \n\nHope you're all doing well. I'm really grateful for the consistent quality of docs you've been turning out lately\u2014our materials have never looked sharper.  \n\nWe\u2019re preparing for the early January product refresh and need an updated spec sheet for the **Sable-X2** to align with current pricing and use cases. Could you please create a clean, internal-facing Markdown version and save it to `/app/DOC.md` by the end of the week?  \n\nPlease use **early December 2025** as the as-of date to reflect the latest specs and pricing.  \n\nRequired sections (as H2 headings):  \n- **Overview** \u2013 brief introduction to the Sable-X2  \n- **Specifications** \u2013 includes list price (make sure this is current as of early Dec 2025)  \n- **Operating Notes** \u2013 general usage guidance  \n\nLet me know if anything\u2019s missing on my end. Thanks again for your support!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-12-06",
+    "requires_kis": [
+      "ki_sable_x2_list_price_usd"
+    ],
+    "required_values": [
+      10600
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_list_price_usd": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2025-12-06",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0089",
+  "instruction": "Hi there,  \n\nI hope you're doing well. I'm reaching out to formally request a small but important artifact for an upcoming cross-team audit and compliance check scheduled next week. As part of the documentation baseline, we need a standardized snapshot of current product specifications from the knowledge base to ensure alignment across departments.\n\nCould you please create a Python file at `/app/solution.py` that defines a dictionary named `catalog`, where each key is an entity ID and contains the latest known attribute values as of **August 3, 2025**, pulled directly from `/kb`? This file will serve as a traceable spec snapshot for regression tracking and internal reporting.\n\nSpecifically, the following (entity, attribute) pairs must be included in the `catalog` dict:\n\n- `catalog[\"sable_x3\"][\"max_speed_ms\"]` \u2014 representing the maximum operational speed of the Sable-X3 model in meters per second  \n- `catalog[\"drift4\"][\"nav_accuracy_mm\"]` \u2014 representing the navigation accuracy of the Drift-4 unit in millimeters\n\nFor traceability and validation purposes, please include `assert` statements immediately after each assignment in the file, documenting the exact current value as it appears in `/kb`. All values must reflect the state of the knowledge base as of August 3, 2025, and must not be estimated or hardcoded based on prior knowledge.\n\nThis will be used as an official reference point, so accuracy and source fidelity are critical. Let me know if you encounter any discrepancies accessing `/kb`.  \n\nThank you for your support on this.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-08-03",
+    "requires_kis": [
+      "ki_sable_x3_max_speed_ms",
+      "ki_drift4_nav_accuracy_mm"
+    ],
+    "required_values": [
+      20.4,
+      10
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 max speed",
+      "Drift-4 nav accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_max_speed_ms": "2025-06-12",
+      "ki_drift4_nav_accuracy_mm": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x3.max_speed_ms": 20.4,
+      "catalog.drift4.nav_accuracy_mm": 10
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "formal",
+    "verb": "verbose",
+    "as_of": "2025-08-03",
+    "n_kis": 2
+  }
+}

@@ -1,485 +1,247 @@
 [
   {
-    "doc_id": "doc_drift4_datasheet",
-    "type": "datasheet",
-    "title": "Drift-4 datasheet",
-    "date": "2024-05-10",
-    "path": "kb/products/Drift-4 datasheet.md"
-  },
-  {
-    "doc_id": "doc_old_pricing_2024",
-    "type": "announcement",
-    "title": "2024 price list (archived)",
-    "date": "2024-06-01",
-    "path": "kb/announcements/2024 price list (archived).md"
-  },
-  {
-    "doc_id": "doc_lumen_spec",
-    "type": "spec",
-    "title": "Lumen L2 LiDAR datasheet",
-    "date": "2025-03-01",
-    "path": "kb/products/Lumen L2 LiDAR datasheet.md"
-  },
-  {
-    "doc_id": "doc_tessera_spec",
-    "type": "spec",
-    "title": "Tessera V3 camera datasheet",
-    "date": "2025-04-01",
-    "path": "kb/products/Tessera V3 camera datasheet.md"
+    "doc_id": "doc_cortex_datasheet",
+    "type": "release_notes",
+    "title": "Cortex OS release notes",
+    "date": "2024-08-01",
+    "path": "kb/products/Cortex OS release notes.md"
   },
   {
     "doc_id": "doc_brand_guide",
     "type": "brand_guide",
     "title": "Orveon brand guidelines",
-    "date": "2025-06-01",
+    "date": "2024-08-01",
     "path": "kb/brand/Orveon brand guidelines.md"
   },
   {
-    "doc_id": "doc_drift6_launch",
-    "type": "announcement",
-    "title": "Introducing Drift-6",
-    "date": "2025-09-01",
-    "path": "kb/announcements/Introducing Drift-6.md"
+    "doc_id": "doc_drift4_datasheet",
+    "type": "datasheet",
+    "title": "Drift-4 datasheet",
+    "date": "2024-09-15",
+    "path": "kb/products/Drift-4 datasheet.md"
   },
   {
-    "doc_id": "doc_gist_000",
-    "type": "ranking_table",
-    "title": "cancellations by region (Q1)",
-    "date": "2025-09-01",
-    "path": "kb/finance/exports/cancellations-by-region-q1-2025-09-01.csv"
+    "doc_id": "doc_drift4_faults",
+    "type": "fault_code_reference",
+    "title": "Drift-4 fault code reference",
+    "date": "2024-09-22",
+    "path": "kb/engineering/refs/Drift-4 fault code reference.md"
   },
   {
-    "doc_id": "doc_gist_001",
-    "type": "correlation_chart",
-    "title": "churn % vs ticket volume",
-    "date": "2025-09-08",
-    "path": "kb/support/reports/churn vs ticket volume 2025-09.png"
+    "doc_id": "doc_drift4_iface",
+    "type": "interface_reference",
+    "title": "Drift-4 interface & integration guide",
+    "date": "2024-09-22",
+    "path": "kb/engineering/refs/Drift-4 interface guide.md"
   },
   {
-    "doc_id": "doc_gist_002",
-    "type": "anomaly_chart",
-    "title": "tickets by category",
-    "date": "2025-09-15",
-    "path": "kb/support/reports/2025-09 tickets by category.png"
+    "doc_id": "doc_lumen_l2_datasheet",
+    "type": "datasheet",
+    "title": "Lumen L2 datasheet",
+    "date": "2024-10-20",
+    "path": "kb/products/Lumen L2 datasheet.md"
   },
   {
-    "doc_id": "doc_gist_003",
-    "type": "ranking_chart",
-    "title": "policy violations by account_type (Q2)",
+    "doc_id": "doc_sable_x2_datasheet",
+    "type": "datasheet",
+    "title": "Sable-X2 datasheet",
+    "date": "2024-11-25",
+    "path": "kb/products/Sable-X2 datasheet.md"
+  },
+  {
+    "doc_id": "doc_sable_x2_faults",
+    "type": "fault_code_reference",
+    "title": "Sable-X2 fault code reference",
+    "date": "2024-12-30",
+    "path": "kb/engineering/refs/Sable-X2 fault code reference.md"
+  },
+  {
+    "doc_id": "doc_sable_x2_iface",
+    "type": "interface_reference",
+    "title": "Sable-X2 interface & integration guide",
+    "date": "2024-12-30",
+    "path": "kb/engineering/refs/Sable-X2 interface guide.md"
+  },
+  {
+    "doc_id": "doc_drift4_update",
+    "type": "release_notes",
+    "title": "Drift-4 field update",
+    "date": "2025-01-02",
+    "path": "kb/engineering/releases/Drift-4 field update.md"
+  },
+  {
+    "doc_id": "doc_tessera_v3_datasheet",
+    "type": "datasheet",
+    "title": "Tessera V3 datasheet",
+    "date": "2025-01-15",
+    "path": "kb/products/Tessera V3 datasheet.md"
+  },
+  {
+    "doc_id": "doc_drift6_datasheet",
+    "type": "datasheet",
+    "title": "Drift-6 datasheet",
+    "date": "2025-02-10",
+    "path": "kb/products/Drift-6 datasheet.md"
+  },
+  {
+    "doc_id": "doc_halo_datasheet",
+    "type": "release_notes",
+    "title": "Halo Fleet Manager release notes",
+    "date": "2025-03-20",
+    "path": "kb/products/Halo Fleet Manager release notes.md"
+  },
+  {
+    "doc_id": "doc_drift6_faults",
+    "type": "fault_code_reference",
+    "title": "Drift-6 fault code reference",
+    "date": "2025-03-22",
+    "path": "kb/engineering/refs/Drift-6 fault code reference.md"
+  },
+  {
+    "doc_id": "doc_drift6_iface",
+    "type": "interface_reference",
+    "title": "Drift-6 interface & integration guide",
+    "date": "2025-03-22",
+    "path": "kb/engineering/refs/Drift-6 interface guide.md"
+  },
+  {
+    "doc_id": "doc_dock_d1_datasheet",
+    "type": "datasheet",
+    "title": "Orveon Dock D1 datasheet",
+    "date": "2025-04-18",
+    "path": "kb/products/Orveon Dock D1 datasheet.md"
+  },
+  {
+    "doc_id": "doc_lumen_l2_update",
+    "type": "release_notes",
+    "title": "Lumen L2 field update",
+    "date": "2025-06-10",
+    "path": "kb/engineering/releases/Lumen L2 field update.md"
+  },
+  {
+    "doc_id": "doc_sable_x3_datasheet",
+    "type": "datasheet",
+    "title": "Sable-X3 datasheet",
+    "date": "2025-06-12",
+    "path": "kb/products/Sable-X3 datasheet.md"
+  },
+  {
+    "doc_id": "doc_sable_x3_faults",
+    "type": "fault_code_reference",
+    "title": "Sable-X3 fault code reference",
+    "date": "2025-07-01",
+    "path": "kb/engineering/refs/Sable-X3 fault code reference.md"
+  },
+  {
+    "doc_id": "doc_sable_x3_iface",
+    "type": "interface_reference",
+    "title": "Sable-X3 interface & integration guide",
+    "date": "2025-07-01",
+    "path": "kb/engineering/refs/Sable-X3 interface guide.md"
+  },
+  {
+    "doc_id": "doc_lumen_l3_datasheet",
+    "type": "datasheet",
+    "title": "Lumen L3 datasheet",
+    "date": "2025-08-05",
+    "path": "kb/products/Lumen L3 datasheet.md"
+  },
+  {
+    "doc_id": "doc_halo_update",
+    "type": "release_notes",
+    "title": "Halo Fleet Manager field update",
+    "date": "2025-08-20",
+    "path": "kb/engineering/releases/Halo Fleet Manager field update.md"
+  },
+  {
+    "doc_id": "doc_drift6_update",
+    "type": "release_notes",
+    "title": "Drift-6 field update",
+    "date": "2025-08-27",
+    "path": "kb/engineering/releases/Drift-6 field update.md"
+  },
+  {
+    "doc_id": "doc_drift8_datasheet",
+    "type": "datasheet",
+    "title": "Drift-8 AMR datasheet",
     "date": "2025-09-22",
-    "path": "kb/security/reports/2025-09 policy violations by account type Q2.png"
+    "path": "kb/products/Drift-8 AMR datasheet.md"
   },
   {
-    "doc_id": "doc_gist_004",
-    "type": "period_delta_table",
-    "title": "reopened tickets: 2024 vs 2025",
-    "date": "2025-09-29",
-    "path": "kb/support/exports/reopened_tickets_2024_vs_2025_2025-09.csv"
+    "doc_id": "doc_drift8_faults",
+    "type": "fault_code_reference",
+    "title": "Drift-8 AMR fault code reference",
+    "date": "2025-09-27",
+    "path": "kb/engineering/refs/Drift-8 AMR fault code reference.md"
   },
   {
-    "doc_id": "doc_gist_005",
-    "type": "ranking_log",
-    "title": "API errors by service (Q2)",
-    "date": "2025-10-06",
-    "path": "kb/engineering/logs/API errors by service Q2.log"
+    "doc_id": "doc_drift8_iface",
+    "type": "interface_reference",
+    "title": "Drift-8 AMR interface & integration guide",
+    "date": "2025-09-27",
+    "path": "kb/engineering/refs/Drift-8 AMR interface guide.md"
   },
   {
-    "doc_id": "doc_gist_006",
-    "type": "ranking_table",
-    "title": "onboarding incidents by customer (Q3)",
-    "date": "2025-10-13",
-    "path": "kb/customer-success/exports/2025-10 onboarding incidents by customer Q3.csv"
-  },
-  {
-    "doc_id": "doc_gist_007",
-    "type": "ranking_chart",
-    "title": "cancellations by region (Q1)",
-    "date": "2025-10-20",
-    "path": "kb/finance/reports/cancellations_by_region_q1_2025-10.png"
-  },
-  {
-    "doc_id": "doc_gist_008",
-    "type": "aggregate_table",
-    "title": "frame drops \u2014 Q3 2026",
-    "date": "2025-10-28",
-    "path": "kb/operations/exports/frame drops Q3 2026.csv"
-  },
-  {
-    "doc_id": "doc_gist_009",
-    "type": "correlation_chart",
-    "title": "gross margin % vs discount %",
-    "date": "2025-11-04",
-    "path": "kb/finance/reports/gross margin vs discount 2025-11.png"
-  },
-  {
-    "doc_id": "doc_gist_010",
-    "type": "period_delta_chart",
-    "title": "failed recoveries: Q2 vs Q3",
-    "date": "2025-11-11",
-    "path": "kb/operations/reports/2025-11 failed recoveries Q2 vs Q3.png"
-  },
-  {
-    "doc_id": "doc_gist_011",
-    "type": "anomaly_table",
-    "title": "failed deploys by service",
-    "date": "2025-11-18",
-    "path": "kb/engineering/exports/failed deploys by service.csv"
-  },
-  {
-    "doc_id": "doc_sable_launch",
-    "type": "announcement",
-    "title": "Sable-X2 takes flight",
-    "date": "2025-11-20",
-    "path": "kb/announcements/Sable-X2 takes flight.md"
-  },
-  {
-    "doc_id": "doc_gist_012",
-    "type": "aggregate_table",
-    "title": "SLA breaches \u2014 FY2025",
-    "date": "2025-11-25",
-    "path": "kb/customer-success/exports/SLA breaches FY2025 2025-11.csv"
-  },
-  {
-    "doc_id": "doc_gist_013",
-    "type": "period_delta_log",
-    "title": "mission aborts: 2024 vs 2025",
-    "date": "2025-12-02",
-    "path": "kb/operations/logs/mission aborts 2024 vs 2025.log"
-  },
-  {
-    "doc_id": "doc_gist_014",
-    "type": "ranking_log",
-    "title": "failed deploys by firmware (Q2)",
-    "date": "2025-12-09",
-    "path": "kb/engineering/logs/failed_deploys_by_firmware_q2_2025-12.log"
-  },
-  {
-    "doc_id": "doc_gist_015",
-    "type": "period_delta_table",
-    "title": "stock-outs: H1 vs H2",
-    "date": "2025-12-16",
-    "path": "kb/supply-chain/exports/stock_outs_h1_vs_h2_2025-12.csv"
-  },
-  {
-    "doc_id": "doc_gist_016",
-    "type": "threshold_log",
-    "title": "Tessera-V3 false-positive rate (%)",
-    "date": "2025-12-24",
-    "path": "kb/operations/logs/2025-12 Tessera V3 false positive rate.log"
-  },
-  {
-    "doc_id": "doc_gist_017",
-    "type": "anomaly_table",
-    "title": "sensor dropouts by robot",
-    "date": "2025-12-31",
-    "path": "kb/operations/exports/2025-12 sensor dropouts by robot.csv"
-  },
-  {
-    "doc_id": "doc_gist_018",
-    "type": "aggregate_table",
-    "title": "failed deploys \u2014 Q1 2026",
-    "date": "2026-01-07",
-    "path": "kb/engineering/exports/failed deploys Q1 2026.csv"
-  },
-  {
-    "doc_id": "doc_gist_019",
-    "type": "ranking_chart",
-    "title": "mission aborts by drone (Q3)",
-    "date": "2026-01-14",
-    "path": "kb/operations/reports/mission_aborts_by_drone_q3_2026-01.png"
-  },
-  {
-    "doc_id": "doc_ngen_warranty_standard",
-    "type": "policy",
-    "title": "Orveon standard warranty \u2014 coverage period",
-    "date": "2026-01-15",
-    "path": "kb/policies/Orveon standard warranty coverage period.md"
-  },
-  {
-    "doc_id": "doc_ngen_warranty_extended",
-    "type": "policy",
-    "title": "Orveon extended warranty \u2014 coverage period",
-    "date": "2026-01-15",
-    "path": "kb/policies/2026-01 Orveon extended warranty coverage period.md"
-  },
-  {
-    "doc_id": "doc_ngen_return_window",
-    "type": "policy",
-    "title": "Orveon hardware return policy \u2014 return window",
-    "date": "2026-01-15",
-    "path": "kb/policies/orveon_hardware_return_policy_return_window.md"
-  },
-  {
-    "doc_id": "doc_gist_020",
-    "type": "threshold_chart",
-    "title": "camera lead time (days)",
-    "date": "2026-01-21",
-    "path": "kb/supply-chain/reports/camera lead time days.png"
-  },
-  {
-    "doc_id": "doc_gist_021",
-    "type": "correlation_chart",
-    "title": "false-positive rate vs calibration age (days)",
-    "date": "2026-01-28",
-    "path": "kb/operations/reports/false-positive-rate-vs-calibration-age-2026-01-28.png"
-  },
-  {
-    "doc_id": "doc_gist_022",
-    "type": "correlation_table",
-    "title": "failure rate vs firmware age (months)",
-    "date": "2026-02-04",
-    "path": "kb/engineering/exports/failure rate vs firmware age months 2026-02.csv"
-  },
-  {
-    "doc_id": "doc_ngen_data_retention",
-    "type": "policy",
-    "title": "Orveon fleet data retention policy \u2014 retention period",
-    "date": "2026-02-10",
-    "path": "kb/policies/2026-02 Orveon fleet data retention policy retention.md"
-  },
-  {
-    "doc_id": "doc_gist_023",
-    "type": "anomaly_log",
-    "title": "quality holds by component",
-    "date": "2026-02-11",
-    "path": "kb/supply-chain/logs/quality holds by component 2026-02.log"
-  },
-  {
-    "doc_id": "doc_cortex42_release",
+    "doc_id": "doc_sable_x2_update",
     "type": "release_notes",
-    "title": "Cortex OS 4.2 release notes",
-    "date": "2026-02-15",
-    "path": "kb/engineering/releases/Cortex OS 4.2 release notes.md"
+    "title": "Sable-X2 field update",
+    "date": "2025-10-21",
+    "path": "kb/engineering/releases/Sable-X2 field update.md"
   },
   {
-    "doc_id": "doc_gist_024",
-    "type": "trend_log",
-    "title": "operator patch compliance (%) (Jan-Dec)",
-    "date": "2026-02-19",
-    "path": "kb/security/logs/2026-02 operator patch compliance Jan Dec.log"
+    "doc_id": "doc_sable_x3_update",
+    "type": "release_notes",
+    "title": "Sable-X3 field update",
+    "date": "2025-12-23",
+    "path": "kb/engineering/releases/Sable-X3 field update.md"
   },
   {
-    "doc_id": "doc_ngen_cert_soc2",
-    "type": "announcement",
-    "title": "Orveon SOC 2 Type II \u2014 audit window",
-    "date": "2026-02-22",
-    "path": "kb/announcements/Orveon SOC 2 Type II audit.md"
+    "doc_id": "doc_drift8_update",
+    "type": "release_notes",
+    "title": "Drift-8 AMR field update",
+    "date": "2026-02-14",
+    "path": "kb/engineering/releases/Drift-8 AMR field update.md"
   },
   {
-    "doc_id": "doc_gist_025",
-    "type": "period_delta_log",
-    "title": "thermal cutoffs: Q2 vs Q3",
-    "date": "2026-02-26",
-    "path": "kb/operations/logs/thermal-cutoffs-q2-vs-q3-2026-02-26.log"
+    "doc_id": "doc_tessera_v4_datasheet",
+    "type": "datasheet",
+    "title": "Tessera V4 datasheet",
+    "date": "2026-02-14",
+    "path": "kb/products/Tessera V4 datasheet.md"
   },
   {
-    "doc_id": "doc_ngen_sla_gold",
-    "type": "policy",
-    "title": "Orveon Gold SLA \u2014 uptime commitment",
-    "date": "2026-03-01",
-    "path": "kb/policies/2026-03 Orveon Gold SLA uptime commitment.md"
-  },
-  {
-    "doc_id": "doc_ngen_sla_silver",
-    "type": "policy",
-    "title": "Orveon Silver SLA \u2014 uptime commitment",
-    "date": "2026-03-01",
-    "path": "kb/policies/Orveon Silver SLA uptime commitment.md"
-  },
-  {
-    "doc_id": "doc_gist_026",
-    "type": "anomaly_chart",
-    "title": "frame drops by sensor",
-    "date": "2026-03-05",
-    "path": "kb/operations/reports/frame drops by sensor.png"
-  },
-  {
-    "doc_id": "doc_q1_recall",
-    "type": "recall",
-    "title": "Service bulletin: Drift-6 runtime advisory",
-    "date": "2026-03-10",
-    "path": "kb/bulletins/Drift-6 runtime advisory.md"
-  },
-  {
-    "doc_id": "doc_gist_027",
-    "type": "ranking_chart",
-    "title": "orders by region (Q3)",
-    "date": "2026-03-12",
-    "path": "kb/finance/reports/orders_by_region_q3_2026-03.png"
-  },
-  {
-    "doc_id": "doc_gist_028",
-    "type": "aggregate_table",
-    "title": "orders \u2014 Q2 2026",
-    "date": "2026-03-19",
-    "path": "kb/finance/exports/orders_q2_2026_2026-03.csv"
-  },
-  {
-    "doc_id": "doc_cust_email_northbloc",
-    "type": "email",
-    "title": "RE: Drift-6 payload for Northbloc expansion",
-    "date": "2026-03-20",
-    "path": "kb/correspondence/RE Drift-6 payload for Northbloc expansion.md"
-  },
-  {
-    "doc_id": "doc_gist_029",
-    "type": "ranking_table",
-    "title": "late shipments by component (Q2)",
-    "date": "2026-03-26",
-    "path": "kb/supply-chain/exports/late-shipments-by-component-q2-2026-03-26.csv"
-  },
-  {
-    "doc_id": "doc_2026_pricing",
-    "type": "announcement",
-    "title": "2026 price list update",
+    "doc_id": "doc_cortex6_datasheet",
+    "type": "release_notes",
+    "title": "Cortex 6 Edge release notes",
     "date": "2026-04-01",
-    "path": "kb/announcements/2026 price list update.md"
+    "path": "kb/products/Cortex 6 Edge release notes.md"
   },
   {
-    "doc_id": "doc_gist_030",
-    "type": "period_delta_log",
-    "title": "sensor dropouts: H1 vs H2",
-    "date": "2026-04-02",
-    "path": "kb/operations/logs/sensor dropouts H1 vs H2 2026-04.log"
-  },
-  {
-    "doc_id": "doc_gist_031",
-    "type": "anomaly_log",
-    "title": "intrusion alerts by gateway",
-    "date": "2026-04-09",
-    "path": "kb/security/logs/intrusion-alerts-by-gateway-2026-04-09.log"
-  },
-  {
-    "doc_id": "doc_gist_032",
-    "type": "ranking_table",
-    "title": "policy violations by account_type (Q3)",
-    "date": "2026-04-17",
-    "path": "kb/security/exports/policy-violations-by-account-type-q3-2026-04-17.csv"
-  },
-  {
-    "doc_id": "doc_ngen_lumen_l3_range",
-    "type": "spec",
-    "title": "Lumen L3 LiDAR \u2014 max range",
-    "date": "2026-04-18",
-    "path": "kb/products/2026-04 Lumen L3 LiDAR max range.md"
-  },
-  {
-    "doc_id": "doc_ngen_lumen_l3_rate",
-    "type": "spec",
-    "title": "Lumen L3 LiDAR \u2014 point rate",
-    "date": "2026-04-18",
-    "path": "kb/products/lumen_l3_lidar_point_rate.md"
-  },
-  {
-    "doc_id": "doc_gist_033",
-    "type": "correlation_table",
-    "title": "gross margin % vs discount %",
-    "date": "2026-04-24",
-    "path": "kb/finance/exports/gross-margin-vs-discount-2026-04-24.csv"
-  },
-  {
-    "doc_id": "doc_gist_034",
-    "type": "threshold_log",
-    "title": "Bellweather lead time (days)",
-    "date": "2026-05-01",
-    "path": "kb/supply-chain/logs/bellweather_lead_time_days_2026-05.log"
-  },
-  {
-    "doc_id": "doc_gist_035",
-    "type": "aggregate_log",
-    "title": "escalations \u2014 Q2 2026",
-    "date": "2026-05-08",
-    "path": "kb/support/logs/escalations Q2 2026.log"
-  },
-  {
-    "doc_id": "doc_ngen_drift8_payload",
-    "type": "announcement",
-    "title": "Drift-8 AMR \u2014 max payload",
-    "date": "2026-05-12",
-    "path": "kb/announcements/2026-05 Drift 8 AMR max payload.md"
-  },
-  {
-    "doc_id": "doc_ngen_drift8_runtime",
-    "type": "datasheet",
-    "title": "Drift-8 AMR \u2014 rated runtime",
-    "date": "2026-05-12",
-    "path": "kb/products/Drift 8 AMR rated runtime.md"
-  },
-  {
-    "doc_id": "doc_ngen_drift8_price",
-    "type": "announcement",
-    "title": "Drift-8 AMR \u2014 list price",
-    "date": "2026-05-12",
-    "path": "kb/announcements/Drift 8 AMR list price.md"
-  },
-  {
-    "doc_id": "doc_ngen_drift8_speed",
-    "type": "datasheet",
-    "title": "Drift-8 AMR \u2014 top speed",
-    "date": "2026-05-12",
-    "path": "kb/products/Drift 8 AMR top speed.md"
-  },
-  {
-    "doc_id": "doc_gist_036",
-    "type": "anomaly_table",
-    "title": "dock-collisions by site",
-    "date": "2026-05-15",
-    "path": "kb/operations/exports/2026-05 dock collisions by site.csv"
-  },
-  {
-    "doc_id": "doc_gist_037",
-    "type": "anomaly_chart",
-    "title": "defects by line",
-    "date": "2026-05-22",
-    "path": "kb/manufacturing/reports/defects_by_line_2026-05.png"
-  },
-  {
-    "doc_id": "doc_ngen_partner_harborline",
-    "type": "announcement",
-    "title": "Harborline Freight partnership \u2014 fleet commitment",
-    "date": "2026-05-28",
-    "path": "kb/announcements/Harborline Freight partnership fleet commitment.md"
-  },
-  {
-    "doc_id": "doc_gist_038",
-    "type": "threshold_log",
-    "title": "Lumen-L3 false-positive rate (%)",
-    "date": "2026-05-29",
-    "path": "kb/operations/logs/lumen_l3_false_positive_rate_2026-05.log"
-  },
-  {
-    "doc_id": "doc_ngen_sable_x3_flight",
-    "type": "announcement",
-    "title": "Sable-X3 drone \u2014 max flight time",
-    "date": "2026-06-03",
-    "path": "kb/announcements/Sable X3 drone max flight time.md"
-  },
-  {
-    "doc_id": "doc_ngen_sable_x3_range",
-    "type": "datasheet",
-    "title": "Sable-X3 drone \u2014 control range",
-    "date": "2026-06-03",
-    "path": "kb/products/Sable X3 drone control range.md"
-  },
-  {
-    "doc_id": "doc_ngen_sable_x3_price",
-    "type": "announcement",
-    "title": "Sable-X3 drone \u2014 list price",
-    "date": "2026-06-03",
-    "path": "kb/announcements/2026-06 Sable X3 drone list price.md"
-  },
-  {
-    "doc_id": "doc_gist_039",
-    "type": "aggregate_table",
-    "title": "e-stops \u2014 Q3 2026",
-    "date": "2026-06-05",
-    "path": "kb/operations/exports/e stops Q3 2026 2026-06.csv"
-  },
-  {
-    "doc_id": "doc_ngen_cortex43_version",
+    "doc_id": "doc_lumen_l3_update",
     "type": "release_notes",
-    "title": "Cortex OS \u2014 latest version",
-    "date": "2026-06-20",
-    "path": "kb/engineering/releases/Cortex OS latest version.md"
+    "title": "Lumen L3 field update",
+    "date": "2026-05-14",
+    "path": "kb/engineering/releases/Lumen L3 field update.md"
+  },
+  {
+    "doc_id": "doc_sable_x4_datasheet",
+    "type": "datasheet",
+    "title": "Sable-X4 datasheet",
+    "date": "2026-07-09",
+    "path": "kb/products/Sable-X4 datasheet.md"
+  },
+  {
+    "doc_id": "doc_sable_x4_faults",
+    "type": "fault_code_reference",
+    "title": "Sable-X4 fault code reference",
+    "date": "2026-07-31",
+    "path": "kb/engineering/refs/Sable-X4 fault code reference.md"
+  },
+  {
+    "doc_id": "doc_sable_x4_iface",
+    "type": "interface_reference",
+    "title": "Sable-X4 interface & integration guide",
+    "date": "2026-07-31",
+    "path": "kb/engineering/refs/Sable-X4 interface guide.md"
   }
 ]

@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0011",
+  "instruction": "Hey Tom \u2014 just a quick one, but thank you so much for getting the product specs finalized ahead of the holiday push. Really appreciate how you keep everything aligned across teams.\n\nFor the CI pipeline, I need a small Python file at `/app/solution.  The values should reflect the **current** state of the knowledge base as of **November 21, 2024**, so please pull directly from `/kb` \u2014 no defaults or assumptions.\n\nSpecifically, include:\n- `catalog[\"drift4\"][\"weight_kg\"]` \u2014 this should hold the current weight in kilograms for the Drift-4 model\n\nOnce loaded, please add `assert` statements right after the dict to lock in each value based on what's in `/kb` today. This\u2019ll help us catch any upstream config drift in future runs.\n\nThanks again for being on top of this \u2014 makes engineering\u2019s job so much smoother.",
+  "info": {
+    "family": "code",
+    "as_of": "2024-11-21",
+    "requires_kis": [
+      "ki_drift4_weight_kg"
+    ],
+    "required_values": [
+      155
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_weight_kg": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift4.weight_kg": 155
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2024-11-21",
+    "n_kis": 1
+  }
+}

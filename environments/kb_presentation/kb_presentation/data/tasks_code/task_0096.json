@@ -1,0 +1,67 @@
+{
+  "task_name": "task_0096",
+  "instruction": "Hey, can you spike a quick Python file at /app/solution.py? Need a dict called `catalog` with current values from /kb as of 2025-08-23.  \n\nSpecifically:\n- catalog[\"lumen_l3\"][\"accuracy_mm\"] (Lumen L3 accuracy in mm)\n- catalog[\"lumen_l3\"][\"power_w\"] (Lumen L3 power draw in watts)\n- catalog[\"sable_x3\"][\"max_wind_ms\"] (Sable-X3 max wind tolerance in m/s)\n- catalog[\"sable_x3\"][\"payload_kg\"] (Sable-X3 payload capacity in kg)\n\nToss in `assert` statements for each value so it\u2019s self-documenting. Just a lightweight snapshot for a rev rec check\u2014no fluff needed.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-08-23",
+    "requires_kis": [
+      "ki_lumen_l3_accuracy_mm",
+      "ki_lumen_l3_power_w",
+      "ki_sable_x3_max_wind_ms",
+      "ki_sable_x3_payload_kg"
+    ],
+    "required_values": [
+      40,
+      11,
+      10.1,
+      2.2
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 accuracy mm",
+      "Lumen L3 power",
+      "Sable-X3 max wind",
+      "Sable-X3 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_accuracy_mm": "2025-08-05",
+      "ki_lumen_l3_power_w": "2025-08-05",
+      "ki_sable_x3_max_wind_ms": "2025-06-12",
+      "ki_sable_x3_payload_kg": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.lumen_l3.accuracy_mm": 40,
+      "catalog.lumen_l3.power_w": 11,
+      "catalog.sable_x3.max_wind_ms": 10.1,
+      "catalog.sable_x3.payload_kg": 2.2
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "friendly",
+    "verb": "terse",
+    "as_of": "2025-08-23",
+    "n_kis": 4
+  }
+}

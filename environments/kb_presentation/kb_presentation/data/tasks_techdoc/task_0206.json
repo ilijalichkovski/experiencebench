@@ -1,0 +1,67 @@
+{
+  "task_name": "task_0206",
+  "instruction": "[REQ-882]  \nFROM: Nina, Customer Success Lead  \nTONE: neutral  \nLENGTH: terse  \n\nCreate release note in Markdown format, save to /app/DOC.md. Use as-of date: May 25, 2026.  \n\nInclude these sections:  \n- Summary  \n- Changes  \n- Affected Models  \n- Upgrade Notes  \n\nDocument must cover:  \n- Cortex 6 Edge OTA update package size  \n- Latest release version for Cortex 6 Edge  \n- Lumen L2 power specifications  \n- Warranty duration in months for Sable-X3",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-05-25",
+    "requires_kis": [
+      "ki_cortex6_ota_size_mb",
+      "ki_cortex6_latest_version",
+      "ki_lumen_l2_power_w",
+      "ki_sable_x3_warranty_months"
+    ],
+    "required_values": [
+      320,
+      "6.4",
+      8,
+      24
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex 6 Edge ota size",
+      "Cortex 6 Edge latest",
+      "Lumen L2 power",
+      "Sable-X3 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_ota_size_mb": "2026-04-01",
+      "ki_cortex6_latest_version": "2026-04-01",
+      "ki_lumen_l2_power_w": "2024-10-20",
+      "ki_sable_x3_warranty_months": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2026-05-25",
+    "n_kis": 4
+  }
+}

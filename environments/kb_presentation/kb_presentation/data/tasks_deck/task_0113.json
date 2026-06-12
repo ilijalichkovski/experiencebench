@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0113",
+  "instruction": "[VP Sales - Dana]  \nRequesting updated internal slide deck for the support org \u2014 needs to reflect current platform constraints as of October 17, 2025.  \n\nUrgent emphasis on clarifying the Halo Fleet Manager API rate limit behavior under real-world load. Support has been escalating inconsistent responses from the field, and we\u2019re seeing confusion in tier-1 handling. The deck must clearly outline what the current rate caps are, burst allowances, error code triggers, and how clients can monitor their position within the limit window.  \n\nThis isn\u2019t just FYI \u2014 we\u2019re in competitive deals where technical buyers are probing backend reliability. Support needs crisp, accurate messaging to prevent revenue risk. Update deck with the latest specs, not legacy assumptions. No fluff, just alignment with what\u2019s live today.  \n\nFlag if data isn\u2019t available from engineering; I\u2019ll escalate. Deck expected by EOD Thursday.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-10-17",
+    "requires_kis": [
+      "ki_halo_api_rate_limit"
+    ],
+    "required_values": [
+      600
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Halo Fleet Manager api rate limit"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_halo_api_rate_limit": "2025-03-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2025-10-17",
+    "n_kis": 1
+  }
+}

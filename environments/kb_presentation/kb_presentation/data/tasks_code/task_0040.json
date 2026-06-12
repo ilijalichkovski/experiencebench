@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0040",
+  "instruction": "Handoff Note  \nFrom: Priya, Engineering Manager  \nDate: 1 Mar 2025  \n\nSubject: Request for Configuration Fixture \u2013 CI Catalog Snapshot (as of late February 2025)  \n\nDear Engineer,  \n\nPlease prepare a Python module to serve as a canonical reference of current product specifications for integration within our CI/CD validation suite. This file is intended to act as a regression-safe snapshot of key metadata as observed in the knowledge base (/kb) during late February 2025, and will be used to assert consistency across deployment environments.  \n\nKindly create a file at `/app/solution.py` that defines a dictionary named `catalog`. This dictionary must reflect the current state of the specified entity-attribute pairs as recorded in `/kb` as of late February 2025. Importantly, all values must be sourced exclusively from `/kb`\u2014no inferred or default values should be introduced.  \n\nAt minimum, the `catalog` must include the following entries:  \n- `catalog[\"drift4\"][\"warranty_months\"]`: the current warranty duration in months for the Drift-4 model  \n\nIn addition, the file must include a series of `assert` statements immediately following the `catalog` definition. Each assertion should serve as an executable specification, explicitly validating the exact value of each recorded attribute. These assertions are critical for automated checks and must remain in sync with the `/kb` baseline as of the stated reference date.  \n\nPlease ensure the implementation is self-contained, free of external dependencies beyond standard Python, and suitable for inclusion in test fixtures.  \n\nThis artifact will be used to anchor future compatibility validations, so accuracy and precise alignment with the late February 2025 `/kb` state are paramount.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-02-24",
+    "requires_kis": [
+      "ki_drift4_warranty_months"
+    ],
+    "required_values": [
+      12
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_warranty_months": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift4.warranty_months": 12
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "formal",
+    "verb": "verbose",
+    "as_of": "2025-02-24",
+    "n_kis": 1
+  }
+}

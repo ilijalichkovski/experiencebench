@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0143",
+  "instruction": "Subject: Request: Python Catalog File for Sable-X2 Interfaces \u2013 Snapshot as of Dec 26, 2025  \n\nHi,  \n\nCould you please generate a Python file at `/app/solution.py` that captures the current interface availability for the Sable-X2 as of **December 26, 2025**?  \n\nWe need this as a static catalog dict for a regression test baseline. Please define a dict named `catalog` such that `catalog[\"sable_x2\"][<interface>]` holds the current boolean value exactly as recorded in `/kb`.  \n\nInclude the following entries (pull current values from /kb\u2014do not assume defaults):  \n- `catalog[\"sable_x2\"][\"iface_EtherCAT\"]` (Sable-X2 iface EtherCAT)  \n- `catalog[\"sable_x2\"][\"iface_GPIO-8\"]` (Sable-X2 iface GPIO-8)  \n- `catalog[\"sable_x2\"][\"iface_MQTT\"]` (Sable-X2 iface MQTT)  \n\nAlso, add `assert` statements right after the dict that document the expected value of each entry based on today\u2019s KB state. This is to lock in the snapshot and make future drift obvious.  \n\nLet me know if the KB access is an issue. Otherwise, please have this done by EOD.  \n\nThanks,  \nNina",
+  "info": {
+    "family": "code",
+    "as_of": "2025-12-26",
+    "requires_kis": [
+      "ki_sable_x2_interfaces"
+    ],
+    "required_values": [
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)",
+      "net @ n/a (fleet events)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the I/O interfaces of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_interfaces": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x2.iface_EtherCAT": "bus @ 100 Mbps (high-rate telemetry)",
+      "catalog.sable_x2.iface_GPIO-8": "io @ n/a (aux peripherals)",
+      "catalog.sable_x2.iface_MQTT": "net @ n/a (fleet events)"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "brisk",
+    "verb": "medium",
+    "as_of": "2025-12-26",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0037",
+  "instruction": "Title: [URGENT] Capture Current CI/Prod Baseline Values for Critical Components  \n\nFrom: Owen, Field Reliability Lead  \nPriority: Critical  \nProject: Field Resilience & Configuration Consistency  \nAs-of Date: 2025-02-19 (snapshot from /kb as of this date only)  \n\nDescription:  \nWe\u2019ve identified gaps in regression tracking due to outdated configuration assumptions in test fixtures. To close this gap immediately, generate a canonical reference file reflecting the *current, as-of-date* state of key hardware specs directly from the knowledge base.\n\nAction Required:  \nWrite a Python file at `/app/solution.py` that defines a dictionary named `catalog`. This dictionary must hold the *current* values pulled exclusively from `/kb` as of 2025-02-19. No defaults. No inferred or placeholder values. If the value isn\u2019t in `/kb`, that\u2019s a data gap to surface \u2014 not to patch over.\n\nSpecifically, the file must include:\n\n- `catalog[\"tessera_v3\"][\"latency_ms\"]` \u2014 the current measured latency in milliseconds for Tessera V3 under nominal load (per /kb specification)\n- `catalog[\"drift4\"][\"ip_rating\"]` \u2014 the current ingress protection rating assigned to the Drift-4 unit (as documented in /kb)\n\nAdditionally, the file **must** include `assert` statements immediately following the catalog definition that document and verify each of these exact values. These assertions are not optional \u2014 they are part of the spec snapshot and will be used in pre-flight checks.\n\nExample snippet:\n```python\nassert catalog[\"tessera_v3\"][\"latency_ms\"] == <exact_value_from_kb>, \"tessera_v3 latency mismatch - check /kb update\"\nassert catalog[\"drift4\"][\"ip_rating\"] == \"<exact_value_from_kb>\", \"drift4 ip_rating changed or missing\"\n```\n\nThis file will be used as a ground-truth fixture in ongoing regression pipelines and field calibration checks. Any deviation in future runs must trigger alerts.\n\nDo not proceed without confirming values directly from `/kb` as of 2025-02-19. This is not a refactor \u2014 it\u2019s a forensic baseline capture. Time-sensitive.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-02-19",
+    "requires_kis": [
+      "ki_tessera_v3_latency_ms",
+      "ki_drift4_ip_rating"
+    ],
+    "required_values": [
+      24,
+      "IP66"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V3 latency",
+      "Drift-4 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v3_latency_ms": "2025-01-15",
+      "ki_drift4_ip_rating": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.tessera_v3.latency_ms": 24,
+      "catalog.drift4.ip_rating": "IP66"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2025-02-19",
+    "n_kis": 2
+  }
+}

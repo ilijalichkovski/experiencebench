@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0252",
+  "instruction": "Hey, just prepping for tomorrow\u2019s sync and wanted to toss a quick ask your way \u2014 could you please whip up a Python file at `/app/solution.py` that captures a tiny slice of our current KB state as of **September 7, 2026**? Nothing fancy, just a simple `catalog` dict we can use as a reference point in the meeting.\n\nSpecifically, I need it to define a dictionary called `catalog` where `catalog[\"sable_x2\"][\"max_wind_ms\"]` holds the current max wind tolerance for the Sable-X2 model \u2014 pulled straight from `/kb`. This is mainly for consistency checks and to avoid rounding errors or stale assumptions.\n\nWhile you\u2019re at it, could you add `assert` statements right after the dict that verify each value? Just so we can see what\u2019s expected and catch drift early. Think of it like a lightweight spec snapshot \u2014 helps us stay honest with the numbers.\n\nAnd yeah, only include that one entry for now: `catalog[\"sable_x2\"][\"max_wind_ms\"]` \u2014 that\u2019s the only field I\u2019m locking in from the KB at this point. Keep everything grounded in the actual current data as of today\u2019s date, nothing speculative.\n\nAppreciate it \u2014 thanks for helping keep this organized!",
+  "info": {
+    "family": "code",
+    "as_of": "2026-09-07",
+    "requires_kis": [
+      "ki_sable_x2_max_wind_ms"
+    ],
+    "required_values": [
+      12.6
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 max wind"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_max_wind_ms": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x2.max_wind_ms": 12.6
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2026-09-07",
+    "n_kis": 1
+  }
+}

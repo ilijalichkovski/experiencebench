@@ -1,0 +1,82 @@
+{
+  "task_name": "task_0155",
+  "instruction": "Hey, just wanted to say I really appreciate how responsive you've been lately\u2014this next bit should be pretty quick, and it\u2019s super helpful for closing out the current sprint. Could you drop a Python file at `/app/solution.py` that defines a dictionary called `catalog`? I need it to reflect the **current values as of February 4, 2026**, all pulled straight from `/kb`\u2014nothing guessed or hardcoded from elsewhere.\n\nSpecifically, for the Sable-X3, I need the flight time in minutes and the status codes for faults E400, E301, E202, E603, E504, E305, and E406. Then for the Drift-4, just the max payload in kilograms, and for the Lumen L2, the operational range in meters. So in the `catalog`, that\u2019s `catalog[\"sable_x3\"][\"flight_time_min\"]`, all those E-codes under `sable_x3`, plus `catalog[\"drift4\"][\"payload_kg\"]` and `catalog[\"lumen_l2\"][\"range_m\"]`.\n\nThis\u2019ll serve as our reference snapshot for the CI pipeline, so accuracy from `/kb` is key. Thanks again\u2014this makes a big difference!",
+  "info": {
+    "family": "code",
+    "as_of": "2026-02-04",
+    "requires_kis": [
+      "ki_sable_x3_flight_time_min",
+      "ki_sable_x3_faultcodes",
+      "ki_drift4_payload_kg",
+      "ki_lumen_l2_range_m"
+    ],
+    "required_values": [
+      52,
+      "Fleet link lost > 5 s",
+      "Dock alignment out of tolerance",
+      "Firmware older than required",
+      "LiDAR returns lost > 200 ms",
+      "Battery below safe reserve",
+      "Payload exceeds rated limit",
+      "Primary sensor occluded",
+      48,
+      148
+    ],
+    "forbidden_values": [
+      54,
+      135
+    ],
+    "required_topics": [
+      "Sable-X3 flight time",
+      "the fault codes and meanings for Sable-X3",
+      "Drift-4 payload",
+      "Lumen L2 range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_flight_time_min": "2025-06-12",
+      "ki_sable_x3_faultcodes": "2025-07-01",
+      "ki_drift4_payload_kg": "2024-09-15",
+      "ki_lumen_l2_range_m": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x3.flight_time_min": 52,
+      "catalog.sable_x3.fault_E400": "Fleet link lost > 5 s",
+      "catalog.sable_x3.fault_E301": "Dock alignment out of tolerance",
+      "catalog.sable_x3.fault_E202": "Firmware older than required",
+      "catalog.sable_x3.fault_E603": "LiDAR returns lost > 200 ms",
+      "catalog.sable_x3.fault_E504": "Battery below safe reserve",
+      "catalog.sable_x3.fault_E305": "Payload exceeds rated limit",
+      "catalog.sable_x3.fault_E406": "Primary sensor occluded",
+      "catalog.drift4.payload_kg": 48,
+      "catalog.lumen_l2.range_m": 148
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2026-02-04",
+    "n_kis": 4
+  }
+}

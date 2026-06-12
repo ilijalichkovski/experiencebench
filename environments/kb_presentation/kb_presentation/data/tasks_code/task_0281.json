@@ -1,0 +1,86 @@
+{
+  "task_name": "task_0281",
+  "instruction": "MEMORANDUM  \nTO: Engineering Team  \nFROM: Bea, Technical Writer  \nDATE: 2026-10-22  \nSUBJECT: Urgent: Generate Catalog Snapshot for CI Validation  \n\nImmediate action required: produce a Python module at `/app/solution.py` that defines a dictionary `catalog` containing current production specs as of **2026-10-22**, sourced strictly from `/kb`.  \n\nThe script must include `assert` statements verifying each of the following values, pulled directly from the knowledge base:  \n\n- `catalog[\"drift6\"][\"charge_time_h\"]` \u2014 current charge time for Drift-6  \n- `catalog[\"drift8\"][\"max_grade_pct\"]` \u2014 maximum grade capability for Drift-8 AMR  \n- All Drift-8 fault codes: `fault_E300`, `fault_E201`, `fault_E302`, `fault_E503`, `fault_E204`, and `fault_E705`  \n- All Sable-X2 fault codes: `fault_E400`, `fault_E601`, `fault_E302`, `fault_E103`, `fault_E404`, and `fault_E305`  \n\nDo not infer or hardcode defaults. All values must reflect the live `/kb` state as of today. This file will serve as the authoritative baseline for regression testing and documentation sync.  \n\nComplete by EOD.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-10-22",
+    "requires_kis": [
+      "ki_drift6_charge_time_h",
+      "ki_drift8_max_grade_pct",
+      "ki_drift8_faultcodes",
+      "ki_sable_x2_faultcodes"
+    ],
+    "required_values": [
+      1.0,
+      15,
+      "Fleet link lost > 5 s",
+      "Firmware older than required",
+      "IMU heading drift over threshold",
+      "LiDAR returns lost > 200 ms",
+      "Battery below safe reserve",
+      "Primary sensor occluded",
+      "Dock alignment out of tolerance",
+      "Vehicle outside geofence",
+      "Drive motor over temperature",
+      "Payload exceeds rated limit",
+      "Sustained wheel slip detected"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 charge time",
+      "Drift-8 AMR max grade",
+      "the fault codes and meanings for Drift-8 AMR",
+      "the fault codes and meanings for Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_charge_time_h": "2025-02-10",
+      "ki_drift8_max_grade_pct": "2025-09-22",
+      "ki_drift8_faultcodes": "2025-09-27",
+      "ki_sable_x2_faultcodes": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift6.charge_time_h": 1.0,
+      "catalog.drift8.max_grade_pct": 15,
+      "catalog.drift8.fault_E300": "Fleet link lost > 5 s",
+      "catalog.drift8.fault_E201": "Firmware older than required",
+      "catalog.drift8.fault_E302": "IMU heading drift over threshold",
+      "catalog.drift8.fault_E503": "LiDAR returns lost > 200 ms",
+      "catalog.drift8.fault_E204": "Battery below safe reserve",
+      "catalog.drift8.fault_E705": "Primary sensor occluded",
+      "catalog.sable_x2.fault_E400": "Dock alignment out of tolerance",
+      "catalog.sable_x2.fault_E601": "Vehicle outside geofence",
+      "catalog.sable_x2.fault_E302": "Battery below safe reserve",
+      "catalog.sable_x2.fault_E103": "Drive motor over temperature",
+      "catalog.sable_x2.fault_E404": "Payload exceeds rated limit",
+      "catalog.sable_x2.fault_E305": "Sustained wheel slip detected"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "urgent",
+    "verb": "terse",
+    "as_of": "2026-10-22",
+    "n_kis": 4
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "task_name": "task_0092",
+  "instruction": "Sticky note from Priya \u2014 mid Aug 2025 snapshot:\n\nDrop a /app/solution.py with `catalog` dict \u2014 pull current values from /kb.  \nNeed these exactly:  \n- catalog[\"sable_x3\"][\"mode_patrol\"]  \n- catalog[\"sable_x3\"][\"mode_escort\"]  \n- catalog[\"sable_x3\"][\"mode_pick_path\"]  \n- catalog[\"sable_x3\"][\"mode_charge_seek\"]  \n- catalog[\"lumen_l2\"][\"range_m\"]  \n\nInclude `assert`s with each val as of mid Aug 2025. No guesswork \u2014 source from /kb only.",
+  "info": {
+    "family": "code",
+    "as_of": "2025-08-13",
+    "requires_kis": [
+      "ki_sable_x3_modes",
+      "ki_lumen_l2_range_m"
+    ],
+    "required_values": [
+      "Continuous loop of a defined waypoint set",
+      "Follows a tagged operator at a fixed standoff",
+      "Executes a stored pick-and-place route",
+      "Autonomously returns to the nearest free dock",
+      148
+    ],
+    "forbidden_values": [
+      135
+    ],
+    "required_topics": [
+      "the operating modes of Sable-X3",
+      "Lumen L2 range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_modes": "2025-07-01",
+      "ki_lumen_l2_range_m": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x3.mode_patrol": "Continuous loop of a defined waypoint set",
+      "catalog.sable_x3.mode_escort": "Follows a tagged operator at a fixed standoff",
+      "catalog.sable_x3.mode_pick_path": "Executes a stored pick-and-place route",
+      "catalog.sable_x3.mode_charge_seek": "Autonomously returns to the nearest free dock",
+      "catalog.lumen_l2.range_m": 148
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2025-08-13",
+    "n_kis": 2
+  }
+}

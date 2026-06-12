@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0118",
+  "instruction": "[RevOps \u2022 Enhancement Request] \u2013 Draft Release Notes for Internal AI Platform Update (Target: Late October 2025)\n\nHi there \u2014 hope you're doing well! Ravi here from RevOps.\n\nI'm reaching out to kindly request a detailed release note be prepared for the latest round of updates rolling into our internal AI platform stack. We\u2019ve wrapped up testing on several backend optimizations and model refinements, and we want to ensure all stakeholders \u2014 especially GTM, data science, and platform teams \u2014 are well informed ahead of the next deployment cycle.\n\nCould you please prepare a Markdown-formatted release note and save it to `/app/DOC.md`? The document should cover the state of the platform as of late October 2025, reflecting the finalized specs and validation results.\n\nHere\u2019s what we need included (as clear section headings):\n\n**Summary**  \nBriefly capture the overall purpose of this release \u2014 this isn\u2019t just a maintenance drop but includes meaningful runtime and accuracy refinements that impact downstream use cases.\n\n**Changes**  \nCall out two major updates:  \n- Integration and stabilization of the Drift-8 AMR runtime \u2014 this replaces the legacy handler for asynchronous model routing and improves inference dispatch efficiency.  \n- Improvements to the Lumen L2 accuracy metrics, specifically in the mm-scale prediction band, which now meets updated calibration benchmarks for high-precision edge applications.\n\n**Affected Models**  \nList any models directly impacted by either the new runtime or accuracy changes. This includes any Lumen-family models operating at L2 and any models currently registered in the Drift-8 routing pipeline. If no comprehensive list is available, note that affected models are those using AMR routing or operating in mm-accuracy-dependent workflows.\n\n**Upgrade Notes**  \nInclude guidance for teams upgrading or onboarding:  \n- Users relying on older AMR handlers should migrate to Drift-8-compatible configurations before the November cutover.  \n- Teams using Lumen L2 outputs for precision modeling should validate downstream thresholds in light of the tighter accuracy bounds now in place.\n\nWe truly appreciate the care you put into making these docs clear and actionable \u2014 they\u2019re a cornerstone of our cross-functional alignment. Let me know if any details need clarification, but otherwise, please proceed at your earliest convenience.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-10-22",
+    "requires_kis": [
+      "ki_drift8_runtime_h",
+      "ki_lumen_l2_accuracy_mm"
+    ],
+    "required_values": [
+      6.7,
+      28
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR runtime",
+      "Lumen L2 accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_runtime_h": "2025-09-22",
+      "ki_lumen_l2_accuracy_mm": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2025-10-22",
+    "n_kis": 2
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "task_name": "task_0212",
+  "instruction": "**MEMORANDUM**  \n**FROM:** Yara, Chief Financial Officer  \n**TO:** Engineering Team  \n**DATE:** June 9, 2026  \n**SUBJECT:** URGENT: Generate Python Catalog File for Drift Product Line \u2014 Action Required by End of Day  \n\nThis memo serves as an official and time-sensitive request to generate a Python file at `/app/solution.py` that captures the current technical and operational specification snapshot for select Drift product models as of **June 9, 2026**. This information is critical for immediate use in financial risk modeling, warranty exposure analysis, and compliance reporting currently underway in the Office of the CFO.\n\nThe Engineering team is instructed to author a script that defines a Python dictionary named `catalog`, where each key corresponds to a product identifier, and nested attributes reflect the *current, authoritative values* sourced **exclusively** from the knowledge base located at `/kb`. No assumptions, defaults, or interpolated data may be used; all entries must be read directly from `/kb` as of the specified date.\n\nThe generated file must include, at minimum, the following entity-attribute pairs:\n\n- `catalog[\"drift6\"][\"max_grade_pct\"]` \u2014 representing the maximum grade percentage capability of the Drift-6 model  \n- `catalog[\"drift4\"][\"fault_E500\"]` \u2014 current handling behavior or status for fault code E500 on the Drift-4  \n- `catalog[\"drift4\"][\"fault_E701\"]` \u2014 current handling behavior or status for fault code E701 on the Drift-4  \n- `catalog[\"drift4\"][\"fault_E602\"]` \u2014 current handling behavior or status for fault code E602 on the Drift-4  \n- `catalog[\"drift4\"][\"fault_E203\"]` \u2014 current handling behavior or status for fault code E203 on the Drift-4  \n- `catalog[\"drift4\"][\"fault_E104\"]` \u2014 current handling behavior or status for fault code E104 on the Drift-4  \n- `catalog[\"drift4\"][\"fault_E505\"]` \u2014 current handling behavior or status for fault code E505 on the Drift-4  \n- `catalog[\"drift4\"][\"fault_E506\"]` \u2014 current handling behavior or status for fault code E506 on the Drift-4  \n\nThese entries are required to align financial systems with the latest observed failure modes and performance ceilings. The integrity of this dataset directly affects regulatory disclosures and must reflect real-time configuration state as recorded in `/kb` *as of June 9, 2026*.  \n\nPlease ensure the implementation is deterministic, minimal, and suitable for integration into automated downstream processes. Immediate execution is expected \u2014 confirmation of completion must be submitted to the CFO\u2019s office by",
+  "info": {
+    "family": "code",
+    "as_of": "2026-06-09",
+    "requires_kis": [
+      "ki_drift6_max_grade_pct",
+      "ki_drift4_faultcodes"
+    ],
+    "required_values": [
+      12,
+      "Fleet link lost > 5 s",
+      "Emergency stop engaged",
+      "Firmware older than required",
+      "LiDAR returns lost > 200 ms",
+      "Drive motor over temperature",
+      "Primary sensor occluded",
+      "Sustained wheel slip detected"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 max grade",
+      "the fault codes and meanings for Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_max_grade_pct": "2025-02-10",
+      "ki_drift4_faultcodes": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift6.max_grade_pct": 12,
+      "catalog.drift4.fault_E500": "Fleet link lost > 5 s",
+      "catalog.drift4.fault_E701": "Emergency stop engaged",
+      "catalog.drift4.fault_E602": "Firmware older than required",
+      "catalog.drift4.fault_E203": "LiDAR returns lost > 200 ms",
+      "catalog.drift4.fault_E104": "Drive motor over temperature",
+      "catalog.drift4.fault_E505": "Primary sensor occluded",
+      "catalog.drift4.fault_E506": "Sustained wheel slip detected"
+    }
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2026-06-09",
+    "n_kis": 2
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "task_name": "task_0165",
+  "instruction": "Hey, need your help urgently on something for the Q1 forecasting review \u2014 we\u2019re finalizing the CI/CD validation suite and I need a precise snapshot of the current product catalog pulled into code format by EOD. Can you please write a Python file at `/app/solution.py` that defines a dict called `catalog`, where `catalog[entity_id][attribute]` holds the **current, as-of-today values** from `/kb`? \n\nThis is time-sensitive because we\u2019re aligning pricing and interface specs across sales engineering and the automation team, and we need absolute consistency as of **2026-02-19**. Please pull *only* the current values from `/kb` \u2014 no defaults, no guesses.\n\nHere are the exact entries we need included:\n- `catalog[\"tessera_v4\"][\"list_price_usd\"]` \u2014 current list price in USD for Tessera V4\n- `catalog[\"tessera_v4\"][\"frame_rate_fps\"]` \u2014 current frame rate in FPS for Tessera V4\n- `catalog[\"sable_x2\"][\"iface_EtherCAT\"]` \u2014 whether Sable-X2 supports EtherCAT interface\n- `catalog[\"sable_x2\"][\"iface_GPIO-8\"]` \u2014 whether Sable-X2 supports 8-channel GPIO interface\n- `catalog[\"sable_x2\"][\"iface_MQTT\"]` \u2014 whether Sable-X2 supports MQTT interface\n\nThis will be used as a regression fixture, so accuracy from `/kb` is critical. Let me know if anything looks off.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-02-19",
+    "requires_kis": [
+      "ki_tessera_v4_list_price_usd",
+      "ki_tessera_v4_frame_rate_fps",
+      "ki_sable_x2_interfaces"
+    ],
+    "required_values": [
+      1650,
+      30,
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)",
+      "net @ n/a (fleet events)"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 list price",
+      "Tessera V4 frame rate",
+      "the I/O interfaces of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_list_price_usd": "2026-02-14",
+      "ki_tessera_v4_frame_rate_fps": "2026-02-14",
+      "ki_sable_x2_interfaces": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.tessera_v4.list_price_usd": 1650,
+      "catalog.tessera_v4.frame_rate_fps": 30,
+      "catalog.sable_x2.iface_EtherCAT": "bus @ 100 Mbps (high-rate telemetry)",
+      "catalog.sable_x2.iface_GPIO-8": "io @ n/a (aux peripherals)",
+      "catalog.sable_x2.iface_MQTT": "net @ n/a (fleet events)"
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2026-02-19",
+    "n_kis": 3
+  }
+}

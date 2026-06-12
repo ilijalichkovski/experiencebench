@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0055",
+  "instruction": "Hi team,\n\nHope you're all doing well \u2014 I really appreciate the work you've been putting into the integration pipelines lately. It's making a big difference on the ops side.\n\nAs we prepare for next week\u2019s review, could you please put together a slide deck for the integrations team focused on the current state of our charging performance? Specifically, I\u2019d love to include updated data on Drift-6 charge time, using figures as of April 25, 2025. It\u2019d be helpful to show how recent backend tweaks have influenced consistency and throughput.\n\nThanks again for your collaboration and attention to detail \u2014 it doesn\u2019t go unnoticed. Let me know if you need anything from my end to pull this together.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-04-25",
+    "requires_kis": [
+      "ki_drift6_charge_time_h"
+    ],
+    "required_values": [
+      1.0
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 charge time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_charge_time_h": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "email",
+    "tone": "appreciative",
+    "verb": "medium",
+    "as_of": "2025-04-25",
+    "n_kis": 1
+  }
+}

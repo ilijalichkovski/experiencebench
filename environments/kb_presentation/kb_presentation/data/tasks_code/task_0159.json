@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0159",
+  "instruction": "Hey \u2014 quick handoff for you. Could you please set up a little Python fixture in `/app/solution.py` that defines a `catalog` dict with the current known values from `/kb` as of 2026-02-04? Nothing fancy, just a static snapshot for regression testing.\n\nWe specifically need:\n\n- `catalog[\"drift8\"][\"payload_kg\"]` \u2192 set to the current payload capacity of the Drift-8 AMR per the knowledge base.\n\nMake sure all values are pulled *as-is* from `/kb` \u2014 this is just a point-in-time reference, so accuracy matters. Once it\u2019s in, we can pin the test data. Thanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2026-02-04",
+    "requires_kis": [
+      "ki_drift8_payload_kg"
+    ],
+    "required_values": [
+      44
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_payload_kg": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift8.payload_kg": 44
+    }
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2026-02-04",
+    "n_kis": 1
+  }
+}

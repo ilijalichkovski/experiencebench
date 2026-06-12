@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0296",
+  "instruction": "Meeting-prep note: need /app/solution.py by EOD\u2014urgently. Populate a `catalog` dict with current specs from /kb as of early December 2026. Must include:\n- catalog[\"sable_x3\"][\"flight_time_min\"] = [flight time of Sable-X3]\n- catalog[\"drift6\"][\"weight_kg\"] = [weight of Drift-6 in kg]\n\nHardcode the actual values observed in /kb. Add assert statements verifying each. This is for a regression baseline\u2014accuracy critical.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-12-01",
+    "requires_kis": [
+      "ki_sable_x3_flight_time_min",
+      "ki_drift6_weight_kg"
+    ],
+    "required_values": [
+      52,
+      115
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 flight time",
+      "Drift-6 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_flight_time_min": "2025-06-12",
+      "ki_drift6_weight_kg": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.sable_x3.flight_time_min": 52,
+      "catalog.drift6.weight_kg": 115
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "urgent",
+    "verb": "terse",
+    "as_of": "2026-12-01",
+    "n_kis": 2
+  }
+}

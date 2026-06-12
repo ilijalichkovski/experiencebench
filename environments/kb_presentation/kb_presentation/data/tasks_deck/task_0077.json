@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0077",
+  "instruction": "Hey team,  \n\nHope you\u2019re all doing well and surviving the summer heat! I\u2019m putting together a quick deck for our warehouse-ops buyers and wanted to loop you in early. We\u2019re aiming to share an updated snapshot with them in early July 2025, so I\u2019ll be pulling in the most current performance data available around that time to make sure everything reflects where we are now.  \n\nThe main focus will be on two key specs that seem to be top of mind for this group: first, the flight time we\u2019re now seeing with the Sable-X3 units in real-world warehouse conditions, and second, the actual payload capacity we\u2019ve consistently measured with the Sable-X2 during integration testing. These are the make-or-break numbers for their workflows, so I want to make sure we\u2019re presenting them clearly, confidently, and with just the right amount of context.  \n\nI\u2019ll weave in some usage insights too, but those two points\u2014X3 flight duration and X2 lift capability\u2014are the anchors. Let me know if you\u2019ve got any last-minute field reports or updated validation results that should shape how we frame them.  \n\nThanks as always for your support\u2014this deck\u2019s going to help them see how much value these units bring day in and day out.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-07-09",
+    "requires_kis": [
+      "ki_sable_x3_flight_time_min",
+      "ki_sable_x2_payload_kg"
+    ],
+    "required_values": [
+      52,
+      4.0
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 flight time",
+      "Sable-X2 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_flight_time_min": "2025-06-12",
+      "ki_sable_x2_payload_kg": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2025-07-09",
+    "n_kis": 2
+  }
+}

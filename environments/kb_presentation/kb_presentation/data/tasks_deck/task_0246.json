@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0246",
+  "instruction": "Hey team,  \n\nJust wanted to pass along a quick note as we prepare for next week\u2019s customer demo cycle \u2014 could you please pull together a slide deck tailored for our prospective customers? We\u2019ll be walking through some of the key aspects of our offerings, so it\u2019s important the materials feel both inviting and informative.  \n\nA couple of specific items we\u2019ll want to make sure are clearly covered: the list price for the Sable-X4 unit, since that\u2019s consistently a talking point during decision-making, and a solid explanation of the Lumen L2\u2019s field of view \u2014 how wide, how clear, and where it really shines in real-world use.  \n\nAnd just to confirm \u2014 please make sure all data reflects the state of things as of August 18, 2026. That way we\u2019re aligned with the latest pricing and specs our customers would be signing up for.  \n\nAppreciate you all making this customer-ready. Let me know if you need any clarification!  \n\nBest,  \nReggie",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-08-18",
+    "requires_kis": [
+      "ki_sable_x4_list_price_usd",
+      "ki_lumen_l2_fov_deg"
+    ],
+    "required_values": [
+      21800,
+      360
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 list price",
+      "Lumen L2 fov"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_list_price_usd": "2026-07-09",
+      "ki_lumen_l2_fov_deg": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2026-08-18",
+    "n_kis": 2
+  }
+}

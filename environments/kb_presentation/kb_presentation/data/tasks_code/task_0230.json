@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0230",
+  "instruction": "Hey there, need a quick turnaround on something critical for the sales ops team \u2014 can you please write a Python file at /app/solution.py that defines a dictionary called `catalog`? This is urgent \u2014 we\u2019re finalizing a regional pricing model and need accurate, up-to-the-minute specs from the knowledge base.\n\nAs of **2026-07-29**, pull the *current* values from /kb and structure them so that `catalog[entity_id][attribute]` reflects the live state. Specifically, I need:\n\n- `catalog[\"lumen_l3\"][\"weight_g\"]` \u2014 this is the current weight in grams for the Lumen L3 model, exactly as recorded in /kb today.\n\nDo not hardcode or estimate \u2014 the value must come directly from /kb to ensure we're aligned with the official product specs. This file will be used as a regression-safe reference point in our CI pipeline, so accuracy is non-negotiable.\n\nLet me know once it\u2019s in place \u2014 finance is on hold waiting for this.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-07-29",
+    "requires_kis": [
+      "ki_lumen_l3_weight_g"
+    ],
+    "required_values": [
+      450
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L3 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l3_weight_g": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.lumen_l3.weight_g": 450
+    }
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2026-07-29",
+    "n_kis": 1
+  }
+}

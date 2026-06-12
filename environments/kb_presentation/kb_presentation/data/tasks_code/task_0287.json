@@ -1,0 +1,57 @@
+{
+  "task_name": "task_0287",
+  "instruction": "Meeting-prep note \u2014 for engineering sync\n\nDana here. Need a quick turnaround on this ahead of Thursday\u2019s forecast review: please write a Python file at /app/solution.py that defines a dictionary called `catalog`, capturing the current effective values for two key SKUs as of November 6, 2026. We\u2019re using /kb as the authoritative source, so pull directly from there\u2014no overrides or estimates.\n\nSpecifically, I need:\n- The current list price in USD for the Sable-X2 under `catalog[\"sable_x2\"][\"list_price_usd\"]`\n- The current weight in grams for the Lumen L3 under `catalog[\"lumen_l3\"][\"weight_g\"]`\n\nThis will serve as our reference snapshot for the Q4 planning deck, so accuracy to the /kb state as of today (Nov 6) is critical. Don\u2019t include anything else\u2014just those two fields in a clean dict. Thanks.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-11-06",
+    "requires_kis": [
+      "ki_sable_x2_list_price_usd",
+      "ki_lumen_l3_weight_g"
+    ],
+    "required_values": [
+      10600,
+      450
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 list price",
+      "Lumen L3 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_list_price_usd": "2024-11-25",
+      "ki_lumen_l3_weight_g": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x2.list_price_usd": 10600,
+      "catalog.lumen_l3.weight_g": 450
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "brisk",
+    "verb": "medium",
+    "as_of": "2026-11-06",
+    "n_kis": 2
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0054",
+  "instruction": "[RevOps Ticket #4482]  \n**Requestor:** Ravi, RevOps  \n**Date:** April 20, 2025  \n**Priority:** High  \n**Subject:** Slide Deck Request \u2013 Prospective Customer Briefing  \n\n**Description:**  \nPlease prepare a customer-facing slide deck for use in prospective customer engagements, current as of April 20, 2025. The presentation must be brand-aligned and factually consistent with internal product and pricing documentation.  \n\nRequired coverage includes:  \n- The list price for the Orveon Dock D1, accurately reflected as of the current date.  \n- Technical specifications detailing the control range of the Sable-X2 model.  \n\nThis deck will support sales enablement and must be suitable for external distribution. Ensure all data is pulled exclusively from the internal knowledge base and reflects the latest approved messaging. Coordinate with Product Marketing for final review prior to delivery.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-04-20",
+    "requires_kis": [
+      "ki_dock_d1_list_price_usd",
+      "ki_sable_x2_control_range_km"
+    ],
+    "required_values": [
+      9350,
+      4.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Orveon Dock D1 list price",
+      "Sable-X2 control range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_dock_d1_list_price_usd": "2025-04-18",
+      "ki_sable_x2_control_range_km": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2025-04-20",
+    "n_kis": 2
+  }
+}

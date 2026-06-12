@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0237",
+  "instruction": "Hey team \u2013 could you please put together a quick slide deck for the exec staff by next week? It should cover where we stand on Lumen L2 power as of today (August 8, 2026). They\u2019re particularly interested in understanding how it\u2019s performing across key accounts and where we\u2019re seeing adoption trends. Let\u2019s make sure the deck reflects the latest metrics and real-world usage so it\u2019s grounded in current customer outcomes. Thanks!",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-08-08",
+    "requires_kis": [
+      "ki_lumen_l2_power_w"
+    ],
+    "required_values": [
+      8
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 power"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_power_w": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2026-08-08",
+    "n_kis": 1
+  }
+}

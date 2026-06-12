@@ -1,0 +1,50 @@
+{
+  "task_name": "task_0151",
+  "instruction": "Hi team,\n\nI hope you're all doing well \u2014 and thank you in advance for taking the time to put this together. I truly appreciate the consistent support and collaboration we\u2019ve seen from your org, especially as we continue working through post-deployment feedback on Drift-6 in the field.\n\nAs we head into the next phase of reliability monitoring, I\u2019d like to request an updated slide deck tailored specifically for the support organization, to be completed using data current as of January 15, 2026. This will help ensure our front-line support teams have the most accurate and actionable context when engaging with site operations.\n\nOne of the key areas I\u2019d like the deck to cover is a clear explanation of the operating modes of Drift-6 \u2014 how they\u2019re initiated, what system behaviors define each mode, and how support personnel can recognize and verify them during troubleshooting. This is especially important now that we\u2019re seeing broader deployment patterns and diverse operational triggers in live environments.\n\nAgain, I really value the partnership here and the care the support org consistently shows in getting things right for the customer. Having this material up to date will make a meaningful difference in how smoothly we respond to field issues. Please let me know if you need any clarification or additional input from my side as you build it out.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-01-15",
+    "requires_kis": [
+      "ki_drift6_modes"
+    ],
+    "required_values": [
+      "Autonomously returns to the nearest free dock",
+      "Executes a stored pick-and-place route",
+      "Follows a tagged operator at a fixed standoff"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_modes": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "email",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2026-01-15",
+    "n_kis": 1
+  }
+}

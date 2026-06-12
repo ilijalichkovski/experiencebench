@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0076",
+  "instruction": "[~tech.writer] Please prepare a release note in Markdown format for internal use, to be saved at /app/DOC.md. This document should reflect the state of the firmware as of early July 2025.\n\nWe are introducing a significant update related to vehicle dynamics, specifically affecting the Drift-6 platform's maneuverability. A new release note is required to formally document this change for cross-team reference and future audit purposes.\n\nThe release note must include the following sections exactly as headings:\n\n- **Summary** \u2013 Provide an overview of the key update in this release, focusing on the improvement to the Drift-6's turning radius. Clarify that this is a firmware-driven change influencing steering actuator response curves.\n- **Changes** \u2013 Detail the specific firmware adjustments made, including updated angular velocity limits and revised servo calibration profiles that contribute to the tighter turning radius. Mention that no hardware modifications are required.\n- **Affected Models** \u2013 Explicitly list the Drift-6 as the only affected model at this time. Note that variants (e.g., Drift-6 Pro, Drift-6 Urban) are included under this designation.\n- **Upgrade Notes** \u2013 Advise field teams to expect improved low-speed agility post-update. Recommend validating steering limits during post-upgrade diagnostics. No user action is required beyond standard firmware application.\n\nPlease ensure all information aligns with current specs from early July 2025. The tone should remain technical and concise, suitable for engineering and support teams. Save the final document to /app/DOC.md upon completion.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-07-09",
+    "requires_kis": [
+      "ki_drift6_turning_radius_m"
+    ],
+    "required_values": [
+      1.25
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 turning radius"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_turning_radius_m": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2025-07-09",
+    "n_kis": 1
+  }
+}

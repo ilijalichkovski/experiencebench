@@ -1,0 +1,67 @@
+{
+  "task_name": "task_0079",
+  "instruction": "Hey, could you toss together a quick Python file for me at `/app/solution.py`? Nothing fancy \u2014 just need a little catalog dict populated with current config and interface specs pulled directly from `/kb` as of early July 2025. Think of it like a snapshot for regression tracking or a CI fixture, but nothing urgent.\n\nSpecifically, I need the `catalog` dict to include these exact entries with their current live values from the KB:\n\n- `catalog[\"sable_x3\"][\"iface_USB-C\"]` \u2014 that's the Sable-X3's USB-C interface status\n- `catalog[\"sable_x3\"][\"iface_EtherCAT\"]` \u2014 EtherCAT interface presence on the Sable-X3\n- `catalog[\"sable_x3\"][\"iface_GPIO-8\"]` \u2014 whether the 8-channel GPIO is available on Sable-X3\n- `catalog[\"drift4\"][\"cfg_heartbeat_s\"]` \u2014 Drift-4's heartbeat interval in seconds\n- `catalog[\"drift4\"][\"cfg_speed_cap_pct\"]` \u2014 speed cap percentage setting on Drift-4\n- `catalog[\"drift4\"][\"cfg_log_level\"]` \u2014 current log level config for Drift-4\n- `catalog[\"drift4\"][\"cfg_standoff_m\"]` \u2014 standoff distance in meters for Drift-4\n\nJust pull the live/active values as they sit in `/kb` right now \u2014 don't assume or default, we want the real deployed state. Mind dumping those into the file so we can version-tag it alongside the next patch? Thanks!",
+  "info": {
+    "family": "code",
+    "as_of": "2025-07-09",
+    "requires_kis": [
+      "ki_sable_x3_interfaces",
+      "ki_drift4_config"
+    ],
+    "required_values": [
+      "io @ 10 Gbps (service + logs)",
+      "bus @ 100 Mbps (high-rate telemetry)",
+      "io @ n/a (aux peripherals)",
+      2,
+      90,
+      "info",
+      1.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the I/O interfaces of Sable-X3",
+      "the configuration parameters and defaults of Drift-4"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_interfaces": "2025-07-01",
+      "ki_drift4_config": "2024-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.sable_x3.iface_USB-C": "io @ 10 Gbps (service + logs)",
+      "catalog.sable_x3.iface_EtherCAT": "bus @ 100 Mbps (high-rate telemetry)",
+      "catalog.sable_x3.iface_GPIO-8": "io @ n/a (aux peripherals)",
+      "catalog.drift4.cfg_heartbeat_s": 2,
+      "catalog.drift4.cfg_speed_cap_pct": 90,
+      "catalog.drift4.cfg_log_level": "info",
+      "catalog.drift4.cfg_standoff_m": 1.3
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2025-07-09",
+    "n_kis": 2
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "task_name": "task_0150",
+  "instruction": "Subject: Request for Draft of Fault Code Reference Document  \n\nDear Team,  \n\nI am preparing an internal fault code reference document for our current robotics platforms and require technical input to ensure accuracy. Please provide the necessary details so I can finalize the content.  \n\nThe document is a Markdown file to be saved at `/app/DOC.md` and should serve as a concise reference for engineering and support staff as of mid January 2026. It must include the following sections:  \n\n**Summary**  \nThis section should briefly describe the purpose of the document and include key specifications for the Drift-8 AMR, specifically its top speed, the Tessera V3 system\u2019s frame rate, and the Sable-X3\u2019s maximum payload capacity. These values are critical for diagnosing performance-related faults.  \n\n**Fault Codes**  \nList all recognized fault codes for the Drift-8, Tessera V3, and Sable-X3 platforms, each grouped by system. Include code identifiers, descriptive labels, and brief explanations of the underlying conditions. Ensure mappings reflect the latest firmware and sensor configurations active as of mid January 2026.  \n\n**Recommended Actions**  \nFor each fault code or category, provide actionable troubleshooting steps or resolution pathways. Include any platform-specific guidance\u2014for instance, interventions related to exceeding the Drift-8\u2019s top speed, frame rate drops on Tessera V3, or overloading the Sable-X3 beyond its rated payload.  \n\nPlease ensure all technical data aligns with our internal knowledge base. I will draft the document upon receipt of these details.  \n\nBest regards,  \nBea  \nTechnical Writer",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-01-15",
+    "requires_kis": [
+      "ki_drift8_top_speed_ms",
+      "ki_tessera_v3_frame_rate_fps",
+      "ki_sable_x3_payload_kg"
+    ],
+    "required_values": [
+      1.7,
+      60,
+      2.38
+    ],
+    "forbidden_values": [
+      2.2
+    ],
+    "required_topics": [
+      "Drift-8 AMR top speed",
+      "Tessera V3 frame rate",
+      "Sable-X3 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_top_speed_ms": "2025-09-22",
+      "ki_tessera_v3_frame_rate_fps": "2025-01-15",
+      "ki_sable_x3_payload_kg": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "email",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-01-15",
+    "n_kis": 3
+  }
+}

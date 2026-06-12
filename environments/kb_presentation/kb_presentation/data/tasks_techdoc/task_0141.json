@@ -1,0 +1,63 @@
+{
+  "task_name": "task_0141",
+  "instruction": "To: Technical Documentation Team  \nFrom: Idris, VP Engineering  \nDate: 2025-12-21  \nSubject: Request for Release Notes Documentation \u2013 Action Required  \n\nDear Documentation Team,\n\nI hope this message finds you well. I would like to extend my sincere appreciation for the consistently high-quality work you\u2019ve delivered throughout the year. Your diligence in producing clear, accurate, and timely technical documentation has been instrumental in our team\u2019s success, especially during recent product transitions.\n\nAs we approach the close of the year, we are finalizing internal deliverables related to our latest system update, and I am writing to formally request the preparation of a comprehensive release note to document key updates and specifications effective as of 2025-12-21. This document will serve as a critical internal reference for engineering, support, and field operations, and I am confident in your ability to craft it with the precision we\u2019ve come to expect.\n\nPlease prepare a Markdown-formatted release note and save it to `/app/DOC.md`. The document must include the following sections, each clearly delineated with the specified heading:\n\n**Summary**  \nProvide an overview of the release, highlighting the primary advancements and their operational significance.\n\n**Changes**  \nDetail the specific updates introduced in this release cycle. This must include a clear statement on the improved navigation accuracy of the Drift-8 AMR, measured in millimeters, reflecting the latest calibration benchmarks. Also include any relevant changes to supported configurations.\n\n**Affected Models**  \nList all models directly impacted by this release. Specifically, confirm which models are now officially supported under the updated Cortex OS version, and include a note on the Drift-4\u2019s IP rating, citing its environmental protection classification as defined in the latest certification data.\n\n**Upgrade Notes**  \nOffer practical guidance for teams performing system upgrades. Include compatibility considerations, recommended procedures, and any known limitations or dependencies related to the updated models and OS support.\n\nPlease ensure all information reflects current specifications as of 2025-12-21 and draws exclusively from internal knowledge sources. Your attention to detail and adherence to format will greatly enhance the utility of this document across departments.\n\nThank you once again for your continued excellence and collaboration. I look forward to reviewing the final release note.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-12-21",
+    "requires_kis": [
+      "ki_drift8_nav_accuracy_mm",
+      "ki_cortex_supported_models",
+      "ki_drift4_ip_rating"
+    ],
+    "required_values": [
+      38,
+      "Drift + Sable",
+      "IP66"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR nav accuracy mm",
+      "Cortex OS supported models",
+      "Drift-4 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_nav_accuracy_mm": "2025-09-22",
+      "ki_cortex_supported_models": "2024-08-01",
+      "ki_drift4_ip_rating": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "formal memo",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2025-12-21",
+    "n_kis": 3
+  }
+}

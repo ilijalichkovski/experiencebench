@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0037",
+  "instruction": "[FIELD-REL-405] URGENT: Executive Briefing Required \u2013 Field Reliability Concerns as of 2025-02-19\n\nFrom: Owen, Field Reliability Lead  \nPriority: Critical  \nStatus: Triaging  \nAssignee: Reliability Comms Team  \nDue: ASAP  \n\nSubject: Immediate need for executive-facing slide deck ahead of leadership review \u2013 critical field issues pending escalation\n\nWe need an executive-ready slide deck urgently for review by the exec staff ahead of Monday\u2019s reliability strategy huddle. This cannot wait. As of 2025-02-19, two high-severity field trends are escalating beyond operational tolerance and require immediate visibility at the leadership level.\n\nFirst, Tessera V3 latency anomalies have exceeded acceptable thresholds in 37% of active deployments over the past 14 days. We\u2019re seeing sustained round-trip delays beyond the 120ms SLA in mixed-workload environments, particularly in edge clusters running V3.5.2 and later. The pattern suggests firmware-level inefficiencies in session handoff, now confirmed in Tier 3 logs. This isn\u2019t noise\u2014it\u2019s a systemic deviation and customers are formally notifying.\n\nSecond, Drift-4 units in coastal zones are demonstrating IP rating failures under sustained exposure. Multiple units deployed in Zone 5 environments have breached IP67 thresholds within 8 months due to seal degradation\u2014unexpected for this lifecycle stage. Field telemetry shows ingress in 11% of units, primarily correlation with salt spray exposure and thermal cycling. The design spec assumed five-year resilience; we\u2019re not hitting that.\n\nThese are not isolated defects. They\u2019re field-wide, reproducible, and now impacting SLA compliance and replacement CAPEX. The exec staff needs clarity on technical root, current exposure footprint, and mitigation roadmap\u2014yesterday.\n\nProduce a concise, branded slide deck for executive consumption. No jargon dumps. Highlight impact, risk velocity, and open escalation paths. Reference only verified internal data as of 2025-02-19. Deck must be on-brand and boardroom-ready.\n\nDeliver to my inbox by EOD. Escalate internally if resourcing is a blocker. This is top-tier.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-02-19",
+    "requires_kis": [
+      "ki_tessera_v3_latency_ms",
+      "ki_drift4_ip_rating"
+    ],
+    "required_values": [
+      24,
+      "IP66"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V3 latency",
+      "Drift-4 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v3_latency_ms": "2025-01-15",
+      "ki_drift4_ip_rating": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2025-02-19",
+    "n_kis": 2
+  }
+}

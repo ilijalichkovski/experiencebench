@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0194",
+  "instruction": "Hey there, just wanted to hop on a quick request\u2014thank you so much for always pulling together such clear, thoughtful materials, it really makes a difference for alignment at the top level. I'm putting together a touchpoint with the leadership team in early May 2026, and I\u2019d really appreciate a slide deck that covers a couple of key technical updates they\u2019ve been flagging as high interest lately. Specifically, they\u2019re looking to understand which models are supported under the Cortex 6 Edge framework\u2014so highlighting the compatibility and deployment scope there would be great. Also, they\u2019ve been asking about Drift-6 weight, wanting a clearer sense of how that metric is tracking and what it means for model stability over time. If you could pull current figures as of early May 2026, that\u2019d ensure we\u2019re presenting the most up-to-date picture. Again, really grateful for your support on this\u2014it helps leadership stay grounded in the tech wins.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-05-05",
+    "requires_kis": [
+      "ki_cortex6_supported_models",
+      "ki_drift6_weight_kg"
+    ],
+    "required_values": [
+      "Drift + Sable",
+      115
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex 6 Edge supported models",
+      "Drift-6 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex6_supported_models": "2026-04-01",
+      "ki_drift6_weight_kg": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2026-05-05",
+    "n_kis": 2
+  }
+}

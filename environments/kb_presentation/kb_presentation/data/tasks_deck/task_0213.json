@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0213",
+  "instruction": "hey team \u2014 could you put together a quick deck for the integrations crew by any chance? just need an update as of 2026-06-14 with the latest on the Drift-4\u2019s IP rating and how it\u2019s holding up in field tests, plus a clean overview of the Lumen L3 range \u2014 performance specs, deployment contexts, that kind of thing. nothing too flashy, just enough to keep everyone aligned on current caps. thanks!",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-06-14",
+    "requires_kis": [
+      "ki_drift4_ip_rating",
+      "ki_lumen_l3_range_m"
+    ],
+    "required_values": [
+      "IP66",
+      95
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 ip rating",
+      "Lumen L3 range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_ip_rating": "2024-09-15",
+      "ki_lumen_l3_range_m": "2025-08-05"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "casual",
+    "verb": "medium",
+    "as_of": "2026-06-14",
+    "n_kis": 2
+  }
+}

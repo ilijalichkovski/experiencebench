@@ -1,0 +1,78 @@
+{
+  "task_name": "task_0049",
+  "instruction": "**[JIRA TICKET]**\n\n**Issue Type:** Task  \n**Project:** Platform Catalog  \n**Priority:** Medium  \n**Reporter:** Lena, Product Manager  \n**Created:** 03/Apr/25 3:15 PM  \n**Labels:** catalog, data, regression  \n\n---\n\n**Summary:**  \nGenerate Python catalog snapshot for Drift-6 and Sable-X2 specs as-of early April 2025\n\n**Description:**  \nWe need a Python-based catalog fixture to capture current device specs from the knowledge base (`/kb`) as of early April 2025. This will serve as a ground-truth reference for regression testing and CI validation in the device compliance pipeline.\n\nPlease create a file at `/app/solution.py` that defines a dictionary named `catalog`, where `catalog[entity_id][attribute]` holds the **current value** read directly from `/kb` for that entity and attribute. No defaults, no approximations \u2014 all values must reflect the actual state of the KB at the as-of date.\n\nInclude `assert` statements in the file for each of the following entries to document and verify the expected value. Use only values from `/kb`; do not invent or simulate.\n\nThe following (entity, attribute) pairs must be included:\n\n- `catalog[\"drift6\"][\"charge_time_h\"]` \u2014 current charge time in hours for Drift-6  \n- `catalog[\"drift6\"][\"fault_E100\"]` \u2014 Drift-6 fault condition E100 description or code  \n- `catalog[\"drift6\"][\"fault_E201\"]` \u2014 Drift-6 fault condition E201  \n- `catalog[\"drift6\"][\"fault_E402\"]` \u2014 Drift-6 fault condition E402  \n- `catalog[\"drift6\"][\"fault_E203\"]` \u2014 Drift-6 fault condition E203  \n- `catalog[\"drift6\"][\"fault_E104\"]` \u2014 Drift-6 fault condition E104  \n- `catalog[\"drift6\"][\"fault_E305\"]` \u2014 Drift-6 fault condition E305  \n- `catalog[\"drift6\"][\"fault_E506\"]` \u2014 Drift-6 fault condition E506  \n- `catalog[\"drift6\"][\"fault_E107\"]` \u2014 Drift-6 fault condition E107  \n- `catalog[\"drift6\"][\"fault_E108\"]` \u2014 Drift-6 fault condition E108  \n- `catalog[\"sable_x2\"][\"warranty_months\"]` \u2014 warranty duration in months for Sable-X2 device  \n\nThis isn't a dynamic loader \u2014 it's a static snapshot. The resulting file will be used as a spec reference, so correctness and traceability are critical.\n\nOnce implemented, we\u2019ll use this in downstream",
+  "info": {
+    "family": "code",
+    "as_of": "2025-04-05",
+    "requires_kis": [
+      "ki_drift6_charge_time_h",
+      "ki_drift6_faultcodes",
+      "ki_sable_x2_warranty_months"
+    ],
+    "required_values": [
+      1.0,
+      "Fleet link lost > 5 s",
+      "Dock alignment out of tolerance",
+      "Emergency stop engaged",
+      "Firmware older than required",
+      "Vehicle outside geofence",
+      "IMU heading drift over threshold",
+      "Battery below safe reserve",
+      "Payload exceeds rated limit",
+      "Primary sensor occluded",
+      24
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 charge time",
+      "the fault codes and meanings for Drift-6",
+      "Sable-X2 warranty months"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_charge_time_h": "2025-02-10",
+      "ki_drift6_faultcodes": "2025-03-22",
+      "ki_sable_x2_warranty_months": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift6.charge_time_h": 1.0,
+      "catalog.drift6.fault_E100": "Fleet link lost > 5 s",
+      "catalog.drift6.fault_E201": "Dock alignment out of tolerance",
+      "catalog.drift6.fault_E402": "Emergency stop engaged",
+      "catalog.drift6.fault_E203": "Firmware older than required",
+      "catalog.drift6.fault_E104": "Vehicle outside geofence",
+      "catalog.drift6.fault_E305": "IMU heading drift over threshold",
+      "catalog.drift6.fault_E506": "Battery below safe reserve",
+      "catalog.drift6.fault_E107": "Payload exceeds rated limit",
+      "catalog.drift6.fault_E108": "Primary sensor occluded",
+      "catalog.sable_x2.warranty_months": 24
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "brisk",
+    "verb": "verbose",
+    "as_of": "2025-04-05",
+    "n_kis": 3
+  }
+}

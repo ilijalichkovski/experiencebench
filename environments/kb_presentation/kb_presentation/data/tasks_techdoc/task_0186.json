@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0186",
+  "instruction": "@writer can you generate a fault code reference doc? need it in Markdown at /app/DOC.md by EOD.  \n\nas of early April 2026 specs:  \n- Summary: include system context and purpose  \n- Fault Codes: list all valid codes with descriptions, must include Lumen L2 points per second thresholds  \n- Recommended Actions: prescribed responses for each code  \n\nkeep it tight, no fluff.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-04-05",
+    "requires_kis": [
+      "ki_lumen_l2_points_per_sec"
+    ],
+    "required_values": [
+      600000
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 points per sec"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_points_per_sec": "2024-10-20"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "brisk",
+    "verb": "terse",
+    "as_of": "2026-04-05",
+    "n_kis": 1
+  }
+}

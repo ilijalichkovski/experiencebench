@@ -1,0 +1,70 @@
+{
+  "task_name": "task_0227",
+  "instruction": "hey, can you put together a fault code reference doc for me and save it as /app/DOC.md? just a heads-up, we\u2019re working off the latest specs as of late July 2026, so make sure everything reflects that timing.  \n\ni need it in markdown and could use the following sections: **Summary**, **Fault Codes**, and **Recommended Actions**.  \n\nin the **Summary**, give a quick rundown of the relevant platform details\u2014specifically: Drift-6\u2019s nav accuracy in millimeters, the max grade it can handle, the current seat price for Halo Fleet Manager (since we\u2019re quoting to clients), and a brief note on the operating modes of the Sable-X2. all of that should be pulled straight from the kb, nothing speculative.  \n\nthen under **Fault Codes**, just keep it clean\u2014code, description, maybe a column for severity if it\u2019s in the data.  \n\nfinally, **Recommended Actions** should map each fault to clear next steps\u2014things like recalibration, reboot, log upload, etc. make sure every coverage point ties back correctly.  \n\nno fluff, but don\u2019t skimp on clarity. we\u2019ll probably link this from the internal wiki, so accuracy over cleverness. thanks!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-07-24",
+    "requires_kis": [
+      "ki_drift6_nav_accuracy_mm",
+      "ki_halo_seat_price_usd",
+      "ki_drift6_max_grade_pct",
+      "ki_sable_x2_modes"
+    ],
+    "required_values": [
+      30,
+      243,
+      12,
+      "Autonomously returns to the nearest free dock",
+      "Follows a tagged operator at a fixed standoff",
+      "Direct teleoperation via the Halo console"
+    ],
+    "forbidden_values": [
+      270
+    ],
+    "required_topics": [
+      "Drift-6 nav accuracy mm",
+      "Halo Fleet Manager seat price",
+      "Drift-6 max grade",
+      "the operating modes of Sable-X2"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_nav_accuracy_mm": "2025-02-10",
+      "ki_halo_seat_price_usd": "2025-03-20",
+      "ki_drift6_max_grade_pct": "2025-02-10",
+      "ki_sable_x2_modes": "2024-12-30"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2026-07-24",
+    "n_kis": 4
+  }
+}

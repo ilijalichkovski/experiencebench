@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0151",
+  "instruction": "Hey there,\n\nI hope you're doing well and having a solid start to the week. I wanted to reach out with a sincere thank-you for all the support you've been providing on the backend side of things\u2014it's made a world of difference in how smoothly we can triage and validate field behaviors, and honestly, it doesn't go unnoticed.\n\nI\u2019m putting together a regression baseline for the Drift-6 field deployment, and I\u2019d really appreciate your help creating a clean, version-controlled snapshot of the current operational modes as of **January 15, 2026**. Could you please write a Python file at `/app/solution.py` that defines a dictionary called `catalog`, where `catalog[\"drift6\"][<attribute>]` holds the **current** value exactly as recorded in `/kb`?\n\nSpecifically, we need to capture the following configuration entries for Drift-6:\n- `catalog[\"drift6\"][\"mode_charge_seek\"]` \u2014 this corresponds to the current *charge_seek* behavior\n- `catalog[\"drift6\"][\"mode_pick_path\"]` \u2014 the active *pick_path* routing strategy\n- `catalog[\"drift6\"][\"mode_escort\"]` \u2014 the current escort protocol mode\n\nOnce the `catalog` dict is populated using only the live data from `/kb` (no defaults or assumptions, please!), could you also include `assert` statements right after that verify each of these values? That way, the file doubles as a lightweight check we can run in CI to detect config drift.\n\nThanks again for your attention to detail here\u2014this kind of reliability in our tooling is exactly what lets us catch issues before they catch us. Let me know if anything\u2019s unclear, though I suspect this is right in your wheelhouse.\n\nWarm regards,  \nOwen",
+  "info": {
+    "family": "code",
+    "as_of": "2026-01-15",
+    "requires_kis": [
+      "ki_drift6_modes"
+    ],
+    "required_values": [
+      "Autonomously returns to the nearest free dock",
+      "Executes a stored pick-and-place route",
+      "Follows a tagged operator at a fixed standoff"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "the operating modes of Drift-6"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_modes": "2025-03-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "assert_specs",
+    "expected_bindings": {
+      "catalog.drift6.mode_charge_seek": "Autonomously returns to the nearest free dock",
+      "catalog.drift6.mode_pick_path": "Executes a stored pick-and-place route",
+      "catalog.drift6.mode_escort": "Follows a tagged operator at a fixed standoff"
+    }
+  },
+  "split": "eval_control",
+  "meta": {
+    "fmt": "email",
+    "tone": "appreciative",
+    "verb": "verbose",
+    "as_of": "2026-01-15",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0054",
+  "instruction": "**[RevOps Request] Draft Release Note for Orveon Dock D1 and Sable-X2 Updates \u2013 April 20, 2025**\n\nRavi (RevOps)  \nApril 20, 2025  \n\n**Description**  \nPlease prepare a Markdown-formatted release note documenting the latest updates to the Orveon Dock D1 and Sable-X2, as of April 20, 2025. This document must be saved to `/app/DOC.md`.\n\nThe release note should follow the structure below, with each of the following sections included as headings:\n\n- **Summary**  \n- **Changes**  \n- **Affected Models**  \n- **Upgrade Notes**\n\nEnsure all of the following coverage points are addressed (content derived from internal knowledge base only):\n\n- Include the current list price for the Orveon Dock D1.\n- Specify the updated control range for the Sable-X2.\n\nThis document is intended for internal distribution and must reflect only verified specs and pricing as of April 20, 2025. Please ensure clarity and consistency with existing RevOps nomenclature.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-04-20",
+    "requires_kis": [
+      "ki_dock_d1_list_price_usd",
+      "ki_sable_x2_control_range_km"
+    ],
+    "required_values": [
+      9350,
+      4.3
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Orveon Dock D1 list price",
+      "Sable-X2 control range"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_dock_d1_list_price_usd": "2025-04-18",
+      "ki_sable_x2_control_range_km": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2025-04-20",
+    "n_kis": 2
+  }
+}

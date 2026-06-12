@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0025",
+  "instruction": "Hey Marcus \u2014 per your request, urgent draft needed for the Drift-4 fault code reference as of January 15, 2025. Please generate the Markdown doc and save it to /app/DOC.md ASAP. Needs to be comprehensive but clear for internal engineering use.  \n\nMake sure it includes these sections exactly:  \n- **Summary** \u2014 must state the Drift-4 top speed per current specs  \n- **Fault Codes** \u2014 detailed list of all active fault codes for the Drift-4 platform  \n- **Recommended Actions** \u2014 appropriate response steps for each fault code  \n\nNo delays on this \u2014 the field team\u2019s waiting on it for tomorrow\u2019s deployment. Drop everything else until this is done.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-01-15",
+    "requires_kis": [
+      "ki_drift4_top_speed_ms"
+    ],
+    "required_values": [
+      1.5
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 top speed"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_top_speed_ms": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "urgent",
+    "verb": "verbose",
+    "as_of": "2025-01-15",
+    "n_kis": 1
+  }
+}

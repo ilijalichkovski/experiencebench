@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0181",
+  "instruction": "Hey, can you set up a Python file at /app/solution\u6e38\u620f\u526f\u672cy that defines a dictionary called `catalog` with the current state from /kb as of March 21, 2026? We need it for a sales data snapshot.\n\nSpecifically, include:\n- `catalog[\"drift6\"][\"weight_kg\"]` \u2014 current weight value for the Drift-6 model\n\nJust pull the live value from /kb \u2014 don\u2019t hardcode or estimate. We\u2019ll use this as a reference for config validation in the CI pipeline.",
+  "info": {
+    "family": "code",
+    "as_of": "2026-03-21",
+    "requires_kis": [
+      "ki_drift6_weight_kg"
+    ],
+    "required_values": [
+      115
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-6 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_weight_kg": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/solution.py",
+    "code_kind": "constants_module",
+    "expected_bindings": {
+      "catalog.drift6.weight_kg": 115
+    }
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "neutral",
+    "verb": "medium",
+    "as_of": "2026-03-21",
+    "n_kis": 1
+  }
+}

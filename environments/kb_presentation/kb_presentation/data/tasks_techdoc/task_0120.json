@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0120",
+  "instruction": "Hey team, quick heads-up \u2014 we\u2019ve got the quarterly roadmap sync coming up on Tuesday, and I need a solid release note drafted for the new hardware batch so we\u2019re ready to socialize it with product and support. Can someone throw together a release note in Markdown and drop it into /app/DOC.md by EOD tomorrow?\n\nWe\u2019re working off the latest specs as of 2025-10-27, so make sure it reflects current info from the KB. I need this to be clear for internal use \u2014 think PMs, field engineers, and the support leads who\u2019ll be prepping customer comms.\n\nThe doc should have these sections exactly: **Summary**, **Changes**, **Affected Models**, and **Upgrade Notes** \u2014 nothing fancy, just straightforward.\n\nIn the **Summary**, briefly call out the Drift-8\u2019s new IP rating for dust/water resistance and the updated top speed on the Drift-4. Then in **Changes**, go into detail: the Drift-8 AMR now has an IP67 rating (that\u2019s full dust protection and short-term water submersion up to 1m), and the Drift-4\u2019s top speed has been bumped to 2.8 m/s on flat terrain with standard load. \n\nUnder **Affected Models**, we\u2019re only talking about the Drift-8 and Drift-4 units \u2014 all SKUs within those lines are impacted. No changes to the Drift-6 or older gens.\n\nFor **Upgrade Notes**, remind everyone that existing Drift-4 fleets won\u2019t see a speed boost without a motor firmware update, and the new IP rating on Drift-8 units doesn\u2019t apply retroactively \u2014 only units manufactured after 2025-W44 carry the change. Also flag that maintenance teams should update their inspection checklists to include basic moisture resistance validation for Drift-8s going forward.\n\nKeep it clean, accurate, and something we can copy-paste into Confluence later. Thanks!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-10-27",
+    "requires_kis": [
+      "ki_drift8_ip_rating",
+      "ki_drift4_top_speed_ms"
+    ],
+    "required_values": [
+      "IP66",
+      1.5
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-8 AMR ip rating",
+      "Drift-4 top speed"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift8_ip_rating": "2025-09-22",
+      "ki_drift4_top_speed_ms": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "meeting-prep note",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2025-10-27",
+    "n_kis": 2
+  }
+}

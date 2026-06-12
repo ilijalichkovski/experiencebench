@@ -1,0 +1,56 @@
+{
+  "task_name": "task_0248",
+  "instruction": "[Task]  \n**Project:** Product Documentation  \n**Issue Type:** Create Slide Deck  \n**Summary:** Prepare Board-Ready Presentation on Sable-X Series Specifications  \n**Reporter:** Lena, Product Manager  \n**Due Date:** 2026-08-30  \n**Priority:** High  \n\n**Description:**  \nRequesting the development of a concise, professional slide deck for presentation to the board, current as of 2026-08-23.  \n\nThe deck must include the following key specifications:  \n- The weight of the Sable-X4 model  \n- The payload capacity of the Sable-X4 model  \n- The weight of the Sable-X2 model  \n\nAll data must reflect the most up-to-date figures available in the internal knowledge base as of 2026-08-23. Ensure alignment with company branding and executive-level presentation standards.  \n\nThis material will support strategic decision-making; clarity and precision are critical.",
+  "info": {
+    "family": "deck",
+    "as_of": "2026-08-23",
+    "requires_kis": [
+      "ki_sable_x4_weight_g",
+      "ki_sable_x4_payload_kg",
+      "ki_sable_x2_weight_g"
+    ],
+    "required_values": [
+      1400,
+      3.6,
+      2150
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 weight",
+      "Sable-X4 payload",
+      "Sable-X2 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_weight_g": "2026-07-09",
+      "ki_sable_x4_payload_kg": "2026-07-09",
+      "ki_sable_x2_weight_g": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "formal",
+    "verb": "medium",
+    "as_of": "2026-08-23",
+    "n_kis": 3
+  }
+}

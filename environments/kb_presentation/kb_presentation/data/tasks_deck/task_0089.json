@@ -1,0 +1,48 @@
+{
+  "task_name": "task_0089",
+  "instruction": "Hi there \u2014 I'm preparing a detailed presentation for the leadership team and need a slide deck pulled together by end of week. The audience is executive-level, so precision and polish are critical. As of August 3, 2025, I need current data reflected throughout. The deck must cover, among other items, the measured performance of Drift-4\u2019s navigation system, specifically its accuracy in millimeters during recent field testing. Please ensure all figures are sourced from the latest internal validation reports and aligned with our technical branding standards. Let me know if you foresee any blockers in pulling this together.",
+  "info": {
+    "family": "deck",
+    "as_of": "2025-08-03",
+    "requires_kis": [
+      "ki_drift4_nav_accuracy_mm"
+    ],
+    "required_values": [
+      10
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 nav accuracy mm"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_nav_accuracy_mm": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "formal",
+    "verb": "verbose",
+    "as_of": "2025-08-03",
+    "n_kis": 1
+  }
+}

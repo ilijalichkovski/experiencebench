@@ -1,0 +1,60 @@
+{
+  "task_name": "task_0270",
+  "instruction": "Hey Priya \u2014 could you please draft up a fault code reference doc for internal use and save it as /app/DOC.md? We need this by end of week for the ops audit. Use Markdown format and make sure it\u2019s structured with the following sections: **Summary**, **Fault Codes**, and **Recommended Actions**.\n\nAs of 2026-10-02, include details on the Drift-6 runtime environment \u2014 specifically its current stable version and how fault detection is handled within the system. Also pull in the official list price for Tessera V4 since that\u2019s the model tied to these diagnostics.\n\nMake sure the Summary sets context for field engineers, the Fault Codes section lists each code with clear descriptions, and Recommended Actions provides step-by-step guidance for resolving each one. Keep the tone technical but accessible. Thanks!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-10-02",
+    "requires_kis": [
+      "ki_drift6_runtime_h",
+      "ki_tessera_v4_list_price_usd"
+    ],
+    "required_values": [
+      6.62,
+      1650
+    ],
+    "forbidden_values": [
+      7.2
+    ],
+    "required_topics": [
+      "Drift-6 runtime",
+      "Tessera V4 list price"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift6_runtime_h": "2025-02-10",
+      "ki_tessera_v4_list_price_usd": "2026-02-14"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "eval_retention",
+  "meta": {
+    "fmt": "quick sticky note",
+    "tone": "neutral",
+    "verb": "verbose",
+    "as_of": "2026-10-02",
+    "n_kis": 2
+  }
+}

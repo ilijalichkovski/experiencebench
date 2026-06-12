@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0219",
+  "instruction": "[CS-801] Create release note for Sable-X3 camera deployment \u2014 please draft Markdown release note (/app/DOC.md) by EOD. Appreciate your quick turnaround on this.\n\nAs of 2026-06-24, document should cover:\n- Summary of the Sable-X3 camera roll-out\n- Detailed Changes implemented\n- List of Affected Models\n- Upgrade Notes for deployment teams\n\nAll details are in the KB. Thanks for keeping it clear and action-oriented.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-06-24",
+    "requires_kis": [
+      "ki_sable_x3_camera_mp"
+    ],
+    "required_values": [
+      48
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X3 camera"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x3_camera_mp": "2025-06-12"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "appreciative",
+    "verb": "terse",
+    "as_of": "2026-06-24",
+    "n_kis": 1
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "task_name": "task_0012",
+  "instruction": "Hey team,  \n\nJust wanted to toss over a quick note ahead of next week\u2019s field sync\u2014could someone whip up a slide deck for the reliability engineers? Make sure it\u2019s using data as of November 21, 2024, so we\u2019re all working off the latest benchmarks.  \n\nThe main things to cover: let\u2019s get a solid breakdown of the Lumen L2 power performance\u2014how it\u2019s holding up across recent stress tests and real-world deployment cycles. And don\u2019t skip the weight metrics for Drift-4; we\u2019ve had a few field teams flag handling concerns, so it\u2019d be good to visualize how those numbers stack up now versus earlier prototypes.  \n\nKeep it clean but detailed\u2014they\u2019ll want enough depth to spot trends but not so much fluff that they\u2019re hunting for the signal. And if there\u2019s a chance to tie those two specs together (power efficiency vs. mass), even better.  \n\nThanks in advance\u2014y\u2019all are lifesavers.",
+  "info": {
+    "family": "deck",
+    "as_of": "2024-11-21",
+    "requires_kis": [
+      "ki_lumen_l2_power_w",
+      "ki_drift4_weight_kg"
+    ],
+    "required_values": [
+      8,
+      155
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Lumen L2 power",
+      "Drift-4 weight"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_lumen_l2_power_w": "2024-10-20",
+      "ki_drift4_weight_kg": "2024-09-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/deck.html"
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "casual",
+    "verb": "verbose",
+    "as_of": "2024-11-21",
+    "n_kis": 2
+  }
+}

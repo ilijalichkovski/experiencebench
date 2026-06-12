@@ -1,0 +1,62 @@
+{
+  "task_name": "task_0065",
+  "instruction": "Handing off to you \u2014 need a fault code reference doc drafted by EOD. Save as /app/DOC.md. Use today\u2019s specs (as of 2025-06-09).\n\nDocument must include:\n- Summary: cover Orveon Dock D1 bays, Orveon Dock D1 list price, and Sable-X2 camera\n- Fault Codes: list applicable codes for the above components\n- Recommended Actions: map each code to correct troubleshooting or escalation step\n\nKeep it internal Markdown format. All details must reflect current KB entries.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2025-06-09",
+    "requires_kis": [
+      "ki_dock_d1_bays",
+      "ki_dock_d1_list_price_usd",
+      "ki_sable_x2_camera_mp"
+    ],
+    "required_values": [
+      4,
+      9350,
+      48
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Orveon Dock D1 bays",
+      "Orveon Dock D1 list price",
+      "Sable-X2 camera"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_dock_d1_bays": "2025-04-18",
+      "ki_dock_d1_list_price_usd": "2025-04-18",
+      "ki_sable_x2_camera_mp": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2025-06-09",
+    "n_kis": 3
+  }
+}

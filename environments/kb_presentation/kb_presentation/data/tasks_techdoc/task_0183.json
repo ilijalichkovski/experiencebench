@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0183",
+  "instruction": "[EM-382] Create release notes for 2026-03-31 release\n\nAssignee: Tech Writer  \nPriority: High  \nDue: 2026-03-31\n\nDraft release note in Markdown format and save to /app/DOC.md. Reference internal KB only.\n\nDocument must include the following sections:\n- Summary\n- Changes\n- Affected Models\n- Upgrade Notes\n\nEnsure all sections are present and cover:\n- Tessera V4 resolution capabilities\n- Inclusion of Drift-6 payload\n\nUse neutral tone, keep content terse. Base content on internal knowledge as of 2026-03-31.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-03-31",
+    "requires_kis": [
+      "ki_tessera_v4_resolution_mp",
+      "ki_drift6_payload_kg"
+    ],
+    "required_values": [
+      8,
+      44
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Tessera V4 resolution",
+      "Drift-6 payload"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_tessera_v4_resolution_mp": "2026-02-14",
+      "ki_drift6_payload_kg": "2025-02-10"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "release_note",
+    "required_sections": [
+      "Summary",
+      "Changes",
+      "Affected Models",
+      "Upgrade Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "jira-style ticket",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2026-03-31",
+    "n_kis": 2
+  }
+}

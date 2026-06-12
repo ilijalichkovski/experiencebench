@@ -1,0 +1,54 @@
+{
+  "task_name": "task_0007",
+  "instruction": "Hey Lena! \ud83d\udc4b Hope you're having a great week!  \n\nQuick ask when you get a sec \u2014 could you please put together a fault code reference document for our internal team? Would be super helpful to have this all in one place. The doc should go to `/app/DOC.md` in Markdown format, and we'll want to keep it up to date as of *November 11, 2024* (so anything reflecting the current state of Cortex OS and supported models as of that date).  \n\nJust needs three main sections:  \n- **Summary** \u2013 a brief overview of what the fault code system covers, including which Cortex OS models are supported  \n- **Fault Codes** \u2013 a clear list or table of all recognized fault codes, what each one means, and under what conditions they\u2019re triggered  \n- **Recommended Actions** \u2013 practical next steps for support and engineering teams when each fault code appears  \n\nOh, and super important \u2014 please make sure the Summary explicitly calls out which models are supported under Cortex OS, based on the latest internal specs. Don\u2019t want anyone troubleshooting a model that\u2019s not even in scope \ud83d\ude05  \n\nLet me know if anything\u2019s unclear \u2014 but otherwise, no rush. Just whenever you can fit it in! Thanks a ton! \ud83d\ude4c",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2024-11-11",
+    "requires_kis": [
+      "ki_cortex_supported_models"
+    ],
+    "required_values": [
+      "Drift + Sable"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Cortex OS supported models"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_cortex_supported_models": "2024-08-01"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "fault_code_reference",
+    "required_sections": [
+      "Summary",
+      "Fault Codes",
+      "Recommended Actions"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "slack message",
+    "tone": "friendly",
+    "verb": "verbose",
+    "as_of": "2024-11-11",
+    "n_kis": 1
+  }
+}

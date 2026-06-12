@@ -1,0 +1,59 @@
+{
+  "task_name": "task_0239",
+  "instruction": "Idris: Hey, we need an integration guide written up ASAP\u2014save it as /app/DOC.md in Markdown. Use today\u2019s date, August 13, 2026, as the reference for current specs. I need four sections: Overview, Prerequisites, Configuration, and Troubleshooting\u2014make sure those headings are in there exactly like that.  \n\nThe Overview should explain the integration purpose and include the Sable-X4 control range and the Tessera V3 frame rate\u2014pull those details straight from the internal KB. Prerequisites must list what systems and access are required. Configuration should walk through setup step by step. And Troubleshooting needs to cover common issues and how to resolve them, especially anything related to sync or performance mismatches.  \n\nThis is urgent\u2014get it to me by end of day.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-08-13",
+    "requires_kis": [
+      "ki_sable_x4_control_range_km",
+      "ki_tessera_v3_frame_rate_fps"
+    ],
+    "required_values": [
+      6.2,
+      60
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X4 control range",
+      "Tessera V3 frame rate"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x4_control_range_km": "2026-07-09",
+      "ki_tessera_v3_frame_rate_fps": "2025-01-15"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "transcribed verbal ask",
+    "tone": "urgent",
+    "verb": "medium",
+    "as_of": "2026-08-13",
+    "n_kis": 2
+  }
+}

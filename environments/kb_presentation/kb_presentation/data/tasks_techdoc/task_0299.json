@@ -1,0 +1,55 @@
+{
+  "task_name": "task_0299",
+  "instruction": "Hey there\u2014hope you're doing well! Could you please put together an internal integration guide for the Sable-X2? We\u2019re starting to roll this out more widely, so having clear documentation will be super helpful for the team.\n\nLet\u2019s get a Markdown doc drafted and saved to `/app/DOC.md` by end of week. Please structure it with the following sections: **Overview**, **Prerequisites**, **Configuration**, and **Troubleshooting**.\n\nFor the **Overview**, just a brief intro to the Sable-X2, including its IP rating (IP67, as of 2026-12-06). The rest can walk through what\u2019s needed to integrate it properly, how to set it up, and common hiccups folks might hit\u2014and how to resolve them.\n\nLet me know if you need any details clarified. Thanks!",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-12-06",
+    "requires_kis": [
+      "ki_sable_x2_ip_rating"
+    ],
+    "required_values": [
+      "IP54"
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Sable-X2 ip rating"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_sable_x2_ip_rating": "2024-11-25"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "integration_guide",
+    "required_sections": [
+      "Overview",
+      "Prerequisites",
+      "Configuration",
+      "Troubleshooting"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "manager DM",
+    "tone": "friendly",
+    "verb": "medium",
+    "as_of": "2026-12-06",
+    "n_kis": 1
+  }
+}

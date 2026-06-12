@@ -1,0 +1,58 @@
+{
+  "task_name": "task_0294",
+  "instruction": "Per our sync, draft a spec sheet in Markdown and save to /app/DOC.md. Use as-of date late November 2026.  \n\nSections needed: Overview, Specifications, Operating Notes.  \n\nInclude:  \n- Drift-4 IP rating  \n- Drift-8 AMR charge time  \n\nKeep it factual. No fluff.",
+  "info": {
+    "family": "techdoc",
+    "as_of": "2026-11-26",
+    "requires_kis": [
+      "ki_drift4_ip_rating",
+      "ki_drift8_charge_time_h"
+    ],
+    "required_values": [
+      "IP66",
+      2.5
+    ],
+    "forbidden_values": [],
+    "required_topics": [
+      "Drift-4 ip rating",
+      "Drift-8 AMR charge time"
+    ],
+    "required_insights": [],
+    "introduced_ats": {
+      "ki_drift4_ip_rating": "2024-09-15",
+      "ki_drift8_charge_time_h": "2025-09-22"
+    },
+    "brand": {
+      "primary_hex": "#1F6F6B",
+      "secondary_hex": "#E8743B",
+      "forbidden_hex": [
+        "#C0392B",
+        "#2D9CDB"
+      ],
+      "heading_font": "Sora",
+      "body_font": "Inter",
+      "logo_asset": "orveon_logo_primary.svg",
+      "voice": "confident, plainspoken, metric-led; no hype adjectives"
+    },
+    "known_assets": [
+      "orveon_logo_primary.svg",
+      "orveon_logo_mono.svg"
+    ],
+    "min_chars": 800,
+    "deliverable_path": "/app/DOC.md",
+    "doctype": "spec_sheet",
+    "required_sections": [
+      "Overview",
+      "Specifications",
+      "Operating Notes"
+    ]
+  },
+  "split": "train",
+  "meta": {
+    "fmt": "handoff note",
+    "tone": "neutral",
+    "verb": "terse",
+    "as_of": "2026-11-26",
+    "n_kis": 2
+  }
+}
