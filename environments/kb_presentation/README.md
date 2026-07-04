@@ -1,8 +1,9 @@
 # kb-presentation
 
-Orveon Robotics non-stationary knowledge environment (verifiers v1 class API: taskset + custom agent
-harness). **One env, three task families** over a temporally-evolving knowledge base — the continual-
-learning benchmark. (Name is a mild historical misnomer; it began as decks-only.)
+ExperienceBench environment — a non-stationary knowledge environment set at the fictional **Orveon
+Robotics** (verifiers v1 class API: taskset + custom agent harness). **One env, three task families**
+over a temporally-evolving knowledge base — the continual-learning benchmark. (The `kb-presentation`
+package name is a mild historical misnomer; it began as decks-only.)
 
 The agent is an analyst at the fictional **Orveon Robotics** working ONLY from the company knowledge
 base mounted read-only at `/kb` in a Prime Sandbox. Every checkable fact is an invented oracle value

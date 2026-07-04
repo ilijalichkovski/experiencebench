@@ -1,4 +1,4 @@
-# Orveon — a non-stationary knowledge benchmark for LLMs
+# ExperienceBench — a non-stationary knowledge benchmark for LLMs
 
 A benchmark for **knowledge acquisition, retention, and reuse under distribution shift**. The world
 is not fixed: knowledge units are introduced (and superseded) on an explicit **temporal schedule**,

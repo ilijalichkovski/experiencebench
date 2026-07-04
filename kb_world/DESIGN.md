@@ -1,4 +1,4 @@
-# Orveon KB benchmark — design
+# ExperienceBench — KB & oracle design
 
 A non-stationary, retention-probing benchmark. The agent works ONLY from the company knowledge base
 of the fictional **Orveon Robotics**; every checkable fact is an arbitrary invented value, so the

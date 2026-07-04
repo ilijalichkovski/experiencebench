@@ -1,4 +1,6 @@
-"""Orveon KB → HTML presentation environment (verifiers v1 taskset + custom multimodal harness)."""
+"""ExperienceBench environment — non-stationary knowledge over the fictional Orveon Robotics KB;
+three task families (deck/techdoc/code) dispatched by info.family (verifiers v1 taskset + custom
+agent harness)."""
 from __future__ import annotations
 
 import verifiers as vf

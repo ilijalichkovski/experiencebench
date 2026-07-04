@@ -1,6 +1,6 @@
 [project]
 name = "kb-presentation"
-description = "Orveon KB → HTML presentation builder (v1 taskset + custom multimodal harness)"
+description = "ExperienceBench — non-stationary knowledge env (fictional Orveon Robotics); 3 task families deck/techdoc/code (v1 taskset + custom agent harness)"
 tags = ["v1", "taskset", "harness", "multimodal", "agent", "train", "eval"]
 version = "0.2.0"
 requires-python = ">=3.11"
