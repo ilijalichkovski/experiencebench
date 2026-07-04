@@ -15,7 +15,7 @@ REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO))
 
 from kb_world import world2, render2
-from kb_world import kb_render as R
+from kb_world import render_common as R
 from kb_world import oracle as O
 from kb_world.inference import PrimeClient
 

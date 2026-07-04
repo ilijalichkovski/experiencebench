@@ -325,3 +325,101 @@ Supersedes parts of 7b (D13/D14). After inspecting the cloned verifiers repo
   100–130 tasks, or generate task variants over the current KIs.
 - Exact admission band thresholds and the train/eval split policy that guarantees controlled
   KI overlap (CP4).
+
+## 7h. Addendum (2026-06-12 → 06-14) — CP5: three task families, temporal KB redesign, ICL harness, calibration
+
+The benchmark moved from one task family (decks) over a static-corpus to a **continual-learning**
+benchmark: **three task families over ONE temporally-evolving knowledge base**, runnable by both an
+RL-trained policy and an in-context/agentic learner through the *same* harness.
+
+- **D41 — Three families in ONE env, dispatched by `info.family`.** `deck` (HTML slide deck →
+  `/app/deck.html`), `techdoc` (structured Markdown doc → `/app/DOC.md`, with `required_sections`),
+  `code` (Python module that EMBEDS recalled values → `/app/solution.py`). A single
+  `kb_agent_program` (harness.py) parameterises deliverable-path + system prompt by family; a single
+  `deck_reward` calls a family-dispatched `reward.compose` (`_compose_deck` / `_compose_techdoc` /
+  `_compose_code`). The taskset `families` config filter selects one family per curriculum phase. The
+  generic `state["deck_html"]` slot is reused as the deliverable channel for all families to avoid a
+  trajectory-schema change (preserves the prime-rl serialization invariants). Env name stays
+  `kb-presentation` (mild misnomer; RL configs unchanged), republished as **v0.2.0**.
+
+- **D42 — KB redesigned for the 3 families (`kb_world/world2.py`, `render2.py`, `scripts/30`).**
+  v1 docs were "embarrassingly short" (≈1 line / one scalar each) — not enough to remember, and
+  doc/code families would collapse to "retrieve→reformat". v2: **14 rich entities**, each clustering
+  **8–15 scalar attributes onto ONE datasheet `source_doc_id`** → substantial 4,500–5,000-char docs
+  by construction. Adds a **functional-spec layer** (fault codes / modes / I/O interfaces / config
+  params as `funcspec` facts) so techdoc has real structured material that flows through
+  `ki_answer_key` → `required_values`. Funcspec docs (fault-code / interface references) render
+  **deterministically** as Markdown tables from the oracle (exact + assertable); only narrative docs
+  use the LLM. Current oracle: **14 entities, 214 facts, 132 KIs, 35 docs**, `SEED=7`.
+
+- **D43 — Progressive temporal introduction (`introduced_at`).** Every KI/doc carries an
+  `introduced_at`; the KB *grows over time* (`available_kis(world, as_of)` = KIs with
+  `introduced_at ≤ as_of`). Tasks depend on KIs sometimes near their introduction, sometimes long
+  after (`select_kis` mixes recent + old → memory probe). This is orthogonal to the existing
+  value-timeline (stale/forbidden via `current_value`). 37 → 132 KIs become available across the
+  schedule.
+
+- **D44 — Deep-recombination multi-KI tasks.** ~30–50% of tasks depend on 2–4 KIs and require a
+  *computed* answer (ratio / delta / best-of / tradeoff); the computed value is added to
+  `required_values` so listing raw operands fails. Rationale: the docs are *in* the KB, so a
+  non-CL agent can always retrieve+reason; a CL agent's edge is **automaticity** (better search +
+  creative inference from internalised facts). Recombination is where that edge should show.
+
+- **D45 — Code family executes (`harness.py` + `_CODE_EXTRACTOR`).** The agent writes
+  `/app/solution.py` defining a `catalog` dict that EMBEDS recalled current values. The harness runs
+  it **in the live sandbox** + resolves a fixed dotted-path extractor (`info.expected_bindings`,
+  e.g. `catalog.drift8.top_speed_ms: 1.7`) → `state["code_exec"] = {exec_ok, bindings}`. Reward =
+  `WC_EXEC .15 + WC_BINDINGS .55 + WC_JUDGE .30`. Scored against ground truth, NOT the agent's
+  self-assert; fails closed-book. Validated in a real Prime sandbox.
+
+- **D46 — 300 tasks/family (900 total), bundled AND mirrored.** `scripts/3{1,2,3}` +
+  `taskgen_common.py` generate per-family tasks ordered by `as_of`; splits **255 train / 22
+  eval_retention / 23 eval_control** per family. Tasks are now **bundled in the env wheel** (cluster
+  needs no HF token) AND pushed to **HF `ilijalichkovski/expbench-1`** (`scripts/34`) as a mirror.
+  Taskset prefers local dirs, falls back to HF. (Supersedes the v1 `expbench-0` 3,000-deck dataset.)
+
+- **D47 — Sequential curriculum configs (`rl_cl_{1,2,3}_*.toml`).** Phase 1 deck → 2 techdoc →
+  3 code via the `[env.taskset] families` filter; phases 2–3 resume from the prior phase's checkpoint
+  (continual-learning link), with cross-family retention eval. `max_steps` defaulted to a budget-safe
+  25 with a documented path to the 300-step research target (3×300 phases blow the $200 cap).
+
+- **D48 — Standalone ICL harness (`icl/run_icl.py`, OpenCode → Prime).** Streams an agent through the
+  task sequence in **ONE persistent OpenCode session** (`-s <session>`), growing `./kb` on the
+  filesystem as `as_of` advances, scoring each task with the SAME `reward.compose`. Provider =
+  Prime Inference (`icl/opencode.json`, baseURL `api.pinference.ai`, model
+  `Qwen/Qwen3-235B-A22B-Instruct-2507`). OpenCode **auto-compacts** the session (prunes stale tool
+  outputs, then summarises near the context limit; default 200k for undeclared models) → cost stays
+  ~linear and "memory" is a rolling summary (the realistic in-context-CL regime). KB grounding always
+  stays on disk; only navigation/intuition is summarised. Measured cost **~$0.038/task → ~$34 for all
+  900** (agent inference priced ourselves; OpenCode reports `cost:0` for the custom provider). The
+  ICL agent is given the same per-family system prompts as the RL harness (fair comparison).
+
+- **D49 — Unified harness for both paradigms (planned).** prime-rl produces **LoRA adapters**;
+  `prime deployments create <model_id>` serves a trained checkpoint on Prime Inference (same
+  OpenAI-compatible base URL + key OpenCode already targets). So a trained policy can run through the
+  *same* OpenCode harness as the ICL baseline — the only variable becomes **in-context-CL+compaction
+  vs. weight-baked knowledge**. (Plumbing change + a per-task vs persistent session toggle is the
+  follow-up; not yet built.)
+
+- **D50 — Calibration: novelty + learnability over ALL 900 tasks (`icl/run_calibration.py`).**
+  Per task, single-task isolation, strong Qwen via OpenCode, two independent rollouts: **novelty** =
+  closed-book (empty `./kb`) reward `< 0.30`; **learnability** = open-targeted (`./kb` = ONLY the
+  task's dependency docs, via `requires_kis → doc_ids`; deck also gets the brand guide) reward
+  `> 0.60`. Resilient (per-rollout try/except, isolated `XDG_DATA_HOME` per rollout so SQLite never
+  contends, streaming JSONL, `--resume` + disk recovery). **Results: novelty 889/900 = 98.8%**
+  (deck 98.7 / techdoc 98.0 / code 99.7), mean closed ≈ 0.02–0.05 — the corpus is provably required.
+  **Learnability ~78–83%/family when the agent actually writes a deliverable** (recovered runs:
+  deck 83, techdoc 81, code 78%); the naive 75% is depressed by an **OpenCode+Qwen write-reliability**
+  artifact (the agent does a few reads then early-stops without writing), proven by an 81% (wrote) vs
+  24% (retry-of-failures) split, concentrated in `fault_code_reference` techdocs (42% vs 83%). This is
+  a harness/agent issue, NOT task design. **11 non-novel leakers** (closed ≥ 0.30, e.g. `techdoc
+  task_0178` 0.75, `deck task_0283` 0.66) to harden/exclude. Lessons baked in: (a) task names collide
+  across families → key everything by `(family, task, cond)`; (b) keep a generous per-rollout timeout
+  (900s) — heavy techdoc exploration was truncated at 480s; (c) bound judge concurrency with the
+  semaphore. Per-task data → `runs/calibration_summary.json`.
+
+- **D51 — Open follow-ups.** (1) Definitive learnability via **best-of-k** open-book on the sub-0.60
+  set (factors out the write-flakiness; ADR defines learnability this way). (2) Harden the
+  techdoc/code prompt for `fault_code_reference` ("you are AUTHORING a new file; the /kb reference is
+  a *source*, not your output — you MUST write_file"). (3) Harden/exclude the 11 leakers.
+  (4) Build D49's unified-harness checkpoint path.

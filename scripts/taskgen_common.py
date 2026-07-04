@@ -1,6 +1,7 @@
 """Shared task-generation library for all three families (deck / techdoc / code).
 
-Lifts the reusable pieces from scripts/25 (diversity axes, LLM natural-language rewrite, coverage
+Lifts the reusable pieces from the v1 generator (archive/scripts/25_generate_natural_tasks.py:
+diversity axes, LLM natural-language rewrite, coverage
 guard, answer-key assembly) and adds the temporal KI-selection that makes the benchmark non-stationary:
 KIs are only available once `introduced_at <= as_of`, and `select_kis` mixes recently-introduced with
 long-ago KIs so tasks probe long-term memory. Each family generator imports from here.

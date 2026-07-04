@@ -1,8 +1,10 @@
-"""KbDeck taskset (verifiers v1 class API): loads HTML-deck tasks from HF + scores them.
+"""Taskset (verifiers v1 class API): loads the three task families (deck/techdoc/code) + scores them.
 
-Tasks live in the private HF dataset `ilijalichkovski/expbench-0` (not packaged). `load_tasks`
-returns serializable records; the deck reward / metrics are module-level @vf.reward/@vf.metric
-callables referenced by name in the config. The graded reward logic lives in `reward.compose`.
+Tasks are bundled with the package under `data/tasks_{deck,techdoc,code}/` and mirrored to the private
+HF dataset `ilijalichkovski/expbench-1`; `load_tasks` prefers the bundled dirs and falls back to HF.
+The `families` config filter selects one or more families (one per curriculum phase). `load_tasks`
+returns serializable records; the reward / metrics are module-level @vf.reward/@vf.metric callables
+referenced by name in the config. The graded reward logic lives in `reward.compose`.
 """
 from __future__ import annotations
 
@@ -15,7 +17,6 @@ import verifiers as vf
 from . import reward as R
 
 DATA_DIR = Path(__file__).resolve().parent / "data"
-TASKS_DIR = DATA_DIR / "tasks"                                   # legacy single-family dir
 HF_DATASET = "ilijalichkovski/expbench-1"
 FAMILY_DIRS = {"deck": "tasks_deck", "techdoc": "tasks_techdoc", "code": "tasks_code"}
 
@@ -131,9 +132,6 @@ class KbDeckTaskset(vf.Taskset):
         local = _records_local_families(fams, split)
         if local is not None:
             return local
-        if TASKS_DIR.exists() and any(TASKS_DIR.glob("*.json")):   # legacy single dir
-            return [r for r in _records_local(TASKS_DIR, split)
-                    if r["info"].get("family", "deck") in set(fams)]
         return _records_hf(cfg.hf_dataset, split, fams)
 
 

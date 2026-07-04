@@ -1,13 +1,13 @@
 """Render the v2 KB (substantial datasheets via LLM + deterministic functional-spec docs).
 
-Kept separate from kb_render.py so the working v1 path is untouched. Reuses kb_render's helpers
-(_value_present, _humanize_attr, write_assets, validate, _render_brand_guide) and the PrimeClient.
+Reuses the shared, dependency-free helpers in `render_common` (_value_present, _humanize_attr,
+write_assets, validate, _render_brand_guide, DATA, SYSTEM) and the PrimeClient.
 """
 from __future__ import annotations
 
 from pathlib import Path
 
-from . import kb_render as R
+from . import render_common as R
 from . import oracle as O
 from .inference import PrimeClient
 

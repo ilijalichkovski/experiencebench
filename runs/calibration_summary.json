@@ -1,0 +1,8102 @@
+[
+ {
+  "fam": "deck",
+  "task": "task_0000",
+  "closed": 0.1,
+  "open": 0.42,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0001",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0002",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0006",
+  "closed": 0.0,
+  "open": 0.718,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0003",
+  "closed": 0.0,
+  "open": 0.73,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0005",
+  "closed": 0.0,
+  "open": 0.55,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0004",
+  "closed": 0.19,
+  "open": 0.55,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0007",
+  "closed": 0.12,
+  "open": 0.55,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0008",
+  "closed": 0.19,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0009",
+  "closed": 0.205,
+  "open": 0.5613,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0011",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0012",
+  "closed": 0.19,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0010",
+  "closed": 0.19,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0014",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0015",
+  "closed": 0.12,
+  "open": 0.28,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0013",
+  "closed": 0.0,
+  "open": 0.655,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0017",
+  "closed": 0.6175,
+  "open": 0.6505,
+  "novel": false,
+  "learn": true,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0016",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0018",
+  "closed": 0.0,
+  "open": 0.6587,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0019",
+  "closed": 0.1,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0020",
+  "closed": 0.1,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0021",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0022",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0023",
+  "closed": 0.1,
+  "open": 0.6625,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0024",
+  "closed": 0.1,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0025",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0026",
+  "closed": 0.1643,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0027",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0028",
+  "closed": 0.09,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0029",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0030",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0032",
+  "closed": 0.1,
+  "open": 0.73,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0031",
+  "closed": 0.0,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0033",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0035",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0034",
+  "closed": 0.0,
+  "open": 0.988,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0036",
+  "closed": 0.1562,
+  "open": 0.8162,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0037",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0038",
+  "closed": 0.0,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0039",
+  "closed": 0.1488,
+  "open": 0.73,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0040",
+  "closed": 0.2686,
+  "open": 0.538,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0041",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0042",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0043",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0044",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0045",
+  "closed": 0.16,
+  "open": 0.7,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0046",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0047",
+  "closed": 0.1615,
+  "open": 0.988,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0048",
+  "closed": 0.0,
+  "open": 0.55,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0049",
+  "closed": 0.2909,
+  "open": 0.4,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0050",
+  "closed": 0.0,
+  "open": 0.6625,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0051",
+  "closed": 0.0,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0052",
+  "closed": 0.1,
+  "open": 0.6511,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0053",
+  "closed": 0.0,
+  "open": 0.55,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0054",
+  "closed": 0.0,
+  "open": 0.8398,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0055",
+  "closed": 0.0,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0056",
+  "closed": 0.09,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0057",
+  "closed": 0.0,
+  "open": 0.988,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0058",
+  "closed": 0.1643,
+  "open": 0.8347,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0059",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0060",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0061",
+  "closed": 0.0,
+  "open": 0.988,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0062",
+  "closed": 0.0,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0063",
+  "closed": 0.228,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0064",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0065",
+  "closed": 0.1,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0066",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0067",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0068",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0069",
+  "closed": 0.09,
+  "open": 0.55,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0070",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0071",
+  "closed": 0.1666,
+  "open": 0.7,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0072",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0073",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0074",
+  "closed": 0.19,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0075",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0076",
+  "closed": 0.0,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0077",
+  "closed": 0.19,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0078",
+  "closed": 0.0,
+  "open": 0.6625,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0079",
+  "closed": 0.0,
+  "open": 0.8071,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0080",
+  "closed": 0.09,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0081",
+  "closed": 0.205,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0082",
+  "closed": 0.316,
+  "open": 0.85,
+  "novel": false,
+  "learn": true,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0083",
+  "closed": 0.09,
+  "open": 0.618,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0084",
+  "closed": 0.0,
+  "open": 0.45,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0085",
+  "closed": 0.1,
+  "open": 0.775,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0086",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0087",
+  "closed": 0.0,
+  "open": 0.7888,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0088",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0089",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0090",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0091",
+  "closed": 0.085,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0092",
+  "closed": 0.0,
+  "open": 0.148,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0093",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0094",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0095",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0096",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0097",
+  "closed": 0.0,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0098",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0099",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0100",
+  "closed": 0.0,
+  "open": 0.3318,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0101",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0102",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0103",
+  "closed": 0.0,
+  "open": 0.835,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0104",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0105",
+  "closed": 0.19,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0106",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0107",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0108",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0109",
+  "closed": 0.0,
+  "open": 0.55,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0110",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0111",
+  "closed": 0.0,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0112",
+  "closed": 0.09,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0113",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0114",
+  "closed": 0.0,
+  "open": 0.604,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0116",
+  "closed": 0.1125,
+  "open": 0.6385,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0117",
+  "closed": 0.09,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0115",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0118",
+  "closed": 0.0,
+  "open": 0.976,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0119",
+  "closed": 0.1615,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0120",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0121",
+  "closed": 0.09,
+  "open": 0.76,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0122",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0123",
+  "closed": 0.0,
+  "open": 0.1564,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0124",
+  "closed": 0.0,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0126",
+  "closed": 0.1,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0125",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0127",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0128",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0129",
+  "closed": 0.0,
+  "open": 0.6625,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0130",
+  "closed": 0.19,
+  "open": 0.235,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0131",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0132",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0133",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0134",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0135",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0136",
+  "closed": 0.0,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0137",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0138",
+  "closed": 0.0,
+  "open": 0.6625,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0139",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0140",
+  "closed": 0.0,
+  "open": 0.265,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0142",
+  "closed": 0.0,
+  "open": 0.6103,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0141",
+  "closed": 0.0,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0143",
+  "closed": 0.0,
+  "open": 0.538,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0144",
+  "closed": 0.0,
+  "open": 0.6505,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0145",
+  "closed": 0.0,
+  "open": 0.766,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0146",
+  "closed": 0.1,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0147",
+  "closed": 0.0,
+  "open": 0.775,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0148",
+  "closed": 0.0,
+  "open": 0.4,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0149",
+  "closed": 0.0,
+  "open": 0.5892,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0150",
+  "closed": 0.0,
+  "open": 0.17,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0151",
+  "closed": 0.0,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0152",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0153",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0154",
+  "closed": 0.09,
+  "open": 0.3904,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0155",
+  "closed": 0.0,
+  "open": 0.268,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0157",
+  "closed": 0.0,
+  "open": 0.784,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0156",
+  "closed": 0.0,
+  "open": 0.582,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0159",
+  "closed": 0.19,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0162",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0160",
+  "closed": 0.1,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0163",
+  "closed": 0.0,
+  "open": 0.55,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0161",
+  "closed": 0.0,
+  "open": 0.274,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0164",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0165",
+  "closed": 0.0,
+  "open": 0.73,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0166",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0158",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0167",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0168",
+  "closed": 0.0,
+  "open": 0.988,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0169",
+  "closed": 0.0,
+  "open": 0.55,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0170",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0172",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0171",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0173",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0175",
+  "closed": 0.196,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0174",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0176",
+  "closed": 0.09,
+  "open": 0.988,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0177",
+  "closed": 0.4,
+  "open": 0.85,
+  "novel": false,
+  "learn": true,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0178",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0179",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0180",
+  "closed": 0.0,
+  "open": 0.6625,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0181",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0183",
+  "closed": 0.19,
+  "open": 0.988,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0182",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0184",
+  "closed": 0.0,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0185",
+  "closed": 0.0,
+  "open": 0.985,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0186",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0188",
+  "closed": 0.19,
+  "open": 0.775,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0187",
+  "closed": 0.0,
+  "open": 0.988,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0189",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0190",
+  "closed": 0.1,
+  "open": 0.988,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0191",
+  "closed": 0.0,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0192",
+  "closed": 0.09,
+  "open": 0.988,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0193",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0194",
+  "closed": 0.0,
+  "open": 0.775,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0196",
+  "closed": 0.09,
+  "open": 0.04,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0195",
+  "closed": 0.1,
+  "open": 0.582,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0197",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0198",
+  "closed": 0.1615,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0199",
+  "closed": 0.0,
+  "open": 0.64,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0200",
+  "closed": 0.09,
+  "open": 0.6511,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0201",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0202",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0203",
+  "closed": 0.1615,
+  "open": 0.235,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0204",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0205",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0206",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0207",
+  "closed": 0.0,
+  "open": 0.76,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0208",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0209",
+  "closed": 0.0,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0210",
+  "closed": 0.1,
+  "open": 0.34,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0211",
+  "closed": 0.09,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0212",
+  "closed": 0.1,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0213",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0214",
+  "closed": 0.0,
+  "open": 0.06,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0216",
+  "closed": 0.19,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0215",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0217",
+  "closed": 0.1,
+  "open": 0.6205,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0218",
+  "closed": 0.0,
+  "open": 0.55,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0219",
+  "closed": 0.09,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0220",
+  "closed": 0.0,
+  "open": 0.1,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0221",
+  "closed": 0.0,
+  "open": 0.754,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0222",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0223",
+  "closed": 0.2125,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0224",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0225",
+  "closed": 0.0,
+  "open": 0.739,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0226",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0227",
+  "closed": 0.0,
+  "open": 0.493,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0228",
+  "closed": 0.145,
+  "open": 0.274,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0229",
+  "closed": 0.1615,
+  "open": 0.13,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0230",
+  "closed": 0.0,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0231",
+  "closed": 0.19,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0232",
+  "closed": 0.09,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0233",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0234",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0236",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0235",
+  "closed": 0.0,
+  "open": 0.988,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0237",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0238",
+  "closed": 0.1,
+  "open": 0.7,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0239",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0240",
+  "closed": 0.0,
+  "open": 0.2778,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0241",
+  "closed": 0.0,
+  "open": 0.775,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0242",
+  "closed": 0.0,
+  "open": 0.6332,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0243",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0244",
+  "closed": 0.0,
+  "open": 0.55,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0245",
+  "closed": 0.0,
+  "open": 0.6205,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0246",
+  "closed": 0.0,
+  "open": 0.7,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0247",
+  "closed": 0.0,
+  "open": 0.55,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0248",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0249",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0250",
+  "closed": 0.0,
+  "open": 0.784,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0251",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0253",
+  "closed": 0.1,
+  "open": 0.955,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0252",
+  "closed": 0.09,
+  "open": 0.4,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0254",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0255",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0256",
+  "closed": 0.1,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0257",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0259",
+  "closed": 0.19,
+  "open": 0.3904,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0258",
+  "closed": 0.0,
+  "open": 0.5,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0261",
+  "closed": 0.09,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0260",
+  "closed": 0.0,
+  "open": 0.976,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0262",
+  "closed": 0.0,
+  "open": 0.601,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0263",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0264",
+  "closed": 0.0,
+  "open": 0.925,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0265",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0266",
+  "closed": 0.09,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0267",
+  "closed": 0.0,
+  "open": 0.988,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0268",
+  "closed": 0.0,
+  "open": 0.63,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0269",
+  "closed": 0.0,
+  "open": 0.3064,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0270",
+  "closed": 0.0,
+  "open": 0.3928,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0271",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0272",
+  "closed": 0.19,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0273",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0274",
+  "closed": 0.09,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0275",
+  "closed": 0.1615,
+  "open": 0.235,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0276",
+  "closed": 0.19,
+  "open": 0.73,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0277",
+  "closed": 0.0,
+  "open": 0.286,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0278",
+  "closed": 0.0,
+  "open": 0.6205,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0279",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0280",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0281",
+  "closed": 0.085,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0282",
+  "closed": 0.0,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0283",
+  "closed": 0.655,
+  "open": 1.0,
+  "novel": false,
+  "learn": true,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0284",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0285",
+  "closed": 0.0,
+  "open": 0.382,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0286",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0287",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0289",
+  "closed": 0.0,
+  "open": 0.91,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0290",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0288",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0291",
+  "closed": 0.1,
+  "open": 0.582,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "deck",
+  "task": "task_0292",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0293",
+  "closed": 0.0,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0295",
+  "closed": 0.09,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0294",
+  "closed": 0.09,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0296",
+  "closed": 0.19,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0297",
+  "closed": 0.09,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0298",
+  "closed": 0.0,
+  "open": 0.988,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "deck",
+  "task": "task_0299",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0000",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0001",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0002",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0003",
+  "closed": 0.0,
+  "open": 0.84,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0004",
+  "closed": 0.0,
+  "open": 0.48,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0005",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0006",
+  "closed": 0.0,
+  "open": 0.685,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0007",
+  "closed": 0.0,
+  "open": 0.91,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0008",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0010",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0011",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0009",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0013",
+  "closed": 0.0,
+  "open": 0.68,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0012",
+  "closed": 0.0,
+  "open": 0.916,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0014",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0016",
+  "closed": 0.0,
+  "open": 0.6,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0017",
+  "closed": 0.0,
+  "open": 0.405,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0015",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0018",
+  "closed": 0.375,
+  "open": 0.74,
+  "novel": false,
+  "learn": true,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0021",
+  "closed": 0.0,
+  "open": 0.8678,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0019",
+  "closed": 0.0,
+  "open": 0.825,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0020",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0022",
+  "closed": 0.0,
+  "open": 0.928,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0024",
+  "closed": 0.0,
+  "open": 0.6133,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0023",
+  "closed": 0.0,
+  "open": 0.525,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0027",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0026",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0028",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0025",
+  "closed": 0.0,
+  "open": 0.84,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0030",
+  "closed": 0.0,
+  "open": 0.3,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0029",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0031",
+  "closed": 0.0,
+  "open": 0.828,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0033",
+  "closed": 0.0,
+  "open": 0.928,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0032",
+  "closed": 0.0,
+  "open": 0.76,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0034",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0035",
+  "closed": 0.0,
+  "open": 0.9,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0036",
+  "closed": 0.0,
+  "open": 0.775,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0038",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0037",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0040",
+  "closed": 0.0,
+  "open": 0.928,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0039",
+  "closed": 0.0,
+  "open": 0.725,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0041",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0044",
+  "closed": 0.0,
+  "open": 0.7,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0042",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0045",
+  "closed": 0.0,
+  "open": 0.955,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0043",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0047",
+  "closed": 0.0,
+  "open": 0.928,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0049",
+  "closed": 0.0,
+  "open": 0.928,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0050",
+  "closed": 0.0,
+  "open": 0.565,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0046",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0053",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0051",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0048",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0054",
+  "closed": 0.0,
+  "open": 0.828,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0052",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0058",
+  "closed": 0.0,
+  "open": 0.7957,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0055",
+  "closed": 0.0,
+  "open": 0.925,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0057",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0056",
+  "closed": 0.0,
+  "open": 0.9,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0061",
+  "closed": 0.2,
+  "open": 0.78,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0062",
+  "closed": 0.0,
+  "open": 0.828,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0064",
+  "closed": 0.0,
+  "open": 0.84,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0059",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0060",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0066",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0063",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0065",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0070",
+  "closed": 0.0,
+  "open": 0.76,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0071",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0068",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0072",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0067",
+  "closed": 0.0,
+  "open": 0.925,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0069",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0074",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0075",
+  "closed": 0.0,
+  "open": 0.35,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0077",
+  "closed": 0.0,
+  "open": 0.895,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0073",
+  "closed": 0.0,
+  "open": 0.65,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0076",
+  "closed": 0.0,
+  "open": 0.6,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0078",
+  "closed": 0.0,
+  "open": 0.625,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0079",
+  "closed": 0.0,
+  "open": 0.7686,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0083",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0084",
+  "closed": 0.0,
+  "open": 0.925,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0082",
+  "closed": 0.0,
+  "open": 0.928,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0086",
+  "closed": 0.0,
+  "open": 0.9,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0080",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0087",
+  "closed": 0.0,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0081",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0088",
+  "closed": 0.0,
+  "open": 0.928,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0085",
+  "closed": 0.0,
+  "open": 0.625,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0089",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0091",
+  "closed": 0.0,
+  "open": 0.928,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0092",
+  "closed": 0.0,
+  "open": 0.3904,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0090",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0094",
+  "closed": 0.0,
+  "open": 0.68,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0095",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0093",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0097",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0096",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0100",
+  "closed": 0.0,
+  "open": 0.12,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0099",
+  "closed": 0.0,
+  "open": 0.916,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0098",
+  "closed": 0.0,
+  "open": 0.925,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0101",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0102",
+  "closed": 0.0,
+  "open": 0.7767,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0103",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0104",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0107",
+  "closed": 0.0,
+  "open": 0.928,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0106",
+  "closed": 0.0,
+  "open": 0.825,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0105",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0108",
+  "closed": 0.0,
+  "open": 0.928,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0110",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0111",
+  "closed": 0.0,
+  "open": 0.928,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0112",
+  "closed": 0.0,
+  "open": 0.34,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0113",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0115",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0114",
+  "closed": 0.0,
+  "open": 0.38,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0117",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0118",
+  "closed": 0.0,
+  "open": 0.54,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0120",
+  "closed": 0.0,
+  "open": 0.4125,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0116",
+  "closed": 0.0,
+  "open": 0.625,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0119",
+  "closed": 0.0,
+  "open": 0.925,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0121",
+  "closed": 0.0,
+  "open": 0.81,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0122",
+  "closed": 0.2,
+  "open": 0.688,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0124",
+  "closed": 0.0,
+  "open": 0.928,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0126",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0125",
+  "closed": 0.0,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0127",
+  "closed": 0.0,
+  "open": 0.8917,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0123",
+  "closed": 0.0,
+  "open": 0.247,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0128",
+  "closed": 0.0,
+  "open": 0.78,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0131",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0129",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0134",
+  "closed": 0.465,
+  "open": 0.825,
+  "novel": false,
+  "learn": true,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0133",
+  "closed": 0.0,
+  "open": 0.928,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0135",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0132",
+  "closed": 0.0,
+  "open": 0.6,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0136",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0137",
+  "closed": 0.0,
+  "open": 0.428,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0138",
+  "closed": 0.0,
+  "open": 0.628,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0140",
+  "closed": 0.0,
+  "open": 0.2,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0141",
+  "closed": 0.0,
+  "open": 0.6667,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0142",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0144",
+  "closed": 0.0,
+  "open": 0.3,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0145",
+  "closed": 0.0,
+  "open": 0.828,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0146",
+  "closed": 0.0,
+  "open": 0.608,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0139",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0130",
+  "closed": 0.0,
+  "open": 0.3592,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0147",
+  "closed": 0.0,
+  "open": 0.625,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0148",
+  "closed": 0.0,
+  "open": 0.928,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0149",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0143",
+  "closed": 0.0,
+  "open": 0.44,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0150",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0153",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0155",
+  "closed": 0.0,
+  "open": 0.3784,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0154",
+  "closed": 0.0,
+  "open": 0.2,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0151",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0152",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0157",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0158",
+  "closed": 0.0,
+  "open": 0.928,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0159",
+  "closed": 0.29,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0160",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0156",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0163",
+  "closed": 0.0,
+  "open": 0.828,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0161",
+  "closed": 0.0,
+  "open": 0.346,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0164",
+  "closed": 0.0,
+  "open": 0.925,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0162",
+  "closed": 0.0,
+  "open": 0.7,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0165",
+  "closed": 0.0,
+  "open": 0.688,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0166",
+  "closed": 0.2,
+  "open": 0.84,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0168",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0170",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0167",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0171",
+  "closed": 0.0,
+  "open": 0.895,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0172",
+  "closed": 0.0,
+  "open": 0.925,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0169",
+  "closed": 0.0,
+  "open": 0.9,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0174",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0175",
+  "closed": 0.0,
+  "open": 0.3712,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0109",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0178",
+  "closed": 0.75,
+  "open": 0.6,
+  "novel": false,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0180",
+  "closed": 0.0,
+  "open": 0.4,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0173",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0182",
+  "closed": 0.0,
+  "open": 0.5,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0183",
+  "closed": 0.0,
+  "open": 0.6,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0176",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0184",
+  "closed": 0.0,
+  "open": 0.4333,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0177",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0187",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0188",
+  "closed": 0.0,
+  "open": 0.625,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0179",
+  "closed": 0.0,
+  "open": 0.925,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0189",
+  "closed": 0.0,
+  "open": 0.925,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0181",
+  "closed": 0.0,
+  "open": 0.6,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0190",
+  "closed": 0.48,
+  "open": 0.925,
+  "novel": false,
+  "learn": true,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0185",
+  "closed": 0.0,
+  "open": 0.78,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0186",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0194",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0191",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0195",
+  "closed": 0.0,
+  "open": 0.925,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0192",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0196",
+  "closed": 0.0,
+  "open": 0.928,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0198",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0193",
+  "closed": 0.0,
+  "open": 0.5,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0197",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0200",
+  "closed": 0.0,
+  "open": 0.928,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0202",
+  "closed": 0.0,
+  "open": 0.928,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0203",
+  "closed": 0.0,
+  "open": 0.3712,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0201",
+  "closed": 0.0,
+  "open": 0.6,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0205",
+  "closed": 0.0,
+  "open": 0.816,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0207",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0204",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0206",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0208",
+  "closed": 0.0,
+  "open": 0.925,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0199",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0211",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0212",
+  "closed": 0.0,
+  "open": 0.91,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0213",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0215",
+  "closed": 0.0,
+  "open": 0.74,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0210",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0209",
+  "closed": 0.0,
+  "open": 0.528,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0217",
+  "closed": 0.0,
+  "open": 0.595,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0218",
+  "closed": 0.0,
+  "open": 0.425,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0219",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0214",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0216",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0223",
+  "closed": 0.0,
+  "open": 0.922,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0220",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0225",
+  "closed": 0.0,
+  "open": 0.8,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0226",
+  "closed": 0.0,
+  "open": 0.928,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0221",
+  "closed": 0.0,
+  "open": 0.32,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0222",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0224",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0230",
+  "closed": 0.0,
+  "open": 0.928,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0229",
+  "closed": 0.0,
+  "open": 0.728,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0231",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0228",
+  "closed": 0.2,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0232",
+  "closed": 0.0,
+  "open": 0.925,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0227",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0233",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0234",
+  "closed": 0.0,
+  "open": 0.3,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0235",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0236",
+  "closed": 0.0,
+  "open": 0.925,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0237",
+  "closed": 0.0,
+  "open": 0.916,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0239",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0240",
+  "closed": 0.0,
+  "open": 0.3471,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0242",
+  "closed": 0.0,
+  "open": 0.928,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0243",
+  "closed": 0.0,
+  "open": 0.946,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0238",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0245",
+  "closed": 0.0,
+  "open": 0.84,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0241",
+  "closed": 0.0,
+  "open": 0.737,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0246",
+  "closed": 0.0,
+  "open": 0.3,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0248",
+  "closed": 0.0,
+  "open": 0.3,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0249",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0250",
+  "closed": 0.0,
+  "open": 0.12,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0244",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0251",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0253",
+  "closed": 0.0,
+  "open": 0.925,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0247",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0254",
+  "closed": 0.0,
+  "open": 0.928,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0255",
+  "closed": 0.0,
+  "open": 0.828,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0256",
+  "closed": 0.0,
+  "open": 0.828,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0258",
+  "closed": 0.0,
+  "open": 0.44,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0252",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0259",
+  "closed": 0.0,
+  "open": 0.3784,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0260",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0261",
+  "closed": 0.44,
+  "open": 1.0,
+  "novel": false,
+  "learn": true,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0257",
+  "closed": 0.0,
+  "open": 0.89,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0263",
+  "closed": 0.0,
+  "open": 0.925,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0264",
+  "closed": 0.0,
+  "open": 0.928,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0262",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0266",
+  "closed": 0.0,
+  "open": 0.78,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0268",
+  "closed": 0.0,
+  "open": 0.928,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0265",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0269",
+  "closed": 0.0,
+  "open": 0.934,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0267",
+  "closed": 0.0,
+  "open": 0.9,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0273",
+  "closed": 0.0,
+  "open": 0.825,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0274",
+  "closed": 0.0,
+  "open": 0.928,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0272",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0270",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0277",
+  "closed": 0.0,
+  "open": 0.2696,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0276",
+  "closed": 0.0,
+  "open": 0.888,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0275",
+  "closed": 0.0,
+  "open": 0.2,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0271",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0278",
+  "closed": 0.0,
+  "open": 0.84,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0281",
+  "closed": 0.0,
+  "open": 0.8,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0282",
+  "closed": 0.0,
+  "open": 0.12,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0283",
+  "closed": 0.0,
+  "open": 0.925,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0284",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0280",
+  "closed": 0.0,
+  "open": 0.39,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0285",
+  "closed": 0.0,
+  "open": 0.33,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0287",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0279",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0289",
+  "closed": 0.0,
+  "open": 0.988,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0290",
+  "closed": 0.0,
+  "open": 0.664,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0286",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0292",
+  "closed": 0.0,
+  "open": 0.925,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0293",
+  "closed": 0.0,
+  "open": 0.925,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0291",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0295",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0288",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0294",
+  "closed": 0.0,
+  "open": 0.976,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0297",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0298",
+  "closed": 0.0,
+  "open": 0.94,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0299",
+  "closed": 0.3,
+  "open": 0.94,
+  "novel": false,
+  "learn": true,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0001",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "techdoc",
+  "task": "task_0296",
+  "closed": 0.0,
+  "open": 0.84,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0004",
+  "closed": 0.15,
+  "open": 0.6967,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0003",
+  "closed": 0.15,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0000",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0005",
+  "closed": 0.0,
+  "open": 0.33,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0007",
+  "closed": 0.15,
+  "open": 0.45,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0006",
+  "closed": 0.0,
+  "open": 0.574,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0002",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0008",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0011",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0009",
+  "closed": 0.0,
+  "open": 0.45,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0010",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0012",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0015",
+  "closed": 0.15,
+  "open": 0.82,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0013",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0014",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0016",
+  "closed": 0.0,
+  "open": 0.7,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0017",
+  "closed": 0.0,
+  "open": 0.5275,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0018",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0019",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0022",
+  "closed": 0.15,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0023",
+  "closed": 0.0,
+  "open": 0.5875,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0024",
+  "closed": 0.4683,
+  "open": 1.0,
+  "novel": false,
+  "learn": true,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0025",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0020",
+  "closed": 0.0,
+  "open": 0.8167,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0026",
+  "closed": 0.0,
+  "open": 0.4871,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0021",
+  "closed": 0.0,
+  "open": 0.5286,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0027",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0031",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0028",
+  "closed": 0.15,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0029",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0030",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0032",
+  "closed": 0.0,
+  "open": 0.52,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0035",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0034",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0037",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0036",
+  "closed": 0.0,
+  "open": 0.6738,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0038",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0033",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0039",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0040",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0041",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0042",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0043",
+  "closed": 0.15,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0045",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0047",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0044",
+  "closed": 0.0,
+  "open": 0.18,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0048",
+  "closed": 0.15,
+  "open": 0.7,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0049",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0046",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0050",
+  "closed": 0.0,
+  "open": 0.5875,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0051",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0057",
+  "closed": 0.15,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0052",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0055",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0058",
+  "closed": 0.0,
+  "open": 0.24,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0056",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0053",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0054",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0059",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0061",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0060",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0064",
+  "closed": 0.15,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0062",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0066",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0063",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0067",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0068",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0069",
+  "closed": 0.0,
+  "open": 0.249,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0070",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0065",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0071",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0072",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0073",
+  "closed": 0.0,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0075",
+  "closed": 0.0,
+  "open": 0.82,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0076",
+  "closed": 0.15,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0074",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0078",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0079",
+  "closed": 0.0,
+  "open": 0.6143,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0077",
+  "closed": 0.15,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0082",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0080",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0083",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0081",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0085",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0084",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0086",
+  "closed": 0.0,
+  "open": 0.49,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0087",
+  "closed": 0.0,
+  "open": 0.7,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0088",
+  "closed": 0.0,
+  "open": 0.56,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0091",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0089",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0090",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0092",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0095",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0093",
+  "closed": 0.0,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0094",
+  "closed": 0.204,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0096",
+  "closed": 0.0,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0099",
+  "closed": 0.0,
+  "open": 0.7,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0097",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0101",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0100",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0103",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0102",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0104",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0105",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0107",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0106",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0108",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0111",
+  "closed": 0.15,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0110",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0113",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0114",
+  "closed": 0.0,
+  "open": 0.15,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0115",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0109",
+  "closed": 0.0,
+  "open": 0.285,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0112",
+  "closed": 0.0,
+  "open": 0.17,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0116",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0120",
+  "closed": 0.15,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0118",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0117",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0119",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0121",
+  "closed": 0.0,
+  "open": 0.1631,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0124",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0125",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0122",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0126",
+  "closed": 0.0,
+  "open": 0.82,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0127",
+  "closed": 0.0,
+  "open": 0.36,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0128",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0129",
+  "closed": 0.0,
+  "open": 0.4675,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0123",
+  "closed": 0.0,
+  "open": 0.714,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0131",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0132",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0133",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0134",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0130",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0136",
+  "closed": 0.0,
+  "open": 0.4923,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0135",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0137",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0138",
+  "closed": 0.0,
+  "open": 0.3,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0139",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0141",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0140",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0142",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0143",
+  "closed": 0.15,
+  "open": 0.258,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0144",
+  "closed": 0.0,
+  "open": 0.4675,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0145",
+  "closed": 0.0,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0146",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0147",
+  "closed": 0.0,
+  "open": 0.575,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0148",
+  "closed": 0.15,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0150",
+  "closed": 0.0,
+  "open": 0.2067,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0149",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0152",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0154",
+  "closed": 0.15,
+  "open": 0.17,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0153",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0151",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0155",
+  "closed": 0.0,
+  "open": 0.13,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0157",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0158",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0156",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0159",
+  "closed": 0.15,
+  "open": 0.7,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0160",
+  "closed": 0.0,
+  "open": 0.4522,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0161",
+  "closed": 0.0,
+  "open": 0.17,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0162",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0098",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0166",
+  "closed": 0.15,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0165",
+  "closed": 0.0,
+  "open": 0.586,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0163",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0167",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0164",
+  "closed": 0.0,
+  "open": 0.67,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0169",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0170",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0168",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0171",
+  "closed": 0.0,
+  "open": 0.27,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0173",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0172",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0174",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0176",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0177",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0179",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0178",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0180",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0175",
+  "closed": 0.0,
+  "open": 0.06,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0181",
+  "closed": 0.0,
+  "open": 0.7,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0182",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0183",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0184",
+  "closed": 0.0,
+  "open": 0.6967,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0185",
+  "closed": 0.0,
+  "open": 0.53,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0186",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0188",
+  "closed": 0.0,
+  "open": 0.7425,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0189",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0190",
+  "closed": 0.15,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0191",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0187",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0192",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0194",
+  "closed": 0.0,
+  "open": 0.5133,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0195",
+  "closed": 0.0,
+  "open": 0.87,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0193",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0197",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0200",
+  "closed": 0.15,
+  "open": 0.82,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0198",
+  "closed": 0.15,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0196",
+  "closed": 0.0,
+  "open": 0.06,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0201",
+  "closed": 0.15,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0202",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0203",
+  "closed": 0.0,
+  "open": 0.17,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0204",
+  "closed": 0.15,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0199",
+  "closed": 0.0,
+  "open": 0.9214,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0206",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0205",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0207",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0208",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0210",
+  "closed": 0.0,
+  "open": 0.17,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0211",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0212",
+  "closed": 0.0,
+  "open": 0.4437,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0213",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0214",
+  "closed": 0.0,
+  "open": 0.4675,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0215",
+  "closed": 0.15,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0216",
+  "closed": 0.0,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0218",
+  "closed": 0.0,
+  "open": 0.258,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0217",
+  "closed": 0.0,
+  "open": 0.575,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0209",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0220",
+  "closed": 0.0,
+  "open": 0.06,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0221",
+  "closed": 0.15,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0222",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0219",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0223",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0224",
+  "closed": 0.0,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0225",
+  "closed": 0.0,
+  "open": 0.545,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0227",
+  "closed": 0.15,
+  "open": 0.725,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0228",
+  "closed": 0.15,
+  "open": 0.17,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0226",
+  "closed": 0.0,
+  "open": 0.09,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0230",
+  "closed": 0.15,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0229",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0231",
+  "closed": 0.0,
+  "open": 0.55,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0232",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0233",
+  "closed": 0.0,
+  "open": 0.5722,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0235",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0234",
+  "closed": 0.15,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0237",
+  "closed": 0.0,
+  "open": 0.7,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0236",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0238",
+  "closed": 0.0,
+  "open": 0.713,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0239",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0241",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0242",
+  "closed": 0.15,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0240",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0243",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0245",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0246",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0247",
+  "closed": 0.0,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0248",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0249",
+  "closed": 0.0,
+  "open": 0.82,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0244",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0250",
+  "closed": 0.0,
+  "open": 0.06,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0252",
+  "closed": 0.15,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0253",
+  "closed": 0.15,
+  "open": 0.505,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0251",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0255",
+  "closed": 0.0,
+  "open": 0.7556,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0254",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0258",
+  "closed": 0.0,
+  "open": 0.258,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0257",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0256",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0260",
+  "closed": 0.0,
+  "open": 0.33,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0261",
+  "closed": 0.0,
+  "open": 0.17,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0259",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0262",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0264",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0263",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0266",
+  "closed": 0.15,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0265",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0268",
+  "closed": 0.15,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0269",
+  "closed": 0.0,
+  "open": 0.06,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0270",
+  "closed": 0.0,
+  "open": 0.225,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0267",
+  "closed": 0.0,
+  "open": 0.725,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0272",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0271",
+  "closed": 0.0,
+  "open": 0.0,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0273",
+  "closed": 0.0,
+  "open": 0.7,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0274",
+  "closed": 0.0,
+  "open": 0.5133,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0276",
+  "closed": 0.0,
+  "open": 0.82,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0277",
+  "closed": 0.0,
+  "open": 0.17,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0275",
+  "closed": 0.0,
+  "open": 0.17,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0278",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0279",
+  "closed": 0.0,
+  "open": 0.3164,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0281",
+  "closed": 0.0,
+  "open": 0.7343,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0280",
+  "closed": 0.15,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0283",
+  "closed": 0.0,
+  "open": 0.4675,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0282",
+  "closed": 0.0,
+  "open": 0.5875,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0285",
+  "closed": 0.0,
+  "open": 0.2556,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0284",
+  "closed": 0.15,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0287",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0286",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0288",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0290",
+  "closed": 0.0,
+  "open": 1.0,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0289",
+  "closed": 0.0,
+  "open": 0.615,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0291",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0292",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0294",
+  "closed": 0.15,
+  "open": 0.85,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0293",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0296",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0297",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ },
+ {
+  "fam": "code",
+  "task": "task_0298",
+  "closed": 0.15,
+  "open": 0.15,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0295",
+  "closed": 0.0,
+  "open": 0.2067,
+  "novel": true,
+  "learn": false,
+  "good": false
+ },
+ {
+  "fam": "code",
+  "task": "task_0299",
+  "closed": 0.0,
+  "open": 0.88,
+  "novel": true,
+  "learn": true,
+  "good": true
+ }
+]

@@ -42,8 +42,9 @@ verifiers/
 _gist_samples/
 _theme_samples/
 
-# Generated task dataset (3,000 tasks live on HF: ilijalichkovski/expbench-0; regenerable via
-# scripts/25_generate_natural_tasks.py) and v1 backup — kept out of git, excluded from the env wheel.
+# Legacy v1 single-family task dataset (3,000 decks) + v1 backup — kept out of git. The CURRENT 3
+# families (tasks_deck/techdoc/code) ARE committed + bundled in the wheel and mirrored to HF
+# ilijalichkovski/expbench-1.
 environments/kb_presentation/kb_presentation/data/tasks/
 environments/kb_presentation/kb_presentation/data/tasks_v1_backup/
 # v2 rebuild intermediates/backups (data/world.json is the canonical committed oracle)
@@ -55,3 +56,14 @@ environments/kb_presentation/.prime/
 
 # ICL runtime temp (code-family extractor shim written by icl/run_icl.py)
 icl/_extract.py
+
+# Private working notes / captured sample (kept local, not published)
+FINDINGS.md
+icl/sample_trajectory.md
+
+# Calibration run artifacts — bulky raw logs stay local; runs/calibration_summary.json IS committed.
+runs/calib_logs/
+runs/calibration_full.jsonl
+runs/*.bak.jsonl
+runs/calibration_full_s3of6.json
+runs/calibration_smoke.json

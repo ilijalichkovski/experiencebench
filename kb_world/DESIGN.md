@@ -1,9 +1,49 @@
-# Orveon KB benchmark — converged design (Env 1: HTML decks)
+# Orveon KB benchmark — design
 
-A retention-probing RL environment. The agent is an analyst at the fictional **Orveon Robotics**
-who builds an on-brand HTML slide deck answering a task, using ONLY the company knowledge base.
-Every checkable fact is an arbitrary invented value, so the corpus is provably required. Full
-decision history in `docs/ADR-0001`.
+A non-stationary, retention-probing benchmark. The agent works ONLY from the company knowledge base
+of the fictional **Orveon Robotics**; every checkable fact is an arbitrary invented value, so the
+corpus is provably required. Full decision history in `docs/ADR-0001`.
+
+> **Current architecture (CP5): three task families over ONE temporally-evolving KB.** See the next
+> section. The rest of this doc (gist generation, KB realism, reward, models) still applies; the
+> deck-only framing below is the v1 origin. The v2 oracle is `kb_world/world2.py` → `world.json`.
+
+## CP5 — three families + temporally-evolving knowledge (current)
+
+One verifiers env, three task families dispatched by `info.family`, over one KB whose knowledge units
+are introduced on a schedule:
+
+- **Families.** `deck` (`/app/deck.html`), `techdoc` (`/app/DOC.md`, structured doc with
+  `required_sections`), `code` (`/app/solution.py`, a `catalog` dict that EMBEDS recalled values,
+  executed in-sandbox and checked vs ground-truth `expected_bindings`). Each deliverable embeds recalled
+  fact-values → closed-book it fails. 300 tasks/family (900 total), split 255/22/23.
+- **v2 oracle (`world2.py`, `render2.py`, `scripts/30`).** 14 rich entities, each clustering 8–15
+  attributes onto ONE datasheet `source_doc_id` → substantial ~4.5k-char docs (no more 1-line docs).
+  A **functional-spec layer** (fault codes / operating modes / I/O interfaces / config params) becomes
+  `funcspec` facts → flows into `ki_answer_key`/`required_values`, giving techdoc/code real material.
+  Funcspec docs (fault-code / interface references) render **deterministically** as exact Markdown
+  tables; only narrative docs use the LLM. Output: 14 entities, 214 facts, 132 KIs, 35 docs, `SEED=7`.
+- **Temporal schedule (`introduced_at`).** Every KI/doc has an `introduced_at`; the KB grows over time
+  (`available_kis(world, as_of)` = introduced ≤ as_of). Tasks depend on KIs near *and* far from their
+  introduction (`select_kis` mixes recent + old → memory probe). Orthogonal to the value-timeline
+  (stale/forbidden via `current_value`). 37 → 132 KIs become available across the schedule.
+- **Deep recombination.** ~30–50% of tasks need 2–4 KIs and a *computed* answer (ratio/delta/best-of);
+  the computed value is in `required_values` so raw operands don't pass — rewards internalised
+  knowledge over transcription.
+- **Generation pipeline.** `scripts/taskgen_common.py` (shared lib: `available_kis`, `select_kis`,
+  `build_info`, curriculum/splits) + `scripts/3{1,2,3}_generate_*_tasks.py` per family →
+  `scripts/34_push_dataset_hf.py` mirrors to HF `ilijalichkovski/expbench-1` (tasks are also bundled
+  in the env wheel).
+- **Calibration (`icl/run_calibration.py`).** Each task run independently, twice: novelty (closed-book,
+  empty KB → low) and learnability (only the task's dependency docs → high). Result: **novelty 98.8%**
+  (889/900); learnability ~78–83%/family when the agent writes a deliverable (a harness write-
+  reliability artifact, not task design, depresses the raw number); 11 non-novel leakers to harden.
+
+---
+
+## v1 origin — converged design (Env 1: HTML decks)
+
+The agent is an analyst who builds an on-brand HTML slide deck answering a task, using ONLY the KB.
 
 ## The universe (oracle)
 `world.json` is structured ground truth (never shown to the agent). Authored narrative facts +
@@ -61,7 +101,8 @@ No procedurally-fake names; event logs use irregular timestamps + random ids.
 checks coverage/correctness/on-brand/structure → un-foolable; corpus-dumping is penalized
 (stale-value discount) yet partial work earns partial credit (RL gradient).
 
-## Admission (`scripts/22_admission.py`) — per task, single-task isolation
+## Admission (v1: `archive/scripts/22_admission.py`) — per task, single-task isolation
+Superseded in CP5 by `icl/run_calibration.py` (novelty + learnability via the OpenCode harness).
 1. **novel** — frontier closed-book (empty `/kb`) reward < 0.30
 2. **learnable** — frontier open-book reward > 0.60
 3. **trainable** — 9B open-book pass@k > pass@1
@@ -78,21 +119,28 @@ learnability. Target/RL = `Qwen/Qwen3.5-9B` (multimodal).
 
 `kb_world/inference.py` keeps a persistent cost ledger with a hard cap. Procedural data costs $0.
 
-## Pipeline
+## Pipeline (v1 — archived)
+The v1 single-deck-family pipeline below now lives under `archive/scripts/` (frozen, not maintained;
+see `archive/README.md`). The CURRENT CP5 pipeline is `scripts/30_build_world2.py` (oracle + KB),
+`scripts/3{1,2,3}_generate_*_tasks.py` + `scripts/taskgen_common.py` (per-family tasks),
+`scripts/34_push_dataset_hf.py` (→ HF `expbench-1`), and `icl/run_calibration.py` (novelty/learnability).
 ```
-kb_world/kb_render.py        narrative base -> world.json + foldered KB
-scripts/20_grow_oracle.py    + gist KIs (procedural, verifiable, foldered)
-scripts/20b_grow_narrative.py + narrative KIs (synthetic facts -> short LLM docs)
-scripts/21_generate_tasks.py  deck tasks v1 (templated; superseded by 25 — mode-collapsed prose)
-scripts/25_generate_natural_tasks.py  deck tasks v2: 3,000 NATURAL tasks (Qwen-235B prose rewrite,
-                              systematically-rotated format/persona/tone/date diversity; value-free,
-                              leak-audited). Splits: train 2700 / eval_retention 150 / eval_control 150.
-scripts/22_admission.py       novelty/learnability/trainability (9B-centric --no-frontier) -> admitted
-scripts/24_make_split.py      retention-aware split over an admitted set
+(v1 kb_render.py — removed; its standalone helpers were extracted to kb_world/render_common.py)
+archive/scripts/20_grow_oracle.py       + gist KIs (procedural, verifiable, foldered)
+archive/scripts/20b_grow_narrative.py   + narrative KIs (synthetic facts -> short LLM docs)
+archive/scripts/21_generate_tasks.py    deck tasks v1 (templated; superseded by 25)
+archive/scripts/25_generate_natural_tasks.py  deck tasks v2: 3,000 NATURAL tasks (Qwen-235B rewrite,
+                              rotated format/persona/tone/date diversity; value-free, leak-audited)
+archive/scripts/22_admission.py         novelty/learnability/trainability -> admitted
+archive/scripts/24_make_split.py        retention-aware split over an admitted set
 ```
 Scale plan: generation is free/cheap; **the RL run is the admission** (GRPO self-ignores
 zero-gradient tasks), so we train on the full 2,700 pool and hold out 300 eval (retention+control).
 
 ## Status / scope
-CP0–CP3 done; CP4 = scale + admission. Three envs will share this universe (email, eng-docs next)
-for cross-env retention. Current round is build-only (no Hub push / RL).
+CP0–CP4 done (single deck family, RL works end-to-end on Prime). **CP5 done**: three task families
+(deck/techdoc/code) over the temporally-evolving v2 KB in ONE env (`ilijalichkovski/kb-presentation`
+v0.2.0; tasks mirrored to HF `expbench-1`), sequential curriculum configs (`rl_cl_{1,2,3}_*.toml`),
+a standalone ICL/agentic harness (`icl/run_icl.py`), and a full 900-task novelty/learnability
+calibration. Open follow-ups (ADR D51): best-of-k learnability, a write-nudge prompt fix for
+`fault_code_reference`, harden/exclude the 11 leakers, and the unified-harness checkpoint path (D49).

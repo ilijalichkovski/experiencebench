@@ -13,8 +13,8 @@ Differences from world.py (v1):
     date <= T (oracle.kb_index already filters on date). A KI is "available at T" iff introduced_at<=T.
     The value-timeline (stale/forbidden via current_value) is kept and is orthogonal.
 
-Everything is deterministic (seeded), so the oracle is reproducible. Procedural gists are added later
-by scripts/20_grow_oracle.py against this world, unchanged.
+Everything is deterministic (seeded), so the oracle is reproducible. This is the standalone v2 oracle
+(no procedural-gist step); it is built + rendered by scripts/30_build_world2.py.
 """
 from __future__ import annotations
 
